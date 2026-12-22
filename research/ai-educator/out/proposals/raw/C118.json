@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C118",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "995b25c7d662e13f05db7fa4a2f6564225ecf2763f3dd735b63ab33f703254b3",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:38+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 984,
+    "candidatesTokenCount": 116,
+    "totalTokenCount": 1542,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 984
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "thoughtsTokenCount": 442,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI เพื่อค้นหาข้อมูล\",\n  \"name_en\": \"AI-Assisted Information Search\",\n  \"definition_th\": \"ใช้เครื่องมือ AI เพื่อค้นหาข้อมูล ตรวจสอบแหล่งอ้างอิง และอธิบายผลลัพธ์ที่ได้\",\n  \"definition_en\": \"Use AI tools to search for information, verify references, and explain the findings.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI เพื่อค้นหาข้อมูล",
+    "name_en": "AI-Assisted Information Search",
+    "definition_th": "ใช้เครื่องมือ AI เพื่อค้นหาข้อมูล ตรวจสอบแหล่งอ้างอิง และอธิบายผลลัพธ์ที่ได้",
+    "definition_en": "Use AI tools to search for information, verify references, and explain the findings.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

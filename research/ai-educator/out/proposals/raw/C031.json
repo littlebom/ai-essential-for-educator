@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C031",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "c42142b169c41de1c21852c8b9c10287fcc2761338eb72c9f0e8944e08d6e1c5",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:37+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 983,
+    "candidatesTokenCount": 141,
+    "totalTokenCount": 1625,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 983
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 141
+     }
+    ],
+    "thoughtsTokenCount": 501,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความเข้าใจเรื่องข้อมูลใน AI\",\n  \"name_en\": \"Understanding Data in AI\",\n  \"definition_th\": \"อธิบายบทบาทและความสำคัญของข้อมูลในระบบ AI รวมถึงประเภท แหล่งที่มา คุณภาพ อคติของข้อมูล และวิธีที่ระบบ AI เรียนรู้รูปแบบจากข้อมูล\",\n  \"definition_en\": \"Explains the role and importance of data in AI systems, including data types, sources, quality, bias, and how AI learns patterns from data.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความเข้าใจเรื่องข้อมูลใน AI",
+    "name_en": "Understanding Data in AI",
+    "definition_th": "อธิบายบทบาทและความสำคัญของข้อมูลในระบบ AI รวมถึงประเภท แหล่งที่มา คุณภาพ อคติของข้อมูล และวิธีที่ระบบ AI เรียนรู้รูปแบบจากข้อมูล",
+    "definition_en": "Explains the role and importance of data in AI systems, including data types, sources, quality, bias, and how AI learns patterns from data.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+CLUSTER C050 (1 item)
+
+- id: AILLF26-009 | source: AILLF26 | audience: education administrators and leaders
+  name: integration competence
+  paraphrase: Combines AI-generated insights with contextual and qualitative information when making decisions.
+
+NEARBY CLUSTERS (names of their items only)
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C094 (1 item): Human-AI leadership symbiosis
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)

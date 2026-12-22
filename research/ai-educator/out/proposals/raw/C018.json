@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C018",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "e5a741105a79838f2e2fb28214464c73ef169a5e70413c85d9845acbb90f0cfd",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:35+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1049,
+    "candidatesTokenCount": 154,
+    "totalTokenCount": 1927,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1049
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 154
+     }
+    ],
+    "thoughtsTokenCount": 724,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การส่งเสริมและสนับสนุนการทดลองใช้ AI เพื่อการเรียนรู้\",\n  \"name_en\": \"Supporting AI Experimentation and Academic Use\",\n  \"definition_th\": \"ส่งเสริม สนับสนุน และเสริมพลังให้บุคลากร ครู และผู้เรียนได้ทดลอง ประเมิน และใช้ AI อย่างรับผิดชอบและมีประสิทธิภาพเพื่อการเรียนรู้และงานวิชาการ\",\n  \"definition_en\": \"Encourages, empowers, and supports staff, teachers, and students to experiment with, evaluate, and use AI responsibly and effectively for learning and academic purposes.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การส่งเสริมและสนับสนุนการทดลองใช้ AI เพื่อการเรียนรู้",
+    "name_en": "Supporting AI Experimentation and Academic Use",
+    "definition_th": "ส่งเสริม สนับสนุน และเสริมพลังให้บุคลากร ครู และผู้เรียนได้ทดลอง ประเมิน และใช้ AI อย่างรับผิดชอบและมีประสิทธิภาพเพื่อการเรียนรู้และงานวิชาการ",
+    "definition_en": "Encourages, empowers, and supports staff, teachers, and students to experiment with, evaluate, and use AI responsibly and effectively for learning and academic purposes.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

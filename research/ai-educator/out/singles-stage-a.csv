@@ -1,0 +1,19 @@
+question,batch,kind,single,item_id,framework_id,occupation,other_single,destinations_shown,destinations_omitted,links_per_destination,owner_same_pilot_pairs,model,sources_in_both_per_destination,single_candidates,option_order
+S01,1,single_to_unit,C143,YOON26-012,YOON26,2,,C002a|C036|C016,C008a,C002a=0|C036=1|C016=1,C002a=P32,,C036=YOON26|C016=YOON26,,merge:C036 | keep_single | merge:C016 | merge:C002a | skip
+S02,1,single_to_unit,C013b,EDUCAUSE24-021,EDUCAUSE24,5,,C004a|C003a|C008a,C004b,C004a=1|C003a=1|C008a=1,,,C004a=EDUCAUSE24|C003a=EDUCAUSE24|C008a=EDUCAUSE24,,merge:C008a | keep_single | merge:C003a | merge:C004a | skip
+S03,1,single_to_unit,C074,EDUCAUSE24-011,EDUCAUSE24,core,,C001,,C001=2,,,C001=EDUCAUSE24,,keep_single | merge:C001 | skip
+S04,1,two_singles,C085,GHAMRAWI25-002,GHAMRAWI25,4,C124,,,C124=0,,C124=model_merge,,C124,merge_two | keep_single | skip
+S05,2,single_to_unit,C073,DP24-006,DP24,unassigned,,C002a,,C002a=4,,,,,keep_single | merge:C002a | skip
+S06,2,single_to_unit,C111,TPQIAI-004,TPQIAI,core,,C005,,C005=1,,,C005=TPQIAI,,keep_single | merge:C005 | skip
+S07,2,single_to_unit,C106,SAIL26-019,SAIL26,core,,C031,,C031=1,,,C031=SAIL26,,merge:C031 | keep_single | skip
+S08,2,single_to_unit,C041,AILIT26-009,AILIT26,core,,C004b|C004a,,C004b=2|C004a=1,,,C004a=AILIT26,,keep_single | merge:C004a | merge:C004b | skip
+S09,3,single_to_unit,C040,AILIT26-007,AILIT26,core,,C002b|C002a,,C002b=1|C002a=1,,,C002a=AILIT26,,merge:C002b | merge:C002a | keep_single | skip
+S10,3,single_to_unit,C054,DEMATTHEWS26-005,DEMATTHEWS26,4,,C024,,C024=0,,C024=model_merge,C024=DEMATTHEWS26,C090,merge:C024 | keep_single | skip
+S11,3,two_singles,C056,DEMATTHEWS26-008,DEMATTHEWS26,4,C092,,,C092=0,,C092=model_note,,C092,keep_single | merge_two | skip
+S12,3,single_to_unit,C110,TPQIAI-003,TPQIAI,core,,C005,,C005=0,C005=P07,,C005=TPQIAI,,merge:C005 | keep_single | skip
+S13,4,single_to_unit,C105,SAIL26-017,SAIL26,core,,C005,,C005=1,,,C005=SAIL26,,keep_single | merge:C005 | skip
+S14,4,single_to_unit,C112,TPQIAI-006,TPQIAI,core,,C003a,,C003a=0,C003a=P48,,C003a=TPQIAI,,merge:C003a | keep_single | skip
+S15,4,single_to_unit,C145,ZOU25-003,ZOU25,2,,C007a|C004b,,C007a=1|C004b=1,,,C007a=ZOU25,,merge:C004b | merge:C007a | keep_single | skip
+S16,4,single_to_unit,C100,SAIL26-004,SAIL26,core,,C021|C032,,C021=1|C032=1,,,C021=SAIL26|C032=SAIL26,,merge:C032 | merge:C021 | keep_single | skip
+S17,5,single_to_unit,C060,DEMATTHEWS26-015,DEMATTHEWS26,4,,C001,,C001=1,,,C001=DEMATTHEWS26,,keep_single | merge:C001 | skip
+S18,5,single_to_unit,C090,GHAMRAWI25-015,GHAMRAWI25,4,,C024,,C024=0,,C024=model_note,C024=GHAMRAWI25,C054,keep_single | merge:C024 | skip

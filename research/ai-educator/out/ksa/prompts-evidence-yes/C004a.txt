@@ -1,0 +1,82 @@
+SKILL C004a
+name (Thai): ความชำนาญในการใช้เครื่องมือ AI สร้างสรรค์งาน
+definition (Thai): รู้จักแพลตฟอร์มและเครื่องมือ Generative AI ประเภทต่าง ๆ ตั้งค่าและใช้งานได้คล่อง และใช้สร้าง พัฒนา และผสมผสานแนวคิด เนื้อหา และสื่อ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (10)
+- id: AILIT26-008 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.
+  paraphrase: Uses AI tools to widen own thinking, comparing AI suggestions with own ideas and combining them deliberately into original solutions.
+  statements quoted from the source:
+    [AILIT26-008-e01] (K) 3.1: AI can perform tasks like pattern recognition, automation and content creation. It lacks emotions, ethical reasoning, critical thinking, context and originality despite simulating those in its outputs (Burrell, 2016; Heintz, 2022; Huckins, 2023; Weidinger et al., 2021).
+    [AILIT26-008-e02] (S) Creativity: Use AI to build and reflect on original ideas or to explore new ones.
+    [AILIT26-008-e03] (A) Learners seek to use AI to address real-world challenges and embrace new opportunities. They experiment, try different approaches and think creatively to solve a problem. Learners see themselves as empowered users, decision makers and active creators of a world marked by AI, not just consumers of different technological solutions. They see potential for AI to be a powerful tool in their own lives and communities.
+    [AILIT26-008-e04] (A) Learners show perseverance and flexibility when working with AI. They are open to diverse ideas and perspectives. They know how to reframe problems and approaches in response to biased outputs and unpredictable behaviours. Rather than simply accepting the output that comes from an AI tool, adaptable learners understand that learning with AI is an iterative process shaped by feedback and revision. They recognise that there are many possible ways to solve a problem.
+    [AILIT26-008-e05] Learners explore how different AI tools can expand their thinking or spark new ideas.
+    [AILIT26-008-e06] Learners compare AI-generated suggestions to their own ideas during a brainstorming process.
+    [AILIT26-008-e07] Learners purposefully integrate AI-generated outputs with their own ideas to develop comprehensive solutions and creative approaches.
+- id: AILIT26-009 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Create with AI 2: Visualise, prototype and combine ideas using different types of AI systems.
+  paraphrase: Produces images, stories, models or prototypes with several kinds of AI tools and combines their outputs into a finished product.
+  statements quoted from the source:
+    [AILIT26-009-e01] (K) 1.4: There are many types of AI systems, which operate differently depending on their purpose, programming and training data (Burrell, 2016; Russell & Norvig, 2022). Depending on the type of tool, users may know they are interacting with AI; at other times, AI systems may operate in the background or as part of a tool and its influence is not evident (Bender et al., 2021).
+    [AILIT26-009-e02] (S) Collaboration: Guide interactions with AI by communicating clearly, providing feedback and navigating shared tasks.
+    [AILIT26-009-e03] (S) Creativity: Use AI to build and reflect on original ideas or to explore new ones.
+    [AILIT26-009-e04] (A) Learners show perseverance and flexibility when working with AI. They are open to diverse ideas and perspectives. They know how to reframe problems and approaches in response to biased outputs and unpredictable behaviours. Rather than simply accepting the output that comes from an AI tool, adaptable learners understand that learning with AI is an iterative process shaped by feedback and revision. They recognise that there are many possible ways to solve a problem.
+    [AILIT26-009-e05] (A) Learners are eager to explore what AI can and cannot do today and how it might evolve in the future. They want to understand how AI affects their personal lives and future careers. They consider learning an ongoing process and embrace experimenting, believing meaningful discoveries arise from exploration.
+    [AILIT26-009-e06] Learners use AI to generate an image, story or model to represent an idea.
+    [AILIT26-009-e07] Learners experiment with AI tools (e.g., text, image or music generators) to develop diverse ideas and produce varied outputs.
+    [AILIT26-009-e08] Learners select and integrate outputs from multiple AI systems to develop, refine or present a final product.
+- id: EDUCAUSE24-026 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: AI Platforms and Tools
+  paraphrase: Knows the common generative AI platforms for text, image, audio and video and selects the right tool for an institutional need.
+- id: GAICSTR25-001 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI Knowledge (AIK)
+  paraphrase: Identifies and explains generative AI tools, uses them to generate needed content, and selects an appropriate tool for the problem at hand.
+  statements quoted from the source:
+    [GAICSTR25-001-e01] I can identify which tools belong to GenAI.
+    [GAICSTR25-001-e02] I can use GenAI to generate the content I need.
+    [GAICSTR25-001-e03] I can explain what GenAI is.
+    [GAICSTR25-001-e04] I know how to select an appropriate GenAI tool to solve the problems I need to address.
+- id: GHAMRAWI25-006 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Technological proficiency
+  paraphrase: Understands the capabilities and limitations of generative AI tools well enough to select and apply them.
+  statements quoted from the source:
+    [GHAMRAWI25-006-e01] Technological proficiency emerged as a foundational trait among successful school leaders leveraging GAI in educational settings.
+    [GHAMRAWI25-006-e02] Principals emphasized the importance of not only understanding GAI technologies but also leveraging them strategically to enhance teaching and learning outcomes.
+    [GHAMRAWI25-006-e03] This proficiency enabled leaders to make informed decisions regarding GAI investments and implementations, thereby maximizing their impact on student achievement.
+    [GHAMRAWI25-006-e04] These perspectives illustrate how technological proficiency equips leaders with the knowledge and skills to lead successful GAI initiatives that benefit both educators and learners.
+- id: INSAARD26-009 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Creating with AI [original name: การสร้างสรรค์ผลงานด้วยปัญญาประดิษฐ์]
+  paraphrase: Uses AI to create learning media, creative work, and new ideas or educational innovations.
+  statements quoted from the source:
+    [INSAARD26-009-e01] นักศึกษาสามารถใช้ AI เพื่อสร้างสื่อการเรียนรู้ได้
+    [INSAARD26-009-e02] นักศึกษาสามารถใช้ AI เพื่อพัฒนาผลงานที่มีความคิดสร้างสรรค์ได้
+    [INSAARD26-009-e03] นักศึกษาสามารถใช้ AI เพื่อสร้างแนวคิดใหม่หรือนวัตกรรมทางการศึกษาได้
+- id: TAICS24-001 | source: TAICS24 | audience: educators, including school teachers
+  name: AI knowledge (AIK)
+  paraphrase: Recognises which tools are AI-based, explains what AI is, creates content with AI and chooses the right AI tool for a task.
+  statements quoted from the source:
+    [TAICS24-001-e01] I can distinguish whether a tool is AI-based or not.
+    [TAICS24-001-e02] I can create content with AI.
+    [TAICS24-001-e03] I can explain what AI is
+    [TAICS24-001-e04] I know how to choose the right AI tools to effectively complete a task.
+- id: TGAIC25-001 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Technological proficiency of GenAI (TP)
+  paraphrase: Knows the functions and affordances of GenAI tools and chooses and uses suitable ones, for example to create lesson materials.
+  statements quoted from the source:
+    [TGAIC25-001-e01] I am competent in choosing and using available GenAI tools to create lesson materials
+- id: TPQIAI-017 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Configure the use of AI tools [original name: 70052 กำหนดค่าการใช้งานเครื่องมือปัญญาประดิษฐ์]
+  paraphrase: Compares AI tools, chooses a suitable tool and generative model, and sets its basic configuration.
+- id: ZOU25-009 | source: ZOU25 | audience: educators, including school teachers
+  name: Accessibility and inclusion
+  paraphrase: Uses AI to create adaptive learning resources and environments that accommodate different learner needs, while attending to ethics and data privacy so that AI does not widen inequalities.
+  statements quoted from the source:
+    [ZOU25-009-e01] Recognises AI's potential for enhancing accessibility and inclusion in education
+    [ZOU25-009-e02] Explores AI tools for basic adaptive learning (e.g., adjusting reading level or pace) to support diverse needs
+    [ZOU25-009-e03] Integrates AI tools to create adaptive resources that consider individual needs, prior knowledge, and cognitive abilities
+    [ZOU25-009-e04] Expertly implements AI to foster inclusive learning environments, addressing special educational needs and promoting equity
+    [ZOU25-009-e05] Leads workshops on inclusive AI practices; mentors peers in ethical considerations, data privacy and responsible AI usage
+    [ZOU25-009-e06] Develops new approaches to use AI in promoting accessibility and inclusion, setting standards in inclusive digital education

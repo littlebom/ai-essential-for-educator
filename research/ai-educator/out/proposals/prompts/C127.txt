@@ -1,0 +1,12 @@
+CLUSTER C127 (1 item)
+
+- id: UNESCO-CS22-006 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Systems thinking
+  paraphrase: Understands how complex and interconnected public problems and their solutions are, and applies systems-thinking tools so that solving one problem accounts for its effects on the rest of the system.
+
+NEARBY CLUSTERS (names of their items only)
+- C071 (1 item): Algorithmic Thinking, Abstraction & Decomposition
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C048 (1 item): Applied Competence
+- C050 (1 item): integration competence
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI

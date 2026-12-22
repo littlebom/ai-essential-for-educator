@@ -1,0 +1,12 @@
+CLUSTER C145 (1 item)
+
+- id: ZOU25-003 | source: ZOU25 | audience: educators, including school teachers
+  name: Modifying AI-generated digital resources
+  paraphrase: Adapts selected AI-generated resources so that they are accurate, ethical and fit lesson plans, intended learning outcomes and the needs and interests of students.
+
+NEARBY CLUSTERS (names of their items only)
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C142 (1 item): Curriculum Reconstruction Using AI–Digital Teaching Practices
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development

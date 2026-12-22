@@ -1,0 +1,60 @@
+CLUSTER C001 (17 items)
+
+- id: DEMATTHEWS26-002 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: protect student data and privacy
+  paraphrase: Protects student data and privacy when AI tools are used.
+- id: DP24-003 | source: DP24 | audience: audience not yet assigned
+  name: Data Privacy & Security
+  paraphrase: Recognises how AI-enabled tools collect, use and share personal data and takes steps to protect that data.
+- id: EDUCAUSE24-010 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Responsible Use of AI
+  paraphrase: Uses AI ethically in academic work with awareness of data privacy, possible bias and proper handling of AI-generated content.
+- id: EDUCAUSE24-022 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Responsible Use of AI
+  paraphrase: Uses AI ethically in academic work with awareness of data privacy, possible bias and proper handling of AI-generated content.
+- id: EDUCAUSE24-034 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Responsible Use of AI
+  paraphrase: Uses generative AI ethically at work, understanding why transparency and accountability matter in AI-assisted tasks.
+- id: GAICSTR25-002 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI Ethics (AIE)
+  paraphrase: Protects sensitive content and personal information when using generative AI and teaches students to use it safely and responsibly.
+- id: IJEM26-002 | source: IJEM26 | audience: education administrators and leaders
+  name: Ethical and responsible leadership
+  paraphrase: Leads the use of AI ethically and responsibly by attending to bias, transparency, data privacy, fairness and accountability.
+- id: INSAARD26-005 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Safe and Responsible Use [original name: การใช้ปัญญาประดิษฐ์อย่างปลอดภัยและมีความรับผิดชอบ]
+  paraphrase: Uses AI safely and appropriately by taking care not to disclose personal data through AI systems and by weighing possible risks before use.
+- id: SAIL26-028 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Safe and Responsible Use of AI
+  paraphrase: Uses AI tools responsibly, questions their assumptions and limits, and applies ethical frameworks to judge their effects on people and society.
+- id: TAICS24-004 | source: TAICS24 | audience: educators, including school teachers
+  name: AI ethics (AIE)
+  paraphrase: Teaches students ethics and safe, responsible behaviour with AI tools, protects sensitive content such as exams, grades and personal data from AI tools, and looks after own health and well-being while using AI.
+- id: TGAIC25-005 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Risk and ethical awareness of GenAI in education (REA)
+  paraphrase: Understands AI regulations, the risks of GenAI and own role in responsible use, applies rules such as copyright, plagiarism and academic integrity, and guides students to evaluate GenAI output critically.
+- id: UNESCO-CS22-013 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Privacy and security
+  paraphrase: Understands privacy and security issues and threats, manages information safely with protective tools, and designs government strategies and policies that address privacy and security concerns.
+- id: UNESCO-S-006 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Safe and responsible use
+  paraphrase: Uses AI responsibly in line with ethical principles and local regulations, protects personal data so that it is handled only with informed consent, and guards own and peers' safety against typical AI incidents and system-specific risks.
+- id: UNESCO-T-007 | source: UNESCO-T | audience: educators, including school teachers
+  name: Safe and responsible use
+  paraphrase: Applies ethical rules for safe and responsible AI use, including data privacy, intellectual property and other legal requirements, when evaluating and using AI tools, data and AI-generated content in education.
+- id: UZHETH25-008 | source: UZHETH25 | audience: university lecturers in education
+  name: C-2: Data Protection and Security in the Use of AI
+  paraphrase: Knows data protection and security requirements and risks in the use of AI, applies protective measures in practice, and implements and promotes high standards of privacy-compliant and secure AI use.
+- id: YOON26-016 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Privacy Protection Competency
+  paraphrase: Manages personal information accessed through AI-digital use in line with policies and laws, diagnoses problems in personal data management and suggests improvements, and guides learners on protecting personal information.
+- id: ZOU25-004 | source: ZOU25 | audience: educators, including school teachers
+  name: Managing AI-generated digital resources
+  paraphrase: Organises, protects and shares AI-generated digital resources so that they are accessible to all learners and respect data privacy, copyright, open licences and digital ethics.
+
+NEARBY CLUSTERS (names of their items only)
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C034 (2 items): Mitigating the Risks of AI; Comply with the AI governance framework for risk management
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules

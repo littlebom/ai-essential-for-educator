@@ -1,0 +1,42 @@
+{
+  "threshold": 0.875,
+  "one_item_by_name": [
+    "EDUCAUSE24"
+  ],
+  "allow_same_name": [],
+  "count_as_one": [
+    "INSAARD26+UNESCO-S+UNESCO-T"
+  ],
+  "items_clustered": 300,
+  "items_excluded": 19,
+  "pairs_at_or_above_threshold": 609,
+  "items_in_those_pairs": 201,
+  "same_name_groups_started_as_one": 8,
+  "overrides_read": 0,
+  "pilot_pairs_left_out_changed_in_retest": [
+    "P10",
+    "P31",
+    "P42"
+  ],
+  "owner_different_pairs_used_as_cannot_link": 14,
+  "merges_done": 144,
+  "pairs_already_in_one_cluster": 172,
+  "merges_refused_same_source": 293,
+  "merges_refused_owner_different": 0,
+  "clusters_total": 146,
+  "clusters_with_2_or_more_items": 36,
+  "items_in_those_clusters": 190,
+  "single_item_clusters": 110,
+  "largest_cluster": 17,
+  "clusters_where_count_as_one_lowers_the_source_count": 15,
+  "clusters_with_1_independent_source": 1,
+  "clusters_with_2_independent_sources": 16,
+  "clusters_with_3_or_more_independent_sources": 19,
+  "command": "--threshold 0.875 --one-item-by-name EDUCAUSE24 --count-as-one INSAARD26+UNESCO-T+UNESCO-S --write",
+  "inputs_sha256": {
+    "out/pairs.csv": "f1f9c082419c023d0de16d53de70f4f91187e9b3f7d0edca39b95c844619abdd",
+    "out/pilot-pairs.csv": "9fabdb20ddf89cdac95d02d5824c49483354ef1b81823efaf11c2b65acc423f2",
+    "items.csv": "319924d521546a999aa1cad8ad8731d61e38a132318292a8f3cea56308c39f72",
+    "cluster-exclusions.csv": "af818a27307c36f15951fe8d5e525ce42c78c5100c5c65317e4e79b29918ca13"
+  }
+}

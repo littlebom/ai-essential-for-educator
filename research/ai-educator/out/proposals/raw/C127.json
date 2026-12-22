@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C127",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "b62ff72bcdadb68d3c601acb43b97ec8cd1a5b2101a8930a69d64be2f4e1016e",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:14+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 837,
+    "candidatesTokenCount": 150,
+    "totalTokenCount": 1244,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 837
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 150
+     }
+    ],
+    "thoughtsTokenCount": 257,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การคิดเชิงระบบ\",\n  \"name_en\": \"Systems Thinking\",\n  \"definition_th\": \"เข้าใจความซับซ้อนและความเชื่อมโยงของปัญหาและแนวทางแก้ไข และประยุกต์ใช้เครื่องมือการคิดเชิงระบบเพื่อให้การแก้ปัญหาหนึ่งคำนึงถึงผลกระทบต่อส่วนอื่น ๆ ของระบบ\",\n  \"definition_en\": \"Understands how complex and interconnected problems and their solutions are, and applies systems-thinking tools so that addressing one issue accounts for its effects on the rest of the system.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การคิดเชิงระบบ",
+    "name_en": "Systems Thinking",
+    "definition_th": "เข้าใจความซับซ้อนและความเชื่อมโยงของปัญหาและแนวทางแก้ไข และประยุกต์ใช้เครื่องมือการคิดเชิงระบบเพื่อให้การแก้ปัญหาหนึ่งคำนึงถึงผลกระทบต่อส่วนอื่น ๆ ของระบบ",
+    "definition_en": "Understands how complex and interconnected problems and their solutions are, and applies systems-thinking tools so that addressing one issue accounts for its effects on the rest of the system.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

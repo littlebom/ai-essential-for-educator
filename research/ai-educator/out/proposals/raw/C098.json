@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C098",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "b9cbf1b908b88c918541978d53a0037868e0ce3bdf6952da1fd819cd1c89e75b",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:16+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 925,
+    "candidatesTokenCount": 171,
+    "totalTokenCount": 1840,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 925
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 171
+     }
+    ],
+    "thoughtsTokenCount": 744,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความสัมพันธ์ระหว่างคน องค์กร และ AI\",\n  \"name_en\": \"People, Organisations, and AI\",\n  \"definition_th\": \"อธิบายความสัมพันธ์ระหว่างคนและองค์กรกับ AI รวมถึงการระบุปัญหาต่าง ๆ เช่น อคติ ผลลัพธ์ที่ผิดพลาด และการใช้งานโดยไม่ไตร่ตรอง ตลอดจนอธิบายว่าใครเป็นผู้กำหนดแนวทางการสร้างและนำ AI ไปใช้งาน\",\n  \"definition_en\": \"Explain how people and organisations relate to AI, including spotting problems such as bias, false output, and uncritical use, and describing who shapes how AI is built and deployed.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความสัมพันธ์ระหว่างคน องค์กร และ AI",
+    "name_en": "People, Organisations, and AI",
+    "definition_th": "อธิบายความสัมพันธ์ระหว่างคนและองค์กรกับ AI รวมถึงการระบุปัญหาต่าง ๆ เช่น อคติ ผลลัพธ์ที่ผิดพลาด และการใช้งานโดยไม่ไตร่ตรอง ตลอดจนอธิบายว่าใครเป็นผู้กำหนดแนวทางการสร้างและนำ AI ไปใช้งาน",
+    "definition_en": "Explain how people and organisations relate to AI, including spotting problems such as bias, false output, and uncritical use, and describing who shapes how AI is built and deployed.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

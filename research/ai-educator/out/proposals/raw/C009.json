@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C009",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "25964e1ce06ca618431cbded41e2892df71b7d84de95e809da180d9b7fc38fbe",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:18:40+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1514,
+    "candidatesTokenCount": 174,
+    "totalTokenCount": 2678,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1514
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 174
+     }
+    ],
+    "thoughtsTokenCount": 990,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความเป็นธรรมและความรับผิดชอบต่อสังคมในการใช้ AI\",\n  \"name_en\": \"AI Fairness and Social Responsibility\",\n  \"definition_th\": \"ประเมินระบบและผลลัพธ์ของ AI ด้านความลำเอียง ความเป็นธรรม ความเสมอภาค และการเข้าถึงอย่างเท่าเทียม พร้อมทั้งส่งเสริมการออกแบบและการใช้ AI อย่างรับผิดชอบเพื่อสุขภาวะของมนุษย์ การมีส่วนร่วม และประโยชน์สุขของสังคม\",\n  \"definition_en\": \"Evaluates AI systems and outputs for bias, fairness, equity, and accessibility, and promotes the responsible design and use of AI for human well-being, inclusion, and societal benefit.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความเป็นธรรมและความรับผิดชอบต่อสังคมในการใช้ AI",
+    "name_en": "AI Fairness and Social Responsibility",
+    "definition_th": "ประเมินระบบและผลลัพธ์ของ AI ด้านความลำเอียง ความเป็นธรรม ความเสมอภาค และการเข้าถึงอย่างเท่าเทียม พร้อมทั้งส่งเสริมการออกแบบและการใช้ AI อย่างรับผิดชอบเพื่อสุขภาวะของมนุษย์ การมีส่วนร่วม และประโยชน์สุขของสังคม",
+    "definition_en": "Evaluates AI systems and outputs for bias, fairness, equity, and accessibility, and promotes the responsible design and use of AI for human well-being, inclusion, and societal benefit.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

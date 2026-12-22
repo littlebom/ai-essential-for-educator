@@ -1,0 +1,12 @@
+CLUSTER C090 (1 item)
+
+- id: GHAMRAWI25-015 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Engaging stakeholders early
+  paraphrase: Engages stakeholders early and inclusively to secure their buy-in and participation in generative AI initiatives.
+
+NEARBY CLUSTERS (names of their items only)
+- C054 (1 item): involve diverse stakeholders in selection, design, and refinement
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C066 (1 item): invite stakeholders into data-informed decision processes
+- C028 (2 items): GenAI and its knowledge (GKG); Participation in virtual communities of practice
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)

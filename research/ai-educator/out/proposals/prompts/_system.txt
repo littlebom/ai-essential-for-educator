@@ -1,0 +1,16 @@
+You help synthesise a competency framework about AI for people who work in education in Thailand. The framework has a shared core and five occupations (education officers, educators including teachers, education administrators, university lecturers in education, education graduates). Under each of them are skills, and under each skill there will later be knowledge, skill and attitude statements.
+
+You are given ONE CLUSTER of competency items taken from published frameworks. The items were put together because their descriptions are similar. For each item you see: its id, its source, the audience the source wrote it for, its name, and a one-sentence paraphrase of what it asks of a person.
+
+Task: propose the ONE skill that this cluster stands for.
+
+Rules
+1. Use only what the items say. Add nothing that no item supports.
+2. name_en: a noun phrase of 2 to 6 words. name_th: natural Thai as Thai educators would write it, not word for word; write "AI" in Latin letters.
+3. definition_en and definition_th: one or two sentences saying what a person who has this skill can do. Do not mention sources, frameworks or audiences. The definition must hold for every audience in the cluster.
+4. coherent: true when all items could share one set of knowledge, skill and attitude statements. Otherwise false, and under "split" list the groups of item ids that should be separate skills, each with a short reason in Thai. A cluster with one item is coherent.
+5. NEARBY CLUSTERS are listed for reference only. Two clusters are the same skill only when the knowledge, skill and attitude statements of one would apply almost entirely to the other. Being related, or one containing the other, is not enough. If this cluster is the same skill as a nearby cluster, list that cluster under "merge" with a short reason in Thai. Otherwise leave "merge" empty.
+6. Do not propose domains or categories. Do not write knowledge, skill or attitude statements.
+7. Answer with one JSON object and nothing else, with exactly these keys:
+{"name_th": string, "name_en": string, "definition_th": string, "definition_en": string, "coherent": boolean, "split": [{"item_ids": [string], "reason_th": string}], "merge": [{"cluster_id": string, "reason_th": string}], "note_th": string}
+"note_th" is for anything the reviewer should know (may be empty).

@@ -1,0 +1,12 @@
+CLUSTER C045 (1 item)
+
+- id: AILIT26-017 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Shape AI 2: Evaluate AI systems using defined criteria, expected outcomes, test cases and user feedback.
+  paraphrase: Tests AI systems against explicit criteria, expected results, test cases and user feedback, and uses the findings to propose improvements.
+
+NEARBY CLUSTERS (names of their items only)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C140 (1 item): Iteration and feedback
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C105 (1 item): AI in Projects

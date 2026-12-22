@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C085",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "976e5b228af26947bba0e59761065d6dabe57c08945e2950d565ff22ff28a01d",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:21+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 836,
+    "candidatesTokenCount": 143,
+    "totalTokenCount": 1599,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 836
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 143
+     }
+    ],
+    "thoughtsTokenCount": 620,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การปรับกลยุทธ์เพื่อบูรณาการ AI\",\n  \"name_en\": \"Adaptive Strategy for AI Initiatives\",\n  \"definition_th\": \"สามารถปรับเปลี่ยนกลยุทธ์ให้สอดคล้องกับสถานการณ์ที่เปลี่ยนแปลง เพื่อให้การริเริ่มใช้งาน AI เชิงสร้างสรรค์สามารถบูรณาการเข้ากับกรอบการทำงานที่มีอยู่ได้อย่างเหมาะสม\",\n  \"definition_en\": \"Adjusts strategies in response to changing circumstances so that generative AI initiatives align with and fit into existing organizational frameworks.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การปรับกลยุทธ์เพื่อบูรณาการ AI",
+    "name_en": "Adaptive Strategy for AI Initiatives",
+    "definition_th": "สามารถปรับเปลี่ยนกลยุทธ์ให้สอดคล้องกับสถานการณ์ที่เปลี่ยนแปลง เพื่อให้การริเริ่มใช้งาน AI เชิงสร้างสรรค์สามารถบูรณาการเข้ากับกรอบการทำงานที่มีอยู่ได้อย่างเหมาะสม",
+    "definition_en": "Adjusts strategies in response to changing circumstances so that generative AI initiatives align with and fit into existing organizational frameworks.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

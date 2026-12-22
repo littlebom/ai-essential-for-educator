@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C121",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "fc27c526766c9dc2d46d1f3f1a99d35c72469a100d3f82c5c68466526dcb36a3",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:49+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 915,
+    "candidatesTokenCount": 123,
+    "totalTokenCount": 1524,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 915
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 123
+     }
+    ],
+    "thoughtsTokenCount": 486,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การประเมินความคุ้มค่าของการนำ AI มาใช้ในองค์กร\", \"name_en\": \"Evaluating AI Adoption Cost-Effectiveness\", \"definition_th\": \"ประเมินความคุ้มค่าของการนำ AI มาใช้ในองค์กรโดยพิจารณาด้านเทคโนโลยี บุคลากร และการเงิน พร้อมทั้งสรุปผลการประเมิน\", \"definition_en\": \"Assesses whether adopting AI is worthwhile for an organisation by considering technological, human, and financial factors, and summarises the evaluation results.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การประเมินความคุ้มค่าของการนำ AI มาใช้ในองค์กร",
+    "name_en": "Evaluating AI Adoption Cost-Effectiveness",
+    "definition_th": "ประเมินความคุ้มค่าของการนำ AI มาใช้ในองค์กรโดยพิจารณาด้านเทคโนโลยี บุคลากร และการเงิน พร้อมทั้งสรุปผลการประเมิน",
+    "definition_en": "Assesses whether adopting AI is worthwhile for an organisation by considering technological, human, and financial factors, and summarises the evaluation results.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

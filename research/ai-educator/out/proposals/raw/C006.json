@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C006",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "48d302cdc763ef6afe1a3be86b66e273f52c63ca790a96def69050f86d70208f",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:18:18+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1888,
+    "candidatesTokenCount": 178,
+    "totalTokenCount": 3077,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1888
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 178
+     }
+    ],
+    "thoughtsTokenCount": 1011,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI อย่างมีจริยธรรมและถูกต้องตามกฎหมาย\",\n  \"name_en\": \"Ethical and Legal AI Use\",\n  \"definition_th\": \"เข้าใจและประยุกต์ใช้หลักจริยธรรม ความซื่อสัตย์ทางวิชาการ กฎหมายที่เกี่ยวข้อง และลิขสิทธิ์ในการใช้ AI รวมถึงการเปิดเผยและอ้างอิงการใช้อย่างโปร่งใส ตลอดจนเคารพสิทธิมนุษยชนและความเป็นส่วนตัว\",\n  \"definition_en\": \"Understands and applies ethical principles, academic integrity, copyright, and relevant laws when using AI, including being transparent about AI-assisted work and respecting human rights and privacy.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI อย่างมีจริยธรรมและถูกต้องตามกฎหมาย",
+    "name_en": "Ethical and Legal AI Use",
+    "definition_th": "เข้าใจและประยุกต์ใช้หลักจริยธรรม ความซื่อสัตย์ทางวิชาการ กฎหมายที่เกี่ยวข้อง และลิขสิทธิ์ในการใช้ AI รวมถึงการเปิดเผยและอ้างอิงการใช้อย่างโปร่งใส ตลอดจนเคารพสิทธิมนุษยชนและความเป็นส่วนตัว",
+    "definition_en": "Understands and applies ethical principles, academic integrity, copyright, and relevant laws when using AI, including being transparent about AI-assisted work and respecting human rights and privacy.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

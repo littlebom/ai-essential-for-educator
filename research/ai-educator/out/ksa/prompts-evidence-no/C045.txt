@@ -1,0 +1,16 @@
+SKILL C045
+name (Thai): การตรวจสอบและทดสอบระบบ AI เพื่อปรับปรุง
+definition (Thai): ตรวจจุดประสงค์ ผู้ใช้ และข้อจำกัดของระบบ AI ทดสอบกับเกณฑ์และกรณีทดสอบ และใช้ผลเสนอหรือทำการปรับปรุง
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: AILIT26-016 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Shape AI 1: Investigate how an AI system is intended to work, whom it is designed for and what its limitations are.
+  paraphrase: Examines an AI system's purpose, intended users, constraints and likely impacts to assess its strengths and limitations.
+- id: AILIT26-017 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Shape AI 2: Evaluate AI systems using defined criteria, expected outcomes, test cases and user feedback.
+  paraphrase: Tests AI systems against explicit criteria, expected results, test cases and user feedback, and uses the findings to propose improvements.
+- id: UNESCO-S-012 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Iteration and feedback
+  paraphrase: Evaluates an AI model's humanistic appropriateness, methodological robustness and impact, improves datasets, algorithms and architectures in response to tests and feedback, and decides when an AI system should be shut down and how to mitigate its harm.

@@ -1,0 +1,12 @@
+CLUSTER C110 (1 item)
+
+- id: TPQIAI-003 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain how artificial intelligence works [original name: 70021 อธิบายกระบวนการทำงานของปัญญาประดิษฐ์]
+  paraphrase: Describes the main processes by which AI operates, namely perception, representation and reasoning, learning and natural interaction, together with its societal impact.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C099 (1 item): AI as a Technology
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C020 (3 items): AI and Society; Identify social impacts of AI; Understanding Social Impacts of AI–Digital Technologies
+- C103 (1 item): Understanding AI in Use

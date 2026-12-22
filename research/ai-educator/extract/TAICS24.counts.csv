@@ -1,0 +1,6 @@
+framework_id,level,stated,stated_where,extracted,explanation
+TAICS24,items,6,"Abstract p. 6667; Section 4.1 p. 6673 (""six dimensions"")",6,
+TAICS24,evidence,24,"Abstract p. 6667; Section 4.1 p. 6673; Appendix pp. 6681-6682 (""24 items"")",24,
+TAICS24,initial_list_statements,27,"Section 4.1 p. 6673 (""six dimensions and 27 items"" on the initial list)",0,Rule L2: only statements in the final scale (Appendix) are extracted. Table 1 (p. 6674) prints 32 statements = 27 initial + 5 added; 24 carry a final code and 8 do not.
+TAICS24,statements_eliminated_in_delphi,6,"Section 4.1 p. 6673 (""eliminated six items""); Table 1 p. 6674 shows six ""@"" marks",0,"Rule L2: dropped statements are not extracted. Table 1 prints 8 statements without a final code (deep learning, generative AI, machine learning, cloud computing, big data, a repeat of the AIP3 wording, grading an assignment, all ethical principles); the source says six were eliminated and six revised or combined, and does not say which rows are which (the mark column is not aligned with the rows)."
+TAICS24,statements_added_in_delphi,5,"Section 4.1 p. 6673 (""Five additional items""); Table 1 p. 6674 shows five ""+"" marks",0,Development history only; the added statements that survived are already inside the 24 final statements and the source does not say which ones they are.

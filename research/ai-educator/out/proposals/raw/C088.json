@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C088",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "2983bcae6a392fbc2c294140c9513878e30d437aeb35f248d01670d9ffbef920",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:33+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 976,
+    "candidatesTokenCount": 142,
+    "totalTokenCount": 1554,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 976
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 142
+     }
+    ],
+    "thoughtsTokenCount": 436,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การทดสอบนำร่องและการทดลองใช้ AI ในวงจำกัด\",\n  \"name_en\": \"Pilot Testing of AI Applications\",\n  \"definition_th\": \"ประเมินแอปพลิเคชัน AI เชิงสร้างสรรค์ผ่านการทดสอบนำร่องและการทดลองใช้ในวงจำกัดในบริบทจริง ก่อนนำไปใช้งานในวงกว้าง\",\n  \"definition_en\": \"Evaluates generative AI applications through pilot tests and small-scale trials in real settings before wider implementation.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การทดสอบนำร่องและการทดลองใช้ AI ในวงจำกัด",
+    "name_en": "Pilot Testing of AI Applications",
+    "definition_th": "ประเมินแอปพลิเคชัน AI เชิงสร้างสรรค์ผ่านการทดสอบนำร่องและการทดลองใช้ในวงจำกัดในบริบทจริง ก่อนนำไปใช้งานในวงกว้าง",
+    "definition_en": "Evaluates generative AI applications through pilot tests and small-scale trials in real settings before wider implementation.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

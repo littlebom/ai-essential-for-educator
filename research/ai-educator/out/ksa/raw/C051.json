@@ -1,0 +1,112 @@
+{
+ "unit": "C051",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "0762f397d995e62dbf4f65abd113ed6da4b53550dd9c01c5da62b5fb7cf579e6",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:02:51+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1213,
+    "candidatesTokenCount": 634,
+    "totalTokenCount": 2709,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1213
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 634
+     }
+    ],
+    "thoughtsTokenCount": 862,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายหลักการที่เครื่องมือ AI ใช้ในการตัดสินใจให้ผู้ได้รับผลกระทบเข้าใจได้\",\n      \"text_en\": \"Explain how AI tools reach decisions in ways that affected people can understand.\",\n      \"source_items\": [\"DEMATTHEWS26-004\"],\n      \"evidence\": [\"DEMATTHEWS26-004-e01\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุข้อมูลที่ผู้มีส่วนได้ส่วนเสียจำเป็นต้องทราบเพื่อเข้าใจการตัดสินใจที่ใช้ AI ประกอบ\",\n      \"text_en\": \"Identify what information stakeholders need to understand AI-informed decisions.\",\n      \"source_items\": [\"AILLF26-010\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"สื่อสารการตัดสินใจที่ใช้ AI ประกอบให้ผู้มีส่วนได้ส่วนเสียทราบอย่างโปร่งใส\",\n      \"text_en\": \"Communicate AI-informed decisions transparently to stakeholders.\",\n      \"source_items\": [\"AILLF26-010\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ทำให้ผู้ได้รับผลกระทบเข้าใจรูปแบบการตัดสินใจของเครื่องมือ AI ได้อย่างชัดเจน\",\n      \"text_en\": \"Make the decision-making models of AI tools clear to those affected.\",\n      \"source_items\": [\"DEMATTHEWS26-004\"],\n      \"evidence\": [\"DEMATTHEWS26-004-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับความโปร่งใสในการสื่อสารการตัดสินใจที่ใช้ AI ประกอบ\",\n      \"text_en\": \"Value transparency when communicating decisions made with AI.\",\n      \"source_items\": [\"AILLF26-010\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นที่จะทำให้ผู้ได้รับผลกระทบเข้าใจวิธีการตัดสินใจของเครื่องมือ AI\",\n      \"text_en\": \"Be committed to ensuring that affected people understand how AI tools reach decisions.\",\n      \"source_items\": [\"DEMATTHEWS26-004\"],\n      \"evidence\": [\"DEMATTHEWS26-004-e01\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายหลักการที่เครื่องมือ AI ใช้ในการตัดสินใจให้ผู้ได้รับผลกระทบเข้าใจได้",
+      "text_en": "Explain how AI tools reach decisions in ways that affected people can understand.",
+      "source_items": [
+       "DEMATTHEWS26-004"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-004-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุข้อมูลที่ผู้มีส่วนได้ส่วนเสียจำเป็นต้องทราบเพื่อเข้าใจการตัดสินใจที่ใช้ AI ประกอบ",
+      "text_en": "Identify what information stakeholders need to understand AI-informed decisions.",
+      "source_items": [
+       "AILLF26-010"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "สื่อสารการตัดสินใจที่ใช้ AI ประกอบให้ผู้มีส่วนได้ส่วนเสียทราบอย่างโปร่งใส",
+      "text_en": "Communicate AI-informed decisions transparently to stakeholders.",
+      "source_items": [
+       "AILLF26-010"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ทำให้ผู้ได้รับผลกระทบเข้าใจรูปแบบการตัดสินใจของเครื่องมือ AI ได้อย่างชัดเจน",
+      "text_en": "Make the decision-making models of AI tools clear to those affected.",
+      "source_items": [
+       "DEMATTHEWS26-004"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-004-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับความโปร่งใสในการสื่อสารการตัดสินใจที่ใช้ AI ประกอบ",
+      "text_en": "Value transparency when communicating decisions made with AI.",
+      "source_items": [
+       "AILLF26-010"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นที่จะทำให้ผู้ได้รับผลกระทบเข้าใจวิธีการตัดสินใจของเครื่องมือ AI",
+      "text_en": "Be committed to ensuring that affected people understand how AI tools reach decisions.",
+      "source_items": [
+       "DEMATTHEWS26-004"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-004-e01"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

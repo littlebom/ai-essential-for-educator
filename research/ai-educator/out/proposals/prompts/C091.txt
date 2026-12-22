@@ -1,0 +1,12 @@
+CLUSTER C091 (1 item)
+
+- id: GHAMRAWI25-019 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Participation in virtual communities of practice
+  paraphrase: Promotes participation in virtual communities of practice so that educators share insights, resources and good practices in generative AI use.
+
+NEARBY CLUSTERS (names of their items only)
+- C029 (2 items): AI to Enhance Organizational Learning; AI to enhance organizational learning
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C028 (2 items): GenAI and its knowledge (GKG); Participation in virtual communities of practice

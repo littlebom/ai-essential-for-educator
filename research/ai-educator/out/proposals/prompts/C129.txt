@@ -1,0 +1,12 @@
+CLUSTER C129 (1 item)
+
+- id: UNESCO-CS22-009 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Agile strategy
+  paraphrase: Plans long-term visions, projects and initiatives that stay flexible and adapts them rapidly during implementation when circumstances change.
+
+NEARBY CLUSTERS (names of their items only)
+- C085 (1 item): Adaptability and flexibility
+- C047 (1 item): Strategic Awareness
+- C057 (1 item): create strategic plans that align AI tools with improvement strategies
+- C084 (1 item): Visionary thinking
+- C058 (1 item): monitor and adapt AI usage based on feedback, evolving needs, and new innovations

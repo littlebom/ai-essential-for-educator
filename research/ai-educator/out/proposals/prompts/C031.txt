@@ -1,0 +1,15 @@
+CLUSTER C031 (2 items)
+
+- id: SAIL26-008 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Data
+  paraphrase: Explains the role data plays in AI systems, including where data comes from, its quality and bias, and how systems learn patterns from it.
+- id: TPQIAI-005 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain the importance of data for AI processing [original name: 70023 อธิบายความสำคัญของข้อมูลสำหรับการประมวลผลปัญญาประดิษฐ์]
+  paraphrase: Explains why data matters to AI and tells apart data types and good-quality from poor-quality data.
+
+NEARBY CLUSTERS (names of their items only)
+- C106 (1 item): Data in AI Applications
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C046 (1 item): Shape AI 3: Design AI systems with attention to how data sources, selection and information flow influence behaviour and outputs.
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C021 (2 items): Engage with AI 1: Recognise AI’s role and influence in different contexts.; Engagement with AI

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C099",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "f5662883a75ed51382414f1d0fe5d11704a256f5be2613c284697940f3837547",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:21+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 918,
+    "candidatesTokenCount": 137,
+    "totalTokenCount": 1717,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 918
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 137
+     }
+    ],
+    "thoughtsTokenCount": 662,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความเข้าใจเทคโนโลยี AI และความเป็นธรรม\",\n  \"name_en\": \"Understanding AI Technology and Fairness\",\n  \"definition_th\": \"อธิบายความแตกต่างระหว่าง AI กับเทคโนโลยีอื่น และบทบาทของอัลกอริทึมในการขับเคลื่อนเครื่องมือ AI รวมถึงประเมินความเป็นธรรมของแบบจำลอง AI ได้\",\n  \"definition_en\": \"Explain what distinguishes AI from other technologies and how algorithms drive AI tools, and evaluate AI models for fairness.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความเข้าใจเทคโนโลยี AI และความเป็นธรรม",
+    "name_en": "Understanding AI Technology and Fairness",
+    "definition_th": "อธิบายความแตกต่างระหว่าง AI กับเทคโนโลยีอื่น และบทบาทของอัลกอริทึมในการขับเคลื่อนเครื่องมือ AI รวมถึงประเมินความเป็นธรรมของแบบจำลอง AI ได้",
+    "definition_en": "Explain what distinguishes AI from other technologies and how algorithms drive AI tools, and evaluate AI models for fairness.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

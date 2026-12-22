@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C110",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "0ba53ce127064af00c97c5e49190b41103aff9788c5a2875bcd41323344f78fa",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:07+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 870,
+    "candidatesTokenCount": 144,
+    "totalTokenCount": 1737,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 870
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 144
+     }
+    ],
+    "thoughtsTokenCount": 723,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การอธิบายกระบวนการทำงานและผลกระทบของ AI\",\n  \"name_en\": \"AI Operational Processes and Impact\",\n  \"definition_th\": \"อธิบายกระบวนการทำงานหลักของ AI ได้แก่ การรับรู้ การแทนความรู้และการให้เหตุผล การเรียนรู้ และการมีปฏิสัมพันธ์อย่างเป็นธรรมชาติ รวมถึงผลกระทบของ AI ต่อสังคม\",\n  \"definition_en\": \"Explain the core processes by which AI operates—perception, representation and reasoning, learning, and natural interaction—along with its societal impact.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การอธิบายกระบวนการทำงานและผลกระทบของ AI",
+    "name_en": "AI Operational Processes and Impact",
+    "definition_th": "อธิบายกระบวนการทำงานหลักของ AI ได้แก่ การรับรู้ การแทนความรู้และการให้เหตุผล การเรียนรู้ และการมีปฏิสัมพันธ์อย่างเป็นธรรมชาติ รวมถึงผลกระทบของ AI ต่อสังคม",
+    "definition_en": "Explain the core processes by which AI operates—perception, representation and reasoning, learning, and natural interaction—along with its societal impact.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

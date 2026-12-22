@@ -1,0 +1,24 @@
+CLUSTER C014 (5 items)
+
+- id: EDUCAUSE24-007 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Integration into Learning
+  paraphrase: Builds AI tools into everyday study to personalise learning, organise study time and reach AI-based learning resources.
+- id: GHAMRAWI25-017 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Differentiating professional development
+  paraphrase: Provides differentiated professional development that matches staff members' diverse needs and interests in generative AI.
+- id: UZHETH25-004 | source: UZHETH25 | audience: university lecturers in education
+  name: B-2: Personalization and Differentiation through AI
+  paraphrase: Uses AI to personalise and differentiate teaching for diverse student needs, evaluates how well AI tools personalise learning content, and adapts strategies to the results.
+- id: YOON26-006 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital-Based Personalized Learning Design Competency
+  paraphrase: Analyses learners' characteristics and learning levels with AI-digital tools and designs personalised learning environments, activities and tasks that fit them.
+- id: ZOU25-010 | source: ZOU25 | audience: educators, including school teachers
+  name: Differentiation and personalisation
+  paraphrase: Uses AI tools to differentiate and personalise learning so that learners follow pathways suited to their profiles and goals and progress at their own pace.
+
+NEARBY CLUSTERS (names of their items only)
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning

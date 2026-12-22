@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C066",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "c39f70c8b71864f028625158f93fca286fe2baa2af4e679a8d24a05db0e92298",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:06+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 799,
+    "candidatesTokenCount": 133,
+    "totalTokenCount": 1440,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 799
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 133
+     }
+    ],
+    "thoughtsTokenCount": 508,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในการตัดสินใจด้วยข้อมูล\",\n  \"name_en\": \"Stakeholder Engagement in Data-Informed Decisions\",\n  \"definition_th\": \"สามารถเชิญชวนและเปิดโอกาสให้ผู้มีส่วนได้ส่วนเสียเข้ามามีส่วนร่วมในกระบวนการตัดสินใจโดยใช้ข้อมูลเป็นฐาน\",\n  \"definition_en\": \"Can invite and involve stakeholders in data-informed decision-making processes.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในการตัดสินใจด้วยข้อมูล",
+    "name_en": "Stakeholder Engagement in Data-Informed Decisions",
+    "definition_th": "สามารถเชิญชวนและเปิดโอกาสให้ผู้มีส่วนได้ส่วนเสียเข้ามามีส่วนร่วมในกระบวนการตัดสินใจโดยใช้ข้อมูลเป็นฐาน",
+    "definition_en": "Can invite and involve stakeholders in data-informed decision-making processes.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

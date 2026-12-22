@@ -1,0 +1,30 @@
+SKILL C085
+name (Thai): การปรับกลยุทธ์อย่างยืดหยุ่นเพื่อนำ AI มาใช้
+definition (Thai): วางแผนที่ยืดหยุ่น และปรับกลยุทธ์ แนวทาง และกิจกรรมได้เร็วเมื่อสถานการณ์เปลี่ยน เพื่อให้โครงการด้าน AI เข้ากับกรอบการทำงานที่มีอยู่
+placed under: education officers; education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: GHAMRAWI25-002 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Adaptability and flexibility
+  paraphrase: Adjusts strategies to changing circumstances so that generative AI initiatives fit into the school's existing frameworks.
+  statements quoted from the source:
+    [GHAMRAWI25-002-e01] Adaptability and flexibility were identified as crucial traits enabling school leaders to navigate the complexities of GAI integration effectively.
+    [GHAMRAWI25-002-e02] Principals highlighted the need to embrace uncertainty and adjust strategies in response to evolving technological landscapes.
+    [GHAMRAWI25-002-e03] This flexibility in approach enabled leaders to refine implementation strategies and address challenges proactively.
+    [GHAMRAWI25-002-e04] These insights underscore how adaptable leadership fosters a culture of continuous improvement and responsiveness to the dynamic nature of GAI technologies in education.
+- id: UNESCO-CS22-003 | source: UNESCO-CS22 | audience: education officers and staff of education organisations | kind given by the source: A
+  name: Adaptability
+  paraphrase: Adapts the focus, approach and activities of projects, works flexibly and recovers from failure, questions existing rules and processes, and responds quickly to unexpected situations.
+- id: UNESCO-CS22-009 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Agile strategy
+  paraphrase: Plans long-term visions, projects and initiatives that stay flexible and adapts them rapidly during implementation when circumstances change.
+  statements quoted from the source:
+    [UNESCO-CS22-009-e01] understanding and appreciating the importance of flexibility and adaptability in designing and developing a digital transformation
+    [UNESCO-CS22-009-e02] using simple agile management techniques to design digital initiatives
+    [UNESCO-CS22-009-e03] understanding the difference between traditional planning (waterfall) and agile planning, and the benefit for public sector to adopt the latter
+    [UNESCO-CS22-009-e04] breaking down large projects into more manageable tasks, which are completed in short iterations throughout the digital project cycle
+    [UNESCO-CS22-009-e05] deploying agile strategy techniques and coaching others to do so
+    [UNESCO-CS22-009-e06] clearly linking the strategy and vision to reduce blocks and barriers to their objectives
+    [UNESCO-CS22-009-e07] applying agile development processes to ensure sufficient early testing of AI
+    [UNESCO-CS22-009-e08] avoiding a large-scale waterfall project when developing and implementing experimental AI projects

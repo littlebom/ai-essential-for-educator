@@ -1,0 +1,18 @@
+CLUSTER C020 (3 items)
+
+- id: SAIL26-020 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Society
+  paraphrase: Weighs the benefits and challenges of AI for society, work, creativity and participation, and analyses ways to reduce societal risks.
+- id: TPQIAI-009 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify social impacts of AI [original name: 70033 ระบุผลกระทบของปัญญาประดิษฐ์ด้านสังคม (Social Impact)]
+  paraphrase: Identifies how AI affects society, including jobs, health, education, equality, privacy and data security.
+- id: YOON26-002 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Social Impacts of AI–Digital Technologies
+  paraphrase: Explains how AI and digital technologies change society, culture and jobs, and their positive and negative effects on individuals, communities and society.
+
+NEARBY CLUSTERS (names of their items only)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)
+- C107 (1 item): AI and Culture
+- C103 (1 item): Understanding AI in Use
+- C021 (2 items): Engage with AI 1: Recognise AI’s role and influence in different contexts.; Engagement with AI
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)

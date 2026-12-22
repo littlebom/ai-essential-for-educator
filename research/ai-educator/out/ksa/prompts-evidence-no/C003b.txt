@@ -1,0 +1,10 @@
+SKILL C003b
+name (Thai): การวิจัยภาคสนามเรื่องการใช้ AI ในการศึกษา
+definition (Thai): ระบุจุดที่ควรปรับปรุงในการใช้ AI ทางการศึกษา ออกแบบการวิจัย และทำวิจัยร่วมกับเพื่อนครูและผู้เชี่ยวชาญ
+placed under: educators including teachers
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (1)
+- id: YOON26-015 | source: YOON26 | audience: educators, including school teachers
+  name: Competency for Conducting Field-Based Research Using AI–Digital Tools
+  paraphrase: Recognises areas for improvement in the educational use of AI-digital technologies, defines the problems and designs research on them, and carries out collaborative research with fellow teachers and education experts.

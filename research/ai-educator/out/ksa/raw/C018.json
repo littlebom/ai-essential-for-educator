@@ -1,0 +1,132 @@
+{
+ "unit": "C018",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "3b9db9ab784f527f1604020fd7d0afbbaab8c32c74c4e0a9ad1f8fe41f2240fe",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:58:52+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1566,
+    "candidatesTokenCount": 970,
+    "totalTokenCount": 4098,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1566
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 970
+     }
+    ],
+    "thoughtsTokenCount": 1562,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่าวัฒนธรรมนวัตกรรมช่วยส่งเสริมความคิดสร้างสรรค์และแก้ปัญหาทางการศึกษาด้วย AI อย่างไร\",\n      \"text_en\": \"Explain how a culture of innovation nurtures creativity and helps address educational challenges with AI.\",\n      \"source_items\": [\n        \"GHAMRAWI25-003\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-003-e01\",\n        \"GHAMRAWI25-003-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุแนวทางส่งเสริมสภาพแวดล้อมการเรียนรู้ร่วมกันที่เอื้อต่อการทดลอง ประเมิน และสะท้อนคิดการใช้ AI\",\n      \"text_en\": \"Identify ways to support collaborative learning environments that encourage AI experimentation, evaluation, and reflection.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-019\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-019-e01\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"สร้างวัฒนธรรมองค์กรที่เปิดรับนวัตกรรม การทดลอง และการปรับปรุงอย่างต่อเนื่องด้านการใช้ AI\",\n      \"text_en\": \"Foster an organizational culture of innovation, experimentation, and continuous improvement in AI use.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-011\",\n        \"GHAMRAWI25-003\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-011-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จัดสภาพแวดล้อมการเรียนรู้ร่วมกันเพื่อให้บุคลากรทดลอง ประเมิน และสะท้อนคิดเกี่ยวกับการใช้ AI\",\n      \"text_en\": \"Create collaborative learning environments where staff experiment with, evaluate, and reflect on AI.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-019\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-019-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"สนับสนุนบุคลากรและผู้เรียนให้ใช้ Generative AI อย่างรับผิดชอบและมีประสิทธิภาพเพื่อพัฒนาการเรียนรู้\",\n      \"text_en\": \"Support staff and learners in using generative AI responsibly and effectively to improve learning.\",\n      \"source_items\": [\n        \"EDUCAUSE24-032\",\n        \"GHAMRAWI25-016\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจรับนวัตกรรมและการปรับปรุงอย่างต่อเนื่องในการนำ AI มาใช้ทางการศึกษา\",\n      \"text_en\": \"Be open to continuous improvement and innovation when integrating AI into education.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-011\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-011-e01\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของการทดลองและการสะท้อนคิดว่าเป็นแนวทางสำคัญในการใช้ AI เพื่อยกระดับผลลัพธ์การเรียนรู้\",\n      \"text_en\": \"Value experimentation and reflection as essential ways to harness AI for better learning outcomes.\",\n      \"source_items\": [\n        \"GHAMRAWI25-003\",\n        \"GHAMRAWI25-016\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-003-e02\"\n      ],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่าวัฒนธรรมนวัตกรรมช่วยส่งเสริมความคิดสร้างสรรค์และแก้ปัญหาทางการศึกษาด้วย AI อย่างไร",
+      "text_en": "Explain how a culture of innovation nurtures creativity and helps address educational challenges with AI.",
+      "source_items": [
+       "GHAMRAWI25-003"
+      ],
+      "evidence": [
+       "GHAMRAWI25-003-e01",
+       "GHAMRAWI25-003-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุแนวทางส่งเสริมสภาพแวดล้อมการเรียนรู้ร่วมกันที่เอื้อต่อการทดลอง ประเมิน และสะท้อนคิดการใช้ AI",
+      "text_en": "Identify ways to support collaborative learning environments that encourage AI experimentation, evaluation, and reflection.",
+      "source_items": [
+       "DEMATTHEWS26-019"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-019-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "สร้างวัฒนธรรมองค์กรที่เปิดรับนวัตกรรม การทดลอง และการปรับปรุงอย่างต่อเนื่องด้านการใช้ AI",
+      "text_en": "Foster an organizational culture of innovation, experimentation, and continuous improvement in AI use.",
+      "source_items": [
+       "DEMATTHEWS26-011",
+       "GHAMRAWI25-003"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-011-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จัดสภาพแวดล้อมการเรียนรู้ร่วมกันเพื่อให้บุคลากรทดลอง ประเมิน และสะท้อนคิดเกี่ยวกับการใช้ AI",
+      "text_en": "Create collaborative learning environments where staff experiment with, evaluate, and reflect on AI.",
+      "source_items": [
+       "DEMATTHEWS26-019"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-019-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "สนับสนุนบุคลากรและผู้เรียนให้ใช้ Generative AI อย่างรับผิดชอบและมีประสิทธิภาพเพื่อพัฒนาการเรียนรู้",
+      "text_en": "Support staff and learners in using generative AI responsibly and effectively to improve learning.",
+      "source_items": [
+       "EDUCAUSE24-032",
+       "GHAMRAWI25-016"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจรับนวัตกรรมและการปรับปรุงอย่างต่อเนื่องในการนำ AI มาใช้ทางการศึกษา",
+      "text_en": "Be open to continuous improvement and innovation when integrating AI into education.",
+      "source_items": [
+       "DEMATTHEWS26-011"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-011-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของการทดลองและการสะท้อนคิดว่าเป็นแนวทางสำคัญในการใช้ AI เพื่อยกระดับผลลัพธ์การเรียนรู้",
+      "text_en": "Value experimentation and reflection as essential ways to harness AI for better learning outcomes.",
+      "source_items": [
+       "GHAMRAWI25-003",
+       "GHAMRAWI25-016"
+      ],
+      "evidence": [
+       "GHAMRAWI25-003-e02"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

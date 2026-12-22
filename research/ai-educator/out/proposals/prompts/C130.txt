@@ -1,0 +1,12 @@
+CLUSTER C130 (1 item)
+
+- id: UNESCO-CS22-011 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Data-driven decision-making
+  paraphrase: Understands, analyses, organises, uses and shares data to make informed decisions and evidence-led policy, and builds a data culture in the organisation.
+
+NEARBY CLUSTERS (names of their items only)
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C066 (1 item): invite stakeholders into data-informed decision processes
+- C143 (1 item): Competency in the Analysis and Use of Evaluation Data
+- C049 (1 item): interpretation competence
+- C051 (1 item): communication competence

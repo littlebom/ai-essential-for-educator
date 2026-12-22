@@ -1,0 +1,236 @@
+{
+ "unit": "C002b",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "fe61f7c4a462adf5480f7581a2d82b1d3bc46f9a6912f53a2d560f528b996c11",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:56:32+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 5663,
+    "candidatesTokenCount": 1939,
+    "totalTokenCount": 10470,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5663
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1939
+     }
+    ],
+    "thoughtsTokenCount": 2868,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่า AI อยู่ภายใต้การนำของมนุษย์และการตัดสินใจของมนุษย์ส่งผลต่อสิทธิและสังคม\",\n      \"text_en\": \"Explain that AI is human-led and that human decisions shape its impact on rights and society.\",\n      \"source_items\": [\"UNESCO-S-001\", \"UNESCO-T-001\", \"TAICS24-005\"],\n      \"evidence\": [\"UNESCO-S-001-e01\", \"UNESCO-T-001-e06\", \"TAICS24-005-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุหลักการสำคัญของ AI ที่มีจริยธรรม ได้แก่ ความเป็นธรรม ความโปร่งใส ความสามารถในการอธิบายได้ ความรับผิดชอบ และความเป็นส่วนตัว\",\n      \"text_en\": \"Identify core principles of ethical AI, including fairness, transparency, explainability, accountability, and privacy.\",\n      \"source_items\": [\"AILIT26-007\", \"SAIL26-021\", \"YOON26-004\"],\n      \"evidence\": [\"AILIT26-007-e03\", \"YOON26-004-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความเสี่ยงสำคัญของระบบ AI เช่น อคติของอัลกอริทึม การละเมิดความเป็นส่วนตัว และการพึ่งพา AI มากเกินไป\",\n      \"text_en\": \"Describe key risks of AI systems, including algorithmic bias, privacy breaches, and overreliance.\",\n      \"source_items\": [\"AILLF26-003\", \"SAIL26-026\", \"EDUCAUSE24-006\", \"EDUCAUSE24-018\", \"EDUCAUSE24-030\", \"UNESCO-T-001\"],\n      \"evidence\": [\"AILLF26-003-e01\", \"UNESCO-T-001-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่าเหตุใดความรับผิดชอบของมนุษย์จึงเป็นพันธะทางกฎหมายและสังคมเมื่อใช้ AI ในการตัดสินใจ\",\n      \"text_en\": \"Explain why human accountability is a legal and social obligation when using AI in decision-making.\",\n      \"source_items\": [\"UNESCO-S-005\", \"UNESCO-T-006\"],\n      \"evidence\": [\"UNESCO-S-005-e01\", \"UNESCO-S-005-e02\", \"UNESCO-T-006-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินเครื่องมือและผลลัพธ์ของ AI ด้านความถูกต้อง อคติ และความสอดคล้องกับหลักจริยธรรม\",\n      \"text_en\": \"Evaluate AI tools and outputs for accuracy, bias, and alignment with ethical principles.\",\n      \"source_items\": [\"AILIT26-007\", \"DP24-005\", \"SAIL26-021\", \"INSAARD26-001\"],\n      \"evidence\": [\"AILIT26-007-e04\", \"AILIT26-007-e11\", \"INSAARD26-001-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินประโยชน์ ความเสี่ยง และผลกระทบที่ไม่ตั้งใจของระบบ AI ก่อนตัดสินใจนำไปใช้\",\n      \"text_en\": \"Assess the benefits, risks, and unintended impacts of an AI system before deciding to use it.\",\n      \"source_items\": [\"AILIT26-007\", \"TAICS24-005\", \"DP24-005\", \"SAIL26-026\"],\n      \"evidence\": [\"AILIT26-007-e05\", \"AILIT26-007-e10\", \"TAICS24-005-e01\", \"TAICS24-005-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ตรวจสอบว่าเครื่องมือ AI ปฏิบัติตามกฎระเบียบด้านจริยธรรมและคงไว้ซึ่งความรับผิดชอบของมนุษย์หรือไม่\",\n      \"text_en\": \"Review whether AI tools comply with ethical regulations and preserve human accountability.\",\n      \"source_items\": [\"UNESCO-S-010\", \"UNESCO-T-006\"],\n      \"evidence\": [\"UNESCO-S-010-e02\", \"UNESCO-T-006-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เสนอแนวทางปฏิบัติเพื่อบรรเทาปัญหาเชิงจริยธรรมเมื่อใช้ AI ในบริบทการศึกษา\",\n      \"text_en\": \"Propose practical measures to mitigate ethical problems when using AI in education.\",\n      \"source_items\": [\"YOON26-004\", \"UNESCO-T-001\", \"UNESCO-S-010\"],\n      \"evidence\": [\"YOON26-004-e03\", \"UNESCO-T-001-e04\", \"UNESCO-S-010-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ยึดมั่นในอำนาจการตัดสินใจของมนุษย์โดยไม่ปล่อยให้ AI ตัดสินใจเรื่องสำคัญแทนมนุษย์\",\n      \"text_en\": \"Uphold human agency by refusing to cede high-stakes decisions about people to AI.\",\n      \"source_items\": [\"AILIT26-007\", \"UNESCO-S-001\", \"UNESCO-S-005\", \"UNESCO-T-006\", \"INSAARD26-001\"],\n      \"evidence\": [\"AILIT26-007-e02\", \"UNESCO-S-005-e02\", \"UNESCO-T-006-e07\", \"INSAARD26-001-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบต่อผลลัพธ์ทั้งที่ตั้งใจและไม่ตั้งใจจากการตัดสินใจใช้ AI\",\n      \"text_en\": \"Take responsibility for the intended and unintended consequences of using AI.\",\n      \"source_items\": [\"AILIT26-007\", \"UNESCO-S-005\"],\n      \"evidence\": [\"AILIT26-007-e08\", \"UNESCO-S-005-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ตั้งคำถามต่อสมมติฐานและคำกล่าวอ้างเกินจริงเกี่ยวกับความสามารถของ AI อย่างมีวิจารณญาณ\",\n      \"text_en\": \"Question assumptions and overhyped claims about AI capabilities with critical reasoning.\",\n      \"source_items\": [\"AILIT26-007\", \"DP24-005\", \"UNESCO-S-005\"],\n      \"evidence\": [\"AILIT26-007-e07\", \"UNESCO-S-005-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ระมัดระวังเพื่อป้องกันอันตรายต่อบุคคล สังคม และสิ่งแวดล้อมเมื่อใช้ AI\",\n      \"text_en\": \"Be careful to prevent harm to people, society, and the environment when using AI.\",\n      \"source_items\": [\"AILIT26-007\", \"DP24-005\"],\n      \"evidence\": [\"AILIT26-007-e08\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่า AI อยู่ภายใต้การนำของมนุษย์และการตัดสินใจของมนุษย์ส่งผลต่อสิทธิและสังคม",
+      "text_en": "Explain that AI is human-led and that human decisions shape its impact on rights and society.",
+      "source_items": [
+       "UNESCO-S-001",
+       "UNESCO-T-001",
+       "TAICS24-005"
+      ],
+      "evidence": [
+       "UNESCO-S-001-e01",
+       "UNESCO-T-001-e06",
+       "TAICS24-005-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุหลักการสำคัญของ AI ที่มีจริยธรรม ได้แก่ ความเป็นธรรม ความโปร่งใส ความสามารถในการอธิบายได้ ความรับผิดชอบ และความเป็นส่วนตัว",
+      "text_en": "Identify core principles of ethical AI, including fairness, transparency, explainability, accountability, and privacy.",
+      "source_items": [
+       "AILIT26-007",
+       "SAIL26-021",
+       "YOON26-004"
+      ],
+      "evidence": [
+       "AILIT26-007-e03",
+       "YOON26-004-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความเสี่ยงสำคัญของระบบ AI เช่น อคติของอัลกอริทึม การละเมิดความเป็นส่วนตัว และการพึ่งพา AI มากเกินไป",
+      "text_en": "Describe key risks of AI systems, including algorithmic bias, privacy breaches, and overreliance.",
+      "source_items": [
+       "AILLF26-003",
+       "SAIL26-026",
+       "EDUCAUSE24-006",
+       "EDUCAUSE24-018",
+       "EDUCAUSE24-030",
+       "UNESCO-T-001"
+      ],
+      "evidence": [
+       "AILLF26-003-e01",
+       "UNESCO-T-001-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่าเหตุใดความรับผิดชอบของมนุษย์จึงเป็นพันธะทางกฎหมายและสังคมเมื่อใช้ AI ในการตัดสินใจ",
+      "text_en": "Explain why human accountability is a legal and social obligation when using AI in decision-making.",
+      "source_items": [
+       "UNESCO-S-005",
+       "UNESCO-T-006"
+      ],
+      "evidence": [
+       "UNESCO-S-005-e01",
+       "UNESCO-S-005-e02",
+       "UNESCO-T-006-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินเครื่องมือและผลลัพธ์ของ AI ด้านความถูกต้อง อคติ และความสอดคล้องกับหลักจริยธรรม",
+      "text_en": "Evaluate AI tools and outputs for accuracy, bias, and alignment with ethical principles.",
+      "source_items": [
+       "AILIT26-007",
+       "DP24-005",
+       "SAIL26-021",
+       "INSAARD26-001"
+      ],
+      "evidence": [
+       "AILIT26-007-e04",
+       "AILIT26-007-e11",
+       "INSAARD26-001-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินประโยชน์ ความเสี่ยง และผลกระทบที่ไม่ตั้งใจของระบบ AI ก่อนตัดสินใจนำไปใช้",
+      "text_en": "Assess the benefits, risks, and unintended impacts of an AI system before deciding to use it.",
+      "source_items": [
+       "AILIT26-007",
+       "TAICS24-005",
+       "DP24-005",
+       "SAIL26-026"
+      ],
+      "evidence": [
+       "AILIT26-007-e05",
+       "AILIT26-007-e10",
+       "TAICS24-005-e01",
+       "TAICS24-005-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ตรวจสอบว่าเครื่องมือ AI ปฏิบัติตามกฎระเบียบด้านจริยธรรมและคงไว้ซึ่งความรับผิดชอบของมนุษย์หรือไม่",
+      "text_en": "Review whether AI tools comply with ethical regulations and preserve human accountability.",
+      "source_items": [
+       "UNESCO-S-010",
+       "UNESCO-T-006"
+      ],
+      "evidence": [
+       "UNESCO-S-010-e02",
+       "UNESCO-T-006-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เสนอแนวทางปฏิบัติเพื่อบรรเทาปัญหาเชิงจริยธรรมเมื่อใช้ AI ในบริบทการศึกษา",
+      "text_en": "Propose practical measures to mitigate ethical problems when using AI in education.",
+      "source_items": [
+       "YOON26-004",
+       "UNESCO-T-001",
+       "UNESCO-S-010"
+      ],
+      "evidence": [
+       "YOON26-004-e03",
+       "UNESCO-T-001-e04",
+       "UNESCO-S-010-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ยึดมั่นในอำนาจการตัดสินใจของมนุษย์โดยไม่ปล่อยให้ AI ตัดสินใจเรื่องสำคัญแทนมนุษย์",
+      "text_en": "Uphold human agency by refusing to cede high-stakes decisions about people to AI.",
+      "source_items": [
+       "AILIT26-007",
+       "UNESCO-S-001",
+       "UNESCO-S-005",
+       "UNESCO-T-006",
+       "INSAARD26-001"
+      ],
+      "evidence": [
+       "AILIT26-007-e02",
+       "UNESCO-S-005-e02",
+       "UNESCO-T-006-e07",
+       "INSAARD26-001-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบต่อผลลัพธ์ทั้งที่ตั้งใจและไม่ตั้งใจจากการตัดสินใจใช้ AI",
+      "text_en": "Take responsibility for the intended and unintended consequences of using AI.",
+      "source_items": [
+       "AILIT26-007",
+       "UNESCO-S-005"
+      ],
+      "evidence": [
+       "AILIT26-007-e08",
+       "UNESCO-S-005-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ตั้งคำถามต่อสมมติฐานและคำกล่าวอ้างเกินจริงเกี่ยวกับความสามารถของ AI อย่างมีวิจารณญาณ",
+      "text_en": "Question assumptions and overhyped claims about AI capabilities with critical reasoning.",
+      "source_items": [
+       "AILIT26-007",
+       "DP24-005",
+       "UNESCO-S-005"
+      ],
+      "evidence": [
+       "AILIT26-007-e07",
+       "UNESCO-S-005-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ระมัดระวังเพื่อป้องกันอันตรายต่อบุคคล สังคม และสิ่งแวดล้อมเมื่อใช้ AI",
+      "text_en": "Be careful to prevent harm to people, society, and the environment when using AI.",
+      "source_items": [
+       "AILIT26-007",
+       "DP24-005"
+      ],
+      "evidence": [
+       "AILIT26-007-e08"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

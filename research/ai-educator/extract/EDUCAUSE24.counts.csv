@@ -1,0 +1,15 @@
+framework_id,level,stated,stated_where,extracted,explanation
+EDUCAUSE24,items,,,36,3 audiences x 4 areas x 3 competencies. The pages print no count; counted by the extractor from the table rows. Matches the register (36).
+EDUCAUSE24,evidence,,,0,"verbatim_ok=no: rule L4, no evidence rows are stored"
+EDUCAUSE24,audiences,,,3,"Student, Faculty, Staff: one saved web page each. The pages print no count; counted by the extractor from the table rows."
+EDUCAUSE24,areas (framework),,,4,"Technical, Evaluative, Practical, Ethical: listed as four bullets and in Figure 1 of ""Defining AI Literacy for Higher Education _ EDUCAUSE.pdf"" (pp.1-2), no numeral printed. On the audience pages the area headings read Technical Understanding, Evaluative Skills, Practical Application, Ethical Considerations; these are kept as parent_path."
+EDUCAUSE24,Student: areas,,,4,The pages print no count; counted by the extractor from the table rows.
+EDUCAUSE24,Student: competencies,,,12,3 per area (pp.2-5). The pages print no count; counted by the extractor from the table rows.
+EDUCAUSE24,Student: outcomes,,,0,"Not stored (verbatim_ok=no, rule L4). 12 outcome rows counted (pp.6-9): Technical Understanding 2, Evaluative Skills 4, Practical Application 3, Ethical Considerations 3. Outcome rows do not match the competencies one to one: ""Application of AI Tools"" has no outcome row and ""Fact-Checking and AI Hallucination"" is an outcome row with no competency."
+EDUCAUSE24,Faculty: areas,,,4,The pages print no count; counted by the extractor from the table rows.
+EDUCAUSE24,Faculty: competencies,,,12,3 per area (pp.2-5). The pages print no count; counted by the extractor from the table rows.
+EDUCAUSE24,Faculty: outcomes,,,0,"Not stored (verbatim_ok=no, rule L4). 12 outcome rows counted (pp.6-9), 3 per area, one per competency."
+EDUCAUSE24,Staff: areas,,,4,The pages print no count; counted by the extractor from the table rows.
+EDUCAUSE24,Staff: competencies,,,12,3 per area (pp.2-4). The pages print no count; counted by the extractor from the table rows.
+EDUCAUSE24,Staff: outcomes,,,0,"Not stored (verbatim_ok=no, rule L4). 9 outcome rows counted (pp.5-7), 3 each for Technical Understanding, Evaluative Skills and Practical Application; the page has no outcome table for Ethical Considerations."
+EDUCAUSE24,competency descriptions,,,0,"The description column (36 cells) and the three audience-specific definitions are not stored: verbatim_ok=no, rule L4."

@@ -1,0 +1,70 @@
+{
+ "cluster_id": "C008",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "fbf6a5f4937255af846f5fce55e9ecf6248ce9b286fe3d694ecca5a8b2e8aa23",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:18:30+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1662,
+    "candidatesTokenCount": 424,
+    "totalTokenCount": 3565,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1662
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 424
+     }
+    ],
+    "thoughtsTokenCount": 1479,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การบูรณาการ AI กับศาสตร์การสอน\",\n  \"name_en\": \"AI–Pedagogy Integration\",\n  \"definition_th\": \"บูรณาการเครื่องมือ AI เข้ากับการออกแบบการเรียนรู้และการจัดการเรียนการสอน เพื่อส่งเสริมการเรียนรู้เชิงรุกที่เน้นผู้เรียนเป็นสำคัญให้สอดคล้องกับวัตถุประสงค์การเรียนรู้และความต้องการของผู้เรียน\",\n  \"definition_en\": \"Integrates AI tools into pedagogical design and learning facilitation to support student-centred, active learning aligned with learning objectives and learner needs.\",\n  \"coherent\": false,\n  \"split\": [\n    {\n      \"item_ids\": [\n        \"INSAARD26-011\",\n        \"PINGMUANG26-003\",\n        \"TAICS24-002\",\n        \"TGAIC25-002\",\n        \"UNESCO-T-009\",\n        \"UZHETH25-005\",\n        \"ZOU25-011\"\n      ],\n      \"reason_th\": \"มุ่งเน้นการออกแบบและจัดกิจกรรมการเรียนรู้ที่บูรณาการ AI เข้ากับศาสตร์การสอนและเน้นผู้เรียนเป็นสำคัญ\"\n    },\n    {\n      \"item_ids\": [\n        \"DEMATTHEWS26-016\",\n        \"EDUCAUSE24-036\",\n        \"GHAMRAWI25-011\"\n      ],\n      \"reason_th\": \"มุ่งเน้นการส่งเสริม สนับสนุน และผลักดันการใช้ AI อย่างเหมาะสมและเกิดประโยชน์ในระดับองค์กรหรือสถานศึกษา\"\n    }\n  ],\n  \"merge\": [],\n  \"note_th\": \"กลุ่มนี้มีรายการเกี่ยวกับการส่งเสริมการใช้ AI ในระดับองค์กรปะปนอยู่กับรายการด้านการบูรณาการ AI กับศาสตร์การสอน จึงควรแยกเป็น 2 ทักษะ\"\n}",
+   "parsed": {
+    "name_th": "การบูรณาการ AI กับศาสตร์การสอน",
+    "name_en": "AI–Pedagogy Integration",
+    "definition_th": "บูรณาการเครื่องมือ AI เข้ากับการออกแบบการเรียนรู้และการจัดการเรียนการสอน เพื่อส่งเสริมการเรียนรู้เชิงรุกที่เน้นผู้เรียนเป็นสำคัญให้สอดคล้องกับวัตถุประสงค์การเรียนรู้และความต้องการของผู้เรียน",
+    "definition_en": "Integrates AI tools into pedagogical design and learning facilitation to support student-centred, active learning aligned with learning objectives and learner needs.",
+    "coherent": false,
+    "split": [
+     {
+      "item_ids": [
+       "INSAARD26-011",
+       "PINGMUANG26-003",
+       "TAICS24-002",
+       "TGAIC25-002",
+       "UNESCO-T-009",
+       "UZHETH25-005",
+       "ZOU25-011"
+      ],
+      "reason_th": "มุ่งเน้นการออกแบบและจัดกิจกรรมการเรียนรู้ที่บูรณาการ AI เข้ากับศาสตร์การสอนและเน้นผู้เรียนเป็นสำคัญ"
+     },
+     {
+      "item_ids": [
+       "DEMATTHEWS26-016",
+       "EDUCAUSE24-036",
+       "GHAMRAWI25-011"
+      ],
+      "reason_th": "มุ่งเน้นการส่งเสริม สนับสนุน และผลักดันการใช้ AI อย่างเหมาะสมและเกิดประโยชน์ในระดับองค์กรหรือสถานศึกษา"
+     }
+    ],
+    "merge": [],
+    "note_th": "กลุ่มนี้มีรายการเกี่ยวกับการส่งเสริมการใช้ AI ในระดับองค์กรปะปนอยู่กับรายการด้านการบูรณาการ AI กับศาสตร์การสอน จึงควรแยกเป็น 2 ทักษะ"
+   },
+   "error": ""
+  }
+ ]
+}

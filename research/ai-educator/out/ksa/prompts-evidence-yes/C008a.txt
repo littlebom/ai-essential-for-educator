@@ -1,0 +1,258 @@
+SKILL C008a
+name (Thai): การออกแบบและจัดการเรียนรู้โดยใช้ AI
+definition (Thai): บูรณาการ AI เข้ากับการออกแบบรายวิชา การจัดกิจกรรมการเรียนรู้ การเรียนรู้รายบุคคล และการวัดและประเมินผล เพื่อให้ผู้เรียนมีส่วนร่วมและบรรลุผลการเรียนรู้
+placed under: educators including teachers; university lecturers in education; education graduates
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (29)
+- id: EDUCAUSE24-007 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Integration into Learning
+  paraphrase: Builds AI tools into everyday study to personalise learning, organise study time and reach AI-based learning resources.
+- id: EDUCAUSE24-019 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Integration into Teaching
+  paraphrase: Builds AI tools into everyday teaching to personalise learning, manage course content and assess assignments designed with AI in mind.
+- id: EDUCAUSE24-021 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Course Design and Development
+  paraphrase: Applies AI tools to create and improve course content and to develop new teaching strategies.
+- id: GAICSTR25-003 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Student Interaction (GSI)
+  paraphrase: Uses generative AI to make classroom discussion and teaching more interactive, facilitates students' interaction with it, and designs interactive learning activities that raise participation and interest.
+  statements quoted from the source:
+    [GAICSTR25-003-e01] I can use GenAI to enhance the interactivity and engagement of classroom discussions.
+    [GAICSTR25-003-e02] I can facilitate how students interact with GenAI.
+    [GAICSTR25-003-e03] I can collaborate with GenAI to improve the interactivity of classroom teaching.
+    [GAICSTR25-003-e04] I can design interactive learning activities through GenAI to increase students’ participation and interest.
+- id: GAICSTR25-004 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Learning Design (GLD)
+  paraphrase: Uses generative AI to create and improve courseware and learning resources, including multimedia, that meet student needs and support diverse learning environments.
+  statements quoted from the source:
+    [GAICSTR25-004-e01] I can use GenAI to generate courseware including text, images, videos, and other multimedia resources.
+    [GAICSTR25-004-e02] I can use GenAI to develop various learning resources generated to cater to student needs.
+    [GAICSTR25-004-e03] I can use GenAI to design teaching resources to support diverse learning environments.
+    [GAICSTR25-004-e04] I can use GenAI tools to improve my learning resources.
+- id: GAICSTR25-005 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Assessment (GAS)
+  paraphrase: Uses generative AI to facilitate assessment and student self-assessment, designs assessment methods, and evaluates student learning in generative-AI-supported environments.
+  statements quoted from the source:
+    [GAICSTR25-005-e01] I can use GenAI tools to facilitate assessments.
+    [GAICSTR25-005-e02] I can facilitate student self-assessment using Gen-AI.
+    [GAICSTR25-005-e03] I can design an assessment method to improve students’ learning outcomes in a GenAI-supported environment.
+    [GAICSTR25-005-e04] I can evaluate student learning in a GenAI-supported environment.
+- id: GHAMRAWI25-017 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Differentiating professional development
+  paraphrase: Provides differentiated professional development that matches staff members' diverse needs and interests in generative AI.
+  statements quoted from the source:
+    [GHAMRAWI25-017-e01] Differentiating professional development opportunities was recommended to cater to the diverse needs and readiness levels of educators in adopting GAI.
+    [GHAMRAWI25-017-e02] Thus, it seems that providing differentiated professional development supports schools in acquiring the necessary knowledge, skills, and confidence to effectively implement GAI technologies in their teaching practices.
+- id: INSAARD26-010 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI-Assisted Teaching [original name: การจัดการเรียนการสอนโดยมีปัญญาประดิษฐ์ช่วยสนับสนุน]
+  paraphrase: Uses AI to help design learning activities, develop learning media suited to learners, and support the teaching practicum.
+  statements quoted from the source:
+    [INSAARD26-010-e01] นักศึกษาสามารถใช้ AI เพื่อช่วยออกแบบกิจกรรมการเรียนรู้ได้
+    [INSAARD26-010-e02] นักศึกษาสามารถใช้ AI เพื่อพัฒนาสื่อการเรียนรู้ที่เหมาะสมกับผู้เรียนได้
+    [INSAARD26-010-e03] นักศึกษาสามารถใช้ AI เพื่อสนับสนุนการฝึกประสบการณ์วิชาชีพครูได้
+- id: INSAARD26-011 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI–Pedagogy Integration [original name: การบูรณาการปัญญาประดิษฐ์กับศาสตร์การสอน]
+  paraphrase: Integrates AI into approaches to learning management, matches the choice of AI to learner characteristics, and designs activities that encourage learners to use AI creatively.
+  statements quoted from the source:
+    [INSAARD26-011-e01] นักศึกษาสามารถบูรณาการ AI เข้ากับแนวทางการจัดการเรียนรู้ได้
+    [INSAARD26-011-e02] นักศึกษาสามารถเลือกใช้ AI ให้สอดคล้องกับลักษณะของผู้เรียนได้
+    [INSAARD26-011-e03] นักศึกษาสามารถออกแบบกิจกรรมที่ส่งเสริมให้ผู้เรียนใช้ AI อย่างสร้างสรรค์ได้
+- id: INSAARD26-012 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI-Enhanced Pedagogical Transformation [original name: การเปลี่ยนแปลงการสอนด้วยปัญญาประดิษฐ์]
+  paraphrase: Uses AI to develop new forms of learning and to foster analytical thinking and problem solving, and is ready to use AI to raise the quality of future learning management.
+  statements quoted from the source:
+    [INSAARD26-012-e01] นักศึกษาสามารถใช้ AI เพื่อพัฒนารูปแบบการเรียนรู้ใหม่ ๆ ได้
+    [INSAARD26-012-e02] นักศึกษาสามารถใช้ AI เพื่อส่งเสริมการคิดวิเคราะห์และการแก้ปัญหาได้
+    [INSAARD26-012-e03] นักศึกษามีความพร้อมในการใช้ AI เพื่อยกระดับคุณภาพการจัดการเรียนรู้ในอนาคต
+- id: PINGMUANG26-003 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Pedagogy
+  paraphrase: Designs, organises, demonstrates and evaluates learning activities that use AI, and sets and explains boundaries for learners' AI use.
+  statements quoted from the source:
+    [PINGMUANG26-003-e01] I can design learning activities including AI as a teaching aid.
+    [PINGMUANG26-003-e02] I can organize and evaluate learning activities that use AI to promote learners’ knowledge and skills.
+    [PINGMUANG26-003-e03] I can demonstrate the steps of using AI to students, teachers, and fellow students.
+    [PINGMUANG26-003-e04] I can show how to use AI to support learners’ learning in my subjects.
+    [PINGMUANG26-003-e05] I demonstrate AI usage while incorporating cautions, usage options, and all possible outcomes from its use.
+    [PINGMUANG26-003-e06] I can design an AI usage agreement framework for learners in my course.
+    [PINGMUANG26-003-e07] I can explain the reasons for setting AI usage boundaries to the learners.
+- id: TAICS24-002 | source: TAICS24 | audience: educators, including school teachers
+  name: AI pedagogy (AIP)
+  paraphrase: Selects AI tools that strengthen subject content, teaching and student learning, teaches lessons that combine subject, AI tools and teaching approaches, and helps colleagues do the same.
+  statements quoted from the source:
+    [TAICS24-002-e01] I can choose an AI tool to use in my classroom that enhances what I teach, how I teach, and what students learn.
+    [TAICS24-002-e02] I can choose an AI tool that enhances my teaching subject content for a lesson.
+    [TAICS24-002-e03] I can teach lessons that appropriately combine my teaching subject, AI tools, and teaching approaches.
+    [TAICS24-002-e04] I can help others coordinate the use of subject content, AI tools, and teaching approaches.
+- id: TAICS24-003 | source: TAICS24 | audience: educators, including school teachers
+  name: AI assessment (AIA)
+  paraphrase: Uses and chooses AI tools for assessment for learning and student self-assessment, and designs and carries out assessment of student learning in AI-based environments.
+  statements quoted from the source:
+    [TAICS24-003-e01] I can use AI tool to foster assessment for learning.
+    [TAICS24-003-e02] I can design an assessment approach to improve student learning in an AI-based environment (e.g., learning with ChatGPT).
+    [TAICS24-003-e03] I can assess student learning in an AI-based environment.
+    [TAICS24-003-e04] I can choose an AI tool to foster student self-assessment.
+- id: TGAIC25-002 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Pedagogical compatibility of GenAI in teaching (PC)
+  paraphrase: Aligns the pedagogical use of GenAI tools with teaching and learning objectives, pedagogical approaches and students' needs when designing learning activities.
+  statements quoted from the source:
+    [TGAIC25-002-e01] I can competently use GenAI tools to design and enhance learning activities that are aligned with my lesson objectives and student needs
+- id: UNESCO-T-004 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI-assisted teaching
+  paraphrase: Identifies and uses the pedagogical benefits of AI tools for subject-specific lesson planning, teaching and assessment while mitigating their risks.
+  statements quoted from the source:
+    [UNESCO-T-004-e01] Organize lesson analyses based on exemplar videos of teachers using AI tools in in the classroom; facilitate teachers’ understanding of the appropriateness of these tools, including their efficacy, relationship to pedagogical methods, and effects on inclusion for students with different abilities; additionally, guide teachers’ self-reflection on AI-assisted lessons they have designed and implemented.
+    [UNESCO-T-004-e02] Encourage teachers to be mindful of scholarly research on the use of AI to support pedagogical activities by exposing them to selected evidence-based studies and reports on the advantages and disadvantages of AI-assisted teaching activities.
+    [UNESCO-T-004-e03] Facilitate the transferability of foundational knowledge and skills on AI to teaching by presenting locally accessible and validated AI tools that are relevant for teachers’ local contexts and responsibilities including institutionally deployed AI systems; use the tools to guide teachers to apply their conceptual knowledge and operational skills to the practical uses of AI tools in teaching; guide teachers to learn how to search for and validate appropriate educational AI tools.
+    [UNESCO-T-004-e04] Facilitate the pedagogical validation of AI and instructional design on AI-assisted teaching; recall and strengthen teachers’ understanding of domain-specific pedagogical methodologies and basic instructional design methods (e.g. human-agent interaction proposed by UNESCO’s Guidance for generative AI in education and research); guide teachers to conduct hands-on practice of the design-implementation-reflection cycle of lessons, including evaluating the appropriateness of AI to support their subject areas at specific grade levels, making decisions on whether AI should be used and which tools may be appropriate, designing and implementing AI-assisted teaching activities including in preparation of teaching materials, delivery, assessments and support for students with special needs, and conducting reflection on lesson design and implementation in accordance with CG4.1.1.
+    [UNESCO-T-004-e05] Demonstrate familiarity with a human-centred mindset, ethical principles, domain-appropriate pedagogical methodologies and conceptual knowledge on AI to analyse sample lessons and explain their decisions on whether AI should be used, what tools should be used and why.
+    [UNESCO-T-004-e06] Exemplify the main categories of AI systems and applications designed to assist teaching, learning and assessment demonstrating familiarity with their potential and limitations.
+    [UNESCO-T-004-e07] Demonstrate familiarity with the use of basic instructional design methods to guide decisions on whether and when to use AI, and which tools might be appropriate; confidently prepare and implement AI-assisted teaching and assessment, and support for students with special needs.
+    [UNESCO-T-004-e08] Find and use basic educational AI tools and/or operate institutionally deployed AI systems.
+- id: UNESCO-T-009 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI–pedagogy integration
+  paraphrase: Integrates AI into the design and facilitation of student-centred learning to foster engagement, differentiated learning and teacher–student interaction and to build students' empathy, critical thinking and problem-solving.
+  statements quoted from the source:
+    [UNESCO-T-009-e01] Design and organize learning strategies based on videos of exemplar AI-enhanced learning practice; support teachers to analyse the impact of AI on learning processes, teacher–student interactions, academic learning outcomes, as well as on social and emotional learning; develop teachers’ understanding of learning design, the appropriateness of AI tools and their uses, and inclusion for students with variable abilities; facilitate teachers’ self-reflection on AI-assisted learning activities they have designed or facilitated.
+    [UNESCO-T-009-e02] Deepen understanding of the impact of AI by encouraging teachers to discuss selected research reports or conduct action studies around impacts of AI on students’ agency, thinking and learning processes; interactions with teachers; academic outcomes; and on their social-emotional learning, among other key topics; guide teachers to understand the benefits and risks of AI-assisted learning activities.
+    [UNESCO-T-009-e03] Support the integrated deployment of foundational knowledge and skills on AI to meet the needs of teaching, learning and assessment; where applicable, guide teachers to apply pedagogical principles to review the main functions of integrated AI-assisted learning systems adopted by schools.
+    [UNESCO-T-009-e04] Support the transfer from instructional design to learning design in the context of the validation and pedagogical use of AI; organize hands-on practice for teachers to design and facilitate AI-assisted learning activities based on comprehensive consideration of the uses of AI in the preparation of learning resources, thinking and learning processes, human interactions, performance monitoring and assessment; support teachers’ practice-based reflection and redesign in iterative cycles of learning design, learning facilitation, reflection and redesign.
+    [UNESCO-T-009-e05] Adeptly integrate ethical principles, student-centred pedagogical methodologies and interdisciplinary perspectives on learning objectives into their learning design practices; this can range from their evaluation and blending of AI tools and their design of teaching, learning and assessment, to their planning of teacher–student interactions and facilitation of learning.
+    [UNESCO-T-009-e06] Critically evaluate whether various categories of AI or specific tools present advantages in assisting the co-design of micro-curricula or courses, enhancing student-centric teaching, assisting formative assessment, monitoring learning processes, advising on personalized student engagement and facilitating augmented human interaction; where AI advantages can be validated, blend AI tools and resources into student-centred pedagogical practices to enhance students’ higher-order thinking, understanding, application of knowledge and skills, appropriate social interactions and value orientation.
+    [UNESCO-T-009-e07] Critically examine the appropriateness of the use of a specific AI application or an integrated AI-assisted learning system (e.g. LMS) in formative learning assessment and high-stake examinations; when it has clear advantages, adeptly blend appropriate tools in facilitating the design and administration of AI-assisted formative assessments and human-accountable decision loops to bolster students’ learning outcomes, intellectual development and psychometric progress.
+- id: UNESCO-T-014 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI-enhanced pedagogical innovation
+  paraphrase: Assesses critically AI's impact on teaching, learning and assessment, plans and facilitates AI-immersed learning scenarios for subject-specific or interdisciplinary learning, and uses data and feedback to keep exploring student-centred pedagogical innovation.
+  statements quoted from the source:
+    [UNESCO-T-014-e01] Inspire ideas on possible scenarios where AI is used for students’ development; design and organize scenario analyses based on exemplar videos of AI-enhanced open learning options such as co-creation practices and inquiry- and project-based learning; facilitate teachers’ review of their readiness in terms of competencies, AI resources and assessment; empower teachers to frame feasible ideas on innovative open and creative learning practices that can be enabled by the use of AI.
+    [UNESCO-T-014-e02] Scaffold teachers’ insights into the interplay between pedagogical principles and pedagogical transformations that AI could trigger; facilitate teachers’ deliberation on fundamental questions such as what core values in education should not be undermined by the use of AI (e.g. protecting students’ human rights, inclusion and social relationships), what basic pedagogical principles should be upheld to guide the use of AI in education (e.g. promoting students’ intellectual development, nurturing creativity, encouraging the construction of plural opinions and innovative ideas, and fostering social and emotional skills), and how AI may disrupt or transform pedagogical methodologies.
+    [UNESCO-T-014-e03] Support the improvisation of skills to create new AI tools or expand existing ones; offer teachers opportunities to improve their understanding of validated tools including institutional AI systems for education, and to assemble or co-create AI tools to support and assess students’ inquiry- and project-based learning, creativity, innovation, etc.
+    [UNESCO-T-014-e04] Incubate the transfer from learning design to scenario design. Organize hands-on practice where teachers can co-design curricular practices or human–AI interactive scenarios to explore when and how AI could be used to support the cycle of learning—assessment—feedback—adaption; analyse the pros and cons of novel triangular interactions of students, teachers and AI systems, and design strategies to leverage their advantages and mitigate their risks; offer opportunities for teachers to enrich their practical skills in the design and engineering of AI-assisted open learning options for students and nurture students’ higher-order intellectual abilities, creativity and curiosity.
+    [UNESCO-T-014-e05] Critically examine the dynamic interaction between the advancement of AI and the evolution of pedagogical methodologies; utilize the genuine benefits of AI technologies for the achievement of educational aims and identify possible limitations of existing pedagogies for fully leveraging the potentials of emerging AI for education; design and conduct evidence-based tests of open learning options to harness the potential of AI in supporting age-appropriate inquiry based learning, knowledge creation, collaborative project-based learning and agile creativity.
+    [UNESCO-T-014-e06] Assemble AI tools or co-create new AI applications to address needs for inclusive accessibility, linguistic and cultural relevance, ability-appropriate personalized learning needs, social support, inquiry or project-based learning.
+    [UNESCO-T-014-e07] Adeptly design AI augmented learning scenarios that promote students’ higher-order inquiry, open exploration, project-based learning, critical thinking and co-creations while ensuring human interactions; engineer and facilitate students’ uses of AI in which students have control over their learning paths, make choices on AI tools, and take accountability in making AI-assisted decisions, ensuring embedded time and space for human interactions and reflections.
+    [UNESCO-T-014-e08] Design and appropriately integrate the use of AI to support the collection and use of data to support learning analytics and adjustment of teaching strategies.
+    [UNESCO-T-014-e09] Adeptly use AI to generate content across text, audio and video to support the co-creation of national or school-based textbooks, curricular resources or digital materials which are to be validated by curriculum developers.
+    [UNESCO-T-014-e10] Streamline the use of AI for teachers’ administrative tasks, teaching and learning tasks, engagement with parents and local communities.
+- id: UZHETH25-004 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: B-2: Personalization and Differentiation through AI
+  paraphrase: Uses AI to personalise and differentiate teaching for diverse student needs, evaluates how well AI tools personalise learning content, and adapts strategies to the results.
+  statements quoted from the source:
+    [UZHETH25-004-e01] (K) Opportunities for personalization and differentiation through AI in instruction (fundamentals).
+    [UZHETH25-004-e02] (K) Possibilities for supporting and analyzing diverse learning behaviors using AI.
+    [UZHETH25-004-e03] (K) Use of AI technologies to design personalized instructional settings and to understand their implications.
+    [UZHETH25-004-e04] (S) Identification of AI functionalities that can be used for personalization and differentiation.
+    [UZHETH25-004-e05] (S) Effective use of AI tools for personalization and differentiation across various teaching and learning contexts.
+    [UZHETH25-004-e06] (S) Use, implementation, and evaluation of the effectiveness of AI tools for the personalization of learning content, along with the adaptation of strategies based on the results.
+    [UZHETH25-004-e07] (A) Openness to integrating AI-based personalization options into one’s own teaching practice.
+    [UZHETH25-004-e08] (A) Recognition of the added value of personalized learning for student success and the potential of AI to support it.
+    [UZHETH25-004-e09] (A) Awareness of the diverse needs of students.
+    [UZHETH25-004-e10] (A) Commitment to creating personalized and needs-oriented learning environments through AI.
+- id: UZHETH25-005 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: B-3: Promoting Engagement and Active Learning with AI
+  paraphrase: Uses AI tools to increase interaction and activate students, integrating interactive AI elements into courses and designing AI-supported activities that promote active learning and critical thinking.
+  statements quoted from the source:
+    [UZHETH25-005-e01] (K) Potential uses of AI tools to promote interaction and engagement.
+    [UZHETH25-005-e02] (K) Use of AI to support interactive learning scenarios and to foster collaboration and critical thinking.
+    [UZHETH25-005-e03] (K) Design of interactive and immersive learning environments supported by AI.
+    [UZHETH25-005-e04] (S) Application of AI tools in teaching to increase interaction and activate students.
+    [UZHETH25-005-e05] (S) Systematic integration of interactive AI elements into courses.
+    [UZHETH25-005-e06] (S) Adaptation of AI-supported activities to meet the needs of students.
+    [UZHETH25-005-e07] (S) Design and implementation of innovative AI-supported learning activities that promote active learning and critical thinking.
+    [UZHETH25-005-e08] (S) Reflection on one’s role as a facilitator and guide of active learning processes involving AI.
+    [UZHETH25-005-e09] (A) Interest in using AI tools to support student engagement in the learning process.
+    [UZHETH25-005-e10] (A) Recognition of the added value of AI-enhanced interactive learning experiences.
+    [UZHETH25-005-e11] (A) Willingness to experiment with new forms of interaction enabled by AI.
+- id: UZHETH25-006 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: B-4: Applying AI in Assessment
+  paraphrase: Uses AI tools to design, conduct and evaluate assessments, considers what AI means for existing assessment formats, and adapts assessment strategies to new conditions.
+  statements quoted from the source:
+    [UZHETH25-006-e01] (K) Opportunities for using AI in the design, administration, and evaluation of assessments.
+    [UZHETH25-006-e02] (K) Implementation and execution of AI-supported assessments.
+    [UZHETH25-006-e03] (K) Awareness of possibilities and limitations in assessment practices.
+    [UZHETH25-006-e04] (K) Impact of AI technologies on the measurement and evaluation of learning outcomes, along with options for adapting to new conditions.
+    [UZHETH25-006-e05] (S) Use of AI-based tools in the creation of assessments.
+    [UZHETH25-006-e06] (S) Consideration of the implications for existing assessment formats.
+    [UZHETH25-006-e07] (S) Effective use of AI tools for designing, conducting, and evaluating assessments across various teaching and learning contexts.
+    [UZHETH25-006-e08] (S) Adaptive adjustment of assessment strategies to new conditions, with AI integrated throughout the evaluation process.
+    [UZHETH25-006-e09] (A) Awareness of the implications of AI for existing assessment practices.
+    [UZHETH25-006-e10] (A) Openness to integrating AI across the entire assessment process, balancing both benefits and potential limitations.
+    [UZHETH25-006-e11] (A) Commitment to the continuous improvement of learning assessment through innovative applications of AI.
+- id: YOON26-005 | source: YOON26 | audience: educators, including school teachers
+  name: Curriculum Reconstruction Using AI–Digital Teaching Practices
+  paraphrase: Identifies the instructional goals and achievement standards that AI-digital teaching practices can serve and reconstructs curriculum goals, content and methods, including personalised learning based on student learning data.
+  statements quoted from the source:
+    [YOON26-005-e01] Can identify instructional goals and achievement standards that can be achieved using AI–digital teaching practices
+    [YOON26-005-e02] Can reconstruct the curriculum to provide personalized learning experiences based on student learning data using AI–digital teaching practices
+    [YOON26-005-e03] Can reconstruct instructional goals, content, and methods using AI–digital teaching practices to enhance educational effectiveness
+- id: YOON26-006 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital-Based Personalized Learning Design Competency
+  paraphrase: Analyses learners' characteristics and learning levels with AI-digital tools and designs personalised learning environments, activities and tasks that fit them.
+  statements quoted from the source:
+    [YOON26-006-e01] Can analyze learners’ characteristics using AI–digital tools and understand their learning levels based on diagnostic assessment results
+    [YOON26-006-e02] Can design and operate personalized learning environments using AI–digital tools based on learners’ characteristics and learning levels
+    [YOON26-006-e03] Can design learning activities and tasks using AI–digital tools appropriate to learners’ characteristics and learning levels
+- id: YOON26-007 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital-Based Designing Evaluation Competency
+  paraphrase: Analyses learner and teaching-learning data with AI-digital tools to plan evaluation strategies and select or develop evaluation methods and tools suited to the learning goals and the learners.
+  statements quoted from the source:
+    [YOON26-007-e01] Can analyze learners’ characteristics and learning processes using AI–digital tools and interpret the collected data
+    [YOON26-007-e02] Can analyze data from teaching and learning processes using AI–digital tools to plan evaluation strategies
+    [YOON26-007-e03] Can select and develop evaluation methods and tools appropriate for the learning goals and learners’ characteristics while planning AI–digital-based evaluation
+- id: YOON26-009 | source: YOON26 | audience: educators, including school teachers
+  name: Competency in Utilizing AI–Digital-Based Teaching and Learning Media
+  paraphrase: Selects AI-digital tools and resources that match individual learners' levels, guides students in using them, and collects feedback after use to suggest improvements.
+  statements quoted from the source:
+    [YOON26-009-e01] Can select appropriate AI–digital tools or teaching and learning resources according to individual learners’ levels to enhance educational utility and effectiveness
+    [YOON26-009-e02] Can guide students on how to use AI–digital tools for teaching and learning
+    [YOON26-009-e03] Can collect feedback after using AI–digital tools in teaching and learning and suggest improvements
+- id: ZOU25-005 | source: ZOU25 | audience: educators, including school teachers
+  name: Teaching with AI tools
+  paraphrase: Integrates AI tools such as intelligent tutoring systems, adaptive platforms and natural language processing into teaching to personalise learning, give immediate feedback and support collaborative and inclusive learning.
+  statements quoted from the source:
+    [ZOU25-005-e01] Understands basic functionalities of AI tools in education, such as ITSs and adaptive learning platforms
+    [ZOU25-005-e02] Experiments with using AI tools for basic personalised learning activities; uses NLP for simple feedback tasks
+    [ZOU25-005-e03] Integrates ITSs, adaptive platforms and NLP to customise learning paths and deliver real-time feedback to students
+    [ZOU25-005-e04] Expertly utilises multiple AI tools (ITSs, NLP) to create interactive, tailored learning experiences for diverse needs
+    [ZOU25-005-e05] Leads workshops on AI-assisted teaching; mentors colleagues in selecting and using AI tools effectively in classrooms
+    [ZOU25-005-e06] Innovates AI integration strategies, advancing personalised and collaborative learning through novel AI applications
+- id: ZOU25-006 | source: ZOU25 | audience: educators, including school teachers
+  name: Mentoring with an AI facilitator
+  paraphrase: Uses AI as a mentoring aid to give students personalised guidance, support self-directed learning and respond to both their academic and emotional needs.
+  statements quoted from the source:
+    [ZOU25-006-e01] Recognises AI's potential in personalised mentoring, including ITSs and recommender systems
+    [ZOU25-006-e02] Explores using AI mentors for basic guidance tasks, such as setting student goals and tracking progress
+    [ZOU25-006-e03] Implements AI mentors (ITSs, recommender systems) to support self-regulated learning, adapting guidance to student needs
+    [ZOU25-006-e04] Provides in-depth mentoring through AI, using emotional recognition and adaptive feedback to meet both academic and emotional needs
+    [ZOU25-006-e05] Trains other educators on leveraging AI in mentorship; establishes best practices for AI-guided student mentorship
+    [ZOU25-006-e06] Innovates mentorship approaches, developing unique AI-driven mentorship experiences that enhance critical thinking and curiosity
+- id: ZOU25-007 | source: ZOU25 | audience: educators, including school teachers
+  name: Designing and implementing AI-enhanced assessment
+  paraphrase: Designs and carries out assessments that take generative AI into account, such as creative, contextual, authentic, staged and in-class tasks and tasks in which students use and critically analyse generative AI tools.
+  statements quoted from the source:
+    [ZOU25-007-e01] Recognises potential of AI in assessment, such as using GAI to facilitate creativity and real-world application
+    [ZOU25-007-e02] Experiments with basic AI-enhanced assessments, such as contextual questions and simple authentic assessments
+    [ZOU25-007-e03] Integrates innovative assessment designs, using AI tools to promote critical thinking, creativity, and contextual relevance
+    [ZOU25-007-e04] Expertly designs diverse AI-driven assessments (e.g., case studies, GAI-supported projects) to foster practical application and engagement
+    [ZOU25-007-e05] Leads professional development on designing AI-driven assessments; guides peers on crafting authentic assessments with GAI
+    [ZOU25-007-e06] Develops and pilots new AI-powered assessment strategies, setting benchmarks for creative and critical assessments in the field
+- id: ZOU25-010 | source: ZOU25 | audience: educators, including school teachers
+  name: Differentiation and personalisation
+  paraphrase: Uses AI tools to differentiate and personalise learning so that learners follow pathways suited to their profiles and goals and progress at their own pace.
+  statements quoted from the source:
+    [ZOU25-010-e01] Understands basic AI applications for personalisation, such as customising exercises based on student level
+    [ZOU25-010-e02] Experiments with AI tools for tailored vocabulary and grammar activities that adapt to individual progress
+    [ZOU25-010-e03] Employs AI to facilitate personalised learning pathways, enhancing learner engagement by allowing self-paced progression
+    [ZOU25-010-e04] Develops and manages personalised education plans using AI, supporting unique learner goals and encouraging active participation
+    [ZOU25-010-e05] Coaches others in using AI for differentiation; shares best practices for creating personalised learning experiences
+    [ZOU25-010-e06] Innovates personalised AI-based educational pathways, advancing the practice of learner-centered education in the field
+- id: ZOU25-011 | source: ZOU25 | audience: educators, including school teachers
+  name: Actively engaging learners
+  paraphrase: Selects and uses AI tools such as chatbots, writing assistants and storytelling platforms to turn passive learning into active practice and guide students to evaluate AI feedback critically.
+  statements quoted from the source:
+    [ZOU25-011-e01] Understands the concept of active learning and AI's role in facilitating it
+    [ZOU25-011-e02] Trials AI tools (e.g., chatbots) for practical language scenarios to enhance student engagement
+    [ZOU25-011-e03] Integrates AI-powered tools to create immersive and interactive language experiences, such as real-world conversation practice
+    [ZOU25-011-e04] Proficiently uses AI to transform passive learning into active engagement, guiding students in critical analysis of AI feedback
+    [ZOU25-011-e05] Leads initiatives on AI-enhanced active learning strategies, helping others use AI to foster deep, engaging learning activities
+    [ZOU25-011-e06] Pioneers new AI-driven methods to actively engage students in learning, encouraging creativity, cultural understanding, and critical thinking

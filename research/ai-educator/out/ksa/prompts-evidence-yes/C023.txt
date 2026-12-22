@@ -1,0 +1,44 @@
+SKILL C023
+name (Thai): การพิจารณาว่าควรใช้ AI กับงานใดและอย่างไร
+definition (Thai): ตัดสินว่างานหรือปัญหาใดเหมาะจะใช้ AI โดยพิจารณาลักษณะของงาน ความจำเป็นของวิจารณญาณมนุษย์ และแง่มุมทางจริยธรรม และแบ่งขั้นตอนของงานระหว่างคนกับ AI
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (4)
+- id: AILIT26-012 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Manage AI 1: Decide whether to use AI systems based on the nature of the task.
+  paraphrase: Decides whether AI is the right tool for a task by weighing the task's complexity, the need for human judgement and the ethical implications.
+  statements quoted from the source:
+    [AILIT26-012-e01] (K) 3.1: AI can perform tasks like pattern recognition, automation and content creation. It lacks emotions, ethical reasoning, critical thinking, context and originality despite simulating those in its outputs (Burrell, 2016; Heintz, 2022; Huckins, 2023; Weidinger et al., 2021).
+    [AILIT26-012-e02] (K) 4.3: Responsible and ethical AI design encompasses fairness, transparency, explainability, accountability, respect for privacy and legal compliance (Fjeld et al., 2020; Long & Magerko, 2020; Nezhad et al., 2025).
+    [AILIT26-012-e03] (S) Computational Thinking: Decompose problems and provide instructions in ways that allow AI systems to effectively contribute to solutions.
+    [AILIT26-012-e04] (S) Problem Solving: Determine if, when and how to use AI for a task by assessing its capabilities, risks and ethical implications.
+    [AILIT26-012-e05] (A) Learners seek to use AI to address real-world challenges and embrace new opportunities. They experiment, try different approaches and think creatively to solve a problem. Learners see themselves as empowered users, decision makers and active creators of a world marked by AI, not just consumers of different technological solutions. They see potential for AI to be a powerful tool in their own lives and communities.
+    [AILIT26-012-e06] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-012-e07] Learners identify a variety of AI systems and the tasks they are designed to support.
+    [AILIT26-012-e08] Learners use what they know about AI to determine whether AI is an appropriate digital tool for a specific task.
+    [AILIT26-012-e09] Learners determine whether AI is the right digital tool for a specific task by comparing the task’s complexity and need for human judgement with the ethical implications of AI use.
+- id: AILIT26-014 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Manage AI 3: Decompose a problem to determine when and how AI systems should be used to automate or augment tasks.
+  paraphrase: Breaks a problem into steps and assigns each step to people or to AI according to human strengths and AI capabilities.
+  statements quoted from the source:
+    [AILIT26-014-e01] (K) 1.1: AI is not human. AI systems use algorithms to combine step-by-step procedures with statistical inferences (e.g. weights and biases) to process data, detect patterns and generate outputs based on probabilities (Russell & Norvig, 2022).
+    [AILIT26-014-e02] (K) 3.1: AI can perform tasks like pattern recognition, automation and content creation. It lacks emotions, ethical reasoning, critical thinking, context and originality despite simulating those in its outputs (Burrell, 2016; Heintz, 2022; Huckins, 2023; Weidinger et al., 2021).
+    [AILIT26-014-e03] (S) Collaboration: Guide interactions with AI by communicating clearly, providing feedback and navigating shared tasks.
+    [AILIT26-014-e04] (S) Computational Thinking: Decompose problems and provide instructions in ways that allow AI systems to effectively contribute to solutions.
+    [AILIT26-014-e05] (S) Problem Solving: Determine if, when and how to use AI for a task by assessing its capabilities, risks and ethical implications.
+    [AILIT26-014-e06] (A) Learners show perseverance and flexibility when working with AI. They are open to diverse ideas and perspectives. They know how to reframe problems and approaches in response to biased outputs and unpredictable behaviours. Rather than simply accepting the output that comes from an AI tool, adaptable learners understand that learning with AI is an iterative process shaped by feedback and revision. They recognise that there are many possible ways to solve a problem.
+    [AILIT26-014-e07] (A) Learners seek to use AI to address real-world challenges and embrace new opportunities. They experiment, try different approaches and think creatively to solve a problem. Learners see themselves as empowered users, decision makers and active creators of a world marked by AI, not just consumers of different technological solutions. They see potential for AI to be a powerful tool in their own lives and communities.
+    [AILIT26-014-e08] Learners identify the type of problem at hand and consider whether AI might help solve it.
+    [AILIT26-014-e09] Learners break a problem into component parts and consider ways AI might help with specific steps.
+    [AILIT26-014-e10] Learners deliberately assign tasks within a multi-step process based on appropriate human strengths and relevant AI capabilities.
+- id: SAIL26-010 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Critical Application of AI
+  paraphrase: Judges when AI is or is not appropriate for a task and how well it supports decision-making and problem-solving.
+- id: UNESCO-S-004 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Problem scoping
+  paraphrase: Judges whether AI should be used for a problem from legal, ethical and logical perspectives, defines the problem's boundaries, goals and constraints before training a model, and plans an AI system by assessing suitable techniques, data needs and test and feedback metrics.
+  statements quoted from the source:
+    [UNESCO-S-004-e01] Scaffold critical thinking skills on when AI should not be used: Drawing from examples, guide students to develop critical analysis skills to examine reasons why AI should or should not be used to address certain real-world challenges (e.g. improving institutional productivity, the sustainable development of communities, or the precision and efficiency of human decision-making) with reference to human and environmental implications. Provide clarity on when, and under what conditions, AI cannot and/or should not be applied to problems (e.g. where non-AI solutions would offer the same performance with lower ethical risk and environmental impact, or where the use of AI would weaken human consciousness or manipulate human actions).
+    [UNESCO-S-004-e02] Support the acquisition and reinforcement of skills in scoping a problem to be solved by an AI system: Based on a simulation project, support the learning and practice of skills to identify and scope a problem that should and could possibly be solved by building a new AI model (e.g. training an AI model on a minority language to better serve its community, or building a model for the automated tracking of migration across target regions). Students can sharpen their analytical skills by formulating problem statements that can help avoid wastage of time and effort on poorly defined problems.
+    [UNESCO-S-004-e03] Develop skills on assessing AI systems’ need for data, algorithms and computing resources: Offer opportunities for students to develop planning skills by assessing the need for data, algorithms and programming languages, software, computing capabilities and hardware; study the feasibility of an AI project in terms of the data available given the regulatory and ethical restrictions and the total costs of the required processing and engineering of data, computing capabilities and hardware.

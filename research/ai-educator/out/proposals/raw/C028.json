@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C028",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "8aa50b1c927694d912afcbff6ddda5c49e4d11e732fd458f045dd101b624ee58",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:23+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 981,
+    "candidatesTokenCount": 155,
+    "totalTokenCount": 1857,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 981
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 155
+     }
+    ],
+    "thoughtsTokenCount": 721,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเรียนรู้อย่างต่อเนื่องด้าน Generative AI\",\n  \"name_en\": \"Continuous Learning in Generative AI\",\n  \"definition_th\": \"ติดตามและพัฒนาความรู้ด้าน Generative AI แนวโน้มใหม่ และแนวปฏิบัติที่ดีอย่างต่อเนื่อง ผ่านการเข้าร่วมการอบรม สัมมนา การอ่าน การแลกเปลี่ยนความคิดเห็น และชุมชนแห่งการเรียนรู้ทางวิชาชีพ\",\n  \"definition_en\": \"Continuously updates knowledge of generative AI, emerging trends, and good practices by participating in workshops, seminars, reading, discussions, and communities of practice.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเรียนรู้อย่างต่อเนื่องด้าน Generative AI",
+    "name_en": "Continuous Learning in Generative AI",
+    "definition_th": "ติดตามและพัฒนาความรู้ด้าน Generative AI แนวโน้มใหม่ และแนวปฏิบัติที่ดีอย่างต่อเนื่อง ผ่านการเข้าร่วมการอบรม สัมมนา การอ่าน การแลกเปลี่ยนความคิดเห็น และชุมชนแห่งการเรียนรู้ทางวิชาชีพ",
+    "definition_en": "Continuously updates knowledge of generative AI, emerging trends, and good practices by participating in workshops, seminars, reading, discussions, and communities of practice.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

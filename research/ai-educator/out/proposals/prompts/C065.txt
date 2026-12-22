@@ -1,0 +1,12 @@
+CLUSTER C065 (1 item)
+
+- id: DEMATTHEWS26-024 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: align data use with state, district, school, and community values
+  paraphrase: Aligns the use of data with the goals and values of the state, district, school and community.
+
+NEARBY CLUSTERS (names of their items only)
+- C087 (1 item): Focus on core educational values
+- C040 (1 item): Engage with AI 7: Analyse how well the use of an AI system aligns with ethical principles and human values.
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C093 (1 item): Engaging stakeholders early
+- C130 (1 item): Data-driven decision-making

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C017",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "61f41a8a3cb52e020251f64cc7ecba5485c6bf44622ebaaa9ea3ea1afaaa62e7",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:31+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1193,
+    "candidatesTokenCount": 168,
+    "totalTokenCount": 1986,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1193
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 168
+     }
+    ],
+    "thoughtsTokenCount": 625,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI เพื่อพัฒนาวิชาชีพอย่างต่อเนื่อง\",\n  \"name_en\": \"AI for Lifelong Professional Development\",\n  \"definition_th\": \"ใช้ AI เพื่อระบุความต้องการในการเรียนรู้ของตนเอง ติดตามความก้าวหน้าทางวิชาชีพและเทคโนโลยี และวางแผนพัฒนาวิชาชีพอย่างต่อเนื่องและเหมาะสมกับตนเอง\",\n  \"definition_en\": \"Uses AI to identify professional learning needs, keep up with educational and technological developments, and plan and personalise continuous professional development.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"TGAIC25-004 ครอบคลุมการสื่อสารและแบ่งปันแนวปฏิบัติกับเพื่อนร่วมวิชาชีพเพิ่มเติมจากการพัฒนาตนเอง\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI เพื่อพัฒนาวิชาชีพอย่างต่อเนื่อง",
+    "name_en": "AI for Lifelong Professional Development",
+    "definition_th": "ใช้ AI เพื่อระบุความต้องการในการเรียนรู้ของตนเอง ติดตามความก้าวหน้าทางวิชาชีพและเทคโนโลยี และวางแผนพัฒนาวิชาชีพอย่างต่อเนื่องและเหมาะสมกับตนเอง",
+    "definition_en": "Uses AI to identify professional learning needs, keep up with educational and technological developments, and plan and personalise continuous professional development.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": "TGAIC25-004 ครอบคลุมการสื่อสารและแบ่งปันแนวปฏิบัติกับเพื่อนร่วมวิชาชีพเพิ่มเติมจากการพัฒนาตนเอง"
+   },
+   "error": ""
+  }
+ ]
+}

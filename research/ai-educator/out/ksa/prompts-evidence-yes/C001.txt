@@ -1,0 +1,291 @@
+SKILL C001
+name (Thai): การใช้ AI อย่างมีจริยธรรม ปลอดภัย และเป็นไปตามกติกา
+definition (Thai): ใช้ AI โดยยึดหลักจริยธรรม คุ้มครองข้อมูลส่วนบุคคลและความปลอดภัย เคารพลิขสิทธิ์และความซื่อตรงทางวิชาการ ปฏิบัติตามกฎหมายและมาตรฐานที่เกี่ยวข้อง และร่วมกำหนดนโยบายและกติกาการใช้ AI ของตนเอง ชั้นเรียน หรือองค์กร
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (39)
+- id: AILIT26-011 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.
+  paraphrase: Assesses how AI-generated content affects authenticity, copyright and creators' rights, and applies attribution, permission or non-use accordingly in own work.
+  statements quoted from the source:
+    [AILIT26-011-e01] (K) 2.2: AI is trained on vast datasets sourced from publicly available information, user-generated content, curated databases and/or real-world data collected through sensors, interactions and digital systems (Touretzky & Gardner-McCune, 2022). These datasets may include copyright-protected materials, synthetic data, unverified information, as well as private and public data obtained in unethical or nonconsensual ways (Buolamwini & Gebru, 2018; Noble, 2018).
+    [AILIT26-011-e02] (S) Problem Solving: Determine if, when and how to use AI for a task by assessing its capabilities, risks and ethical implications.
+    [AILIT26-011-e03] (S) Self and Social Awareness: Recognise how AI influences personal choices, relationships and communities and reflect on its broader societal and environmental impacts.
+    [AILIT26-011-e04] (A) Learners thoughtfully examine how AI impacts individuals, communities and the environment. They weigh the potential opportunities and risks of using AI through the lens of its possible impacts, understanding that it can introduce unintended outcomes that vary for different groups of people. They also judge the effect AI tools can have on their own mental health, as well as others’ well-being. When considering whether or how to use AI, they adopt others’ perspectives and think about the ethical implications of their choices in the short- and long-term.
+    [AILIT26-011-e05] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-011-e06] Learners know that AI-generated content may reuse or copy work protected by intellectual property or copyright laws and recognise implications for the humans who created the original work.
+    [AILIT26-011-e07] Learners consider when attribution, permission or avoidance of AI is appropriate for a creative task and apply these choices in their own work.
+    [AILIT26-011-e08] Learners assess the ethical implications of AI-generated outputs for creative work, distinguish inspiration from replication in their outputs, and justify how their use of AI maintains authenticity and respects other creators.
+- id: DEMATTHEWS26-002 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: protect student data and privacy
+  paraphrase: Protects student data and privacy when AI tools are used.
+  statements quoted from the source:
+    [DEMATTHEWS26-002-e01] Protect student data and privacy
+- id: DEMATTHEWS26-003 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Confer with district IT about acceptable use policies
+  paraphrase: Consults the district IT office about acceptable-use policies for AI tools.
+- id: DEMATTHEWS26-007 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: establish clear policies on academic and professional integrity
+  paraphrase: Establishes clear policies on academic and professional integrity in the use of AI.
+  statements quoted from the source:
+    [DEMATTHEWS26-007-e01] Establish clear policies on academic and professional integrity
+- id: DEMATTHEWS26-015 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: provide PD and coaching on ethical and instructionally effective AI use
+  paraphrase: Provides professional development and coaching on ethical and instructionally effective use of AI.
+  statements quoted from the source:
+    [DEMATTHEWS26-015-e01] Provide professional development and coaching on ethical and instructionally effective AI integration
+- id: DEMATTHEWS26-018 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: provide targeted training in ethical AI, data literacy, and instructional applications
+  paraphrase: Provides targeted training for staff on ethical AI use, data literacy and instructional applications of AI.
+  statements quoted from the source:
+    [DEMATTHEWS26-018-e01] Provide targeted training on ethical AI use, data literacy, and instructional applications
+- id: DP24-003 | source: DP24 | audience: general or learner audience (used here as the shared core)
+  name: Data Privacy & Security
+  paraphrase: Recognises how AI-enabled tools collect, use and share personal data and takes steps to protect that data.
+- id: EDUCAUSE24-010 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Responsible Use of AI
+  paraphrase: Uses AI ethically in academic work with awareness of data privacy, possible bias and proper handling of AI-generated content.
+- id: EDUCAUSE24-011 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Development of Personal AI Policies
+  paraphrase: Writes a personal policy for own ethical use of AI in study.
+- id: EDUCAUSE24-012 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Vigilance in AI Application
+  paraphrase: Stays alert to ethical concerns while using AI and is transparent about it, including declaring and citing AI-assisted work.
+- id: EDUCAUSE24-022 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Responsible Use of AI
+  paraphrase: Uses AI ethically in academic work with awareness of data privacy, possible bias and proper handling of AI-generated content.
+- id: EDUCAUSE24-023 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Development of Course AI Policies
+  paraphrase: Writes ethical AI-use policies for own courses.
+- id: EDUCAUSE24-024 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Vigilance in AI Application
+  paraphrase: Stays alert to ethical concerns while using AI and is transparent about it, including declaring and citing AI-assisted work.
+- id: EDUCAUSE24-033 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Policy and Guideline Development
+  paraphrase: Contributes to writing institutional policies and guidelines on generative AI use.
+- id: EDUCAUSE24-034 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Responsible Use of AI
+  paraphrase: Uses generative AI ethically at work, understanding why transparency and accountability matter in AI-assisted tasks.
+- id: GAICSTR25-002 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI Ethics (AIE)
+  paraphrase: Protects sensitive content and personal information when using generative AI and teaches students to use it safely and responsibly.
+  statements quoted from the source:
+    [GAICSTR25-002-e01] I can avoid leaking sensitive content (e.g., student grades and personal data) when using GenAI.
+    [GAICSTR25-002-e02] I can ensure the security of my information when using GenAI.
+    [GAICSTR25-002-e03] I can teach students how to use GenAI safely and responsibly.
+- id: IJEM26-002 | source: IJEM26 | audience: education administrators and leaders
+  name: Ethical and responsible leadership
+  paraphrase: Leads the use of AI ethically and responsibly by attending to bias, transparency, data privacy, fairness and accountability.
+  statements quoted from the source:
+    [IJEM26-002-e01] Ethical implications of AI integration in school leadership
+    [IJEM26-002-e02] Bias, data privacy, transparency, fairness, accountability
+    [IJEM26-002-e03] As a result, school leaders are expected to develop critical awareness of how AI systems operate and how they generate results.
+    [IJEM26-002-e04] Some studies highlighted the need for clear policies and safeguards to ensure data protection and compliance with ethical standards (Ho, 2025; Renta-Davids et al., 2025).
+    [IJEM26-002-e05] Therefore, school leaders are essential in ensuring that AI use is understandable and in line with organizational values.
+    [IJEM26-002-e06] Leaders are not only users of technology but also responsible for ensuring fairness and equity in their schools (Fullan et al., 2024; Ho, 2025), including issues of access and avoiding the reinforcement of inequalities.
+    [IJEM26-002-e07] These findings, highlight that school leaders play a critical role in bridging the gap between technology and ethics, so that AI is used in ways that promote equity and transparency in education.
+- id: INSAARD26-004 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Ethical Principles [original name: หลักการทางจริยธรรมในการใช้ปัญญาประดิษฐ์]
+  paraphrase: Knows the ethical principles for using AI and applies them by respecting other people's rights, privacy and dignity and by using AI transparently and with academic honesty.
+  statements quoted from the source:
+    [INSAARD26-004-e01] นักศึกษาตระหนักถึงหลักจริยธรรมในการใช้ AI
+    [INSAARD26-004-e02] นักศึกษาเคารพสิทธิ ความเป็นส่วนตัว และศักดิ์ศรีของผู้อื่นเมื่อใช้ AI
+    [INSAARD26-004-e03] นักศึกษาใช้ AI อย่างโปร่งใสและซื่อสัตย์ทางวิชาการ
+- id: INSAARD26-005 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Safe and Responsible Use [original name: การใช้ปัญญาประดิษฐ์อย่างปลอดภัยและมีความรับผิดชอบ]
+  paraphrase: Uses AI safely and appropriately by taking care not to disclose personal data through AI systems and by weighing possible risks before use.
+  statements quoted from the source:
+    [INSAARD26-005-e01] นักศึกษาสามารถใช้ AI ได้อย่างปลอดภัยและเหมาะสม
+    [INSAARD26-005-e02] นักศึกษาระมัดระวังการเปิดเผยข้อมูลส่วนบุคคลผ่านระบบ AI
+    [INSAARD26-005-e03] นักศึกษาพิจารณาความเสี่ยงที่อาจเกิดขึ้นก่อนใช้ AI
+- id: INSAARD26-006 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Co-creating Ethical Rules [original name: การร่วมกำหนดกติกาทางจริยธรรมในการใช้ปัญญาประดิษฐ์]
+  paraphrase: Takes part in discussions about ethical AI use, supports the educational institution's AI guidelines, and advises others on using AI responsibly.
+  statements quoted from the source:
+    [INSAARD26-006-e01] นักศึกษามีส่วนร่วมในการแลกเปลี่ยนความคิดเห็นเกี่ยวกับแนวทางการใช้ AI อย่างมีจริยธรรม
+    [INSAARD26-006-e02] นักศึกษาสนับสนุนการปฏิบัติตามแนวปฏิบัติด้าน AI ของสถาบันการศึกษา
+    [INSAARD26-006-e03] นักศึกษาสามารถแนะนำแนวทางการใช้ AI อย่างรับผิดชอบแก่ผู้อื่นได้
+- id: MAILSPT26-001 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Ethical Use
+  paraphrase: Uses AI tools in coursework honestly by following course rules and academic integrity policies, doing independent work where required, and not presenting AI-generated work as their own.
+  statements quoted from the source:
+    [MAILSPT26-001-e01] I avoid submitting AI-generated work as if it were entirely my own.
+    [MAILSPT26-001-e02] I follow course rules about when and how AI tools may be used.
+    [MAILSPT26-001-e03] I avoid using AI tools to complete assessments that must be done independently.
+    [MAILSPT26-001-e04] I make sure my final work reflects my own understanding, even when I use AI tools.
+    [MAILSPT26-001-e05] I use AI tools in ways that do not violate academic integrity policies.
+    [MAILSPT26-001-e06] I avoid copying AI-generated text directly without proper revision or attribution.
+- id: PINGMUANG26-004 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Ethical Use
+  paraphrase: Uses AI ethically and critically by respecting copyright, privacy, institutional rules and provider conditions, disclosing AI use, supervising learners' use, and thinking independently before turning to AI.
+  statements quoted from the source:
+    [PINGMUANG26-004-e01] I consider the ethical aspects of AI when deciding to use information that it has processed.
+    [PINGMUANG26-004-e02] I am aware of the information processed by AI may infringe copyright.
+    [PINGMUANG26-004-e03] I thoroughly account for the use of AI-generated information to ensure that it aligns with the institution’s rules and agreements.
+    [PINGMUANG26-004-e04] I filter and check data characteristics before inputting them into the AI for processing to ensure that personal and institutional data are secure.
+    [PINGMUANG26-004-e05] I recognize that AI usage data in AI services will be used under the provider’s conditions.
+    [PINGMUANG26-004-e06] I am aware of the consequences of unethical AI usage and intellectual property violations.
+    [PINGMUANG26-004-e07] I use AI considering the educational institution’s regulations, requirements, or AI usage frameworks.
+    [PINGMUANG26-004-e08] I inform stakeholders in professional teaching practices when using AI-generated data to design learning, lesson plans, learning activities, or portfolios.
+    [PINGMUANG26-004-e09] I guide, supervise, and monitor learners’ and others’ AI usage to ensure compliance with rules, frameworks, and usage conditions.
+    [PINGMUANG26-004-e10] I consider the necessity of using AI before doing so.
+    [PINGMUANG26-004-e11] I try to think and search for answers thoroughly to solve problems or find information before using AI to help address those issues.
+    [PINGMUANG26-004-e12] I use AI critically, applying my skills and independent thinking.
+- id: SAIL26-028 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Safe and Responsible Use of AI
+  paraphrase: Uses AI tools responsibly, questions their assumptions and limits, and applies ethical frameworks to judge their effects on people and society.
+- id: TAICS24-004 | source: TAICS24 | audience: educators, including school teachers
+  name: AI ethics (AIE)
+  paraphrase: Teaches students ethics and safe, responsible behaviour with AI tools, protects sensitive content such as exams, grades and personal data from AI tools, and looks after own health and well-being while using AI.
+  statements quoted from the source:
+    [TAICS24-004-e01] I can teach students ethics
+    [TAICS24-004-e02] I can protect sensitive content from AI tools (e.g., exams, students’ grades and personal data).
+    [TAICS24-004-e03] I can ensure my health and well-being while using AI tools.
+    [TAICS24-004-e04] I teach students how to behave safely and responsibly when learning with AI tools.
+- id: TGAIC25-005 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Risk and ethical awareness of GenAI in education (REA)
+  paraphrase: Understands AI regulations, the risks of GenAI and own role in responsible use, applies rules such as copyright, plagiarism and academic integrity, and guides students to evaluate GenAI output critically.
+  statements quoted from the source:
+    [TGAIC25-005-e01] I am familiar with and competent in applying regulations such as copyright, plagiarism, and academic integrity when using GenAI tools
+    [TGAIC25-005-e02] I am competent in guiding students to critically evaluate GenAI-generated information for accuracy and relevance
+- id: TPQIAI-010 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Comply with ethics and laws related to AI [original name: 70034 ปฏิบัติตามหลักจริยธรรมและกฎหมายที่เกี่ยวข้องกับปัญญาประดิษฐ์ (Ethic and Law)]
+  paraphrase: Follows AI ethics principles and the relevant Thai laws, such as those on defamation, liability, copyright, computer crime, personal data, labour and electronic transactions, when using AI.
+- id: TPQIAI-019 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Comply with international laws and standards related to AI [original name: 70062 ปฏิบัติตามกฎหมายสากลและมาตรฐานสากลที่เกี่ยวข้องกับปัญญาประดิษฐ์ (Law and Standard)]
+  paraphrase: Follows international AI standards and law, for example ISO/IEC 22989, IEEE 7000 and the GDPR, when using AI.
+- id: TPQIAI-025 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Advise on compliance with AI ethics, laws and standards within the organisation [original name: 70092 แนะนำข้อปฏิบัติตามจริยธรรม กฎหมายและมาตรฐานเกี่ยวกับปัญญาประดิษฐ์ภายในองค์กร]
+  paraphrase: Advises users in an organisation on following AI ethics principles, relevant Thai and international law, and international AI standards.
+- id: UNESCO-CS22-013 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Privacy and security
+  paraphrase: Understands privacy and security issues and threats, manages information safely with protective tools, and designs government strategies and policies that address privacy and security concerns.
+  statements quoted from the source:
+    [UNESCO-CS22-013-e01] recognizing the importance of privacy and security issues and threats
+    [UNESCO-CS22-013-e02] recognizing the importance of how strengthening privacy and security can enhance the use of personal data and deliver better public services
+    [UNESCO-CS22-013-e03] understanding the difference between privacy and security issues
+    [UNESCO-CS22-013-e04] understanding and using simple digital security protocols regulated by the government for public administration activities
+    [UNESCO-CS22-013-e05] understanding privacy principles and data minimization
+    [UNESCO-CS22-013-e06] using available data in the most efficient and effective way, while respecting privacy and security concerns
+    [UNESCO-CS22-013-e07] adopting the least intrusive approach that enables the public sector to improve services and efficiency without requiring more data or impacting personal privacy
+    [UNESCO-CS22-013-e08] complying with basic organisational procedures surrounding privacy in line with data protection standards
+    [UNESCO-CS22-013-e09] detecting and reporting cyber- and data-related incidents, identifying affected systems and user groups, and triggering announcements and alerts to relevant stakeholders to efficiently resolve the situation
+    [UNESCO-CS22-013-e10] understanding and creating legislative frameworks that protect data privacy and security
+    [UNESCO-CS22-013-e11] providing more public choice in the management and use of personal data, which are used to deliver digital public services
+    [UNESCO-CS22-013-e12] ensuring that where data is used or shared without the consent of the individual there is openness, transparency and consultation in the policymaking process, which strikes a balance between individual rights and the wider public interest. Relying on established data protection mechanisms is advised.
+    [UNESCO-CS22-013-e13] ensuring that data used to train AI systems is secure and protected from tampering
+    [UNESCO-CS22-013-e14] being aware of the privacy implications of AI systems during and after development, including considering possible reinforced privacy-reducing feedback loops due to AI
+    [UNESCO-CS22-013-e15] understanding and applying principles of data minimization for AI projects
+    [UNESCO-CS22-013-e16] following and adhering to relevant privacy, data protection and AI-related legislation
+    [UNESCO-CS22-013-e17] ensuring the robustness of AI models to cybersecurity attacks
+    [UNESCO-CS22-013-e18] monitoring AI systems for adversarial use with awareness of the latest trends in abusing AI systems, and monitoring system performance over time
+    [UNESCO-CS22-013-e19] deploying privacy-enhancing AI learning methods, such as federated learning to minimize privacy violations
+- id: UNESCO-S-002 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Embodied ethics
+  paraphrase: Understands the basic ethical issues of AI and its potential impact on human rights, social justice, inclusion, equity and climate change, and applies key ethical principles (do no harm, proportionality, non-discrimination, human determination, transparency) in own reflection and use of AI tools.
+  statements quoted from the source:
+    [UNESCO-S-002-e01] Illustrate dilemmas around AI and identify the main reasons behind ethical conflicts: Based on concrete AI tools, guide students to surface dilemma decisions that individual or corporate creators need to make in the design and development of AI (e.g. maximizing the scale of data collection versus protecting data ownership, recording users’ private data for the training of AI models versus protecting their privacy, promoting machine control to generate profit versus guaranteeing the primacy of human agency, and prioritizing AI safety versus accelerating the iteration of AI). Support students to associate perspectives on these dilemmas with the reasons behind ethical conflicts around AI.
+    [UNESCO-S-002-e02] Facilitate scenario-based understandings of ethical principles on AI and their personal implications: Offer students opportunities to discuss age-appropriate real-world cases around the six core AI ethical principles: (1) ‘do no harm’, (2) proportionality, (3) non-discrimination, (4) sustainability, (5) human determination, and (6) transparency and explainability. Guide students to build a knowledge framework on the ethics of AI and practice them in evaluating the AI tools being used in their lives and schools.
+    [UNESCO-S-002-e03] Guide the embodied reflection and internalization of ethical principles on AI: Guide students to understand the implications of ethical principles on AI for their human rights, data privacy, safety, human agency, as well as for equity, inclusion, social justice and environmental sustainability. Guide students to develop embodied comprehension of ethical principles; and offer opportunities to reflect on personal attitudes that can help address ethical challenges (e.g. advocating for inclusive interfaces for AI tools, promoting inclusion in AI and reporting discriminatory biases found in AI tools).
+- id: UNESCO-S-006 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Safe and responsible use
+  paraphrase: Uses AI responsibly in line with ethical principles and local regulations, protects personal data so that it is handled only with informed consent, and guards own and peers' safety against typical AI incidents and system-specific risks.
+  statements quoted from the source:
+    [UNESCO-S-006-e01] Foster self-awareness and habitual compliance with ethical principles for the responsible use of AI: Illustrate the ethical principles or regulatory articles concerning the responsible use of AI, drawing on concrete AI tools and real-world use scenarios. Support students to iteratively build and update a checkbox of ethical principles for ensuring their own lawful and responsible practices when engaging with AI systems. Guide students to practise and habituate their compliance with these principles, such as protecting personal data and privacy, respecting copyright, clearly marking where AI-generated content appears, and avoiding inputs or interactions in AI systems that involve disinformation, misinformation, hate speech or sensitive details about identifiable individuals.
+    [UNESCO-S-006-e02] Offer opportunities to reinforce self-discipline in the responsible use of AI: Provide students with opportunities to gain an age-appropriate understanding of their personal, legal and ethical responsibilities when using AI; highlight the consequences of violating regulations; and build and reinforce self-disciplined behaviours, especially with regard to sensitive personal data, copyrighted materials, images depicting identifiable people, content that is AI-generated or digitally synthetized, and the spread of misinformation, disinformation and hate speech.
+    [UNESCO-S-006-e03] Deepen practical knowledge on the safe use of AI and awareness of locally applicable regulations: Facilitate students to categorize the general safety risks of AI, potential safety risks of specific AI tools, and typical AI incidents. Guide students to deepen their knowledge on human rights to data protection and privacy and the legal responsibilities of AI creators to collect data with consent, and guide them to practise strategies for ensuring their personal data is collected, used, shared, archived and deleted only with their informed consent. Expose students to simulated scenarios containing typical AI incidents, so they can practise precautionary and interactive strategies for the safe use of AI and become familiar with regulations that can protect their safety or mitigate the negative impacts of AI incidents.
+- id: UNESCO-T-002 | source: UNESCO-T | audience: educators, including school teachers
+  name: Ethical principles
+  paraphrase: Understands the basic ethical issues of AI and the principles for ethical human–AI interaction, including human rights, human agency, linguistic and cultural diversity, inclusion and environmental sustainability.
+  statements quoted from the source:
+    [UNESCO-T-002-e01] Surface ethical controversies through a critical examination of use cases of AI tools in education.
+    [UNESCO-T-002-e02] Facilitate an understanding of essential ethical principles through an examination of use cases related to each of the core ethical principles. Guide teachers to understand why these principles are essential and how neglecting them may cause harm. These principles are encapsulated in the following six subtopics: ‘do no harm’; proportionality; non-discrimination; sustainability; human determination in human–AI interaction; and transparency and explainability.
+    [UNESCO-T-002-e03] Build an association between ethical principles and standards through examples of local, national or international regulations regarding the ethics of AI; discuss the implications for individuals and explain how core ethical principles are contextualized in local or national regulatory frameworks.
+    [UNESCO-T-002-e04] Advocate for inclusivity in the use of AI and guide teachers to discuss the risks that specific AI tools can pose to inclusion and equity, including in educational contexts, and with special attention to learners who have disabilities and/or are from marginalized groups; guide teachers to discuss how these risks can be mitigated at the individual level.
+    [UNESCO-T-002-e05] Exemplify fundamental ethical controversies in the use of concrete AI tools, and do so from the perspectives of human agency, security, privacy, and linguistic and cultural relevance.
+    [UNESCO-T-002-e06] Explain the core ethical principles (as listed in CG2.1.2) and internalize them through their personal selection and use of AI.
+    [UNESCO-T-002-e07] Match key articles of regulations with ethical principles and understand their implications for education.
+    [UNESCO-T-002-e08] Prioritize actions to minimize the negative impact of AI on equity and inclusion when using AI tools in education, with particular attention to students who have disabilities and/or are from marginalized groups.
+- id: UNESCO-T-007 | source: UNESCO-T | audience: educators, including school teachers
+  name: Safe and responsible use
+  paraphrase: Applies ethical rules for safe and responsible AI use, including data privacy, intellectual property and other legal requirements, when evaluating and using AI tools, data and AI-generated content in education.
+  statements quoted from the source:
+    [UNESCO-T-007-e01] Deepen teachers’ understanding of main threats to AI safety at the stages of design and use through analysing case scenarios on typical AI safety risks or frequent AI safety incidents from two dimensions: one covering ‘safety by design’ and ‘safety by use’, and another covering institutional and personal AI safety.
+    [UNESCO-T-007-e02] Facilitate analyses of typical legal duties when using AI and of the consequences of breaching them – this includes laws that prohibit the use of copyrighted content without consent, violating privacy through the disclosure of personal data, disseminating disinformation or misinformation, promoting hate speech, and engaging in AI-amplified online discrimination or bullying against people with disabilities or vulnerable groups; guide teachers to discuss case studies to deepen their understanding of the social and legal consequences of the irresponsible use of AI.
+    [UNESCO-T-007-e03] Support teachers to build the association between compliance with regulations on the safe and responsible use of AI and their local contexts and work responsibilities; support teachers to search and find examples of international regulations that are relevant to local contexts; and organize teachers to conduct hands-on drafting of their own institutional, classroom, and/or personal rules for the safe and responsible use of AI by adapting international regulations to their particular contexts.
+    [UNESCO-T-007-e04] Explain typical issues related to AI safety both at institutional and personal levels and demonstrate a deep understanding of the various reasons behind AI safety, including: ‘safety by design’, ‘safety by use’, data ownership, data sovereignty, data privacy, rights to decline to forgoing personal privacy to AI service providers, avoiding the disclosure of detailed personal data to prompt AI outputs, and preventing data biases and algorithmic biases.
+    [UNESCO-T-007-e05] Demonstrate familiarity with locally applicable regulations to protect data privacy and ensure AI safety; review the potential ethical risks of specific AI tools in education and suggest mitigation strategies.
+    [UNESCO-T-007-e06] Implement measures for teachers to safeguard their own and their students’ data privacy, ensuring their data is collected, used, shared, archived and deleted with their consent; become aware of hidden risks, particularly for students with special needs.
+    [UNESCO-T-007-e07] Apply guidelines to ensure responsible use of AI by teachers and students in compliance with ethical principles such as: respecting others’ copyright and protecting their own, mitigating biases, combating deepfakes and AI-amplified hate speech, and protecting themselves and their students, especially those with disabilities, from AI-manipulated bullying and discrimination.
+- id: UNESCO-T-012 | source: UNESCO-T | audience: educators, including school teachers
+  name: Co-creating ethical rules
+  paraphrase: Advocates for the ethics of AI, leads discussion and action on ethical, sociocultural and environmental concerns in AI design and use, and helps co-create ethical rules for AI practice in education.
+  statements quoted from the source:
+    [UNESCO-T-012-e01] Foster inquiry into the social impact of AI by organizing teachers’ research-based reviews of the social impact of selected AI tools; encourage teachers to take part in and evaluate how these tools affect local economies, social justice and climate change, as well as risk exacerbating discrimination against, and exclusion of, certain linguistic and cultural communities or groups with special needs; organize dialogues or debates based on the findings.
+    [UNESCO-T-012-e02] Enhance critical examination of existing users’ guidance published by AI providers by inviting teachers to evaluate selected tools on their potential to risk marginalizing people with disabilities, amplify social discrimination, and threaten linguistic and cultural diversity; compare users’ guidance against the likelihood of negative impacts; gather feedback and draft notes of feedback on how to revise the users’ guidance.
+    [UNESCO-T-012-e03] Upgrade knowledge on AI ethics and skills to guide further iterations of ethical rules and standards; guide teachers to search for and review multistakeholder negotiations behind the adoption of regulations on AI (such as the negotiation behind Europe’s AI Act); simulate multi-stakeholder debates on how to revise a selected regulatory framework from the perspectives of policy-makers, regulatory agencies, lawyers, researchers, AI companies, and the adults, children and institutions who use AI tools; draft a memorandum of shared understanding or dispute.
+    [UNESCO-T-012-e04] Critically analyse the social impact of AI from both the global and local perspectives and gain insights into the potential impact of emerging AI technologies on social equity, inclusion, linguistic and cultural diversity, institutional and individual safety and security, and the intellectual and social development of children as well as on planetary well-being.
+    [UNESCO-T-012-e05] Assess the appropriateness and sufficiency of guidance for users of a specific AI tool against the ethical risks rooted in its design and the potential social controversies caused by its use, and frame recommendations for remedying or improving the guidance accordingly.
+    [UNESCO-T-012-e06] Solidify the view that regulations on AI ethics must be designed by and for human stakeholders; advocate for and participate in the dialogues, development or further iteration of local or institutional regulatory frameworks or guidelines that promote ethics in the design, validation, adoption, deployment and application of AI.
+- id: UZHETH25-007 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: C-1: Fundamental Ethical Principles in the Use of AI
+  paraphrase: Knows ethical principles, challenges and legal frameworks for AI, applies them in one's own practice, and develops and promotes strategies and standards for the ethical use of AI.
+  statements quoted from the source:
+    [UZHETH25-007-e01] (K) Ethical principles and guidelines for the use of AI (fundamentals).
+    [UZHETH25-007-e02] (K) Current ethical challenges and risks.
+    [UZHETH25-007-e03] (K) Ethical questions and their implications for the use of AI in various contexts.
+    [UZHETH25-007-e04] (K) Legal frameworks and regulations.
+    [UZHETH25-007-e05] (K) Advanced ethical concepts and theories related to AI.
+    [UZHETH25-007-e06] (S) Identifying and describing fundamental ethical principles in the use of AI.
+    [UZHETH25-007-e07] (S) Applying ethical principles in practice and evaluating their impact across different scenarios.
+    [UZHETH25-007-e08] (S) Analyzing and assessing the ethical implications of emerging AI technologies.
+    [UZHETH25-007-e09] (S) Developing and implementing strategies to ensure ethical standards in the use of AI.
+    [UZHETH25-007-e10] (A) Awareness of the importance of ethical principles in the use of AI.
+    [UZHETH25-007-e11] (A) Interest in engaging with ethical questions.
+    [UZHETH25-007-e12] (A) Critical reflection on the ethical challenges and opportunities associated with AI.
+    [UZHETH25-007-e13] (A) Willingness to integrate ethical considerations into one’s own practice.
+    [UZHETH25-007-e14] (A) Promotion and implementation of ethical standards in the use of AI.
+    [UZHETH25-007-e15] (A) Commitment to the development and dissemination of best practices for the ethical use of AI.
+- id: UZHETH25-008 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: C-2: Data Protection and Security in the Use of AI
+  paraphrase: Knows data protection and security requirements and risks in the use of AI, applies protective measures in practice, and implements and promotes high standards of privacy-compliant and secure AI use.
+  statements quoted from the source:
+    [UZHETH25-008-e01] (K) Data protection principles and security requirements in the use of AI (fundamentals).
+    [UZHETH25-008-e02] (K) Implementation of data protection and security measures in AI applications.
+    [UZHETH25-008-e03] (K) Understanding of data privacy risks associated with AI.
+    [UZHETH25-008-e04] (K) Advanced concepts of data protection and security in AI.
+    [UZHETH25-008-e05] (K) Ability to assess the data protection and security implications of emerging AI technologies.
+    [UZHETH25-008-e06] (S) Identifying and describing fundamental data protection and security measures in AI.
+    [UZHETH25-008-e07] (S) Applying data protection and security principles in practice.
+    [UZHETH25-008-e08] (S) Evaluating their impact across different scenarios.
+    [UZHETH25-008-e09] (S) Implementing strategies to ensure high standards of data protection and security in the use of AI.
+    [UZHETH25-008-e10] (A) Awareness of the importance of data protection and security in the use of AI.
+    [UZHETH25-008-e11] (A) Critical engagement with data protection and security challenges in AI.
+    [UZHETH25-008-e12] (A) Willingness to integrate these considerations into practice.
+    [UZHETH25-008-e13] (A) Promotion of high standards of data protection and security in AI.
+    [UZHETH25-008-e14] (A) Commitment to the development and dissemination of best practices for privacy-compliant and secure use of AI.
+- id: YOON26-016 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Privacy Protection Competency
+  paraphrase: Manages personal information accessed through AI-digital use in line with policies and laws, diagnoses problems in personal data management and suggests improvements, and guides learners on protecting personal information.
+  statements quoted from the source:
+    [YOON26-016-e01] Can manage personal information accessed through AI–digital utilization in accordance with relevant policies and laws
+    [YOON26-016-e02] Can identify or diagnose potential issues in managing personal data using AI–digital tools and suggest improvements
+    [YOON26-016-e03] Can guide learners on protecting personal information and specific methods for using AI–digital tools
+- id: YOON26-017 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Copyright Protection Competency
+  paraphrase: Shows awareness of copyright protection when using AI-digital content, explains how to avoid copyright violations when using or creating content with AI tools, and teaches learners about user rights and responsibilities.
+  statements quoted from the source:
+    [YOON26-017-e01] Can demonstrate awareness of proper copyright protection when utilizing AI–digital content
+    [YOON26-017-e02] Can explain how to avoid violating copyright laws when using or creating digital content through AI tools
+    [YOON26-017-e03] Can educate learners about user rights and responsibilities related to AI–digital utilization
+- id: ZOU25-004 | source: ZOU25 | audience: educators, including school teachers
+  name: Managing AI-generated digital resources
+  paraphrase: Organises, protects and shares AI-generated digital resources so that they are accessible to all learners and respect data privacy, copyright, open licences and digital ethics.
+  statements quoted from the source:
+    [ZOU25-004-e01] Aware of digital resource management principles, including data privacy and copyright basics
+    [ZOU25-004-e02] Organises a small library of GAI-generated resources; begins to understand open licences and copyright
+    [ZOU25-004-e03] Manages a resource library with ethical practices; ensures accessibility and proper licensing of digital materials
+    [ZOU25-004-e04] Oversees a digital repository, enforcing data privacy, copyright respect, and equitable access to resources
+    [ZOU25-004-e05] Leads policy development for ethical resource management, data privacy, and copyright in GAI usage
+    [ZOU25-004-e06] Develops innovative resource management strategies that ensure secure, ethical and inclusive access to AI-generated materials

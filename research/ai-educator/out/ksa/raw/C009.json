@@ -1,0 +1,176 @@
+{
+ "unit": "C009",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "c605c41f89424a7fb3e3e0a778d40f9832f604f051db4ad65e16ccdade7ecf7c",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:57:38+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 3661,
+    "candidatesTokenCount": 1577,
+    "totalTokenCount": 7460,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3661
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1577
+     }
+    ],
+    "thoughtsTokenCount": 2222,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่าเหตุใดระบบ AI จึงอาจขยายอคติและส่งผลกระทบต่อกลุ่มคนต่างๆ อย่างไม่เท่าเทียมกัน โดยเฉพาะกลุ่มเปราะบางหรือกลุ่มชายขอบ\",\n      \"text_en\": \"Explain how AI systems can amplify bias and affect different groups unequally, especially marginalized or disadvantaged populations.\",\n      \"source_items\": [\n        \"SAIL26-025\",\n        \"UNESCO-S-009\"\n      ],\n      \"evidence\": [\n        \"UNESCO-S-009-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายหลักการออกแบบ AI อย่างรับผิดชอบและมีจริยธรรม ซึ่งรวมถึงความเป็นธรรม ความโปร่งใส ความรับผิดชอบ และการมีส่วนร่วมอย่างทั่วถึง\",\n      \"text_en\": \"Describe the principles of responsible and ethical AI design, including fairness, transparency, accountability, and inclusivity.\",\n      \"source_items\": [\n        \"AILIT26-019\"\n      ],\n      \"evidence\": [\n        \"AILIT26-019-e03\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุผลกระทบทั้งเชิงบวกและเชิงลบของ AI ต่อบุคคล ชุมชน และสังคม รวมถึงความจำเป็นในการกำกับดูแลโดยมนุษย์\",\n      \"text_en\": \"Identify the positive and negative impacts of AI on individuals, communities, and society, including the need for human oversight.\",\n      \"source_items\": [\n        \"AILIT26-019\",\n        \"INSAARD26-003\",\n        \"UNESCO-T-011\"\n      ],\n      \"evidence\": [\n        \"AILIT26-019-e01\",\n        \"AILIT26-019-e02\",\n        \"INSAARD26-003-e01\",\n        \"UNESCO-T-011-e04\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ตรวจสอบและติดตามเครื่องมือ AI ที่ใช้ในบริบทการศึกษาเพื่อประเมินความถูกต้อง ความเป็นธรรม และอคติที่อาจเกิดขึ้น\",\n      \"text_en\": \"Audit and monitor AI tools used in educational contexts for accuracy, fairness, and potential bias.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-001\",\n        \"DEMATTHEWS26-028\",\n        \"SAIL26-025\",\n        \"TPQIAI-022\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-001-e01\",\n        \"DEMATTHEWS26-028-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เสนอแนวทางลดอคติ เพิ่มความเป็นธรรม และปรับปรุงระบบ AI ให้ตอบสนองต่อสุขภาวะของมนุษย์และประโยชน์ของสังคมได้ดียิ่งขึ้น\",\n      \"text_en\": \"Propose ways to reduce bias, increase fairness, and improve AI systems for human well-being and societal benefit.\",\n      \"source_items\": [\n        \"AILIT26-019\",\n        \"TPQIAI-022\"\n      ],\n      \"evidence\": [\n        \"AILIT26-019-e11\",\n        \"AILIT26-019-e12\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ส่งเสริมการเข้าถึงเทคโนโลยี AI อย่างเท่าเทียมและแนวปฏิบัติที่ครอบคลุมทุกคน โดยเฉพาะสำหรับกลุ่มชายขอบหรือกลุ่มผู้ด้อยโอกาส\",\n      \"text_en\": \"Promote equal access to AI technology and inclusive practices, particularly for marginalized or disadvantaged groups.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-006\",\n        \"INSAARD26-003\",\n        \"UNESCO-S-009\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-006-e01\",\n        \"INSAARD26-003-e03\",\n        \"UNESCO-S-009-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบต่อผลกระทบทั้งที่ตั้งใจและไม่ตั้งใจจากการใช้ AI โดยมุ่งมั่นป้องกันอันตรายต่อผู้อื่นและสิ่งแวดล้อม\",\n      \"text_en\": \"Take responsibility for the intended and unintended effects of AI use, committing to prevent harm to others and the environment.\",\n      \"source_items\": [\n        \"AILIT26-019\"\n      ],\n      \"evidence\": [\n        \"AILIT26-019-e09\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับความยุติธรรมทางสังคม สิทธิมนุษยชน และความเสมอภาคเมื่อพิจารณาการนำ AI มาใช้ในการศึกษาและสังคม\",\n      \"text_en\": \"Value social justice, human rights, and equity when considering the adoption and use of AI in education and society.\",\n      \"source_items\": [\n        \"UNESCO-T-011\",\n        \"SAIL26-025\"\n      ],\n      \"evidence\": [\n        \"UNESCO-T-011-e01\",\n        \"UNESCO-T-011-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เต็มใจที่จะปฏิบัติตนเป็นพลเมืองที่มีความรับผิดชอบในการส่งเสริมการใช้ AI เพื่อประโยชน์ส่วนรวมและการพัฒนาที่ยั่งยืน\",\n      \"text_en\": \"Be willing to act as a responsible citizen who promotes AI use for the common good and sustainable development.\",\n      \"source_items\": [\n        \"INSAARD26-003\",\n        \"UNESCO-S-009\",\n        \"UNESCO-T-011\"\n      ],\n      \"evidence\": [\n        \"INSAARD26-003-e02\",\n        \"UNESCO-S-009-e02\",\n        \"UNESCO-T-011-e06\"\n      ],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่าเหตุใดระบบ AI จึงอาจขยายอคติและส่งผลกระทบต่อกลุ่มคนต่างๆ อย่างไม่เท่าเทียมกัน โดยเฉพาะกลุ่มเปราะบางหรือกลุ่มชายขอบ",
+      "text_en": "Explain how AI systems can amplify bias and affect different groups unequally, especially marginalized or disadvantaged populations.",
+      "source_items": [
+       "SAIL26-025",
+       "UNESCO-S-009"
+      ],
+      "evidence": [
+       "UNESCO-S-009-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายหลักการออกแบบ AI อย่างรับผิดชอบและมีจริยธรรม ซึ่งรวมถึงความเป็นธรรม ความโปร่งใส ความรับผิดชอบ และการมีส่วนร่วมอย่างทั่วถึง",
+      "text_en": "Describe the principles of responsible and ethical AI design, including fairness, transparency, accountability, and inclusivity.",
+      "source_items": [
+       "AILIT26-019"
+      ],
+      "evidence": [
+       "AILIT26-019-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุผลกระทบทั้งเชิงบวกและเชิงลบของ AI ต่อบุคคล ชุมชน และสังคม รวมถึงความจำเป็นในการกำกับดูแลโดยมนุษย์",
+      "text_en": "Identify the positive and negative impacts of AI on individuals, communities, and society, including the need for human oversight.",
+      "source_items": [
+       "AILIT26-019",
+       "INSAARD26-003",
+       "UNESCO-T-011"
+      ],
+      "evidence": [
+       "AILIT26-019-e01",
+       "AILIT26-019-e02",
+       "INSAARD26-003-e01",
+       "UNESCO-T-011-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ตรวจสอบและติดตามเครื่องมือ AI ที่ใช้ในบริบทการศึกษาเพื่อประเมินความถูกต้อง ความเป็นธรรม และอคติที่อาจเกิดขึ้น",
+      "text_en": "Audit and monitor AI tools used in educational contexts for accuracy, fairness, and potential bias.",
+      "source_items": [
+       "DEMATTHEWS26-001",
+       "DEMATTHEWS26-028",
+       "SAIL26-025",
+       "TPQIAI-022"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-001-e01",
+       "DEMATTHEWS26-028-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เสนอแนวทางลดอคติ เพิ่มความเป็นธรรม และปรับปรุงระบบ AI ให้ตอบสนองต่อสุขภาวะของมนุษย์และประโยชน์ของสังคมได้ดียิ่งขึ้น",
+      "text_en": "Propose ways to reduce bias, increase fairness, and improve AI systems for human well-being and societal benefit.",
+      "source_items": [
+       "AILIT26-019",
+       "TPQIAI-022"
+      ],
+      "evidence": [
+       "AILIT26-019-e11",
+       "AILIT26-019-e12"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ส่งเสริมการเข้าถึงเทคโนโลยี AI อย่างเท่าเทียมและแนวปฏิบัติที่ครอบคลุมทุกคน โดยเฉพาะสำหรับกลุ่มชายขอบหรือกลุ่มผู้ด้อยโอกาส",
+      "text_en": "Promote equal access to AI technology and inclusive practices, particularly for marginalized or disadvantaged groups.",
+      "source_items": [
+       "DEMATTHEWS26-006",
+       "INSAARD26-003",
+       "UNESCO-S-009"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-006-e01",
+       "INSAARD26-003-e03",
+       "UNESCO-S-009-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบต่อผลกระทบทั้งที่ตั้งใจและไม่ตั้งใจจากการใช้ AI โดยมุ่งมั่นป้องกันอันตรายต่อผู้อื่นและสิ่งแวดล้อม",
+      "text_en": "Take responsibility for the intended and unintended effects of AI use, committing to prevent harm to others and the environment.",
+      "source_items": [
+       "AILIT26-019"
+      ],
+      "evidence": [
+       "AILIT26-019-e09"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับความยุติธรรมทางสังคม สิทธิมนุษยชน และความเสมอภาคเมื่อพิจารณาการนำ AI มาใช้ในการศึกษาและสังคม",
+      "text_en": "Value social justice, human rights, and equity when considering the adoption and use of AI in education and society.",
+      "source_items": [
+       "UNESCO-T-011",
+       "SAIL26-025"
+      ],
+      "evidence": [
+       "UNESCO-T-011-e01",
+       "UNESCO-T-011-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เต็มใจที่จะปฏิบัติตนเป็นพลเมืองที่มีความรับผิดชอบในการส่งเสริมการใช้ AI เพื่อประโยชน์ส่วนรวมและการพัฒนาที่ยั่งยืน",
+      "text_en": "Be willing to act as a responsible citizen who promotes AI use for the common good and sustainable development.",
+      "source_items": [
+       "INSAARD26-003",
+       "UNESCO-S-009",
+       "UNESCO-T-011"
+      ],
+      "evidence": [
+       "INSAARD26-003-e02",
+       "UNESCO-S-009-e02",
+       "UNESCO-T-011-e06"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C027",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "86badd9f892d27ea9a31a1a46da71a87bf6a05d6d188a17c7473850aadf71461",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:18+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1011,
+    "candidatesTokenCount": 157,
+    "totalTokenCount": 1904,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1011
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 157
+     }
+    ],
+    "thoughtsTokenCount": 736,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความรู้พื้นฐานเกี่ยวกับ AI และ Generative AI\",\n  \"name_en\": \"AI and Generative AI Fundamentals\",\n  \"definition_th\": \"เข้าใจความหมาย หลักการทำงาน ประเภท และขีดความสามารถของ AI และ Generative AI รวมถึงสามารถแยกแยะเนื้อหาที่สร้างโดย AI และพิจารณาแนวทางการนำไปใช้ในบริบททางการศึกษาได้\",\n  \"definition_en\": \"Understands what AI and generative AI are, how they work, and their capabilities, and can identify AI-generated content as well as consider how these technologies may be used in educational contexts.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความรู้พื้นฐานเกี่ยวกับ AI และ Generative AI",
+    "name_en": "AI and Generative AI Fundamentals",
+    "definition_th": "เข้าใจความหมาย หลักการทำงาน ประเภท และขีดความสามารถของ AI และ Generative AI รวมถึงสามารถแยกแยะเนื้อหาที่สร้างโดย AI และพิจารณาแนวทางการนำไปใช้ในบริบททางการศึกษาได้",
+    "definition_en": "Understands what AI and generative AI are, how they work, and their capabilities, and can identify AI-generated content as well as consider how these technologies may be used in educational contexts.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+row,ksa_id,unit,kind,flags,recommendation,reason_th,recommended_by,recommended_at
+1,C001-A04,C001,A,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+2,C008a-K01,C008a,K,เนื้อหาเดียวกับ C008a-S01,keep,,claude-fable-5-2,2026-12-16
+3,C005-K05,C005,K,Claude เพิ่ม,keep,,claude-fable-5-2,2026-12-16
+4,C002b-S01,C002b,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+5,C009-A01,C009,A,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+6,C010b-A02,C010b,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+7,C024-K02,C024,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+8,C024-A01,C024,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+9,C024-A02,C024,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+10,C007a-K02,C007a,K,เนื้อหาเดียวกับ C007a-S02,keep,,claude-fable-5-2,2026-12-16
+11,C007a-K03,C007a,K,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+12,C007a-S01,C007a,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+13,C018-K02,C018,K,Claude เขียนใหม่; อนุมาน; เนื้อหาเดียวกับ C018-S02,keep,,claude-fable-5-2,2026-12-16
+14,C018-A01,C018,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+15,C018-A02,C018,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+16,C019-K01,C019,K,อนุมาน; เนื้อหาเดียวกับ C019-S01,keep,,claude-fable-5-2,2026-12-16
+17,C019-K02,C019,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+18,C019-K03,C019,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+19,C019-A01,C019,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+20,C020-A02,C020,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+21,C023-K03,C023,K,เนื้อหาเดียวกับ C023-S02,keep,,claude-fable-5-2,2026-12-16
+22,C057-K02,C057,K,อนุมาน; เนื้อหาเดียวกับ C057-S02,keep,,claude-fable-5-2,2026-12-16
+23,C057-S02,C057,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+24,C057-A02,C057,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+25,C008b-K01,C008b,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+26,C008b-K02,C008b,K,เนื้อหาเดียวกับ C008b-S02,keep,,claude-fable-5-2,2026-12-16
+27,C008b-K03,C008b,K,อนุมาน; เนื้อหาเดียวกับ C008b-S01,keep,,claude-fable-5-2,2026-12-16
+28,C008b-S01,C008b,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+29,C008b-A01,C008b,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+30,C028-K01,C028,K,อนุมาน; เนื้อหาเดียวกับ C028-S01,keep,,claude-fable-5-2,2026-12-16
+31,C028-K02,C028,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+32,C028-S04,C028,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+33,C028-A01,C028,A,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+34,C028-A02,C028,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+35,C031-A01,C031,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+36,C031-A02,C031,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+37,C034-A01,C034,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+38,C034-A02,C034,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+39,C036-K02,C036,K,อนุมาน; เนื้อหาเดียวกับ C036-S01,keep,,claude-fable-5-2,2026-12-16
+40,C036-S04,C036,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+41,C036-A01,C036,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+42,C036-A02,C036,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+43,C047-K01,C047,K,เนื้อหาเดียวกับ C047-S03,keep,,claude-fable-5-2,2026-12-16
+44,C047-K02,C047,K,เนื้อหาเดียวกับ C047-S01,keep,,claude-fable-5-2,2026-12-16
+45,C047-K03,C047,K,อนุมาน; เนื้อหาเดียวกับ C047-S02,keep,,claude-fable-5-2,2026-12-16
+46,C047-A01,C047,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+47,C047-A02,C047,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+48,C056-K02,C056,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+49,C056-K03,C056,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+50,C056-A01,C056,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+51,C056-A03,C056,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+52,C067-K01,C067,K,Claude เขียนใหม่; อนุมาน; เนื้อหาเดียวกับ C067-S01,keep,,claude-fable-5-2,2026-12-16
+53,C067-K02,C067,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+54,C067-S01,C067,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+55,C067-S02,C067,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+56,C067-A01,C067,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+57,C085-S03,C085,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+58,C085-A03,C085,A,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+59,C086-S03,C086,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+60,C086-A02,C086,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+61,C095-K01,C095,K,อนุมาน; เนื้อหาเดียวกับ C095-S01,keep,,claude-fable-5-2,2026-12-16
+62,C095-K02,C095,K,อนุมาน; เนื้อหาเดียวกับ C095-S02,keep,,claude-fable-5-2,2026-12-16
+63,C095-K03,C095,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+64,C095-A01,C095,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+65,C095-A02,C095,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+66,C022-K03,C022,K,เนื้อหาเดียวกับ C022-S03,keep,,claude-fable-5-2,2026-12-16
+67,C026-K01,C026,K,อนุมาน; เนื้อหาเดียวกับ C026-S01,keep,,claude-fable-5-2,2026-12-16
+68,C026-K02,C026,K,อนุมาน; เนื้อหาเดียวกับ C026-S02,keep,,claude-fable-5-2,2026-12-16
+69,C026-S01,C026,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+70,C026-A02,C026,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+71,C030-K01,C030,K,เนื้อหาเดียวกับ C030-S01,keep,,claude-fable-5-2,2026-12-16
+72,C030-K03,C030,K,เนื้อหาเดียวกับ C030-S03,keep,,claude-fable-5-2,2026-12-16
+73,C030-A01,C030,A,อนุมาน,cut,"รายการต้นทางพูดถึงการแยก AI ออกจากระบบที่ไม่ใช่ AI เท่านั้น ทัศนคติ ""ตรวจก่อนเชื่อถือว่าระบบเป็น AI หรือไม่"" เป็นสิ่งที่โมเดลเติมเอง; ทักษะยังเหลือทัศนคติ C030-A02",claude-fable-5-2,2026-12-16
+74,C030-A02,C030,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+75,C033-K03,C033,K,เนื้อหาเดียวกับ C033-S02,keep,,claude-fable-5-2,2026-12-16
+76,C033-S02,C033,S,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+77,C033-A01,C033,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+78,C035-A02,C035,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+79,C051-K01,C051,K,อนุมาน; เนื้อหาเดียวกับ C051-S02,keep,,claude-fable-5-2,2026-12-16
+80,C051-K02,C051,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+81,C051-A01,C051,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+82,C003b-K01,C003b,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+83,C003b-K02,C003b,K,อนุมาน; เนื้อหาเดียวกับ C003b-S02,keep,,claude-fable-5-2,2026-12-16
+84,C003b-S03,C003b,S,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+85,C003b-A01,C003b,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+86,C003b-A02,C003b,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+87,C039-K03,C039,K,Claude เขียนใหม่,keep,,claude-fable-5-2,2026-12-16
+88,C109-K01,C109,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+89,C109-K02,C109,K,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+90,C109-A01,C109,A,อนุมาน,keep,,claude-fable-5-2,2026-12-16
+91,C109-A02,C109,A,อนุมาน,cut,"ข้อความของแหล่ง (TGAIC25-003) พูดถึงการสอนการรู้ดิจิทัลและช่วยผู้เรียนพัฒนาทักษะ ไม่ได้พูดถึงการสร้าง ""ทัศนคติที่ดี"" ต่อ Generative AI ซึ่งเป็นการตัดสินคุณค่าที่โมเดลเติมเอง; ทักษะยังเหลือทัศนคติ C109-A01",claude-fable-5-2,2026-12-16
+92,N001-K01,N001,K,Claude เพิ่ม; อนุมาน,keep,,claude-fable-5-2,2026-12-16
+93,N001-K02,N001,K,Claude เพิ่ม; อนุมาน,keep,,claude-fable-5-2,2026-12-16
+94,N001-S01,N001,S,Claude เพิ่ม,keep,,claude-fable-5-2,2026-12-16
+95,N001-S02,N001,S,Claude เพิ่ม,keep,,claude-fable-5-2,2026-12-16
+96,N001-S03,N001,S,Claude เพิ่ม,keep,,claude-fable-5-2,2026-12-16
+97,N001-A01,N001,A,Claude เพิ่ม; อนุมาน,keep,,claude-fable-5-2,2026-12-16
+98,N001-A02,N001,A,Claude เพิ่ม; อนุมาน,keep,,claude-fable-5-2,2026-12-16

@@ -1,0 +1,19 @@
+SKILL C057
+name (Thai): การจัดให้การใช้ AI สอดคล้องกับเป้าหมายและค่านิยมของสถานศึกษา
+definition (Thai): วางแผนและกำกับให้เครื่องมือและแนวปฏิบัติด้าน AI ทั้งด้านการสอนและการปฏิบัติการ สอดคล้องกับเป้าหมาย แผนพัฒนา และค่านิยมหลักของสถานศึกษาและหน่วยงานต้นสังกัด
+placed under: education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (4)
+- id: DEMATTHEWS26-009 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: create strategic plans that align AI tools with improvement strategies
+  paraphrase: Creates strategic plans that align AI tools with the school's improvement plans and strategies.
+- id: DEMATTHEWS26-013 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Align AI-supported platforms/practices to state, district, and school goals
+  paraphrase: Aligns AI-supported instructional platforms and practices with state, district and school goals.
+- id: DEMATTHEWS26-029 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: align operational tools with school improvement goals and district priorities
+  paraphrase: Aligns operational AI tools with school improvement goals, district priorities and data privacy standards.
+- id: GHAMRAWI25-008 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Focus on core educational values
+  paraphrase: Keeps the selection and implementation of generative AI solutions aligned with the school's core educational values and objectives.

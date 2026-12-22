@@ -1,0 +1,171 @@
+{
+ "unit": "C007a",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "43d15e08a7faea351897211e113e224dd80f52dfff6568a401d7d7e9e81c6671",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:58:24+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 2483,
+    "candidatesTokenCount": 1401,
+    "totalTokenCount": 6030,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2483
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1401
+     }
+    ],
+    "thoughtsTokenCount": 2146,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"จำแนกประเภทของระบบ AI เช่น ระบบที่อิงกฎเกณฑ์และระบบการเรียนรู้ของเครื่อง รวมถึงข้อดีและข้อจำกัดของแต่ละรูปแบบ\",\n      \"text_en\": \"Distinguish between different types of AI systems, such as rule-based and machine learning approaches, and their respective benefits and drawbacks.\",\n      \"source_items\": [\"AILIT26-013\"],\n      \"evidence\": [\"AILIT26-013-e02\", \"AILIT26-013-e07\", \"AILIT26-013-e08\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุเกณฑ์ในการประเมินเครื่องมือและทรัพยากร AI ได้แก่ ความสอดคล้องกับเป้าหมาย ความถูกต้อง อคติ และความเป็นส่วนตัวของข้อมูล\",\n      \"text_en\": \"Identify criteria for evaluating AI tools and resources, including goal alignment, accuracy, bias, and data privacy.\",\n      \"source_items\": [\"DEMATTHEWS26-014\", \"ZOU25-002\", \"AILIT26-013\"],\n      \"evidence\": [\"DEMATTHEWS26-014-e01\", \"ZOU25-002-e04\", \"AILIT26-013-e09\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความแตกต่างของระบบ AI ด้านความเป็นอิสระ ความสามารถในการปรับตัว และความแม่นยำตามวัตถุประสงค์ การเขียนโปรแกรม และข้อมูลที่ใช้ฝึกฝน\",\n      \"text_en\": \"Explain how AI systems vary in autonomy, adaptiveness, and accuracy depending on their purpose, programming, and training data.\",\n      \"source_items\": [\"AILIT26-013\"],\n      \"evidence\": [\"AILIT26-013-e01\", \"AILIT26-013-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เปรียบเทียบเทคโนโลยี เครื่องมือ และทรัพยากร AI เพื่อพิจารณาว่าควรใช้ AI เมื่อใดและอย่างไรให้เกิดประสิทธิผลกับงาน\",\n      \"text_en\": \"Compare different AI technologies, tools, and resources to determine when and how AI is an effective approach for a task.\",\n      \"source_items\": [\"AILIT26-013\", \"TPQIAI-020\"],\n      \"evidence\": [\"AILIT26-013-e04\", \"AILIT26-013-e09\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินเครื่องมือและทรัพยากรที่สร้างด้วย AI ด้านความถูกต้อง ความเหมาะสมกับบริบท อคติของอัลกอริทึม และความเป็นส่วนตัวของข้อมูลก่อนนำไปใช้\",\n      \"text_en\": \"Evaluate AI tools and generated resources for accuracy, relevance, algorithmic bias, and data privacy before using them.\",\n      \"source_items\": [\"DEMATTHEWS26-014\", \"ZOU25-002\", \"YOON26-008\"],\n      \"evidence\": [\"DEMATTHEWS26-014-e01\", \"ZOU25-002-e04\", \"YOON26-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"คัดเลือกและปรับใช้เทคโนโลยีและทรัพยากร AI ที่สอดคล้องกับเป้าหมายและความต้องการของผู้เกี่ยวข้องตามผลการประเมิน\",\n      \"text_en\": \"Select and adapt AI technologies and resources that align with specific goals and user needs based on evaluation results.\",\n      \"source_items\": [\"YOON26-008\", \"TPQIAI-020\"],\n      \"evidence\": [\"YOON26-008-e02\", \"YOON26-008-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจสำรวจและทดลองใช้ความสามารถของ AI ที่หลากหลายเพื่อค้นหาแนวทางที่เหมาะสมกับความต้องการของงานที่เปลี่ยนแปลงไป\",\n      \"text_en\": \"Be open to exploring and experimenting with different AI capabilities to discover suitable solutions for evolving work needs.\",\n      \"source_items\": [\"AILIT26-013\"],\n      \"evidence\": [\"AILIT26-013-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"แสดงความยืดหยุ่นและความมุ่งมั่นในการปรับเปลี่ยนแนวทางเมื่อเผชิญกับผลลัพธ์จาก AI ที่มีอคติหรือไม่สามารถคาดเดาได้\",\n      \"text_en\": \"Show flexibility and perseverance when reframing approaches in response to biased or unpredictable AI outputs.\",\n      \"source_items\": [\"AILIT26-013\"],\n      \"evidence\": [\"AILIT26-013-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับการประเมินเครื่องมือ AI ด้านอคติ ความถูกต้อง และความเป็นส่วนตัวของข้อมูลอย่างสม่ำเสมอแทนการยอมรับผลลัพธ์โดยไม่ตรวจสอบ\",\n      \"text_en\": \"Value regular evaluation of AI tools for bias, accuracy, and data privacy rather than accepting outputs uncritically.\",\n      \"source_items\": [\"DEMATTHEWS26-014\", \"AILIT26-013\"],\n      \"evidence\": [\"DEMATTHEWS26-014-e01\", \"AILIT26-013-e05\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "จำแนกประเภทของระบบ AI เช่น ระบบที่อิงกฎเกณฑ์และระบบการเรียนรู้ของเครื่อง รวมถึงข้อดีและข้อจำกัดของแต่ละรูปแบบ",
+      "text_en": "Distinguish between different types of AI systems, such as rule-based and machine learning approaches, and their respective benefits and drawbacks.",
+      "source_items": [
+       "AILIT26-013"
+      ],
+      "evidence": [
+       "AILIT26-013-e02",
+       "AILIT26-013-e07",
+       "AILIT26-013-e08"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุเกณฑ์ในการประเมินเครื่องมือและทรัพยากร AI ได้แก่ ความสอดคล้องกับเป้าหมาย ความถูกต้อง อคติ และความเป็นส่วนตัวของข้อมูล",
+      "text_en": "Identify criteria for evaluating AI tools and resources, including goal alignment, accuracy, bias, and data privacy.",
+      "source_items": [
+       "DEMATTHEWS26-014",
+       "ZOU25-002",
+       "AILIT26-013"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-014-e01",
+       "ZOU25-002-e04",
+       "AILIT26-013-e09"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความแตกต่างของระบบ AI ด้านความเป็นอิสระ ความสามารถในการปรับตัว และความแม่นยำตามวัตถุประสงค์ การเขียนโปรแกรม และข้อมูลที่ใช้ฝึกฝน",
+      "text_en": "Explain how AI systems vary in autonomy, adaptiveness, and accuracy depending on their purpose, programming, and training data.",
+      "source_items": [
+       "AILIT26-013"
+      ],
+      "evidence": [
+       "AILIT26-013-e01",
+       "AILIT26-013-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เปรียบเทียบเทคโนโลยี เครื่องมือ และทรัพยากร AI เพื่อพิจารณาว่าควรใช้ AI เมื่อใดและอย่างไรให้เกิดประสิทธิผลกับงาน",
+      "text_en": "Compare different AI technologies, tools, and resources to determine when and how AI is an effective approach for a task.",
+      "source_items": [
+       "AILIT26-013",
+       "TPQIAI-020"
+      ],
+      "evidence": [
+       "AILIT26-013-e04",
+       "AILIT26-013-e09"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินเครื่องมือและทรัพยากรที่สร้างด้วย AI ด้านความถูกต้อง ความเหมาะสมกับบริบท อคติของอัลกอริทึม และความเป็นส่วนตัวของข้อมูลก่อนนำไปใช้",
+      "text_en": "Evaluate AI tools and generated resources for accuracy, relevance, algorithmic bias, and data privacy before using them.",
+      "source_items": [
+       "DEMATTHEWS26-014",
+       "ZOU25-002",
+       "YOON26-008"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-014-e01",
+       "ZOU25-002-e04",
+       "YOON26-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "คัดเลือกและปรับใช้เทคโนโลยีและทรัพยากร AI ที่สอดคล้องกับเป้าหมายและความต้องการของผู้เกี่ยวข้องตามผลการประเมิน",
+      "text_en": "Select and adapt AI technologies and resources that align with specific goals and user needs based on evaluation results.",
+      "source_items": [
+       "YOON26-008",
+       "TPQIAI-020"
+      ],
+      "evidence": [
+       "YOON26-008-e02",
+       "YOON26-008-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจสำรวจและทดลองใช้ความสามารถของ AI ที่หลากหลายเพื่อค้นหาแนวทางที่เหมาะสมกับความต้องการของงานที่เปลี่ยนแปลงไป",
+      "text_en": "Be open to exploring and experimenting with different AI capabilities to discover suitable solutions for evolving work needs.",
+      "source_items": [
+       "AILIT26-013"
+      ],
+      "evidence": [
+       "AILIT26-013-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "แสดงความยืดหยุ่นและความมุ่งมั่นในการปรับเปลี่ยนแนวทางเมื่อเผชิญกับผลลัพธ์จาก AI ที่มีอคติหรือไม่สามารถคาดเดาได้",
+      "text_en": "Show flexibility and perseverance when reframing approaches in response to biased or unpredictable AI outputs.",
+      "source_items": [
+       "AILIT26-013"
+      ],
+      "evidence": [
+       "AILIT26-013-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับการประเมินเครื่องมือ AI ด้านอคติ ความถูกต้อง และความเป็นส่วนตัวของข้อมูลอย่างสม่ำเสมอแทนการยอมรับผลลัพธ์โดยไม่ตรวจสอบ",
+      "text_en": "Value regular evaluation of AI tools for bias, accuracy, and data privacy rather than accepting outputs uncritically.",
+      "source_items": [
+       "DEMATTHEWS26-014",
+       "AILIT26-013"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-014-e01",
+       "AILIT26-013-e05"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

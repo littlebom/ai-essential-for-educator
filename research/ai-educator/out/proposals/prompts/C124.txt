@@ -1,0 +1,12 @@
+CLUSTER C124 (1 item)
+
+- id: UNESCO-CS22-003 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Adaptability
+  paraphrase: Adapts the focus, approach and activities of projects, works flexibly and recovers from failure, questions existing rules and processes, and responds quickly to unexpected situations.
+
+NEARBY CLUSTERS (names of their items only)
+- C085 (1 item): Adaptability and flexibility
+- C058 (1 item): monitor and adapt AI usage based on feedback, evolving needs, and new innovations
+- C025 (2 items): foster a culture of innovation, experimentation, and continuous improvement; Fostering a culture of innovation
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C061 (1 item): Model ongoing learning about AI tools, practices, and ethics

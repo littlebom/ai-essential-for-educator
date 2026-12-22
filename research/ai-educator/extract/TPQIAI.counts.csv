@@ -1,0 +1,20 @@
+framework_id,level,stated,stated_where,extracted,explanation
+TPQIAI,items,,,25,"Items are the elements of competence: 10 (book 7057) + 9 (book 7058) + 6 (book 7059). The books print no count for this level; counted by the extractor from the printed codes (Functional Map, p.4, and section 11 of each unit) and checked against the page images. Matches the register (25)."
+TPQIAI,evidence,,,0,"verbatim_ok=no: rule L4, no evidence rows are stored"
+TPQIAI,books (qualifications),,,3,"Three books, one per qualification: general users (7057), business users (7058), power users (7059). Kept as the first part of parent_path."
+TPQIAI,units of competence (all books),9,"tpqi-ai-literacy-7059.pdf, p.3, qualification pathway 1 (9 units = the units of all three qualifications)",9,"Units 7001-7009 kept as parent_path, not as item rows. No unit or element code appears in more than one book. Matches the register (9)."
+TPQIAI,7057: key functions,,,0,One key function (AIL011) printed in the Functional Map (pp.3-4); not used as a level because there is exactly one per book.
+TPQIAI,7057: units of competence,3,"tpqi-ai-literacy-7057.pdf, p.3, qualification pathway",3,"Units 7001-7003, kept as parent_path."
+TPQIAI,7057: elements of competence,,,10,"Per unit 2, 4, 4. The books print no count for this level; counted by the extractor from the printed codes (Functional Map, p.4, and section 11 of each unit) and checked against the page images."
+TPQIAI,7057: performance criteria,,,0,"Not stored (verbatim_ok=no, rule L4). 49 counted in section 11 of the three units (pp.5, 7-8, 11-12)."
+TPQIAI,7057: required skills and knowledge,,,0,Not stored (rule L4). Section 13 lists counted from the text layer: 10 skill lines and 17 knowledge lines.
+TPQIAI,7058: key functions,,,0,One key function (AIL012) printed in the Functional Map (pp.3-4); not used as a level.
+TPQIAI,7058: units of competence,3,"tpqi-ai-literacy-7058.pdf, p.3, qualification pathway 2",3,"Units 7004-7006, kept as parent_path. Pathway 1 on the same page prints 6 units, which adds the 3 general-user units of book 7057; those are not printed in this book."
+TPQIAI,7058: elements of competence,,,9,"Per unit 5, 2, 2. The books print no count for this level; counted by the extractor from the printed codes (Functional Map, p.4, and section 11 of each unit) and checked against the page images."
+TPQIAI,7058: performance criteria,,,0,"Not stored (verbatim_ok=no, rule L4). 25 counted in section 11 of the three units (pp.5-6, 9, 13)."
+TPQIAI,7058: required skills and knowledge,,,0,Not stored (rule L4). Section 13 lists counted from the text layer: 9 skill lines and 9 knowledge lines.
+TPQIAI,7059: key functions,,,0,One key function (AIL013) printed in the Functional Map (pp.3-4); not used as a level.
+TPQIAI,7059: units of competence,3,"tpqi-ai-literacy-7059.pdf, p.3, qualification pathway 2",3,"Units 7007-7009, kept as parent_path. Pathways 1 and 3 on the same page print 9 and 6 units, which add the units of books 7057 and 7058; those are not printed in this book."
+TPQIAI,7059: elements of competence,,,6,"Per unit 2, 2, 2. The books print no count for this level; counted by the extractor from the printed codes (Functional Map, p.4, and section 11 of each unit) and checked against the page images."
+TPQIAI,7059: performance criteria,,,0,"Not stored (verbatim_ok=no, rule L4). 32 counted in section 11 of the three units (pp.5, 9, 12-13)."
+TPQIAI,7059: required skills and knowledge,,,0,Not stored (rule L4). Section 13 lists counted from the text layer: 6 skill lines and 6 knowledge lines.

@@ -1,0 +1,301 @@
+{
+ "unit": "C001",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "dd12c5c3eb51c95dcb6a18cfd50711e02471bfc167336bebca1fa56b0be9ef01",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:55:05+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 10818,
+    "candidatesTokenCount": 3184,
+    "totalTokenCount": 17153,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 10818
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3184
+     }
+    ],
+    "thoughtsTokenCount": 3151,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายหลักจริยธรรมพื้นฐานในการใช้ AI เช่น ความเป็นธรรม ความโปร่งใส ความรับผิดชอบ และการไม่ก่อให้เกิดอันตราย\",\n      \"text_en\": \"Explain core ethical principles for AI use, such as fairness, transparency, accountability, and avoiding harm.\",\n      \"source_items\": [\n        \"UNESCO-S-002\",\n        \"UNESCO-T-002\",\n        \"UZHETH25-007\",\n        \"INSAARD26-004\",\n        \"IJEM26-002\"\n      ],\n      \"evidence\": [\n        \"UNESCO-S-002-e02\",\n        \"UNESCO-T-002-e02\",\n        \"UZHETH25-007-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุความเสี่ยงด้านความเป็นส่วนตัวและความปลอดภัยของข้อมูลในการใช้ AI เช่น การเก็บข้อมูลโดยไม่ได้รับความยินยอมและการรั่วไหลของข้อมูลละเอียดอ่อน\",\n      \"text_en\": \"Identify data privacy and security risks when using AI, including unauthorized data collection and sensitive information leaks.\",\n      \"source_items\": [\n        \"DP24-003\",\n        \"UNESCO-CS22-013\",\n        \"UZHETH25-008\",\n        \"UNESCO-T-007\",\n        \"GAICSTR25-002\"\n      ],\n      \"evidence\": [\n        \"UZHETH25-008-e03\",\n        \"UNESCO-CS22-013-e01\",\n        \"UNESCO-T-007-e04\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายข้อกำหนดทางกฎหมาย มาตรฐาน และความซื่อตรงทางวิชาการที่เกี่ยวข้องกับการใช้ AI รวมถึงลิขสิทธิ์และการอ้างอิงที่เหมาะสม\",\n      \"text_en\": \"Describe legal, regulatory, and academic integrity requirements related to AI, including copyright and proper attribution.\",\n      \"source_items\": [\n        \"TPQIAI-010\",\n        \"TPQIAI-019\",\n        \"TGAIC25-005\",\n        \"AILIT26-011\",\n        \"YOON26-017\",\n        \"UZHETH25-007\"\n      ],\n      \"evidence\": [\n        \"AILIT26-011-e06\",\n        \"TGAIC25-005-e01\",\n        \"UZHETH25-007-e04\",\n        \"YOON26-017-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายผลกระทบของการใช้ AI ต่อสิทธิมนุษยชน ความเสมอภาค การไม่แบ่งแยก และสุขภาวะของบุคคลกลุ่มต่างๆ\",\n      \"text_en\": \"Explain how AI use can impact human rights, equity, inclusion, and well-being across different groups.\",\n      \"source_items\": [\n        \"UNESCO-S-002\",\n        \"UNESCO-T-002\",\n        \"UNESCO-T-012\",\n        \"AILIT26-011\",\n        \"IJEM26-002\"\n      ],\n      \"evidence\": [\n        \"UNESCO-S-002-e03\",\n        \"UNESCO-T-012-e04\",\n        \"AILIT26-011-e04\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ปกป้องข้อมูลส่วนบุคคลและข้อมูลละเอียดอ่อนโดยคัดกรองข้อมูลก่อนป้อน ขอความยินยอม และใช้มาตรการความปลอดภัยเมื่อใช้ AI\",\n      \"text_en\": \"Protect personal and sensitive data by filtering inputs, obtaining informed consent, and applying security measures when using AI.\",\n      \"source_items\": [\n        \"DP24-003\",\n        \"GAICSTR25-002\",\n        \"INSAARD26-005\",\n        \"PINGMUANG26-004\",\n        \"TAICS24-004\",\n        \"UNESCO-S-006\",\n        \"UNESCO-T-007\",\n        \"UZHETH25-008\",\n        \"YOON26-016\"\n      ],\n      \"evidence\": [\n        \"GAICSTR25-002-e01\",\n        \"PINGMUANG26-004-e04\",\n        \"UNESCO-T-007-e06\",\n        \"UZHETH25-008-e07\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ปฏิบัติตามหลักลิขสิทธิ์ ความซื่อตรงทางวิชาการ และการเปิดเผยข้อมูลอย่างโปร่งใสเมื่อใช้หรือเผยแพร่เนื้อหาที่สร้างจาก AI\",\n      \"text_en\": \"Apply copyright rules, academic integrity standards, and transparent disclosure when using or sharing AI-generated content.\",\n      \"source_items\": [\n        \"AILIT26-011\",\n        \"EDUCAUSE24-012\",\n        \"EDUCAUSE24-024\",\n        \"MAILSPT26-001\",\n        \"PINGMUANG26-004\",\n        \"TGAIC25-005\",\n        \"ZOU25-004\"\n      ],\n      \"evidence\": [\n        \"AILIT26-011-e07\",\n        \"MAILSPT26-001-e05\",\n        \"MAILSPT26-001-e06\",\n        \"PINGMUANG26-004-e08\",\n        \"ZOU25-004-e03\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินความเสี่ยงด้านจริยธรรม กฎหมาย และความปลอดภัยของเครื่องมือและผลลัพธ์จาก AI ก่อนตัดสินใจเลือกใช้\",\n      \"text_en\": \"Evaluate ethical, legal, and safety risks of AI tools and outputs before deciding whether and how to use them.\",\n      \"source_items\": [\n        \"AILIT26-011\",\n        \"INSAARD26-005\",\n        \"PINGMUANG26-004\",\n        \"SAIL26-028\",\n        \"UNESCO-T-007\",\n        \"UZHETH25-007\"\n      ],\n      \"evidence\": [\n        \"AILIT26-011-e02\",\n        \"INSAARD26-005-e03\",\n        \"PINGMUANG26-004-e01\",\n        \"UNESCO-T-007-e05\",\n        \"UZHETH25-007-e07\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ร่วมจัดทำหรือปรับปรุงแนวปฏิบัติและกติกาการใช้ AI อย่างมีจริยธรรมและถูกต้องตามกฎระเบียบสำหรับตนเอง ชั้นเรียน หรือองค์กร\",\n      \"text_en\": \"Participate in drafting or updating personal, classroom, or organizational guidelines for ethical and compliant AI use.\",\n      \"source_items\": [\n        \"EDUCAUSE24-011\",\n        \"EDUCAUSE24-023\",\n        \"EDUCAUSE24-033\",\n        \"INSAARD26-006\",\n        \"UNESCO-T-007\",\n        \"UNESCO-T-012\",\n        \"DEMATTHEWS26-003\",\n        \"DEMATTHEWS26-007\"\n      ],\n      \"evidence\": [\n        \"INSAARD26-006-e01\",\n        \"UNESCO-T-007-e03\",\n        \"UNESCO-T-012-e06\",\n        \"DEMATTHEWS26-007-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แนะนำผู้อื่นในการใช้ AI อย่างปลอดภัย มีจริยธรรม และสอดคล้องกับกฎระเบียบและมาตรฐานที่เกี่ยวข้อง\",\n      \"text_en\": \"Advise or guide others on using AI safely, ethically, and in compliance with relevant rules and standards.\",\n      \"source_items\": [\n        \"INSAARD26-006\",\n        \"PINGMUANG26-004\",\n        \"TPQIAI-025\",\n        \"YOON26-016\",\n        \"YOON26-017\",\n        \"TAICS24-004\",\n        \"GAICSTR25-002\"\n      ],\n      \"evidence\": [\n        \"INSAARD26-006-e03\",\n        \"PINGMUANG26-004-e09\",\n        \"YOON26-016-e03\",\n        \"YOON26-017-e03\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับหลักจริยธรรม ศักดิ์ศรีความเป็นมนุษย์ และความเป็นธรรมในการใช้งานระบบ AI\",\n      \"text_en\": \"Value ethical principles, human dignity, and fairness in all interactions with AI systems.\",\n      \"source_items\": [\n        \"INSAARD26-004\",\n        \"UZHETH25-007\",\n        \"UNESCO-S-002\",\n        \"IJEM26-002\"\n      ],\n      \"evidence\": [\n        \"INSAARD26-004-e02\",\n        \"UZHETH25-007-e10\",\n        \"UZHETH25-007-e13\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบต่อผลกระทบทั้งที่ตั้งใจและไม่ตั้งใจจากการใช้ AI ของตนเองที่มีต่อผู้อื่นและสังคม\",\n      \"text_en\": \"Take responsibility for the intended and unintended impacts of own AI use on others and society.\",\n      \"source_items\": [\n        \"AILIT26-011\",\n        \"EDUCAUSE24-034\",\n        \"UNESCO-S-006\"\n      ],\n      \"evidence\": [\n        \"AILIT26-011-e05\",\n        \"UNESCO-S-006-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ระมัดระวังในการคุ้มครองข้อมูลส่วนบุคคล ความเป็นส่วนตัว และทรัพย์สินทางปัญญาเมื่อใช้เครื่องมือ AI\",\n      \"text_en\": \"Be careful to protect personal data, privacy, and intellectual property when using AI tools.\",\n      \"source_items\": [\n        \"UZHETH25-008\",\n        \"INSAARD26-005\",\n        \"PINGMUANG26-004\",\n        \"YOON26-017\"\n      ],\n      \"evidence\": [\n        \"UZHETH25-008-e10\",\n        \"UZHETH25-008-e12\",\n        \"INSAARD26-005-e02\",\n        \"YOON26-017-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เคารพกติกาขององค์กร กฎหมาย และความซื่อตรงทางวิชาการอย่างสม่ำเสมอในการใช้ AI\",\n      \"text_en\": \"Respect institutional rules, laws, and academic integrity even when using AI would be more convenient.\",\n      \"source_items\": [\n        \"MAILSPT26-001\",\n        \"INSAARD26-006\",\n        \"UNESCO-S-006\",\n        \"TPQIAI-010\",\n        \"EDUCAUSE24-010\",\n        \"EDUCAUSE24-022\"\n      ],\n      \"evidence\": [\n        \"MAILSPT26-001-e02\",\n        \"INSAARD26-006-e02\",\n        \"UNESCO-S-006-e01\"\n      ],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [\n    \"DEMATTHEWS26-015\",\n    \"DEMATTHEWS26-018\"\n  ],\n  \"note_th\": \"รายการ DEMATTHEWS26-015 และ DEMATTHEWS26-018 เป็นบทบาทเฉพาะของผู้บริหารสถานศึกษาในการจัดอบรมและพัฒนาวิชาชีพ จึงไม่ได้นำมารวมในสมรรถนะแกนกลางที่ใช้ร่วมกันทุกกลุ่มอาชีพ\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายหลักจริยธรรมพื้นฐานในการใช้ AI เช่น ความเป็นธรรม ความโปร่งใส ความรับผิดชอบ และการไม่ก่อให้เกิดอันตราย",
+      "text_en": "Explain core ethical principles for AI use, such as fairness, transparency, accountability, and avoiding harm.",
+      "source_items": [
+       "UNESCO-S-002",
+       "UNESCO-T-002",
+       "UZHETH25-007",
+       "INSAARD26-004",
+       "IJEM26-002"
+      ],
+      "evidence": [
+       "UNESCO-S-002-e02",
+       "UNESCO-T-002-e02",
+       "UZHETH25-007-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุความเสี่ยงด้านความเป็นส่วนตัวและความปลอดภัยของข้อมูลในการใช้ AI เช่น การเก็บข้อมูลโดยไม่ได้รับความยินยอมและการรั่วไหลของข้อมูลละเอียดอ่อน",
+      "text_en": "Identify data privacy and security risks when using AI, including unauthorized data collection and sensitive information leaks.",
+      "source_items": [
+       "DP24-003",
+       "UNESCO-CS22-013",
+       "UZHETH25-008",
+       "UNESCO-T-007",
+       "GAICSTR25-002"
+      ],
+      "evidence": [
+       "UZHETH25-008-e03",
+       "UNESCO-CS22-013-e01",
+       "UNESCO-T-007-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายข้อกำหนดทางกฎหมาย มาตรฐาน และความซื่อตรงทางวิชาการที่เกี่ยวข้องกับการใช้ AI รวมถึงลิขสิทธิ์และการอ้างอิงที่เหมาะสม",
+      "text_en": "Describe legal, regulatory, and academic integrity requirements related to AI, including copyright and proper attribution.",
+      "source_items": [
+       "TPQIAI-010",
+       "TPQIAI-019",
+       "TGAIC25-005",
+       "AILIT26-011",
+       "YOON26-017",
+       "UZHETH25-007"
+      ],
+      "evidence": [
+       "AILIT26-011-e06",
+       "TGAIC25-005-e01",
+       "UZHETH25-007-e04",
+       "YOON26-017-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายผลกระทบของการใช้ AI ต่อสิทธิมนุษยชน ความเสมอภาค การไม่แบ่งแยก และสุขภาวะของบุคคลกลุ่มต่างๆ",
+      "text_en": "Explain how AI use can impact human rights, equity, inclusion, and well-being across different groups.",
+      "source_items": [
+       "UNESCO-S-002",
+       "UNESCO-T-002",
+       "UNESCO-T-012",
+       "AILIT26-011",
+       "IJEM26-002"
+      ],
+      "evidence": [
+       "UNESCO-S-002-e03",
+       "UNESCO-T-012-e04",
+       "AILIT26-011-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ปกป้องข้อมูลส่วนบุคคลและข้อมูลละเอียดอ่อนโดยคัดกรองข้อมูลก่อนป้อน ขอความยินยอม และใช้มาตรการความปลอดภัยเมื่อใช้ AI",
+      "text_en": "Protect personal and sensitive data by filtering inputs, obtaining informed consent, and applying security measures when using AI.",
+      "source_items": [
+       "DP24-003",
+       "GAICSTR25-002",
+       "INSAARD26-005",
+       "PINGMUANG26-004",
+       "TAICS24-004",
+       "UNESCO-S-006",
+       "UNESCO-T-007",
+       "UZHETH25-008",
+       "YOON26-016"
+      ],
+      "evidence": [
+       "GAICSTR25-002-e01",
+       "PINGMUANG26-004-e04",
+       "UNESCO-T-007-e06",
+       "UZHETH25-008-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ปฏิบัติตามหลักลิขสิทธิ์ ความซื่อตรงทางวิชาการ และการเปิดเผยข้อมูลอย่างโปร่งใสเมื่อใช้หรือเผยแพร่เนื้อหาที่สร้างจาก AI",
+      "text_en": "Apply copyright rules, academic integrity standards, and transparent disclosure when using or sharing AI-generated content.",
+      "source_items": [
+       "AILIT26-011",
+       "EDUCAUSE24-012",
+       "EDUCAUSE24-024",
+       "MAILSPT26-001",
+       "PINGMUANG26-004",
+       "TGAIC25-005",
+       "ZOU25-004"
+      ],
+      "evidence": [
+       "AILIT26-011-e07",
+       "MAILSPT26-001-e05",
+       "MAILSPT26-001-e06",
+       "PINGMUANG26-004-e08",
+       "ZOU25-004-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินความเสี่ยงด้านจริยธรรม กฎหมาย และความปลอดภัยของเครื่องมือและผลลัพธ์จาก AI ก่อนตัดสินใจเลือกใช้",
+      "text_en": "Evaluate ethical, legal, and safety risks of AI tools and outputs before deciding whether and how to use them.",
+      "source_items": [
+       "AILIT26-011",
+       "INSAARD26-005",
+       "PINGMUANG26-004",
+       "SAIL26-028",
+       "UNESCO-T-007",
+       "UZHETH25-007"
+      ],
+      "evidence": [
+       "AILIT26-011-e02",
+       "INSAARD26-005-e03",
+       "PINGMUANG26-004-e01",
+       "UNESCO-T-007-e05",
+       "UZHETH25-007-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ร่วมจัดทำหรือปรับปรุงแนวปฏิบัติและกติกาการใช้ AI อย่างมีจริยธรรมและถูกต้องตามกฎระเบียบสำหรับตนเอง ชั้นเรียน หรือองค์กร",
+      "text_en": "Participate in drafting or updating personal, classroom, or organizational guidelines for ethical and compliant AI use.",
+      "source_items": [
+       "EDUCAUSE24-011",
+       "EDUCAUSE24-023",
+       "EDUCAUSE24-033",
+       "INSAARD26-006",
+       "UNESCO-T-007",
+       "UNESCO-T-012",
+       "DEMATTHEWS26-003",
+       "DEMATTHEWS26-007"
+      ],
+      "evidence": [
+       "INSAARD26-006-e01",
+       "UNESCO-T-007-e03",
+       "UNESCO-T-012-e06",
+       "DEMATTHEWS26-007-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "แนะนำผู้อื่นในการใช้ AI อย่างปลอดภัย มีจริยธรรม และสอดคล้องกับกฎระเบียบและมาตรฐานที่เกี่ยวข้อง",
+      "text_en": "Advise or guide others on using AI safely, ethically, and in compliance with relevant rules and standards.",
+      "source_items": [
+       "INSAARD26-006",
+       "PINGMUANG26-004",
+       "TPQIAI-025",
+       "YOON26-016",
+       "YOON26-017",
+       "TAICS24-004",
+       "GAICSTR25-002"
+      ],
+      "evidence": [
+       "INSAARD26-006-e03",
+       "PINGMUANG26-004-e09",
+       "YOON26-016-e03",
+       "YOON26-017-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับหลักจริยธรรม ศักดิ์ศรีความเป็นมนุษย์ และความเป็นธรรมในการใช้งานระบบ AI",
+      "text_en": "Value ethical principles, human dignity, and fairness in all interactions with AI systems.",
+      "source_items": [
+       "INSAARD26-004",
+       "UZHETH25-007",
+       "UNESCO-S-002",
+       "IJEM26-002"
+      ],
+      "evidence": [
+       "INSAARD26-004-e02",
+       "UZHETH25-007-e10",
+       "UZHETH25-007-e13"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบต่อผลกระทบทั้งที่ตั้งใจและไม่ตั้งใจจากการใช้ AI ของตนเองที่มีต่อผู้อื่นและสังคม",
+      "text_en": "Take responsibility for the intended and unintended impacts of own AI use on others and society.",
+      "source_items": [
+       "AILIT26-011",
+       "EDUCAUSE24-034",
+       "UNESCO-S-006"
+      ],
+      "evidence": [
+       "AILIT26-011-e05",
+       "UNESCO-S-006-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ระมัดระวังในการคุ้มครองข้อมูลส่วนบุคคล ความเป็นส่วนตัว และทรัพย์สินทางปัญญาเมื่อใช้เครื่องมือ AI",
+      "text_en": "Be careful to protect personal data, privacy, and intellectual property when using AI tools.",
+      "source_items": [
+       "UZHETH25-008",
+       "INSAARD26-005",
+       "PINGMUANG26-004",
+       "YOON26-017"
+      ],
+      "evidence": [
+       "UZHETH25-008-e10",
+       "UZHETH25-008-e12",
+       "INSAARD26-005-e02",
+       "YOON26-017-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เคารพกติกาขององค์กร กฎหมาย และความซื่อตรงทางวิชาการอย่างสม่ำเสมอในการใช้ AI",
+      "text_en": "Respect institutional rules, laws, and academic integrity even when using AI would be more convenient.",
+      "source_items": [
+       "MAILSPT26-001",
+       "INSAARD26-006",
+       "UNESCO-S-006",
+       "TPQIAI-010",
+       "EDUCAUSE24-010",
+       "EDUCAUSE24-022"
+      ],
+      "evidence": [
+       "MAILSPT26-001-e02",
+       "INSAARD26-006-e02",
+       "UNESCO-S-006-e01"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [
+     "DEMATTHEWS26-015",
+     "DEMATTHEWS26-018"
+    ],
+    "note_th": "รายการ DEMATTHEWS26-015 และ DEMATTHEWS26-018 เป็นบทบาทเฉพาะของผู้บริหารสถานศึกษาในการจัดอบรมและพัฒนาวิชาชีพ จึงไม่ได้นำมารวมในสมรรถนะแกนกลางที่ใช้ร่วมกันทุกกลุ่มอาชีพ"
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C133",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "e6ca35051c5ff085ed36cbbb91520c379670671fd497fcafa51a6272eecfa154",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:35+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 929,
+    "candidatesTokenCount": 157,
+    "totalTokenCount": 1740,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 929
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 157
+     }
+    ],
+    "thoughtsTokenCount": 654,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การออกแบบบริการและนโยบายที่ยึดผู้คนเป็นศูนย์กลาง\",\n  \"name_en\": \"People-Centered Service and Policy Design\",\n  \"definition_th\": \"พัฒนาบริการและนโยบายจากความเข้าใจความต้องการของผู้คน โดยคำนึงถึงการเข้าถึง การตอบสนอง คุณภาพ และประสบการณ์ของผู้ใช้ ผ่านการวิจัยและทดสอบกับผู้ใช้\",\n  \"definition_en\": \"Develops services and policies based on an understanding of people's needs, considering access, responsiveness, quality, and user experience through user research and testing.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การออกแบบบริการและนโยบายที่ยึดผู้คนเป็นศูนย์กลาง",
+    "name_en": "People-Centered Service and Policy Design",
+    "definition_th": "พัฒนาบริการและนโยบายจากความเข้าใจความต้องการของผู้คน โดยคำนึงถึงการเข้าถึง การตอบสนอง คุณภาพ และประสบการณ์ของผู้ใช้ ผ่านการวิจัยและทดสอบกับผู้ใช้",
+    "definition_en": "Develops services and policies based on an understanding of people's needs, considering access, responsiveness, quality, and user experience through user research and testing.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+SKILL C002b
+name (Thai): อำนาจและความรับผิดชอบของมนุษย์ และการพิจารณาเชิงจริยธรรมต่อ AI
+definition (Thai): ตระหนักว่า AI อยู่ภายใต้การนำของมนุษย์ คงอำนาจการตัดสินใจและความรับผิดชอบไว้ที่มนุษย์ และวิเคราะห์ว่าการใช้ระบบ AI สอดคล้องกับหลักจริยธรรมและคุณค่าของมนุษย์หรือไม่ รวมถึงความเสี่ยงของระบบ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (16)
+- id: AILIT26-007 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 7: Analyse how well the use of an AI system aligns with ethical principles and human values.
+  paraphrase: Judges whether a particular use of AI is consistent with ethical principles and human values, weighing trade-offs and who gains or is harmed.
+- id: AILLF26-003 | source: AILLF26 | audience: education administrators and leaders
+  name: Ethical Sensitivity
+  paraphrase: Recognises and evaluates the ethical risks of AI systems, including algorithmic bias, privacy, explainability, accountability, surveillance and academic integrity.
+- id: DP24-005 | source: DP24 | audience: general or learner audience (used here as the shared core)
+  name: Ethics & Impact
+  paraphrase: Questions the biases and values embedded in AI outputs and weighs what AI gains and costs people, society and the environment before deciding to use it.
+- id: EDUCAUSE24-006 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Ethical Evaluation
+  paraphrase: Considers the ethics of AI use in academic work, including privacy, data security and algorithmic bias.
+- id: EDUCAUSE24-018 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Ethical Evaluation
+  paraphrase: Considers the ethics of AI use in academic work, including privacy, data security and algorithmic bias.
+- id: EDUCAUSE24-030 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Ethical Evaluation
+  paraphrase: Weighs the ethical implications of generative AI in higher education, including privacy, data security and bias.
+- id: INSAARD26-001 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Human Agency [original name: การมีอำนาจในการตัดสินใจและกำกับการใช้ AI ของมนุษย์]
+  paraphrase: Recognises that AI supports rather than replaces the teacher, and uses own judgement when weighing AI advice and deciding how to use AI in an educational context.
+- id: SAIL26-021 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Ethical Issues in AI
+  paraphrase: Identifies ethical concerns in AI such as bias, fairness and transparency, and evaluates them in the design and use of AI.
+- id: SAIL26-026 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Risks of AI Systems
+  paraphrase: Identifies and assesses the risks of AI systems, such as privacy, security, fraud, misuse, data handling and intellectual property.
+- id: TAICS24-005 | source: TAICS24 | audience: educators, including school teachers
+  name: Human-centred education (HCE)
+  paraphrase: Assess the benefits and risks of an AI tool, recognise that humans are responsible for AI bias and explain how AI affects society.
+- id: UNESCO-S-001 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Human agency
+  paraphrase: Recognises that AI is human-led and that its creators' decisions shape its impact on human rights, human–AI interaction, lives and societies, and understands why human agency and human control must be protected throughout the design, provision and use of AI.
+- id: UNESCO-S-005 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Human accountability
+  paraphrase: Recognises human accountability as a legal obligation of AI creators and providers and as own legal and social responsibility when designing or using AI, refuses to cede high-stakes decisions to AI, and resists inflated claims that AI can replace human thinking and decision-making.
+- id: UNESCO-S-010 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Ethics by design
+  paraphrase: Adopts an ethics-by-design approach across the AI life cycle, assessing whether AI tools comply with ethical regulations and reviewing AI regulations with a multi-stakeholder ethical matrix to inform their adaptation.
+- id: UNESCO-T-001 | source: UNESCO-T | audience: educators, including school teachers
+  name: Human agency
+  paraphrase: Recognises that AI is human-led and that its creators' decisions affect human autonomy and rights, and protects human agency when evaluating and using AI tools.
+- id: UNESCO-T-006 | source: UNESCO-T | audience: educators, including school teachers
+  name: Human accountability
+  paraphrase: Upholds human accountability and human determination in deploying and using AI, and critically assesses AI's role in human–AI decision loops and overhyped claims that AI can replace humans in high-stakes educational decisions.
+- id: YOON26-004 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Ethical Practice of AI–Digital Technologies
+  paraphrase: Explains the ethical issues of using AI and digital technologies, discusses problems such as discrimination, bias, algorithm transparency and privacy from several perspectives, and proposes practical solutions.

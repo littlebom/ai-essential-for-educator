@@ -1,0 +1,12 @@
+CLUSTER C112 (1 item)
+
+- id: TPQIAI-006 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Prompt generative AI [original name: 70024 ให้คำสั่งกับปัญญาประดิษฐ์เชิงสร้างสรรค์ (Prompt for Generative AI)]
+  paraphrase: Writes prompts for generative AI using zero-shot and few-shot techniques.
+
+NEARBY CLUSTERS (names of their items only)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C078 (1 item): Policy and Guideline Development
+- C041 (1 item): Create with AI 2: Visualise, prototype and combine ideas using different types of AI systems.

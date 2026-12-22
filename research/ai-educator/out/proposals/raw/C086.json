@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C086",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "d1e9b2eef50663afc062db268555f3f718de2b0051cc24039e5c63f205b63efe",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:25+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 886,
+    "candidatesTokenCount": 131,
+    "totalTokenCount": 1524,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 886
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 131
+     }
+    ],
+    "thoughtsTokenCount": 507,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การนำร่องและขยายผลการใช้ Generative AI\",\n  \"name_en\": \"Piloting and Scaling Generative AI\",\n  \"definition_th\": \"เริ่มต้นนำ Generative AI มาใช้ผ่านโครงการนำร่องขนาดเล็ก และขยายผลโครงการที่ประสบความสำเร็จเพื่อบริหารจัดการความเสี่ยงในการนำไปใช้\",\n  \"definition_en\": \"Initiate generative AI adoption through small-scale pilot projects and scale up successful initiatives to manage implementation risks.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การนำร่องและขยายผลการใช้ Generative AI",
+    "name_en": "Piloting and Scaling Generative AI",
+    "definition_th": "เริ่มต้นนำ Generative AI มาใช้ผ่านโครงการนำร่องขนาดเล็ก และขยายผลโครงการที่ประสบความสำเร็จเพื่อบริหารจัดการความเสี่ยงในการนำไปใช้",
+    "definition_en": "Initiate generative AI adoption through small-scale pilot projects and scale up successful initiatives to manage implementation risks.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

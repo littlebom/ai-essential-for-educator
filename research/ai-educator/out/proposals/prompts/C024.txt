@@ -1,0 +1,15 @@
+CLUSTER C024 (2 items)
+
+- id: DEMATTHEWS26-010 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: continuously engage stakeholders in co-design, evaluation, and policy refinement
+  paraphrase: Engages stakeholders continuously in co-designing, evaluating and refining AI use and AI policies.
+- id: GHAMRAWI25-020 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Stakeholder engagement and feedback mechanisms
+  paraphrase: Uses stakeholder engagement and feedback mechanisms to keep generative AI initiatives responsive to the school community's needs.
+
+NEARBY CLUSTERS (names of their items only)
+- C054 (1 item): involve diverse stakeholders in selection, design, and refinement
+- C090 (1 item): Engaging stakeholders early
+- C093 (1 item): Engaging stakeholders early
+- C139 (1 item): Ethics by design
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration

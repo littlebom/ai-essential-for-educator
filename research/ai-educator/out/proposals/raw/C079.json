@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C079",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "1817c159e7461392e09bdd553af770e5c046fb14ebc6e621df10344ce21cc24b",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:57+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1018,
+    "candidatesTokenCount": 141,
+    "totalTokenCount": 1600,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1018
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 141
+     }
+    ],
+    "thoughtsTokenCount": 441,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การจัดการความท้าทายของ AI เชิงสร้างสรรค์\",\n  \"name_en\": \"Addressing Generative AI Challenges\",\n  \"definition_th\": \"สามารถระบุและจัดการปัญหาที่เกิดจาก AI เชิงสร้างสรรค์ เช่น ความซื่อสัตย์ทางวิชาการ ความเป็นส่วนตัวของข้อมูล และการเข้าถึงอย่างเท่าเทียม\",\n  \"definition_en\": \"Can identify and address problems raised by generative AI, such as academic integrity, data privacy, and fair access.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การจัดการความท้าทายของ AI เชิงสร้างสรรค์",
+    "name_en": "Addressing Generative AI Challenges",
+    "definition_th": "สามารถระบุและจัดการปัญหาที่เกิดจาก AI เชิงสร้างสรรค์ เช่น ความซื่อสัตย์ทางวิชาการ ความเป็นส่วนตัวของข้อมูล และการเข้าถึงอย่างเท่าเทียม",
+    "definition_en": "Can identify and address problems raised by generative AI, such as academic integrity, data privacy, and fair access.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+CLUSTER C108 (1 item)
+
+- id: SAIL26-029 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Cultural Diversity
+  paraphrase: Discusses how AI affects cultural diversity and minority cultures, and advocates for inclusive AI that avoids cultural bias and discrimination.
+
+NEARBY CLUSTERS (names of their items only)
+- C055 (1 item): promote inclusive practices for historically marginalized groups
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)
+- C020 (3 items): AI and Society; Identify social impacts of AI; Understanding Social Impacts of AI–Digital Technologies

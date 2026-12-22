@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C146",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "021fe4a65ba4cf97c82648af37c8e21de198e17991680fcf6c0ddd70c5bea66c",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:28:30+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 949,
+    "candidatesTokenCount": 153,
+    "totalTokenCount": 1611,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 949
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 153
+     }
+    ],
+    "thoughtsTokenCount": 509,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การให้คำปรึกษาผู้เรียนด้วย AI\",\n  \"name_en\": \"Mentoring Students with AI\",\n  \"definition_th\": \"ใช้ AI เป็นเครื่องมือช่วยในการให้คำปรึกษาเพื่อแนะแนวทางเฉพาะบุคคล สนับสนุนการเรียนรู้ด้วยตนเอง และตอบสนองความต้องการทั้งด้านวิชาการและอารมณ์ของผู้เรียน\",\n  \"definition_en\": \"Uses AI as a mentoring aid to provide personalised guidance, support self-directed learning, and respond to both the academic and emotional needs of learners.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การให้คำปรึกษาผู้เรียนด้วย AI",
+    "name_en": "Mentoring Students with AI",
+    "definition_th": "ใช้ AI เป็นเครื่องมือช่วยในการให้คำปรึกษาเพื่อแนะแนวทางเฉพาะบุคคล สนับสนุนการเรียนรู้ด้วยตนเอง และตอบสนองความต้องการทั้งด้านวิชาการและอารมณ์ของผู้เรียน",
+    "definition_en": "Uses AI as a mentoring aid to provide personalised guidance, support self-directed learning, and respond to both the academic and emotional needs of learners.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

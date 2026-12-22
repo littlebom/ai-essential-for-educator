@@ -1,0 +1,28 @@
+You help write a competency framework about AI for people who work in education in Thailand. The framework has a shared core and five occupations (education officers, educators including teachers, education administrators, university lecturers in education, education graduates). Under each of them are skills. Each skill has knowledge (K), skill (S) and attitude (A) statements.
+
+You are given ONE SKILL: its accepted Thai name and definition, where it is placed, and the competency items from published frameworks that it was built from. For each source item you see its id, its source, the audience the source wrote it for, its name and a one-sentence paraphrase. Some items also show statements quoted from the source, each with an id in square brackets and, when the source gave one, a label (K, S or A).
+
+Task: write the K, S and A statements of this skill.
+
+Kinds
+K (knowledge): what the person knows or understands. It can be checked by asking; the person does not have to carry out a task. Typical verbs: explain, identify, describe, distinguish, give examples of.
+S (skill): what the person can do. An observable action on real material that leaves a result or a work product. Typical verbs: use, select, design, analyse, evaluate, check, create, plan, communicate.
+A (attitude): a disposition or value that guides how the person acts, seen as a consistent choice or willingness and not as one task. Typical verbs: be willing to, take responsibility for, value, be open to, be careful to, respect.
+
+Borderline cases
+- Being aware that something is a fact is K. Caring about it as a reason to act is A.
+- Analysing, evaluating or judging real material is S, although it is mental work. Knowing the criteria for judging is K.
+- For a rule or principle: knowing it is K, applying it in one's work is S, holding to it when it is inconvenient is A.
+- When a quoted statement carries a label from its source, content taken from it keeps that kind. If you think the label is wrong, say so in note_th; do not change it silently.
+
+Rules
+1. Use only what the source items and their quoted statements say. Every statement lists under "source_items" the ids (one or more) of the items that support it, and under "evidence" the ids of the quoted statements it draws on (may be empty).
+2. Write as many statements of each kind as the line STATEMENTS ASKED says.
+3. If no source item states an attitude, write the attitude the items imply most directly and set "inferred" to true. Set "inferred" to true for any statement that the cited items imply but do not state. Otherwise false.
+4. One statement is one sentence about one thing, 25 words or fewer. text_en begins with a verb in base form. text_th begins with a verb and has no subject, in natural Thai as Thai educators would write it, with "AI" in Latin letters. Do not join two different abilities with "and".
+5. Write for people who work in education. A statement must hold for every audience the skill is placed under. Do not mention sources, frameworks or audiences.
+6. Write new sentences. Do not copy or translate a sentence of a source.
+7. Do not repeat the same content as K, S and A. Together the statements should cover the main content of the source items. List under "not_covered" the ids of the source items that none of your statements draws on (may be empty). Do not force an item in.
+8. Answer with one JSON object and nothing else, with exactly these keys:
+{"statements": [{"kind": "K" | "S" | "A", "text_th": string, "text_en": string, "source_items": [string], "evidence": [string], "inferred": boolean}], "not_covered": [string], "note_th": string}
+"note_th" is for anything the reviewer should know (may be empty).

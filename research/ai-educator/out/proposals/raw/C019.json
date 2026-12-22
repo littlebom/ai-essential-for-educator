@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C019",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "0e0eb0c8c46f07d67415c161c9b01c8561b6348421e0a88d245ca5f572c4b525",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:41+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1023,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 1828,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1023
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 138
+     }
+    ],
+    "thoughtsTokenCount": 667,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI เพื่อการวิจัย\",\n  \"name_en\": \"Using AI in Research\",\n  \"definition_th\": \"ใช้เครื่องมือ AI เพื่อสนับสนุนและเพิ่มประสิทธิภาพงานวิจัย เช่น การทบทวนวรรณกรรม การวิเคราะห์ข้อมูล การสร้างข้อค้นพบเชิงลึก และการอภิปรายผลการวิจัย\",\n  \"definition_en\": \"Uses AI tools to support and strengthen research tasks, such as literature review, data analysis, generating insights, and discussing research findings.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI เพื่อการวิจัย",
+    "name_en": "Using AI in Research",
+    "definition_th": "ใช้เครื่องมือ AI เพื่อสนับสนุนและเพิ่มประสิทธิภาพงานวิจัย เช่น การทบทวนวรรณกรรม การวิเคราะห์ข้อมูล การสร้างข้อค้นพบเชิงลึก และการอภิปรายผลการวิจัย",
+    "definition_en": "Uses AI tools to support and strengthen research tasks, such as literature review, data analysis, generating insights, and discussing research findings.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

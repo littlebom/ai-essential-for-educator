@@ -1,0 +1,24 @@
+CLUSTER C012 (5 items)
+
+- id: DEMATTHEWS26-007 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: establish clear policies on academic and professional integrity
+  paraphrase: Establishes clear policies on academic and professional integrity in the use of AI.
+- id: EDUCAUSE24-023 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Development of Course AI Policies
+  paraphrase: Writes ethical AI-use policies for own courses.
+- id: INSAARD26-006 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Co-creating Ethical Rules [original name: การร่วมกำหนดกติกาทางจริยธรรมในการใช้ปัญญาประดิษฐ์]
+  paraphrase: Takes part in discussions about ethical AI use, supports the educational institution's AI guidelines, and advises others on using AI responsibly.
+- id: TPQIAI-025 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Advise on compliance with AI ethics, laws and standards within the organisation [original name: 70092 แนะนำข้อปฏิบัติตามจริยธรรม กฎหมายและมาตรฐานเกี่ยวกับปัญญาประดิษฐ์ภายในองค์กร]
+  paraphrase: Advises users in an organisation on following AI ethics principles, relevant Thai and international law, and international AI standards.
+- id: UNESCO-T-012 | source: UNESCO-T | audience: educators, including school teachers
+  name: Co-creating ethical rules
+  paraphrase: Advocates for the ethics of AI, leads discussion and action on ethical, sociocultural and environmental concerns in AI design and use, and helps co-create ethical rules for AI practice in education.
+
+NEARBY CLUSTERS (names of their items only)
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C060 (1 item): provide PD and coaching on ethical and instructionally effective AI use
+- C074 (1 item): Development of Personal AI Policies

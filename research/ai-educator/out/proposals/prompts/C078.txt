@@ -1,0 +1,12 @@
+CLUSTER C078 (1 item)
+
+- id: EDUCAUSE24-033 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Policy and Guideline Development
+  paraphrase: Contributes to writing institutional policies and guidelines on generative AI use.
+
+NEARBY CLUSTERS (names of their items only)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C033 (2 items): AI Policy; Identify AI-related policies for organisational use
+- C026 (2 items): identify and leverage external partners to support PD; Facilitating partnerships
+- C092 (1 item): Collaboration and communication
+- C028 (2 items): GenAI and its knowledge (GKG); Participation in virtual communities of practice

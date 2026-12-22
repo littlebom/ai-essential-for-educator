@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C022",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "d28c370193176b3c4ec5bc36b9cda81209ed92f6864cbe6da2b0af8c96685229",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:53+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 980,
+    "candidatesTokenCount": 163,
+    "totalTokenCount": 1762,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 980
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 163
+     }
+    ],
+    "thoughtsTokenCount": 619,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเข้าใจและจัดการอคติของ AI\",\n  \"name_en\": \"Understanding and Addressing AI Bias\",\n  \"definition_th\": \"อธิบายได้ว่าอคติในระบบ AI เกิดขึ้นจากข้อมูล การออกแบบ และผลประโยชน์ที่เกี่ยวข้องได้อย่างไร วิเคราะห์ผลกระทบที่ไม่เป็นธรรมต่อสังคม และเสนอแนวทางลดอคติ เช่น การเพิ่มความหลากหลายของชุดข้อมูล\",\n  \"definition_en\": \"Explain how bias arises in AI systems from data, design choices, and vested interests, analyze its unfair societal effects, and propose ways to reduce bias such as increasing dataset diversity.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเข้าใจและจัดการอคติของ AI",
+    "name_en": "Understanding and Addressing AI Bias",
+    "definition_th": "อธิบายได้ว่าอคติในระบบ AI เกิดขึ้นจากข้อมูล การออกแบบ และผลประโยชน์ที่เกี่ยวข้องได้อย่างไร วิเคราะห์ผลกระทบที่ไม่เป็นธรรมต่อสังคม และเสนอแนวทางลดอคติ เช่น การเพิ่มความหลากหลายของชุดข้อมูล",
+    "definition_en": "Explain how bias arises in AI systems from data, design choices, and vested interests, analyze its unfair societal effects, and propose ways to reduce bias such as increasing dataset diversity.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

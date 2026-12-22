@@ -1,0 +1,19 @@
+SKILL C049
+name (Thai): การตัดสินใจเชิงบริหารโดยใช้ผลวิเคราะห์จาก AI ร่วมกับวิจารณญาณของมนุษย์
+definition (Thai): ตีความผลวิเคราะห์จาก AI ผสานกับข้อมูลเชิงบริบท และใช้ประกอบการตัดสินใจของสถานศึกษา โดยคงวิจารณญาณและความรับผิดชอบของมนุษย์ต่อการตัดสินใจสุดท้าย
+placed under: education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (4)
+- id: AILLF26-007 | source: AILLF26 | audience: education administrators and leaders
+  name: interpretation competence
+  paraphrase: Interprets algorithmic outputs when making AI-informed institutional decisions.
+- id: AILLF26-009 | source: AILLF26 | audience: education administrators and leaders
+  name: integration competence
+  paraphrase: Combines AI-generated insights with contextual and qualitative information when making decisions.
+- id: DEMATTHEWS26-023 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: apply human judgment to AI-generated analyses and insights
+  paraphrase: Applies human judgment to all AI-generated data analyses and insights.
+- id: IJEM26-003 | source: IJEM26 | audience: education administrators and leaders
+  name: Human-AI leadership symbiosis
+  paraphrase: Works effectively with AI as a complement to leadership while keeping human judgment and responsibility for final decisions.

@@ -1,0 +1,6 @@
+framework_id,level,stated,stated_where,extracted,explanation
+UZHETH25,items,,"p.4 ""Overview of Competence Areas"" lists 8 sub-competences (A-1, A-2, B-1 to B-4, C-1, C-2); the document prints no total",8,"Rule L3, first case: the level cells have no names of their own, so the items are the 8 sub-competences."
+UZHETH25,evidence,,tables pp.4-8,112,"One row per sentence in each cell (the source separates the statements inside a cell with full stops, not bullets). Cells: 8 sub-competences x 3 KSA rows x 3 levels = 72, all filled. Rows per level: Acquire 35, Deepen 41, Create 36; per KSA tag: K 34, S 39, A 39."
+UZHETH25,competence areas,,"p.4 overview lists areas A, B, C; no total printed",3,"Kept as parent_path, not as items. Each area has an ""Objective"" paragraph, which is copied into the note of its items, not into evidence."
+UZHETH25,development levels,3,"p.2 ""three progressive levels: Acquire, Deepen, and Create""",3,Levels are recorded in the evidence locator.
+UZHETH25,cells (sub-competence x KSA row x level),,tables pp.4-8,72,"The register describes the source as 8 x 3 levels = 24 cells; each level column is in fact divided into Knowledge, Skills and Attitude rows, giving 72 cells. Cells are not items."

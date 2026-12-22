@@ -1,0 +1,12 @@
+CLUSTER C086 (1 item)
+
+- id: GHAMRAWI25-004 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Starting small and scaling up
+  paraphrase: Starts generative AI adoption with small pilot projects and scales up the successful ones to manage risk.
+
+NEARBY CLUSTERS (names of their items only)
+- C034 (2 items): Mitigating the Risks of AI; Comply with the AI governance framework for risk management
+- C077 (1 item): Integration into Administrative Processes
+- C028 (2 items): GenAI and its knowledge (GKG); Participation in virtual communities of practice
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)

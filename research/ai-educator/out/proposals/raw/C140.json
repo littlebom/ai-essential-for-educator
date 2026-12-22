@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C140",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "d408668774376d69b27c4c59699e73b5b61e70a2ee13d7dce050032cf731352d",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:28:04+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 949,
+    "candidatesTokenCount": 201,
+    "totalTokenCount": 2047,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 949
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 201
+     }
+    ],
+    "thoughtsTokenCount": 897,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประเมินและปรับปรุงโมเดล AI\",\n  \"name_en\": \"AI Model Evaluation and Iteration\",\n  \"definition_th\": \"ประเมินความเหมาะสมด้านมนุษยธรรม ความแข็งแกร่งเชิงวิธีการ และผลกระทบของโมเดล AI พร้อมทั้งปรับปรุงชุดข้อมูล อัลกอริทึม และสถาปัตยกรรมตามผลการทดสอบและข้อเสนอแนะ รวมถึงตัดสินใจได้ว่าเมื่อใดควรปิดระบบ AI และจะบรรเทาความเสียหายที่เกิดขึ้นได้อย่างไร\",\n  \"definition_en\": \"Evaluates an AI model's humanistic appropriateness, methodological robustness, and impact, and improves datasets, algorithms, and architectures in response to tests and feedback. Decides when an AI system should be shut down and how to mitigate its harm.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การประเมินและปรับปรุงโมเดล AI",
+    "name_en": "AI Model Evaluation and Iteration",
+    "definition_th": "ประเมินความเหมาะสมด้านมนุษยธรรม ความแข็งแกร่งเชิงวิธีการ และผลกระทบของโมเดล AI พร้อมทั้งปรับปรุงชุดข้อมูล อัลกอริทึม และสถาปัตยกรรมตามผลการทดสอบและข้อเสนอแนะ รวมถึงตัดสินใจได้ว่าเมื่อใดควรปิดระบบ AI และจะบรรเทาความเสียหายที่เกิดขึ้นได้อย่างไร",
+    "definition_en": "Evaluates an AI model's humanistic appropriateness, methodological robustness, and impact, and improves datasets, algorithms, and architectures in response to tests and feedback. Decides when an AI system should be shut down and how to mitigate its harm.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

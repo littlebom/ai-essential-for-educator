@@ -1,0 +1,12 @@
+CLUSTER C071 (1 item)
+
+- id: DP24-001 | source: DP24 | audience: audience not yet assigned
+  name: Algorithmic Thinking, Abstraction & Decomposition
+  paraphrase: Breaks problems into parts, expresses procedures as algorithms, tests them, and trains or prompts AI systems that act on data without step-by-step human direction.
+
+NEARBY CLUSTERS (names of their items only)
+- C042 (1 item): Manage AI 3: Decompose a problem to determine when and how AI systems should be used to automate or augment tasks.
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C035 (2 items): Problem identification and solutions; AI–Digital Technical Problem Diagnosis Competency
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)

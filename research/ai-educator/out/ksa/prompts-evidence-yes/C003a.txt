@@ -1,0 +1,124 @@
+SKILL C003a
+name (Thai): การเลือกและใช้เครื่องมือ AI ในงาน
+definition (Thai): เลือกเครื่องมือ AI ที่เหมาะกับงาน เขียนคำสั่ง (prompt) และปรับผลลัพธ์ และนำไปใช้ในงานของตน เช่น งานเอกสาร การค้นข้อมูล การนำเสนอ และการเตรียมการสอน
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (17)
+- id: AILIT26-010 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.
+  paraphrase: Prompts generative AI for feedback, revises work through repeated exchanges, and reflects on how that feedback influences own ideas and creative process.
+  statements quoted from the source:
+    [AILIT26-010-e01] (K) 2.3: AI systems can gather data during interactions with users that influence decisions, processes and outputs in real time (Burrell, 2016; King & Meinhardt, 2024; Ma et al., 2025).
+    [AILIT26-010-e02] (K) 3.3: AI systems may produce different outputs in response to the same input, depending on both the input itself and how an AI system is designed to select or prioritise specific features and parameters (Kim & McGill, 2025).
+    [AILIT26-010-e03] (S) Computational Thinking: Decompose problems and provide instructions in ways that allow AI systems to effectively contribute to solutions.
+    [AILIT26-010-e04] (S) Creativity: Use AI to build and reflect on original ideas or to explore new ones.
+    [AILIT26-010-e05] (A) Learners show perseverance and flexibility when working with AI. They are open to diverse ideas and perspectives. They know how to reframe problems and approaches in response to biased outputs and unpredictable behaviours. Rather than simply accepting the output that comes from an AI tool, adaptable learners understand that learning with AI is an iterative process shaped by feedback and revision. They recognise that there are many possible ways to solve a problem.
+    [AILIT26-010-e06] (A) Learners seek to use AI to address real-world challenges and embrace new opportunities. They experiment, try different approaches and think creatively to solve a problem. Learners see themselves as empowered users, decision makers and active creators of a world marked by AI, not just consumers of different technological solutions. They see potential for AI to be a powerful tool in their own lives and communities.
+    [AILIT26-010-e07] Learners know how to prompt AI systems to generate accurate feedback and helpful responses to an idea.
+    [AILIT26-010-e08] Learners refine their work through iterative exchanges with AI, comparing those outputs to their own ideas to determine what serves their goals.
+    [AILIT26-010-e09] Learners critically evaluate how AI-generated feedback shapes their own ideas, then reflect on how they would like to use AI in their creative process.
+- id: EDUCAUSE24-002 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Application of AI Tools
+  paraphrase: Uses AI tools competently for study, including prompt writing and AI-based study aids, tutors and research assistants.
+- id: EDUCAUSE24-014 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Application of AI Tools
+  paraphrase: Uses AI tools competently in own academic and administrative work, including prompt writing and AI-based teaching aids, tutors and research assistants.
+- id: GAILPT26-001 | source: GAILPT26 | audience: education students and graduates (pre-service teachers)
+  name: Instructional Application and Engagement
+  paraphrase: Uses generative AI tools to prepare lessons, write clear prompts, find teaching materials and save time, and stays interested in exploring and improving AI skills.
+  statements quoted from the source:
+    [GAILPT26-001-e01] I can use AI tools to save time on school tasks.
+    [GAILPT26-001-e02] I believe AI can make teaching more engaging.
+    [GAILPT26-001-e03] I am open to improving my AI skills.
+    [GAILPT26-001-e04] I can use AI to make my lesson plans better.
+    [GAILPT26-001-e05] I explore new AI tools that can help me as a teacher.
+    [GAILPT26-001-e06] I can write clear prompts to get better answers from AI.
+    [GAILPT26-001-e07] I am interested in learning more about AI.
+    [GAILPT26-001-e08] I can use AI to find examples or materials for class.
+    [GAILPT26-001-e09] I can use AI tools to help me study or prepare lessons.
+- id: INSAARD26-008 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Application Skills [original name: ทักษะการประยุกต์ใช้ปัญญาประดิษฐ์]
+  paraphrase: Selects AI tools that fit an educational task, writes prompts that produce the intended output, and applies AI to support own learning.
+  statements quoted from the source:
+    [INSAARD26-008-e01] นักศึกษาสามารถเลือกใช้เครื่องมือ AI ได้เหมาะสมกับภาระงานทางการศึกษา
+    [INSAARD26-008-e02] นักศึกษาสามารถเขียนคำสั่ง (Prompt) เพื่อให้ AI สร้างผลลัพธ์ตามความต้องการ
+    [INSAARD26-008-e03] นักศึกษาสามารถประยุกต์ใช้ AI เพื่อสนับสนุนการเรียนรู้ของตนเองได้
+- id: SAIL26-014 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Selecting and Applying AI
+  paraphrase: Chooses AI tools and methods that fit a given task or context and applies them, including in creative ways.
+- id: TEDU-AIL26-002 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: AI Application or AI-enhanced teaching
+  paraphrase: Integrates AI tools and generative AI platforms into subject-specific teaching to generate content, support the teacher's work and support students, and writes effective prompts.
+  statements quoted from the source:
+    [TEDU-AIL26-002-e01] Content generation: using AI tools to produce instructional videos, digital textbooks, flashcards, illustrations, quizzes, and tests.
+    [TEDU-AIL26-002-e02] Teacher support: utilizing AI-powered learning analytics dashboard, early warning systems, automated grading, real-time feedback, automated grading, lessen plan generation, and differentiated learning activities (games, projects).
+    [TEDU-AIL26-002-e03] Students’ support: implementing AI tools such as intelligent tutoring systems, adaptive learning systems, chatbots, automated feedback on writing, pedagogical games, and brainstorming for a project.
+    [TEDU-AIL26-002-e04] Several studies highlighted the significance of prompt engineering as a key skill in AI literacy programs (Chiu et al., 2024; Mills et al, 2024). Prompting refers to crafting an effective instruction, i.e., by providing contextual information, rephrasing query, assigning a role to AI, or changing style, to get optimal output from GenAI platforms like ChatGPT, Gemini, DAL-E, Perplexity, Grok, and others.
+- id: TPQIAI-006 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Prompt generative AI [original name: 70024 ให้คำสั่งกับปัญญาประดิษฐ์เชิงสร้างสรรค์ (Prompt for Generative AI)]
+  paraphrase: Writes prompts for generative AI using zero-shot and few-shot techniques.
+- id: TPQIAI-012 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support word processing work [original name: 70042 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านการประมวลผลคำ (Word Processing)]
+  paraphrase: Uses AI for text tasks such as summarising, translating and grammar checking.
+- id: TPQIAI-013 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support spreadsheet work [original name: 70043 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านตารางคำนวณ (Spreadsheet)]
+  paraphrase: Uses AI to analyse spreadsheet data and to suggest formulas.
+- id: TPQIAI-014 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support presentation work [original name: 70044 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านงานนำเสนอ (Presentation)]
+  paraphrase: Uses AI to produce content for, and help design, presentations.
+- id: TPQIAI-015 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support information search [original name: 70045 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านการค้นหาข้อมูล (Information Search)]
+  paraphrase: Uses AI to search for information, check references and explain what was found.
+- id: TPQIAI-016 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Apply AI tools to specialised tasks [original name: 70051 ประยุกต์ใช้เครื่องมือปัญญาประดิษฐ์สำหรับงานเฉพาะด้าน]
+  paraphrase: Refines generative AI prompts and integrates AI tools into job-specific tasks.
+- id: UNESCO-S-007 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Application skills
+  paraphrase: Builds age-appropriate knowledge of data, AI algorithms and programming with transferable application skills, and critically evaluates and uses free or open-source AI tools, programming libraries and datasets.
+  statements quoted from the source:
+    [UNESCO-S-007-e01] Offer opportunities to strengthen knowledge and skills on data modelling, engineering and analysis: Provide students with task-based learning opportunities to acquire age-appropriate knowledge and skills on datasets, including applying age-appropriate tools or programming languages to acquire, clean and transform data into a suitable format for storing, processing, and analysing databases (e.g. SQL, NoSQL, SparkSQL or Apache Flink).
+    [UNESCO-S-007-e02] Provide opportunities to acquire age-appropriate technical skills in AI programming: Explain examples of AI systems that use different categories of AI algorithms to scaffold students’ age-appropriate understanding of AI algorithms including supervised learning, unsupervised learning and reinforcement learning. This should include how they scrape and process data, how they’re trained, how they function, and the concrete types of algorithms that underlie these categories. Where appropriate, provide students with task-based learning opportunities to cultivate methodological knowledge on selected AI algorithms.
+    [UNESCO-S-007-e03] Encourage students to develop analytical and synthesis skills to leverage open-source datasets and AI tools: Organize problem-based learning to facilitate students’ acquisition of skills to critically evaluate and leverage open-source AI datasets (e.g. MNIST, CIFAR, or ImageNet) and tools from free and/or open-source AI algorithm libraries (e.g. Teachable Machine, PyTorch, or Keras) to address authentic tasks. Drawing on variations of problems, guide students to practise and enhance the transferability of their knowledge and skills on data and algorithms into complex contexts.
+- id: UNESCO-T-008 | source: UNESCO-T | audience: educators, including school teachers
+  name: Application skills
+  paraphrase: Operates AI tools adopted in educational settings proficiently and deepens knowledge of AI technology categories and practical data and algorithm skills suited to the teaching role, applying ethical principles in practice.
+  statements quoted from the source:
+    [UNESCO-T-008-e01] Enrich ‘operation and comparison’ experiences of typical AI tools, supporting teachers to gain experience of main functions and learn operational skills of these tools; guide them to analyse the similarities and differences of common AI techniques (e.g. symbolic, predictive and generative AI), as well as their implications for education.
+    [UNESCO-T-008-e02] Scaffold deepened construction of conceptual knowledge by facilitating teachers’ research-based learning, including on how a selected AI system (such as a large language model) is trained and tested and what typical models, algorithms and datasets are used for the training.
+    [UNESCO-T-008-e03] Support problem-based learning of operational skills in data, algorithms and coding. Based on teachers’ prior knowledge and work responsibilities, design typical problem situations to facilitate teachers’ acquisition of knowledge and operational skills with regard to data, algorithms and coding, as well as their capacity to use them to design AI applications.
+    [UNESCO-T-008-e04] Offer hands-on practice to assess the ‘ethics by design’ of AI tools. Organize teachers to review and modify a specific set of criteria or an instrument used to assess key aspects of ‘ethics by design’; and facilitate teachers to use the adapted criteria or instruments to assess selected AI tools in relation to data security, data privacy, safety for users, accessibility for people with different abilities, biases (including gender discrimination) in data and algorithms, and potential harms for vulnerable groups, etc.
+    [UNESCO-T-008-e05] Proficiently operate commonly used AI tools in daily life and in education; exemplify the typical techniques used by these tools and explain their implications for education.
+    [UNESCO-T-008-e06] Visually represent how selected AI systems work, including how they are trained and tested, as well as the typical models, algorithms, and datasets used.
+    [UNESCO-T-008-e07] Demonstrate transferable knowledge on data, algorithms and coding and apply it to solve problems that are appropriate to their abilities and the remit of their role.
+    [UNESCO-T-008-e08] Critically apply knowledge and skills related to data, training, algorithms and models of AI to assess the ethics rooted in the design of AI tools.
+- id: UZHETH25-003 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: B-1: Using AI to Support Instructional Planning and Preparation
+  paraphrase: Uses AI tools to plan and prepare teaching and to create and adapt materials, integrating them systematically into planning and developing new AI-supported planning approaches while reflecting on instructional quality.
+  statements quoted from the source:
+    [UZHETH25-003-e01] (K) AI use cases that can support instructional planning.
+    [UZHETH25-003-e02] (K) Potential of AI to increase efficiency (fundamentals).
+    [UZHETH25-003-e03] (K) Use of AI in the creation of learning materials and in diverse instructional settings.
+    [UZHETH25-003-e04] (K) Best practices for AI-supported instructional planning.
+    [UZHETH25-003-e05] (K) Implications of AI for the role of educators in lesson preparation and its associated pedagogical impacts.
+    [UZHETH25-003-e06] (S) Use of AI tools to support instructional preparation.
+    [UZHETH25-003-e07] (S) Systematic integration of AI tools into the planning process.
+    [UZHETH25-003-e08] (S) Adaptation of teaching and learning materials with the help of AI.
+    [UZHETH25-003-e09] (S) Development of new methods and approaches for AI-supported instructional planning.
+    [UZHETH25-003-e10] (S) Combination of different AI tools to create integrated planning solutions.
+    [UZHETH25-003-e11] (A) Openness to new technologies in instructional planning.
+    [UZHETH25-003-e12] (A) Interest in streamlining tasks through AI.
+    [UZHETH25-003-e13] (A) Awareness of the added value AI can bring to instructional planning.
+    [UZHETH25-003-e14] (A) Critical reflection on the use of AI to ensure instructional quality.
+    [UZHETH25-003-e15] (A) Willingness to experiment with new AI-supported planning approaches.
+    [UZHETH25-003-e16] (A) Reflection on one’s role as a designer of AI-supported learning environments.
+- id: ZOU25-001 | source: ZOU25 | audience: educators, including school teachers
+  name: Creating AI-generated digital resources
+  paraphrase: Creates or co-creates accurate and ethical digital teaching resources with generative AI by designing and iteratively refining prompts so that the output fits curriculum requirements, learning objectives and student levels.
+  statements quoted from the source:
+    [ZOU25-001-e01] Understands basic functions of GAI tools and their potential in creating educational content
+    [ZOU25-001-e02] Experiments with generating simple resources that align with learning objectives, using basic prompts
+    [ZOU25-001-e03] Designs effective prompts to produce content aligned with specific curriculum needs; refines prompts iteratively
+    [ZOU25-001-e04] Creates complex, tailored resources that accurately align with pedagogical strategies; adapts prompts based on response
+    [ZOU25-001-e05] Leads sessions on using GAI to create digital resources; guides peers in designing effective prompts
+    [ZOU25-001-e06] Innovates by co-creating sophisticated resources with GAI, advancing prompt techniques to enhance learning outcomes

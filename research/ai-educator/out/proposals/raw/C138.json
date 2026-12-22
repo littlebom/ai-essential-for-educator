@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C138",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "7ef4fcb69ebf404101f2ff504f40c35d2575aa89ae4a4e376d35713df275250e",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:55+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 908,
+    "candidatesTokenCount": 228,
+    "totalTokenCount": 1676,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 908
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 228
+     }
+    ],
+    "thoughtsTokenCount": 540,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การออกแบบสถาปัตยกรรมระบบ AI\",\n  \"name_en\": \"AI System Architecture Design\",\n  \"definition_th\": \"สามารถกำหนดโครงสร้างสถาปัตยกรรมระบบ AI ที่ขยายขนาดได้ บำรุงรักษาง่าย และนำกลับมาใช้ใหม่ได้ ครอบคลุมชั้นข้อมูล อัลกอริทึม แบบจำลอง และส่วนต่อประสานแอปพลิเคชัน รวมถึงสร้างต้นแบบระบบ AI โดยใช้ชุดข้อมูล เครื่องมือเขียนโปรแกรม และทรัพยากรการคำนวณอย่างสอดคล้องกับคุณค่าที่ยึดมนุษย์เป็นศูนย์กลางและหลักจริยธรรม\",\n  \"definition_en\": \"Can configure a scalable, maintainable, and reusable AI system architecture across data, algorithm, model, and application-interface layers, and build a prototype AI system using datasets, programming tools, and computing resources while applying human-centred values and ethical principles.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การออกแบบสถาปัตยกรรมระบบ AI",
+    "name_en": "AI System Architecture Design",
+    "definition_th": "สามารถกำหนดโครงสร้างสถาปัตยกรรมระบบ AI ที่ขยายขนาดได้ บำรุงรักษาง่าย และนำกลับมาใช้ใหม่ได้ ครอบคลุมชั้นข้อมูล อัลกอริทึม แบบจำลอง และส่วนต่อประสานแอปพลิเคชัน รวมถึงสร้างต้นแบบระบบ AI โดยใช้ชุดข้อมูล เครื่องมือเขียนโปรแกรม และทรัพยากรการคำนวณอย่างสอดคล้องกับคุณค่าที่ยึดมนุษย์เป็นศูนย์กลางและหลักจริยธรรม",
+    "definition_en": "Can configure a scalable, maintainable, and reusable AI system architecture across data, algorithm, model, and application-interface layers, and build a prototype AI system using datasets, programming tools, and computing resources while applying human-centred values and ethical principles.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

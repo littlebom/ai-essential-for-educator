@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C142",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "42f43409407b44dd87dd3c6b4e6b74a0d6bb3cd4fc475803a1b1c49c6d859ae7",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:28:13+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 945,
+    "candidatesTokenCount": 166,
+    "totalTokenCount": 1610,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 945
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 166
+     }
+    ],
+    "thoughtsTokenCount": 499,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การปรับโครงสร้างหลักสูตรด้วย AI\",\n  \"name_en\": \"AI-Enhanced Curriculum Reconstruction\",\n  \"definition_th\": \"ระบุเป้าหมายการสอนและมาตรฐานผลสัมฤทธิ์ที่แนวปฏิบัติการสอนด้วย AI และดิจิทัลสามารถส่งเสริมได้ และปรับโครงสร้างเป้าหมาย เนื้อหา และวิธีการของหลักสูตร รวมถึงการเรียนรู้แบบเฉพาะบุคคลโดยใช้ข้อมูลการเรียนรู้ของผู้เรียน\",\n  \"definition_en\": \"Identify instructional goals and achievement standards that AI-digital teaching practices can support, and reconstruct curriculum goals, content, and methods, including personalised learning based on student learning data.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การปรับโครงสร้างหลักสูตรด้วย AI",
+    "name_en": "AI-Enhanced Curriculum Reconstruction",
+    "definition_th": "ระบุเป้าหมายการสอนและมาตรฐานผลสัมฤทธิ์ที่แนวปฏิบัติการสอนด้วย AI และดิจิทัลสามารถส่งเสริมได้ และปรับโครงสร้างเป้าหมาย เนื้อหา และวิธีการของหลักสูตร รวมถึงการเรียนรู้แบบเฉพาะบุคคลโดยใช้ข้อมูลการเรียนรู้ของผู้เรียน",
+    "definition_en": "Identify instructional goals and achievement standards that AI-digital teaching practices can support, and reconstruct curriculum goals, content, and methods, including personalised learning based on student learning data.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

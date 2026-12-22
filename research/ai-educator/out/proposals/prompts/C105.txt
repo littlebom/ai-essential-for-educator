@@ -1,0 +1,12 @@
+CLUSTER C105 (1 item)
+
+- id: SAIL26-017 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI in Projects
+  paraphrase: Recognises what AI projects are for, contributes to simple ones, and assesses how human-centred design shapes them.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C021 (2 items): Engage with AI 1: Recognise AI’s role and influence in different contexts.; Engagement with AI

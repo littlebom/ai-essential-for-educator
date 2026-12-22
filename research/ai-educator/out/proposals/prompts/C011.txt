@@ -1,0 +1,30 @@
+CLUSTER C011 (7 items)
+
+- id: GAICSTR25-005 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Assessment (GAS)
+  paraphrase: Uses generative AI to facilitate assessment and student self-assessment, designs assessment methods, and evaluates student learning in generative-AI-supported environments.
+- id: INSAARD26-012 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI-Enhanced Pedagogical Transformation [original name: การเปลี่ยนแปลงการสอนด้วยปัญญาประดิษฐ์]
+  paraphrase: Uses AI to develop new forms of learning and to foster analytical thinking and problem solving, and is ready to use AI to raise the quality of future learning management.
+- id: TAICS24-003 | source: TAICS24 | audience: educators, including school teachers
+  name: AI assessment (AIA)
+  paraphrase: Uses and chooses AI tools for assessment for learning and student self-assessment, and designs and carries out assessment of student learning in AI-based environments.
+- id: UNESCO-T-014 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI-enhanced pedagogical innovation
+  paraphrase: Assesses critically AI's impact on teaching, learning and assessment, plans and facilitates AI-immersed learning scenarios for subject-specific or interdisciplinary learning, and uses data and feedback to keep exploring student-centred pedagogical innovation.
+- id: UZHETH25-006 | source: UZHETH25 | audience: university lecturers in education
+  name: B-4: Applying AI in Assessment
+  paraphrase: Uses AI tools to design, conduct and evaluate assessments, considers what AI means for existing assessment formats, and adapts assessment strategies to new conditions.
+- id: YOON26-007 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital-Based Designing Evaluation Competency
+  paraphrase: Analyses learner and teaching-learning data with AI-digital tools to plan evaluation strategies and select or develop evaluation methods and tools suited to the learning goals and the learners.
+- id: ZOU25-007 | source: ZOU25 | audience: educators, including school teachers
+  name: Designing and implementing AI-enhanced assessment
+  paraphrase: Designs and carries out assessments that take generative AI into account, such as creative, contextual, authentic, staged and in-class tasks and tasks in which students use and critically analyse generative AI tools.
+
+NEARBY CLUSTERS (names of their items only)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency

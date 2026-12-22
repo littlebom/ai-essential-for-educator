@@ -1,0 +1,13 @@
+SKILL C030
+name (Thai): การจำแนกประเภทของ AI
+definition (Thai): แยก AI ออกจากระบบที่ไม่ใช่ AI และเปรียบเทียบประเภทหลักของ AI จุดแข็ง ข้อจำกัด และการใช้งานที่เหมาะสม
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: SAIL26-007 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Types of AI
+  paraphrase: Tells AI from non-AI systems and compares the main kinds of AI, their strengths, limits and suitable uses.
+- id: TPQIAI-002 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Classify types of artificial intelligence [original name: 70012 จำแนกประเภทของปัญญาประดิษฐ์]
+  paraphrase: Distinguishes narrow, general and super AI.

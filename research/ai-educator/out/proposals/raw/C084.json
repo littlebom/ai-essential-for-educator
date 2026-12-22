@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C084",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "9c2f12bde5e18911fba641db5dcab13188d0e3b8769772be7b2d72037b13e23e",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:16+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 884,
+    "candidatesTokenCount": 140,
+    "totalTokenCount": 1512,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 884
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 140
+     }
+    ],
+    "thoughtsTokenCount": 488,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การคิดเชิงวิสัยทัศน์ด้าน AI\",\n  \"name_en\": \"AI Visionary Thinking\",\n  \"definition_th\": \"สามารถมองเห็นภาพอนาคตว่า generative AI จะช่วยพัฒนาการจัดการศึกษาและผลลัพธ์ทางการเรียนรู้ได้อย่างมีนัยสำคัญ และกำหนดทิศทางการนำ AI มาใช้ได้อย่างเหมาะสม\",\n  \"definition_en\": \"Envision how generative AI can substantially improve educational practices and outcomes, and set a clear direction for its adoption.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การคิดเชิงวิสัยทัศน์ด้าน AI",
+    "name_en": "AI Visionary Thinking",
+    "definition_th": "สามารถมองเห็นภาพอนาคตว่า generative AI จะช่วยพัฒนาการจัดการศึกษาและผลลัพธ์ทางการเรียนรู้ได้อย่างมีนัยสำคัญ และกำหนดทิศทางการนำ AI มาใช้ได้อย่างเหมาะสม",
+    "definition_en": "Envision how generative AI can substantially improve educational practices and outcomes, and set a clear direction for its adoption.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

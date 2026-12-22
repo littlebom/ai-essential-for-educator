@@ -1,0 +1,125 @@
+{
+ "unit": "C067",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "c7ce31db27d6cf329bbe0e67a3d78409577eeefcd2a7727e26ca16bffb2a176e",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:01:20+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1340,
+    "candidatesTokenCount": 853,
+    "totalTokenCount": 3398,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1340
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 853
+     }
+    ],
+    "thoughtsTokenCount": 1205,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุงานบริหารประจำที่สามารถใช้เครื่องมือ AI ช่วยทำงานอัตโนมัติได้ เช่น การจัดตารางเวลา การรายงานการเข้าเรียน และการสื่อสารพื้นฐาน\",\n      \"text_en\": \"Identify routine administrative tasks, such as scheduling, attendance reporting, and basic communications, that AI tools can automate.\",\n      \"source_items\": [\"DEMATTHEWS26-026\"],\n      \"evidence\": [\"DEMATTHEWS26-026-e01\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีที่เครื่องมือ AI ช่วยสนับสนุนการติดตามการปฏิบัติตามกฎระเบียบ การจัดทำงบประมาณ และการจัดสรรทรัพยากร\",\n      \"text_en\": \"Explain how AI tools support compliance tracking, budgeting, and resource allocation in educational administration.\",\n      \"source_items\": [\"DEMATTHEWS26-027\"],\n      \"evidence\": [\"DEMATTHEWS26-027-e01\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI ในการทำงานบริหารประจำแบบอัตโนมัติ เช่น การจัดตารางเวลา การรายงานการเข้าเรียน และการสื่อสารพื้นฐาน\",\n      \"text_en\": \"Use AI tools to automate routine administrative tasks such as scheduling, attendance reporting, and basic communications.\",\n      \"source_items\": [\"DEMATTHEWS26-026\"],\n      \"evidence\": [\"DEMATTHEWS26-026-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI เพื่อสนับสนุนการติดตามการปฏิบัติตามกฎระเบียบ การจัดทำงบประมาณ และการจัดสรรทรัพยากร\",\n      \"text_en\": \"Utilize AI tools to support compliance tracking, budgeting, and resource allocation.\",\n      \"source_items\": [\"DEMATTHEWS26-027\"],\n      \"evidence\": [\"DEMATTHEWS26-027-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"บูรณาการเครื่องมือ Generative AI เข้ากับกระบวนการบริหารงานประจำวันเพื่อเพิ่มผลิตภาพและประสิทธิภาพ\",\n      \"text_en\": \"Integrate generative AI tools into daily administrative processes to improve productivity and efficiency.\",\n      \"source_items\": [\"EDUCAUSE24-031\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดรับการนำเครื่องมือ AI มาใช้เพื่อลดภาระงานบริหารประจำและเพิ่มประสิทธิภาพในการปฏิบัติงาน\",\n      \"text_en\": \"Be open to adopting AI tools to streamline routine administrative tasks and improve operational efficiency.\",\n      \"source_items\": [\"DEMATTHEWS26-026\", \"EDUCAUSE24-031\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของ AI ในการสนับสนุนการติดตามการปฏิบัติตามกฎระเบียบ การจัดทำงบประมาณ และการจัดสรรทรัพยากรอย่างแม่นยำ\",\n      \"text_en\": \"Value the role of AI in supporting accurate compliance tracking, budgeting, and resource allocation.\",\n      \"source_items\": [\"DEMATTHEWS26-027\"],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "ระบุงานบริหารประจำที่สามารถใช้เครื่องมือ AI ช่วยทำงานอัตโนมัติได้ เช่น การจัดตารางเวลา การรายงานการเข้าเรียน และการสื่อสารพื้นฐาน",
+      "text_en": "Identify routine administrative tasks, such as scheduling, attendance reporting, and basic communications, that AI tools can automate.",
+      "source_items": [
+       "DEMATTHEWS26-026"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-026-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีที่เครื่องมือ AI ช่วยสนับสนุนการติดตามการปฏิบัติตามกฎระเบียบ การจัดทำงบประมาณ และการจัดสรรทรัพยากร",
+      "text_en": "Explain how AI tools support compliance tracking, budgeting, and resource allocation in educational administration.",
+      "source_items": [
+       "DEMATTHEWS26-027"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-027-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI ในการทำงานบริหารประจำแบบอัตโนมัติ เช่น การจัดตารางเวลา การรายงานการเข้าเรียน และการสื่อสารพื้นฐาน",
+      "text_en": "Use AI tools to automate routine administrative tasks such as scheduling, attendance reporting, and basic communications.",
+      "source_items": [
+       "DEMATTHEWS26-026"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-026-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI เพื่อสนับสนุนการติดตามการปฏิบัติตามกฎระเบียบ การจัดทำงบประมาณ และการจัดสรรทรัพยากร",
+      "text_en": "Utilize AI tools to support compliance tracking, budgeting, and resource allocation.",
+      "source_items": [
+       "DEMATTHEWS26-027"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-027-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "บูรณาการเครื่องมือ Generative AI เข้ากับกระบวนการบริหารงานประจำวันเพื่อเพิ่มผลิตภาพและประสิทธิภาพ",
+      "text_en": "Integrate generative AI tools into daily administrative processes to improve productivity and efficiency.",
+      "source_items": [
+       "EDUCAUSE24-031"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดรับการนำเครื่องมือ AI มาใช้เพื่อลดภาระงานบริหารประจำและเพิ่มประสิทธิภาพในการปฏิบัติงาน",
+      "text_en": "Be open to adopting AI tools to streamline routine administrative tasks and improve operational efficiency.",
+      "source_items": [
+       "DEMATTHEWS26-026",
+       "EDUCAUSE24-031"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของ AI ในการสนับสนุนการติดตามการปฏิบัติตามกฎระเบียบ การจัดทำงบประมาณ และการจัดสรรทรัพยากรอย่างแม่นยำ",
+      "text_en": "Value the role of AI in supporting accurate compliance tracking, budgeting, and resource allocation.",
+      "source_items": [
+       "DEMATTHEWS26-027"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

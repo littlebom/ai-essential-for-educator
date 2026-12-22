@@ -1,0 +1,20 @@
+SKILL C067
+name (Thai): การใช้ AI ในงานบริหารและงานปฏิบัติการ
+definition (Thai): นำเครื่องมือ AI มาใช้ในงานบริหารประจำ เช่น ตารางเวลา รายงาน การสื่อสารพื้นฐาน งบประมาณ และการจัดสรรทรัพยากร เพื่อเพิ่มประสิทธิภาพ
+placed under: education officers; education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: DEMATTHEWS26-026 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Automate routine tasks (scheduling, attendance, basic communications)
+  paraphrase: Automates routine administrative tasks such as scheduling, attendance reporting and basic communications with AI.
+  statements quoted from the source:
+    [DEMATTHEWS26-026-e01] Automate routine tasks such as scheduling, attendance reporting, and basic communications
+- id: DEMATTHEWS26-027 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: use AI for compliance tracking, budgeting, and resource allocation
+  paraphrase: Uses AI tools to support compliance tracking, budgeting and resource allocation.
+  statements quoted from the source:
+    [DEMATTHEWS26-027-e01] Utilize AI tools to support compliance tracking, budgeting, and resource allocations
+- id: EDUCAUSE24-031 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Integration into Administrative Processes
+  paraphrase: Builds generative AI tools into daily administrative work and finds ways they raise productivity and efficiency.

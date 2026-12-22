@@ -1,0 +1,30 @@
+CLUSTER C010 (7 items)
+
+- id: EDUCAUSE24-005 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Assessment of AI Impact
+  paraphrase: Evaluates how AI affects own learning and research results, recognising both gains and the limits or biases of AI applications.
+- id: EDUCAUSE24-017 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Assessment of AI Impact
+  paraphrase: Evaluates how AI affects own teaching and research results, recognising both gains and the limits or biases of AI applications.
+- id: INSAARD26-001 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Human Agency [original name: การมีอำนาจในการตัดสินใจและกำกับการใช้ AI ของมนุษย์]
+  paraphrase: Recognises that AI supports rather than replaces the teacher, and uses own judgement when weighing AI advice and deciding how to use AI in an educational context.
+- id: PINGMUANG26-001 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Recognition
+  paraphrase: Recognises what AI can offer, why it matters for teaching and learning, and what its limits are, and checks AI-produced results before using them.
+- id: SAIL26-011 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Transparency
+  paraphrase: Knows that AI output can be inaccurate and checks it, and explains why transparency, explainability and accountability matter and how to strengthen them.
+- id: UNESCO-S-001 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Human agency
+  paraphrase: Recognises that AI is human-led and that its creators' decisions shape its impact on human rights, human–AI interaction, lives and societies, and understands why human agency and human control must be protected throughout the design, provision and use of AI.
+- id: UNESCO-T-001 | source: UNESCO-T | audience: educators, including school teachers
+  name: Human agency
+  paraphrase: Recognises that AI is human-led and that its creators' decisions affect human autonomy and rights, and protects human agency when evaluating and using AI tools.
+
+NEARBY CLUSTERS (names of their items only)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)

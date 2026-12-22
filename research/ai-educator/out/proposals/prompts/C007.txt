@@ -1,0 +1,39 @@
+CLUSTER C007 (10 items)
+
+- id: AILIT26-013 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.
+  paraphrase: Selects a suitable AI approach, such as rule-based or machine learning, by comparing how different systems work and what each does well.
+- id: AILLF26-003 | source: AILLF26 | audience: education administrators and leaders
+  name: Ethical Sensitivity
+  paraphrase: Recognises and evaluates the ethical risks of AI systems, including algorithmic bias, privacy, explainability, accountability, surveillance and academic integrity.
+- id: DEMATTHEWS26-014 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: evaluate AI tools for pedagogy, relevance, bias, and data privacy
+  paraphrase: Evaluates AI tools regularly for pedagogical soundness, instructional relevance, algorithmic bias and data privacy.
+- id: EDUCAUSE24-006 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Ethical Evaluation
+  paraphrase: Considers the ethics of AI use in academic work, including privacy, data security and algorithmic bias.
+- id: EDUCAUSE24-018 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Ethical Evaluation
+  paraphrase: Considers the ethics of AI use in academic work, including privacy, data security and algorithmic bias.
+- id: EDUCAUSE24-030 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Ethical Evaluation
+  paraphrase: Weighs the ethical implications of generative AI in higher education, including privacy, data security and bias.
+- id: SAIL26-026 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Risks of AI Systems
+  paraphrase: Identifies and assesses the risks of AI systems, such as privacy, security, fraud, misuse, data handling and intellectual property.
+- id: TPQIAI-020 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Select AI technologies [original name: 70071 เลือกใช้เทคโนโลยีปัญญาประดิษฐ์]
+  paraphrase: Analyses, compares and evaluates AI technologies in order to choose among them.
+- id: YOON26-008 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Technology Evaluation, Selection, and Development Competency
+  paraphrase: Explores and assesses AI-digital technologies, data, services and content for educational suitability, selects those that fit the learning goals and learners, and revises them to align with instructional goals.
+- id: ZOU25-002 | source: ZOU25 | audience: educators, including school teachers
+  name: Selecting AI-generated digital resources
+  paraphrase: Evaluates and selects AI-generated resources that are accurate, free from bias, aligned with the curriculum and suited to students' needs and preferences.
+
+NEARBY CLUSTERS (names of their items only)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C145 (1 item): Modifying AI-generated digital resources
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)

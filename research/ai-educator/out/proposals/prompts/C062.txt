@@ -1,0 +1,12 @@
+CLUSTER C062 (1 item)
+
+- id: DEMATTHEWS26-018 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: provide targeted training in ethical AI, data literacy, and instructional applications
+  paraphrase: Provides targeted training for staff on ethical AI use, data literacy and instructional applications of AI.
+
+NEARBY CLUSTERS (names of their items only)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C014 (5 items): Integration into Learning; Differentiating professional development; B-2: Personalization and Differentiation through AI; AI–Digital-Based Personalized Learning Design Competency; Differentiation and personalisation
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules

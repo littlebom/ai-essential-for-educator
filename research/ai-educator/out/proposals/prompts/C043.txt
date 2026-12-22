@@ -1,0 +1,12 @@
+CLUSTER C043 (1 item)
+
+- id: AILIT26-015 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Manage AI 4: Monitor and evaluate AI use throughout a problem-solving process.
+  paraphrase: Tracks AI use during problem solving against success criteria and adjusts human and AI roles or corrects outputs when results fall short.
+
+NEARBY CLUSTERS (names of their items only)
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C095 (1 item): Metacognitive Monitoring (Monitor)
+- C058 (1 item): monitor and adapt AI usage based on feedback, evolving needs, and new innovations
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)

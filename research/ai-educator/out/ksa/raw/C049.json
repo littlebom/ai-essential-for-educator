@@ -1,0 +1,141 @@
+{
+ "unit": "C049",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "fd397ebfe6d7da401f3d6d020512dcb3891bf062c781a626067c8fe591283c8b",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:59:34+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1725,
+    "candidatesTokenCount": 999,
+    "totalTokenCount": 4316,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1725
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 999
+     }
+    ],
+    "thoughtsTokenCount": 1592,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายบทบาทที่เกื้อกูลกันระหว่างความสามารถในการวิเคราะห์ของ AI กับการใช้เหตุผลเชิงจริยธรรมของมนุษย์ในการบริหารสถานศึกษา\",\n      \"text_en\": \"Explain the complementary roles of AI analytical capacity and human ethical reasoning in educational leadership.\",\n      \"source_items\": [\"IJEM26-003\"],\n      \"evidence\": [\"IJEM26-003-e02\", \"IJEM26-003-e07\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุมิติของภาวะผู้นำที่ระบบ AI ไม่สามารถทดแทนได้ เช่น ความเห็นอกเห็นใจ การตระหนักรู้เชิงบริบท และวิจารณญาณเชิงจริยธรรม\",\n      \"text_en\": \"Identify leadership dimensions, such as empathy, contextual awareness, and ethical judgment, that AI systems cannot replicate.\",\n      \"source_items\": [\"IJEM26-003\"],\n      \"evidence\": [\"IJEM26-003-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายเหตุผลที่ AI ทำหน้าที่เป็นเครื่องมือสนับสนุนมากกว่าการทดแทนการตัดสินใจของมนุษย์\",\n      \"text_en\": \"Describe why AI functions as a supportive tool rather than a substitute for human decision-making.\",\n      \"source_items\": [\"IJEM26-003\"],\n      \"evidence\": [\"IJEM26-003-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ตีความผลลัพธ์เชิงอัลกอริทึมจากระบบ AI เพื่อใช้ประกอบการตัดสินใจของสถานศึกษา\",\n      \"text_en\": \"Interpret algorithmic outputs from AI systems to inform institutional decisions.\",\n      \"source_items\": [\"AILLF26-007\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ผสานข้อมูลเชิงลึกจาก AI เข้ากับข้อมูลเชิงบริบทและข้อมูลเชิงคุณภาพในการตัดสินใจเชิงบริหาร\",\n      \"text_en\": \"Combine AI-generated insights with contextual and qualitative information when making administrative decisions.\",\n      \"source_items\": [\"AILLF26-009\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้วิจารณญาณของมนุษย์ในการประเมินผลการวิเคราะห์ข้อมูลและข้อมูลเชิงลึกจาก AI ก่อนนำไปปฏิบัติ\",\n      \"text_en\": \"Apply human judgment to evaluate all AI-generated data analyses and insights before acting.\",\n      \"source_items\": [\"DEMATTHEWS26-023\"],\n      \"evidence\": [\"DEMATTHEWS26-023-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบต่อการตัดสินใจเชิงบริหารขั้นสุดท้ายแม้จะใช้ผลการวิเคราะห์จาก AI ประกอบการพิจารณา\",\n      \"text_en\": \"Take responsibility for final administrative decisions even when using AI-generated analyses.\",\n      \"source_items\": [\"IJEM26-003\"],\n      \"evidence\": [\"IJEM26-003-e08\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มีวิจารณญาณในการใช้ระบบ AI โดยไม่ยอมรับผลลัพธ์จากอัลกอริทึมอย่างปราศจากการไตร่ตรอง\",\n      \"text_en\": \"Be critical when engaging with AI systems rather than accepting algorithmic outputs uncritically.\",\n      \"source_items\": [\"IJEM26-003\", \"DEMATTHEWS26-023\"],\n      \"evidence\": [\"IJEM26-003-e08\", \"DEMATTHEWS26-023-e01\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายบทบาทที่เกื้อกูลกันระหว่างความสามารถในการวิเคราะห์ของ AI กับการใช้เหตุผลเชิงจริยธรรมของมนุษย์ในการบริหารสถานศึกษา",
+      "text_en": "Explain the complementary roles of AI analytical capacity and human ethical reasoning in educational leadership.",
+      "source_items": [
+       "IJEM26-003"
+      ],
+      "evidence": [
+       "IJEM26-003-e02",
+       "IJEM26-003-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุมิติของภาวะผู้นำที่ระบบ AI ไม่สามารถทดแทนได้ เช่น ความเห็นอกเห็นใจ การตระหนักรู้เชิงบริบท และวิจารณญาณเชิงจริยธรรม",
+      "text_en": "Identify leadership dimensions, such as empathy, contextual awareness, and ethical judgment, that AI systems cannot replicate.",
+      "source_items": [
+       "IJEM26-003"
+      ],
+      "evidence": [
+       "IJEM26-003-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายเหตุผลที่ AI ทำหน้าที่เป็นเครื่องมือสนับสนุนมากกว่าการทดแทนการตัดสินใจของมนุษย์",
+      "text_en": "Describe why AI functions as a supportive tool rather than a substitute for human decision-making.",
+      "source_items": [
+       "IJEM26-003"
+      ],
+      "evidence": [
+       "IJEM26-003-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ตีความผลลัพธ์เชิงอัลกอริทึมจากระบบ AI เพื่อใช้ประกอบการตัดสินใจของสถานศึกษา",
+      "text_en": "Interpret algorithmic outputs from AI systems to inform institutional decisions.",
+      "source_items": [
+       "AILLF26-007"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ผสานข้อมูลเชิงลึกจาก AI เข้ากับข้อมูลเชิงบริบทและข้อมูลเชิงคุณภาพในการตัดสินใจเชิงบริหาร",
+      "text_en": "Combine AI-generated insights with contextual and qualitative information when making administrative decisions.",
+      "source_items": [
+       "AILLF26-009"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้วิจารณญาณของมนุษย์ในการประเมินผลการวิเคราะห์ข้อมูลและข้อมูลเชิงลึกจาก AI ก่อนนำไปปฏิบัติ",
+      "text_en": "Apply human judgment to evaluate all AI-generated data analyses and insights before acting.",
+      "source_items": [
+       "DEMATTHEWS26-023"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-023-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบต่อการตัดสินใจเชิงบริหารขั้นสุดท้ายแม้จะใช้ผลการวิเคราะห์จาก AI ประกอบการพิจารณา",
+      "text_en": "Take responsibility for final administrative decisions even when using AI-generated analyses.",
+      "source_items": [
+       "IJEM26-003"
+      ],
+      "evidence": [
+       "IJEM26-003-e08"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "มีวิจารณญาณในการใช้ระบบ AI โดยไม่ยอมรับผลลัพธ์จากอัลกอริทึมอย่างปราศจากการไตร่ตรอง",
+      "text_en": "Be critical when engaging with AI systems rather than accepting algorithmic outputs uncritically.",
+      "source_items": [
+       "IJEM26-003",
+       "DEMATTHEWS26-023"
+      ],
+      "evidence": [
+       "IJEM26-003-e08",
+       "DEMATTHEWS26-023-e01"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

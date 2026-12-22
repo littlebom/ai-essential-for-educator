@@ -1,0 +1,83 @@
+import csv, sys, collections
+p=sys.argv[1]
+rows=list(csv.DictReader(open(p,encoding='utf-8'))); cols=list(rows[0].keys())
+D='2026-12-15'; T='tbd (owner)'
+new=[
+ dict(id='ALQASHI26',title='درجة ممارسة المشرفين التربويين لاستراتيجيات التحوّل الرقمي وتطبيقات الذكاء الاصطناعي وتحدّياتها في ضوء الاستراتيجيات الأردنية (2022-2027) [Degree to which educational supervisors practise digital transformation strategies and AI applications, Jordan]',
+  publisher='Yousef Shaher Al-Qashi; Palestinian Journal for Open Learning & e-Learning 1(21), Al-Quds Open University',year='2026',version='vol. 1 no. 21 (2026); doi 10.33977/0280-014-021-006',
+  landing_url='https://journals.qou.edu/index.php/jropenres/article/view/5314',file_url='https://journals.qou.edu/index.php/jropenres/article/view/5314/3520',
+  licence='CC BY 4.0 stated on article page; the same page also says journal approval is needed to republish or translate',family='research',role=T,
+  audience='educational supervisors (Jordan)',method='survey of 325 supervisors with a 27-item questionnaire in two domains; semi-structured interviews with 6 computer supervisors',accessed=D,status='partial',
+  expected_items='27 questionnaire items in 2 domains (digital transformation strategies; AI applications), stated in abstract; item wording not seen',
+  note='Claude proposal: candidate core for occupation 3 (supervisors) if the 27 items are printed in the article. Only source found whose instrument was written for educational supervisors. Article in Arabic; abstract page opened, PDF not opened. Items describe practice (what supervisors do), not a competency framework. Licence statement on the page is internally inconsistent.',
+  verbatim_ok='no (proposed: page asks for journal approval to translate)'),
+ dict(id='RAMMON25',title='ChatGPT: บทบาท ประโยชน์ และการประยุกต์ใช้กับศึกษานิเทศก์',publisher='จริยา รัมมนต์ (สำนักงานคณะกรรมการการอาชีวศึกษา); วารสารวิจัยและนวัตกรรมการอาชีวศึกษา 9(2), 172-179',year='2025',version='ปีที่ 9 ฉบับที่ 2 ก.ค.-ธ.ค. 2568; เผยแพร่ 7 ธ.ค. 2025; บทความวิชาการ',
+  landing_url='https://so06.tci-thaijo.org/index.php/ve-irj/article/view/282086',file_url='',licence='CC BY-NC-ND 4.0 (stated on article page)',family='research',role=T,
+  audience='ศึกษานิเทศก์ (ไทย)',method='qualitative synthesis of documents, research and articles',accessed=D,status='partial',
+  expected_items='6 roles, 8 benefits, 5 application approaches (counted by Claude from the abstract); no competency list',
+  note='Claude proposal: reference for occupation 3. Written for Thai supervisors, but lists uses of one product (ChatGPT), not competencies; one author, document synthesis. ND licence: no stored text or translation. Full text not opened.',
+  verbatim_ok='no (proposed: NoDerivatives)'),
+ dict(id='WISETSOMBUT24',title='Artificial Intelligence (AI) : With the Modern Supervision Model',publisher='Budsakorn Wisetsombut, Jomphong Mongkhonvanit, Pallop Piriyasurawong, Prachyanun Nilsook; Journal of Buddhist Education and Research (JBER) 10(4)',year='2024',version='Vol. 10 No. 4 (October-December 2024)',
+  landing_url='https://so06.tci-thaijo.org/index.php/jber/article/view/279140',file_url='',licence='not read yet',family='research',role=T,
+  audience='ผู้นิเทศการสอน (ไทย)',method='document study; proposes a supervision model',accessed=D,status='partial',
+  expected_items='0 competencies; 6-step AI supervision model and 6 areas of teacher support (abstract)',
+  note='Claude proposal: reference for occupation 3. A process model (analysis, planning, media and tools, implementation, follow-up, reporting and reflection), not a competency list (criterion 2). Full text not opened.',
+  verbatim_ok='pending'),
+ dict(id='PANNASAN26',title='แนวทางการบริหารงานนิเทศการจัดการเรียนรู้โดยใช้ปัญญาประดิษฐ์ สำหรับผู้บริหารสถานศึกษายุคใหม่ สังกัดสำนักงานเขตพื้นที่การศึกษาประถมศึกษาเชียงราย เขต 2',publisher='พรธิวา ปันนะสาร, สุวดี อุปปินใจ, ไพรภ รัตนชูวงศ์; วารสารครุทรรศน์ 6(2)',year='2026',version='ปีที่ 6 ฉบับที่ 2 พ.ค.-ส.ค. 2569; เผยแพร่ 22 ส.ค. 2026',
+  landing_url='https://so06.tci-thaijo.org/index.php/JER/article/view/292182',file_url='',licence='not read yet',family='research',role=T,
+  audience='ผู้บริหารสถานศึกษา (งานนิเทศภายใน); กลุ่มตัวอย่างรวมศึกษานิเทศก์และครู',method='questionnaire, 310 respondents; focus group of 7 experts',accessed=D,status='partial',
+  expected_items='5 areas of guidelines (abstract); number of guideline statements not seen',
+  note='Claude proposal: reference for occupations 3 and 4. Guidelines for managing AI-supported supervision in five areas (joint planning, pre-supervision knowledge, conducting supervision, morale, evaluation); written for school administrators, not supervisors. Full text not opened.',
+  verbatim_ok='pending'),
+ dict(id='AICE',title='AICE Framework: Advancing Instructional Capacity with Educators through AI',publisher='Colleague AI research team, University of Washington',year='not stated on page',version='web page (Colleague AI Help Center); no version or date seen',
+  landing_url='https://docs.colleague.ai/docs/Badge/AICE%20Framework/',file_url='',licence='not stated on the part of the page read',family='professional',role=T,
+  audience='educators (K-12); page names coaches and system leaders as users of the framework',method='not described on the part read; builds on UNESCO AI CFT and Stanford Teaching Commons AI literacy framework',accessed=D,status='partial',
+  expected_items='4 dimensions (Functional, Content, Pedagogical, Ethical); 11 competencies (F1-F2, C1-C3, P1-P3, E1-E3), counted by Claude on the page',
+  note='Claude proposal: reference, or core for occupation 2 (educators) if the owner wants it. Not written for supervisors: coaches are named only as people who would use it. Published by the team behind a commercial product (Colleague AI) and tied to its badge; first 7,000 characters of the page read.',
+  verbatim_ok='pending'),
+ dict(id='AIEDU-RF2',title='AI Readiness Framework, Version 2.0',publisher='aiEDU: The AI Education Project',year='2025',version='Version 2.0 (first version October 2024)',
+  landing_url='https://www.aiedu.org/ai-readiness-framework-new',file_url='',licence='"©2025 aiEDU | All Rights Reserved." (page footer)',family='professional',role=T,
+  audience='students, educators, school leaders, school districts (US K-12)',method='stakeholder interviews and an educator survey (per press coverage, not verified); v2.0 adds Burning Glass Institute research',accessed=D,status='partial',
+  expected_items='4 components: Student Competencies, Educator Competencies, rubric for School Leaders, rubric for School Districts (stated on page); item counts not seen',
+  note='Claude proposal: candidate core. The district rubric is the nearest fit found for occupation 1 (education officers in district or central offices); the school-leader rubric fits occupation 4; educator competencies fit occupation 2. Download is behind a form that asks for personal details: Claude did not submit it; owner would need to obtain and place the file. All rights reserved: names and locators only.',
+  verbatim_ok='no (proposed: all rights reserved)'),
+ dict(id='UNESCO-CS22',title='Artificial intelligence and digital transformation: competencies for civil servants',publisher='UNESCO; Broadband Commission for Sustainable Development, Working Group on AI Capacity Building',year='2022',version='launched September 2022',
+  landing_url='https://broadbandcommission.org/working-groups/ai-capacity-building/',file_url='https://unesdoc.unesco.org/ark:/48223/pf0000383325',licence='not read yet (UNESDOC record did not load past its cookie notice)',family='international',role=T,
+  audience='civil servants (all sectors, not education-specific)',method='interviews with policymakers, global and regional expert consultations, review of international practice (working group page)',accessed=D,status='partial',
+  expected_items='3 competency domains and 9 recommendations (working group page); search summary reports 14 competencies and 5 attitudes at 3 proficiency levels: not verified on the original',
+  note='Claude proposal: candidate core for occupation 1 (นักวิชาการศึกษา is a civil-service position). AI-specific in title and scope, inside the 2022-2026 window, but not about education work. UNESDOC ark number taken from memory and not confirmed; check before download.',
+  verbatim_ok='pending'),
+ dict(id='OCSC7-26',title='แนวทางขับเคลื่อนการพัฒนาทักษะด้านดิจิทัลของข้าราชการและบุคลากรภาครัฐ: กรอบทักษะ 7 ด้าน',publisher='สำนักงาน ก.พ.',year='2026',version='ก.พ. เห็นชอบ (ข่าว 2 มิ.ย. 2569)',
+  landing_url='https://www.prd.go.th/th/content/category/detail/id/39/iid/508519',file_url='',licence='not read yet',family='national-thai',role=T,
+  audience='ข้าราชการและบุคลากรภาครัฐ',method='not read yet',accessed='',status='pending',
+  expected_items='7 skill areas (search summary of news reports; not verified)',
+  note='Claude proposal: reference (general digital skills, owner rule: core only for AI-specific sources). Known from search summaries of news only; neither the news page nor an OCSC document was opened.',
+  verbatim_ok='pending'),
+ dict(id='QIAN25',title='AI-Integrated Instructional Design in Higher Education: A Systematic Exploration of Tools, Roles, and Challenges',publisher='Qian & Hassan; Contemporary Issues in Technology and Teacher Education (CITE Journal) 25(4)',year='2025',version='volume 25 issue 4',
+  landing_url='https://citejournal.org/volume-25/issue-4-25/general/ai-integrated-instructional-design-in-higher-education-a-systematic-exploration-of-tools-roles-and-challenges/',file_url='https://citejournal.org/wp-content/uploads/2025/09/v25i4general3.pdf',licence='not found on page',family='research',role=T,
+  audience='instructional designers in higher education',method='systematic review (35 studies per search summary; not verified)',accessed=D,status='partial',
+  expected_items='0 itemised competencies; one implications section names AI literacy, data literacy and prompt design',
+  note='Claude proposal: reference for occupation 1. Instructional designers are the nearest international role to the instructional-support part of นักวิชาการศึกษา work. A review of tools, roles and challenges, not a competency list (criterion 2). Authors and study count from search summary; headings and abstract read on the page.',
+  verbatim_ok='pending'),
+ dict(id='KOZAN25',title="Instructional Designers' Integration of Generative Artificial Intelligence into Their Professional Practice",publisher='Kozan et al.; Education Sciences 15(9), 1133 (MDPI)',year='2025',version='doi 10.3390/educsci15091133',
+  landing_url='https://www.mdpi.com/2227-7102/15/9/1133',file_url='',licence='CC BY (stated on article page)',family='research',role=T,
+  audience='professional instructional designers (corporate and higher education)',method='multiple-case study; semi-structured interviews with 6 designers',accessed=D,status='partial',
+  expected_items='0 (no competency list in abstract)',
+  note='Claude proposal: reference for occupation 1. Describes where designers use GenAI and what shapes their attitudes; no itemised competencies (criterion 2). Abstract read.',
+  verbatim_ok='yes (proposed)'),
+ dict(id='AILLF26',title='The AI Literacy Leadership Framework (AILLF): A Framework for AI-Enabled Leadership in Higher Education',publisher='Alaa Mohasseb, Ronel Beukman, Andreas Kanavos; AI 7(9), 328 (MDPI)',year='2026',version='published 26 August 2026; doi 10.3390/ai7090328',
+  landing_url='https://www.mdpi.com/2673-2688/7/9/328',file_url='',licence='CC BY (stated on article page)',family='research',role=T,
+  audience='academic leaders in higher education (UK)',method='study of 52 academic leaders (search summary; not verified)',accessed=D,status='partial',
+  expected_items='4 operational competencies (search summary; not verified on the article)',
+  note='Claude proposal: candidate core for occupation 4 (administrators, higher education), not for occupation 1: it is about leaders, not support staff. Article page opened for title, authors, date and licence; abstract and framework section not read.',
+  verbatim_ok='yes (proposed)'),
+]
+have={r['id'] for r in rows}
+for n in new:
+    assert n['id'] not in have and set(n)==set(cols), (n['id'], set(cols)^set(n))
+    rows.append(n)
+with open(p,'w',encoding='utf-8',newline='') as f:
+    w=csv.DictWriter(f,fieldnames=cols); w.writeheader(); w.writerows(rows)
+print('rows',len(rows),'| added',len(new))
+print('status',dict(collections.Counter(r['status'] for r in rows)))
+print('tbd',sum(r['role']==T for r in rows))

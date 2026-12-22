@@ -1,0 +1,12 @@
+CLUSTER C093 (1 item)
+
+- id: GHAMRAWI25-025 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Engaging stakeholders early
+  paraphrase: Engages stakeholders early and proactively to build trust and align efforts around the school's goals for generative AI.
+
+NEARBY CLUSTERS (names of their items only)
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C054 (1 item): involve diverse stakeholders in selection, design, and refinement
+- C056 (1 item): Co-develop a shared AI vision aligned with school, district, and community values
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C070 (1 item): align operational tools with school improvement goals and district priorities

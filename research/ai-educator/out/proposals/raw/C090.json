@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C090",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "3f69738bd3929d4e6daec97bd9476ee5b0bfb7a5081b5d7860f75b37dedca10d",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:40+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 862,
+    "candidatesTokenCount": 189,
+    "totalTokenCount": 1661,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 862
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 189
+     }
+    ],
+    "thoughtsTokenCount": 610,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสร้างการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในระยะเริ่มต้นสำหรับ AI\",\n  \"name_en\": \"Early Stakeholder Engagement for AI\",\n  \"definition_th\": \"สามารถสร้างการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียอย่างทั่วถึงตั้งแต่ระยะเริ่มต้น เพื่อสร้างการยอมรับและการมีส่วนร่วมในการดำเนินงานหรือโครงการด้าน Generative AI\",\n  \"definition_en\": \"Engages stakeholders early and inclusively to secure their buy-in and participation in generative AI initiatives.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"มีความใกล้เคียงกับกลุ่ม C024 และ C054 ในแง่ของการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสีย แต่กลุ่มนี้เน้นการสร้างการยอมรับและการมีส่วนร่วมตั้งแต่ระยะเริ่มต้น\"\n}",
+   "parsed": {
+    "name_th": "การสร้างการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในระยะเริ่มต้นสำหรับ AI",
+    "name_en": "Early Stakeholder Engagement for AI",
+    "definition_th": "สามารถสร้างการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียอย่างทั่วถึงตั้งแต่ระยะเริ่มต้น เพื่อสร้างการยอมรับและการมีส่วนร่วมในการดำเนินงานหรือโครงการด้าน Generative AI",
+    "definition_en": "Engages stakeholders early and inclusively to secure their buy-in and participation in generative AI initiatives.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": "มีความใกล้เคียงกับกลุ่ม C024 และ C054 ในแง่ของการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสีย แต่กลุ่มนี้เน้นการสร้างการยอมรับและการมีส่วนร่วมตั้งแต่ระยะเริ่มต้น"
+   },
+   "error": ""
+  }
+ ]
+}

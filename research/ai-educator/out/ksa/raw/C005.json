@@ -1,0 +1,226 @@
+{
+ "unit": "C005",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "ee919b21e1136ba1d9b281ef8bf779984137da45035f0afc2d5fc21d26547b95",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:55:55+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 6147,
+    "candidatesTokenCount": 2139,
+    "totalTokenCount": 11491,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 6147
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2139
+     }
+    ],
+    "thoughtsTokenCount": 3205,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายแนวคิดพื้นฐาน ศัพท์ และประเภทของ AI รวมถึงความแตกต่างจากเทคโนโลยีดิจิทัลแบบดั้งเดิม\",\n      \"text_en\": \"Explain basic AI concepts, terminology, and types, including how AI differs from traditional digital technologies.\",\n      \"source_items\": [\n        \"TEDU-AIL26-001\",\n        \"TPQIAI-001\",\n        \"UNESCO-CS22-015\",\n        \"UZHETH25-001\",\n        \"SAIL26-003\",\n        \"SAIL26-006\"\n      ],\n      \"evidence\": [\n        \"TEDU-AIL26-001-e01\",\n        \"UNESCO-CS22-015-e01\",\n        \"UZHETH25-001-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายหลักการทำงานของการเรียนรู้ของเครื่อง โครงข่ายประสาทเทียม และการประมวลผลภาษาธรรมชาติโดยใช้ข้อมูลและอัลกอริทึม\",\n      \"text_en\": \"Describe how machine learning, neural networks, and natural language processing operate using data and algorithms.\",\n      \"source_items\": [\n        \"EDUCAUSE24-001\",\n        \"EDUCAUSE24-013\",\n        \"SAIL26-018\",\n        \"TEDU-AIL26-001\",\n        \"TPQIAI-021\",\n        \"UNESCO-S-003\"\n      ],\n      \"evidence\": [\n        \"TEDU-AIL26-001-e04\",\n        \"TEDU-AIL26-001-e07\",\n        \"UNESCO-S-003-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายว่า Generative AI ใช้ความน่าจะเป็นและรูปแบบของข้อมูลในการสร้างผลลัพธ์โดยไม่มีความเข้าใจหรือเจตนาแบบมนุษย์\",\n      \"text_en\": \"Explain how Generative AI uses probabilities and data patterns to produce outputs without human understanding or intent.\",\n      \"source_items\": [\n        \"AILIT26-002\",\n        \"EDUCAUSE24-025\",\n        \"PINGMUANG26-002\"\n      ],\n      \"evidence\": [\n        \"AILIT26-002-e01\",\n        \"AILIT26-002-e06\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุขอบเขตเทคโนโลยีหลักของ AI พร้อมขีดความสามารถ ข้อจำกัด และบทบาทในบริบททางการศึกษา\",\n      \"text_en\": \"Identify key AI technology areas and their capabilities, limitations, and roles in educational contexts.\",\n      \"source_items\": [\n        \"AILLF26-001\",\n        \"INSAARD26-007\",\n        \"TPQIAI-004\",\n        \"UNESCO-T-003\",\n        \"YOON26-001\"\n      ],\n      \"evidence\": [\n        \"INSAARD26-007-e02\",\n        \"UNESCO-T-003-e06\",\n        \"YOON26-001-e03\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"อธิบายการทำงานของระบบ AI ด้วยภาษาที่ถูกต้อง ไม่เปรียบเทียบให้มีลักษณะเหมือนมนุษย์ และช่วยแก้ไขความเข้าใจผิดที่พบบ่อย\",\n      \"text_en\": \"Describe how AI systems perform tasks using accurate, non-anthropomorphic language that clarifies common misconceptions.\",\n      \"source_items\": [\n        \"AILIT26-002\",\n        \"SAIL26-006\"\n      ],\n      \"evidence\": [\n        \"AILIT26-002-e03\",\n        \"AILIT26-002-e07\",\n        \"AILIT26-002-e08\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จำแนกเนื้อหาและฟีเจอร์ที่สร้างหรือขับเคลื่อนด้วย AI ออกจากผลงานของมนุษย์และเครื่องมือดิจิทัลแบบดั้งเดิม\",\n      \"text_en\": \"Distinguish AI-generated content and AI-driven features from human-created content and traditional digital tools.\",\n      \"source_items\": [\n        \"PINGMUANG26-002\",\n        \"UZHETH25-001\"\n      ],\n      \"evidence\": [\n        \"PINGMUANG26-002-e04\",\n        \"PINGMUANG26-002-e08\",\n        \"UZHETH25-001-e07\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินความเหมาะสม ขีดความสามารถ และข้อจำกัดของเครื่องมือ AI สำหรับงานทางการศึกษาเฉพาะด้าน\",\n      \"text_en\": \"Evaluate the suitability, capabilities, and limitations of AI tools for specific educational tasks.\",\n      \"source_items\": [\n        \"AILLF26-001\",\n        \"PINGMUANG26-002\",\n        \"UNESCO-T-003\",\n        \"UZHETH25-001\"\n      ],\n      \"evidence\": [\n        \"PINGMUANG26-002-e10\",\n        \"UNESCO-T-003-e03\",\n        \"UZHETH25-001-e09\",\n        \"UZHETH25-001-e12\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เลือกและใช้งานเครื่องมือ AI ที่เหมาะสมตามลักษณะการทำงานและระดับขีดความสามารถ\",\n      \"text_en\": \"Select and operate appropriate AI tools based on their working characteristics and capability levels.\",\n      \"source_items\": [\n        \"PINGMUANG26-002\",\n        \"UNESCO-T-003\",\n        \"INSAARD26-007\"\n      ],\n      \"evidence\": [\n        \"PINGMUANG26-002-e06\",\n        \"PINGMUANG26-002-e07\",\n        \"UNESCO-T-003-e07\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ตั้งคำถามต่อข้อสมมติและคำกล่าวอ้างเกี่ยวกับ AI อย่างมีวิจารณญาณโดยใช้เหตุผลและหลักฐาน\",\n      \"text_en\": \"Question assumptions and claims about AI critically using reasoning and evidence.\",\n      \"source_items\": [\n        \"AILIT26-002\",\n        \"UZHETH25-001\"\n      ],\n      \"evidence\": [\n        \"AILIT26-002-e04\",\n        \"UZHETH25-001-e16\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นส่งเสริมความเข้าใจเกี่ยวกับ AI อย่างโปร่งใส ถูกต้อง และรอบด้าน\",\n      \"text_en\": \"Commit to promoting a transparent, accurate, and well-informed understanding of AI.\",\n      \"source_items\": [\n        \"AILIT26-002\",\n        \"UZHETH25-001\"\n      ],\n      \"evidence\": [\n        \"AILIT26-002-e05\",\n        \"UZHETH25-001-e18\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดกว้างในการศึกษาหลักการทำงานและศักยภาพของ AI ในการศึกษาควบคู่กับการรับผิดชอบต่อการเลือกใช้อย่างรอบคอบ\",\n      \"text_en\": \"Be open to exploring how AI works and its potential in education while remaining accountable for informed choices.\",\n      \"source_items\": [\n        \"AILIT26-002\",\n        \"UZHETH25-001\"\n      ],\n      \"evidence\": [\n        \"AILIT26-002-e05\",\n        \"UZHETH25-001-e13\",\n        \"UZHETH25-001-e15\"\n      ],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [\n    \"TPQIAI-003\"\n  ],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายแนวคิดพื้นฐาน ศัพท์ และประเภทของ AI รวมถึงความแตกต่างจากเทคโนโลยีดิจิทัลแบบดั้งเดิม",
+      "text_en": "Explain basic AI concepts, terminology, and types, including how AI differs from traditional digital technologies.",
+      "source_items": [
+       "TEDU-AIL26-001",
+       "TPQIAI-001",
+       "UNESCO-CS22-015",
+       "UZHETH25-001",
+       "SAIL26-003",
+       "SAIL26-006"
+      ],
+      "evidence": [
+       "TEDU-AIL26-001-e01",
+       "UNESCO-CS22-015-e01",
+       "UZHETH25-001-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายหลักการทำงานของการเรียนรู้ของเครื่อง โครงข่ายประสาทเทียม และการประมวลผลภาษาธรรมชาติโดยใช้ข้อมูลและอัลกอริทึม",
+      "text_en": "Describe how machine learning, neural networks, and natural language processing operate using data and algorithms.",
+      "source_items": [
+       "EDUCAUSE24-001",
+       "EDUCAUSE24-013",
+       "SAIL26-018",
+       "TEDU-AIL26-001",
+       "TPQIAI-021",
+       "UNESCO-S-003"
+      ],
+      "evidence": [
+       "TEDU-AIL26-001-e04",
+       "TEDU-AIL26-001-e07",
+       "UNESCO-S-003-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายว่า Generative AI ใช้ความน่าจะเป็นและรูปแบบของข้อมูลในการสร้างผลลัพธ์โดยไม่มีความเข้าใจหรือเจตนาแบบมนุษย์",
+      "text_en": "Explain how Generative AI uses probabilities and data patterns to produce outputs without human understanding or intent.",
+      "source_items": [
+       "AILIT26-002",
+       "EDUCAUSE24-025",
+       "PINGMUANG26-002"
+      ],
+      "evidence": [
+       "AILIT26-002-e01",
+       "AILIT26-002-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุขอบเขตเทคโนโลยีหลักของ AI พร้อมขีดความสามารถ ข้อจำกัด และบทบาทในบริบททางการศึกษา",
+      "text_en": "Identify key AI technology areas and their capabilities, limitations, and roles in educational contexts.",
+      "source_items": [
+       "AILLF26-001",
+       "INSAARD26-007",
+       "TPQIAI-004",
+       "UNESCO-T-003",
+       "YOON26-001"
+      ],
+      "evidence": [
+       "INSAARD26-007-e02",
+       "UNESCO-T-003-e06",
+       "YOON26-001-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "อธิบายการทำงานของระบบ AI ด้วยภาษาที่ถูกต้อง ไม่เปรียบเทียบให้มีลักษณะเหมือนมนุษย์ และช่วยแก้ไขความเข้าใจผิดที่พบบ่อย",
+      "text_en": "Describe how AI systems perform tasks using accurate, non-anthropomorphic language that clarifies common misconceptions.",
+      "source_items": [
+       "AILIT26-002",
+       "SAIL26-006"
+      ],
+      "evidence": [
+       "AILIT26-002-e03",
+       "AILIT26-002-e07",
+       "AILIT26-002-e08"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จำแนกเนื้อหาและฟีเจอร์ที่สร้างหรือขับเคลื่อนด้วย AI ออกจากผลงานของมนุษย์และเครื่องมือดิจิทัลแบบดั้งเดิม",
+      "text_en": "Distinguish AI-generated content and AI-driven features from human-created content and traditional digital tools.",
+      "source_items": [
+       "PINGMUANG26-002",
+       "UZHETH25-001"
+      ],
+      "evidence": [
+       "PINGMUANG26-002-e04",
+       "PINGMUANG26-002-e08",
+       "UZHETH25-001-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินความเหมาะสม ขีดความสามารถ และข้อจำกัดของเครื่องมือ AI สำหรับงานทางการศึกษาเฉพาะด้าน",
+      "text_en": "Evaluate the suitability, capabilities, and limitations of AI tools for specific educational tasks.",
+      "source_items": [
+       "AILLF26-001",
+       "PINGMUANG26-002",
+       "UNESCO-T-003",
+       "UZHETH25-001"
+      ],
+      "evidence": [
+       "PINGMUANG26-002-e10",
+       "UNESCO-T-003-e03",
+       "UZHETH25-001-e09",
+       "UZHETH25-001-e12"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เลือกและใช้งานเครื่องมือ AI ที่เหมาะสมตามลักษณะการทำงานและระดับขีดความสามารถ",
+      "text_en": "Select and operate appropriate AI tools based on their working characteristics and capability levels.",
+      "source_items": [
+       "PINGMUANG26-002",
+       "UNESCO-T-003",
+       "INSAARD26-007"
+      ],
+      "evidence": [
+       "PINGMUANG26-002-e06",
+       "PINGMUANG26-002-e07",
+       "UNESCO-T-003-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ตั้งคำถามต่อข้อสมมติและคำกล่าวอ้างเกี่ยวกับ AI อย่างมีวิจารณญาณโดยใช้เหตุผลและหลักฐาน",
+      "text_en": "Question assumptions and claims about AI critically using reasoning and evidence.",
+      "source_items": [
+       "AILIT26-002",
+       "UZHETH25-001"
+      ],
+      "evidence": [
+       "AILIT26-002-e04",
+       "UZHETH25-001-e16"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นส่งเสริมความเข้าใจเกี่ยวกับ AI อย่างโปร่งใส ถูกต้อง และรอบด้าน",
+      "text_en": "Commit to promoting a transparent, accurate, and well-informed understanding of AI.",
+      "source_items": [
+       "AILIT26-002",
+       "UZHETH25-001"
+      ],
+      "evidence": [
+       "AILIT26-002-e05",
+       "UZHETH25-001-e18"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดกว้างในการศึกษาหลักการทำงานและศักยภาพของ AI ในการศึกษาควบคู่กับการรับผิดชอบต่อการเลือกใช้อย่างรอบคอบ",
+      "text_en": "Be open to exploring how AI works and its potential in education while remaining accountable for informed choices.",
+      "source_items": [
+       "AILIT26-002",
+       "UZHETH25-001"
+      ],
+      "evidence": [
+       "AILIT26-002-e05",
+       "UZHETH25-001-e13",
+       "UZHETH25-001-e15"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [
+     "TPQIAI-003"
+    ],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

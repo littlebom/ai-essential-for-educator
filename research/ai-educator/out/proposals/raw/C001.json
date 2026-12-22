@@ -1,0 +1,115 @@
+{
+ "cluster_id": "C001",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "9af7777123618ee5fd3fba7e3cbe0150e6e8dfc1a71918925752e7c27df23d9a",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:14:49+0700",
+   "valid": false,
+   "finish_reason": "MAX_TOKENS",
+   "usage": {
+    "promptTokenCount": 2187,
+    "totalTokenCount": 6283,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2187
+     }
+    ],
+    "thoughtsTokenCount": 4096,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "",
+   "parsed": null,
+   "error": "answer is not valid JSON"
+  },
+  {
+   "attempt": 2,
+   "time": "2026-12-16T10:15:08+0700",
+   "valid": false,
+   "finish_reason": "MAX_TOKENS",
+   "usage": {
+    "promptTokenCount": 2187,
+    "totalTokenCount": 6283,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2187
+     }
+    ],
+    "thoughtsTokenCount": 4096,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "",
+   "parsed": null,
+   "error": "answer is not valid JSON"
+  },
+  {
+   "attempt": 3,
+   "time": "2026-12-16T10:15:29+0700",
+   "valid": false,
+   "finish_reason": "MAX_TOKENS",
+   "usage": {
+    "promptTokenCount": 2187,
+    "totalTokenCount": 6283,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2187
+     }
+    ],
+    "thoughtsTokenCount": 4096,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "",
+   "parsed": null,
+   "error": "answer is not valid JSON"
+  },
+  {
+   "attempt": 4,
+   "time": "2026-12-16T10:17:29+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 2187,
+    "candidatesTokenCount": 192,
+    "totalTokenCount": 4047,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2187
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 192
+     }
+    ],
+    "thoughtsTokenCount": 1668,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI อย่างปลอดภัยและมีความรับผิดชอบ\",\n  \"name_en\": \"Safe and Responsible Use of AI\",\n  \"definition_th\": \"ใช้ AI อย่างมีจริยธรรม ปลอดภัย และมีความรับผิดชอบ โดยคุ้มครองข้อมูลส่วนบุคคลและข้อมูลที่มีความอ่อนไหว เคารพความเป็นส่วนตัว ลิขสิทธิ์ และข้อกำหนดทางกฎหมาย รวมถึงจัดการความเสี่ยงที่อาจเกิดขึ้น ทั้งยังส่งเสริมและเป็นแบบอย่างในการใช้ AI อย่างโปร่งใสและตรวจสอบได้\",\n  \"definition_en\": \"Uses AI ethically, safely, and responsibly by protecting personal and sensitive data, respecting privacy, copyright, and legal requirements, and mitigating potential risks. Promotes and models responsible AI practices in line with ethical principles, transparency, and accountability.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI อย่างปลอดภัยและมีความรับผิดชอบ",
+    "name_en": "Safe and Responsible Use of AI",
+    "definition_th": "ใช้ AI อย่างมีจริยธรรม ปลอดภัย และมีความรับผิดชอบ โดยคุ้มครองข้อมูลส่วนบุคคลและข้อมูลที่มีความอ่อนไหว เคารพความเป็นส่วนตัว ลิขสิทธิ์ และข้อกำหนดทางกฎหมาย รวมถึงจัดการความเสี่ยงที่อาจเกิดขึ้น ทั้งยังส่งเสริมและเป็นแบบอย่างในการใช้ AI อย่างโปร่งใสและตรวจสอบได้",
+    "definition_en": "Uses AI ethically, safely, and responsibly by protecting personal and sensitive data, respecting privacy, copyright, and legal requirements, and mitigating potential risks. Promotes and models responsible AI practices in line with ethical principles, transparency, and accountability.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+framework_id,level,stated,stated_where,extracted,explanation
+GAICSTR25,items,9,"p.774 (PDF p.6) ""The finalized instrument comprises 9 dimensions and 35 items""; also p.772 ""four domains and nine dimensions""",9,Items are the nine dimensions (rule L2).
+GAICSTR25,evidence,35,"p.774 (PDF p.6) ""9 dimensions and 35 items""; Table 3 title ""35-items GAICS-TR scale"" p.786",35,"One row per statement of the final scale as listed on pp.775-776; per dimension 4,3,4,4,4,4,4,4,4."
+GAICSTR25,domains,4,"p.772 (PDF p.4) ""four domains and nine dimensions""",4,"Domains are kept as parent_path, not as items."
+GAICSTR25,scale items removed during development,,"p.774 (PDF p.6) section ""Our proposed GAICS-TR framework and scale""",0,"The source reports no removed items: the size of the initial item bank is not given, and all 35 listed items appear in the CFA results (Table 3, p.786)."

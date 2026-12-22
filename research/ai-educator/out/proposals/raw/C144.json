@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C144",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "42c35c90f561499e2d48e8a9a6e40a019aa8eb07ed091200c6b2c5f605e4fdf6",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:28:21+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 998,
+    "candidatesTokenCount": 182,
+    "totalTokenCount": 1689,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 998
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 182
+     }
+    ],
+    "thoughtsTokenCount": 509,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสะท้อนคิดการจัดการเรียนรู้ด้วย AI และดิจิทัล\",\n  \"name_en\": \"Reflection on AI-Digital Instruction\",\n  \"definition_th\": \"สะท้อนคิดเกี่ยวกับการจัดการเรียนรู้ของตนเองที่ใช้ AI และเทคโนโลยีดิจิทัล\",\n  \"definition_en\": \"Reflect on one's own instruction that integrates AI and digital technologies.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"รายการต้นทางไม่ได้ระบุพฤติกรรมบ่งชี้เฉพาะสำหรับการสะท้อนคิด (ตัวชี้วัดที่พิมพ์ซ้ำกับสมรรถนะด้านการคุ้มครองความเป็นส่วนตัว) จึงนิยามตามชื่อสมรรถนะและสาระสำคัญของการสะท้อนคิดการสอนเท่านั้น\"\n}",
+   "parsed": {
+    "name_th": "การสะท้อนคิดการจัดการเรียนรู้ด้วย AI และดิจิทัล",
+    "name_en": "Reflection on AI-Digital Instruction",
+    "definition_th": "สะท้อนคิดเกี่ยวกับการจัดการเรียนรู้ของตนเองที่ใช้ AI และเทคโนโลยีดิจิทัล",
+    "definition_en": "Reflect on one's own instruction that integrates AI and digital technologies.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": "รายการต้นทางไม่ได้ระบุพฤติกรรมบ่งชี้เฉพาะสำหรับการสะท้อนคิด (ตัวชี้วัดที่พิมพ์ซ้ำกับสมรรถนะด้านการคุ้มครองความเป็นส่วนตัว) จึงนิยามตามชื่อสมรรถนะและสาระสำคัญของการสะท้อนคิดการสอนเท่านั้น"
+   },
+   "error": ""
+  }
+ ]
+}

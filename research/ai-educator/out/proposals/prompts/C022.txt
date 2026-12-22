@@ -1,0 +1,15 @@
+CLUSTER C022 (2 items)
+
+- id: AILIT26-006 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Engage with AI 6: Explain how AI could be used to amplify societal biases.
+  paraphrase: Explains how biased data, design choices and vested interests can lead AI systems to reinforce unfair treatment of groups in society.
+- id: SAIL26-023 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Bias
+  paraphrase: Explains how bias arises in AI systems from data, analyses its effects, and proposes ways to make datasets more diverse.
+
+NEARBY CLUSTERS (names of their items only)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)
+- C107 (1 item): AI and Culture
+- C098 (1 item): People, Organisations, and AI
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C031 (2 items): AI and Data; Explain the importance of data for AI processing

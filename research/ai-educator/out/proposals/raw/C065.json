@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C065",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "9cbeea2e902e016639f0eb8bf722d51ac615edfbf071f7f886586508e77b42dc",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:01+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 834,
+    "candidatesTokenCount": 133,
+    "totalTokenCount": 1750,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 834
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 133
+     }
+    ],
+    "thoughtsTokenCount": 783,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ข้อมูลให้สอดคล้องกับค่านิยมและเป้าหมาย\",\n  \"name_en\": \"Aligning Data Use with Values\",\n  \"definition_th\": \"สามารถใช้ข้อมูลให้สอดคล้องกับเป้าหมายและค่านิยมของรัฐ เขตพื้นที่ สถานศึกษา และชุมชน\",\n  \"definition_en\": \"Aligns the use of data with the goals and values of the state, district, school, and community.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ข้อมูลให้สอดคล้องกับค่านิยมและเป้าหมาย",
+    "name_en": "Aligning Data Use with Values",
+    "definition_th": "สามารถใช้ข้อมูลให้สอดคล้องกับเป้าหมายและค่านิยมของรัฐ เขตพื้นที่ สถานศึกษา และชุมชน",
+    "definition_en": "Aligns the use of data with the goals and values of the state, district, school, and community.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

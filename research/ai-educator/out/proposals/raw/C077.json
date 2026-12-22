@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C077",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "8a1a65af78256421351980bf396bf42a5f0320de0008756410156288fdf343b8",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:50+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 867,
+    "candidatesTokenCount": 134,
+    "totalTokenCount": 1396,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 867
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 134
+     }
+    ],
+    "thoughtsTokenCount": 395,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การบูรณาการ AI ในกระบวนการทำงานบริหาร\",\n  \"name_en\": \"Integrating AI into Administrative Processes\",\n  \"definition_th\": \"ความสามารถในการนำเครื่องมือ Generative AI มาผสานเข้ากับการปฏิบัติงานบริหารจัดการประจำวัน และแสวงหาแนวทางในการเพิ่มประสิทธิภาพและประสิทธิผลของการทำงาน\",\n  \"definition_en\": \"The ability to incorporate generative AI tools into daily administrative work and identify opportunities to increase productivity and efficiency.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การบูรณาการ AI ในกระบวนการทำงานบริหาร",
+    "name_en": "Integrating AI into Administrative Processes",
+    "definition_th": "ความสามารถในการนำเครื่องมือ Generative AI มาผสานเข้ากับการปฏิบัติงานบริหารจัดการประจำวัน และแสวงหาแนวทางในการเพิ่มประสิทธิภาพและประสิทธิผลของการทำงาน",
+    "definition_en": "The ability to incorporate generative AI tools into daily administrative work and identify opportunities to increase productivity and efficiency.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "unit": "C086",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "43f55e866e415b4e963b95d159d96b1792baf603745ce1e39f2d20e58c61f307",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:01:40+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1978,
+    "candidatesTokenCount": 1210,
+    "totalTokenCount": 5268,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1978
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1210
+     }
+    ],
+    "thoughtsTokenCount": 2080,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่าโครงการนำร่องขนาดเล็กช่วยจัดการความเสี่ยงก่อนขยายผลการใช้งาน AI ได้อย่างไร\",\n      \"text_en\": \"Explain how small-scale pilot projects help manage risks before scaling up AI use.\",\n      \"source_items\": [\"GHAMRAWI25-004\", \"GHAMRAWI25-009\"],\n      \"evidence\": [\"GHAMRAWI25-004-e01\", \"GHAMRAWI25-009-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่าการพัฒนาแบบวนซ้ำและวงจรป้อนกลับที่รวดเร็วช่วยให้ทดสอบแนวคิด AI ในขนาดเล็กได้อย่างไร\",\n      \"text_en\": \"Describe how iterative development and rapid feedback loops allow testing AI ideas on a small scale.\",\n      \"source_items\": [\"UNESCO-CS22-017\"],\n      \"evidence\": [\"UNESCO-CS22-017-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุได้ว่าต้นแบบและการทดลองช่วยแสดงให้เห็นว่าสิ่งใดใช้ได้ผลหรือไม่ได้ผลในทางปฏิบัติ\",\n      \"text_en\": \"Identify how prototypes and experiments reveal what works and what does not in practice.\",\n      \"source_items\": [\"UNESCO-CS22-017\"],\n      \"evidence\": [\"UNESCO-CS22-017-e02\", \"UNESCO-CS22-017-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ออกแบบโครงการนำร่องขนาดเล็กหรือต้นแบบเพื่อทดสอบการใช้งาน AI ในบริบทการศึกษาจริง\",\n      \"text_en\": \"Design small-scale pilot projects or prototypes to test AI applications in real educational settings.\",\n      \"source_items\": [\"GHAMRAWI25-009\", \"UNESCO-CS22-017\"],\n      \"evidence\": [\"GHAMRAWI25-009-e01\", \"UNESCO-CS22-017-e07\", \"UNESCO-CS22-017-e09\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินผลโครงการนำร่องด้วยวิธีการเชิงทดลองเพื่อตัดสินใจเลือกแนวทาง AI ที่ควรขยายผล\",\n      \"text_en\": \"Evaluate pilot results using experimental methods to decide which AI approaches to scale up.\",\n      \"source_items\": [\"GHAMRAWI25-004\", \"UNESCO-CS22-017\"],\n      \"evidence\": [\"GHAMRAWI25-004-e01\", \"UNESCO-CS22-017-e10\", \"UNESCO-CS22-017-e12\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จัดสรรเวลาและทรัพยากรให้เพียงพอสำหรับการทดสอบและประเมินผลในแต่ละระยะของโครงการ\",\n      \"text_en\": \"Allocate sufficient time and resources for testing and evaluation across project stages.\",\n      \"source_items\": [\"UNESCO-CS22-017\"],\n      \"evidence\": [\"UNESCO-CS22-017-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ติดตามตรวจสอบประสิทธิภาพของระบบ AI อย่างสม่ำเสมอหลังนำไปใช้เพื่อระบุจุดที่ควรปรับปรุง\",\n      \"text_en\": \"Monitor AI system performance regularly after adoption to identify needed improvements.\",\n      \"source_items\": [\"UNESCO-CS22-017\"],\n      \"evidence\": [\"UNESCO-CS22-017-e13\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เต็มใจยอมรับข้อผิดพลาดที่เกิดจากระบบ AI ตลอดวงจรโครงการและเรียนรู้จากข้อผิดพลาดนั้น\",\n      \"text_en\": \"Be willing to acknowledge mistakes from AI systems during projects and learn from them.\",\n      \"source_items\": [\"UNESCO-CS22-017\"],\n      \"evidence\": [\"UNESCO-CS22-017-e15\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับการขยายผล AI อย่างค่อยเป็นค่อยไปบนฐานหลักฐานมากกว่าการนำไปใช้เต็มรูปแบบทันที\",\n      \"text_en\": \"Value gradual, evidence-based scaling of AI over immediate full-scale deployment.\",\n      \"source_items\": [\"GHAMRAWI25-004\", \"GHAMRAWI25-009\"],\n      \"evidence\": [\"GHAMRAWI25-004-e02\", \"GHAMRAWI25-009-e02\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่าโครงการนำร่องขนาดเล็กช่วยจัดการความเสี่ยงก่อนขยายผลการใช้งาน AI ได้อย่างไร",
+      "text_en": "Explain how small-scale pilot projects help manage risks before scaling up AI use.",
+      "source_items": [
+       "GHAMRAWI25-004",
+       "GHAMRAWI25-009"
+      ],
+      "evidence": [
+       "GHAMRAWI25-004-e01",
+       "GHAMRAWI25-009-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่าการพัฒนาแบบวนซ้ำและวงจรป้อนกลับที่รวดเร็วช่วยให้ทดสอบแนวคิด AI ในขนาดเล็กได้อย่างไร",
+      "text_en": "Describe how iterative development and rapid feedback loops allow testing AI ideas on a small scale.",
+      "source_items": [
+       "UNESCO-CS22-017"
+      ],
+      "evidence": [
+       "UNESCO-CS22-017-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุได้ว่าต้นแบบและการทดลองช่วยแสดงให้เห็นว่าสิ่งใดใช้ได้ผลหรือไม่ได้ผลในทางปฏิบัติ",
+      "text_en": "Identify how prototypes and experiments reveal what works and what does not in practice.",
+      "source_items": [
+       "UNESCO-CS22-017"
+      ],
+      "evidence": [
+       "UNESCO-CS22-017-e02",
+       "UNESCO-CS22-017-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ออกแบบโครงการนำร่องขนาดเล็กหรือต้นแบบเพื่อทดสอบการใช้งาน AI ในบริบทการศึกษาจริง",
+      "text_en": "Design small-scale pilot projects or prototypes to test AI applications in real educational settings.",
+      "source_items": [
+       "GHAMRAWI25-009",
+       "UNESCO-CS22-017"
+      ],
+      "evidence": [
+       "GHAMRAWI25-009-e01",
+       "UNESCO-CS22-017-e07",
+       "UNESCO-CS22-017-e09"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินผลโครงการนำร่องด้วยวิธีการเชิงทดลองเพื่อตัดสินใจเลือกแนวทาง AI ที่ควรขยายผล",
+      "text_en": "Evaluate pilot results using experimental methods to decide which AI approaches to scale up.",
+      "source_items": [
+       "GHAMRAWI25-004",
+       "UNESCO-CS22-017"
+      ],
+      "evidence": [
+       "GHAMRAWI25-004-e01",
+       "UNESCO-CS22-017-e10",
+       "UNESCO-CS22-017-e12"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จัดสรรเวลาและทรัพยากรให้เพียงพอสำหรับการทดสอบและประเมินผลในแต่ละระยะของโครงการ",
+      "text_en": "Allocate sufficient time and resources for testing and evaluation across project stages.",
+      "source_items": [
+       "UNESCO-CS22-017"
+      ],
+      "evidence": [
+       "UNESCO-CS22-017-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ติดตามตรวจสอบประสิทธิภาพของระบบ AI อย่างสม่ำเสมอหลังนำไปใช้เพื่อระบุจุดที่ควรปรับปรุง",
+      "text_en": "Monitor AI system performance regularly after adoption to identify needed improvements.",
+      "source_items": [
+       "UNESCO-CS22-017"
+      ],
+      "evidence": [
+       "UNESCO-CS22-017-e13"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เต็มใจยอมรับข้อผิดพลาดที่เกิดจากระบบ AI ตลอดวงจรโครงการและเรียนรู้จากข้อผิดพลาดนั้น",
+      "text_en": "Be willing to acknowledge mistakes from AI systems during projects and learn from them.",
+      "source_items": [
+       "UNESCO-CS22-017"
+      ],
+      "evidence": [
+       "UNESCO-CS22-017-e15"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับการขยายผล AI อย่างค่อยเป็นค่อยไปบนฐานหลักฐานมากกว่าการนำไปใช้เต็มรูปแบบทันที",
+      "text_en": "Value gradual, evidence-based scaling of AI over immediate full-scale deployment.",
+      "source_items": [
+       "GHAMRAWI25-004",
+       "GHAMRAWI25-009"
+      ],
+      "evidence": [
+       "GHAMRAWI25-004-e02",
+       "GHAMRAWI25-009-e02"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C012",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "da23b670d8b08087f7e2296222417c4393d1c1c757be9ed61de707363c7afcb7",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:00+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1260,
+    "candidatesTokenCount": 169,
+    "totalTokenCount": 2414,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1260
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 169
+     }
+    ],
+    "thoughtsTokenCount": 985,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การกำหนดนโยบายและกติกาจริยธรรมการใช้ AI\",\n  \"name_en\": \"AI Policy and Rule Development\",\n  \"definition_th\": \"กำหนด ร่วมสร้าง และให้คำแนะนำเกี่ยวกับนโยบาย กติกา และแนวปฏิบัติในการใช้ AI อย่างมีจริยธรรม ถูกต้องตามกฎหมาย มาตรฐาน และความซื่อสัตย์ทางวิชาการในชั้นเรียน องค์กร หรือสถานศึกษา\",\n  \"definition_en\": \"Develop, co-create, and advise on policies, rules, and guidelines for ethical, lawful, and responsible AI use within courses, institutions, or organisations.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การกำหนดนโยบายและกติกาจริยธรรมการใช้ AI",
+    "name_en": "AI Policy and Rule Development",
+    "definition_th": "กำหนด ร่วมสร้าง และให้คำแนะนำเกี่ยวกับนโยบาย กติกา และแนวปฏิบัติในการใช้ AI อย่างมีจริยธรรม ถูกต้องตามกฎหมาย มาตรฐาน และความซื่อสัตย์ทางวิชาการในชั้นเรียน องค์กร หรือสถานศึกษา",
+    "definition_en": "Develop, co-create, and advise on policies, rules, and guidelines for ethical, lawful, and responsible AI use within courses, institutions, or organisations.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "unit": "C028",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "f934ca2cc0bf4e59a7c4799338fdba15ca45c5b5b67978afbdde2ca1c574ccb0",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:00:02+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1435,
+    "candidatesTokenCount": 932,
+    "totalTokenCount": 3786,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1435
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 932
+     }
+    ],
+    "thoughtsTokenCount": 1419,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุแหล่งเรียนรู้ที่เหมาะสมสำหรับพัฒนาความรู้ด้าน Generative AI อย่างต่อเนื่อง\",\n      \"text_en\": \"Identify appropriate sources for updating knowledge about generative AI.\",\n      \"source_items\": [\"GAICSTR25-009\", \"GHAMRAWI25-024\"],\n      \"evidence\": [\"GAICSTR25-009-e02\", \"GAICSTR25-009-e03\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายแนวโน้มใหม่และแนวปฏิบัติที่ดีด้าน Generative AI\",\n      \"text_en\": \"Describe emerging trends and good practices in generative AI.\",\n      \"source_items\": [\"GHAMRAWI25-024\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ติดตามความรู้ด้าน Generative AI อย่างสม่ำเสมอผ่านการอบรม สัมมนา หรือการอ่านบทความที่เกี่ยวข้อง\",\n      \"text_en\": \"Update knowledge about generative AI regularly through workshops, seminars, or relevant articles.\",\n      \"source_items\": [\"GAICSTR25-009\"],\n      \"evidence\": [\"GAICSTR25-009-e01\", \"GAICSTR25-009-e02\", \"GAICSTR25-009-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เข้าร่วมชุมชนนักปฏิบัติออนไลน์เพื่อติดตามแนวโน้มใหม่และแนวปฏิบัติที่ดีด้าน Generative AI\",\n      \"text_en\": \"Participate in virtual communities of practice to follow emerging trends and good practices in generative AI.\",\n      \"source_items\": [\"GHAMRAWI25-024\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แลกเปลี่ยนความคิดเห็นเกี่ยวกับประโยชน์และความเสี่ยงของ Generative AI ในสาขาของตน\",\n      \"text_en\": \"Discuss the benefits and risks of generative AI in one's field.\",\n      \"source_items\": [\"GAICSTR25-009\"],\n      \"evidence\": [\"GAICSTR25-009-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ปฏิบัติตนเป็นแบบอย่างในการเรียนรู้เครื่องมือ แนวปฏิบัติ และประเด็นทางจริยธรรมของ AI อย่างต่อเนื่อง\",\n      \"text_en\": \"Model continuous learning about AI tools, practices, and ethical topics.\",\n      \"source_items\": [\"DEMATTHEWS26-017\"],\n      \"evidence\": [\"DEMATTHEWS26-017-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"แสดงความใฝ่รู้ในการเรียนรู้เครื่องมือ แนวปฏิบัติ และประเด็นทางจริยธรรมของ AI อย่างต่อเนื่อง\",\n      \"text_en\": \"Show curiosity toward continuous learning about AI tools, practices, and ethical topics.\",\n      \"source_items\": [\"DEMATTHEWS26-017\"],\n      \"evidence\": [\"DEMATTHEWS26-017-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของการพัฒนาตนเองและการแลกเปลี่ยนเรียนรู้ด้าน Generative AI อย่างสม่ำเสมอ\",\n      \"text_en\": \"Value regular professional development and knowledge sharing on generative AI.\",\n      \"source_items\": [\"GAICSTR25-009\", \"GHAMRAWI25-024\"],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "ระบุแหล่งเรียนรู้ที่เหมาะสมสำหรับพัฒนาความรู้ด้าน Generative AI อย่างต่อเนื่อง",
+      "text_en": "Identify appropriate sources for updating knowledge about generative AI.",
+      "source_items": [
+       "GAICSTR25-009",
+       "GHAMRAWI25-024"
+      ],
+      "evidence": [
+       "GAICSTR25-009-e02",
+       "GAICSTR25-009-e03"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายแนวโน้มใหม่และแนวปฏิบัติที่ดีด้าน Generative AI",
+      "text_en": "Describe emerging trends and good practices in generative AI.",
+      "source_items": [
+       "GHAMRAWI25-024"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "ติดตามความรู้ด้าน Generative AI อย่างสม่ำเสมอผ่านการอบรม สัมมนา หรือการอ่านบทความที่เกี่ยวข้อง",
+      "text_en": "Update knowledge about generative AI regularly through workshops, seminars, or relevant articles.",
+      "source_items": [
+       "GAICSTR25-009"
+      ],
+      "evidence": [
+       "GAICSTR25-009-e01",
+       "GAICSTR25-009-e02",
+       "GAICSTR25-009-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เข้าร่วมชุมชนนักปฏิบัติออนไลน์เพื่อติดตามแนวโน้มใหม่และแนวปฏิบัติที่ดีด้าน Generative AI",
+      "text_en": "Participate in virtual communities of practice to follow emerging trends and good practices in generative AI.",
+      "source_items": [
+       "GHAMRAWI25-024"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "แลกเปลี่ยนความคิดเห็นเกี่ยวกับประโยชน์และความเสี่ยงของ Generative AI ในสาขาของตน",
+      "text_en": "Discuss the benefits and risks of generative AI in one's field.",
+      "source_items": [
+       "GAICSTR25-009"
+      ],
+      "evidence": [
+       "GAICSTR25-009-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ปฏิบัติตนเป็นแบบอย่างในการเรียนรู้เครื่องมือ แนวปฏิบัติ และประเด็นทางจริยธรรมของ AI อย่างต่อเนื่อง",
+      "text_en": "Model continuous learning about AI tools, practices, and ethical topics.",
+      "source_items": [
+       "DEMATTHEWS26-017"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-017-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "แสดงความใฝ่รู้ในการเรียนรู้เครื่องมือ แนวปฏิบัติ และประเด็นทางจริยธรรมของ AI อย่างต่อเนื่อง",
+      "text_en": "Show curiosity toward continuous learning about AI tools, practices, and ethical topics.",
+      "source_items": [
+       "DEMATTHEWS26-017"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-017-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของการพัฒนาตนเองและการแลกเปลี่ยนเรียนรู้ด้าน Generative AI อย่างสม่ำเสมอ",
+      "text_en": "Value regular professional development and knowledge sharing on generative AI.",
+      "source_items": [
+       "GAICSTR25-009",
+       "GHAMRAWI25-024"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

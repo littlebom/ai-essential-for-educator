@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C035",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "aafe579cdd88bf14271983c9810d9b0a79638b2b5f232b870a099ef5ff846772",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:54+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1018,
+    "candidatesTokenCount": 184,
+    "totalTokenCount": 1853,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1018
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 184
+     }
+    ],
+    "thoughtsTokenCount": 651,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวิเคราะห์และแก้ไขปัญหาด้าน AI และดิจิทัล\",\n  \"name_en\": \"AI and Digital Problem Solving\",\n  \"definition_th\": \"วิเคราะห์หาสาเหตุที่แท้จริงของปัญหาในการใช้งานหรือปัญหาทางเทคนิคที่เกี่ยวข้องกับเครื่องมือ AI และดิจิทัล ใช้การคิดเชิงวิพากษ์เพื่อตัดสินใจเลือกแนวทางแก้ไขที่เหมาะสม และดำเนินการแก้ไขปัญหาได้ด้วยตนเองหรือร่วมกับผู้เชี่ยวชาญและเพื่อนร่วมงาน\",\n  \"definition_en\": \"Identify the root causes of operational or technical problems involving AI and digital tools, apply critical thinking to determine appropriate solutions, and resolve issues independently or in collaboration with colleagues and experts.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวิเคราะห์และแก้ไขปัญหาด้าน AI และดิจิทัล",
+    "name_en": "AI and Digital Problem Solving",
+    "definition_th": "วิเคราะห์หาสาเหตุที่แท้จริงของปัญหาในการใช้งานหรือปัญหาทางเทคนิคที่เกี่ยวข้องกับเครื่องมือ AI และดิจิทัล ใช้การคิดเชิงวิพากษ์เพื่อตัดสินใจเลือกแนวทางแก้ไขที่เหมาะสม และดำเนินการแก้ไขปัญหาได้ด้วยตนเองหรือร่วมกับผู้เชี่ยวชาญและเพื่อนร่วมงาน",
+    "definition_en": "Identify the root causes of operational or technical problems involving AI and digital tools, apply critical thinking to determine appropriate solutions, and resolve issues independently or in collaboration with colleagues and experts.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

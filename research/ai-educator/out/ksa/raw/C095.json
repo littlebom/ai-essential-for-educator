@@ -1,0 +1,139 @@
+{
+ "unit": "C095",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "bbf7680c34086a5e2a39c9a0944836e3fe89f3f2874d8fc4853d86c47e27d408",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:01:51+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1875,
+    "candidatesTokenCount": 1001,
+    "totalTokenCount": 3819,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1875
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1001
+     }
+    ],
+    "thoughtsTokenCount": 943,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีใช้เครื่องมือ AI เพื่อตรวจสอบความเข้าใจและระบุช่องว่างในการเรียนรู้ของตนเอง\",\n      \"text_en\": \"Explain how AI tools can be used to check one's own understanding and identify learning gaps.\",\n      \"source_items\": [\"MAILSPT26-002\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายแนวทางการใช้เครื่องมือ AI เพื่อเสริมสร้างแรงจูงใจและความมั่นใจเมื่อเผชิญกับงานที่ท้าทาย\",\n      \"text_en\": \"Describe ways AI tools can support motivation and confidence during challenging learning tasks.\",\n      \"source_items\": [\"MAILSPT26-003\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุวิธีใช้เครื่องมือ AI เพื่อช่วยจัดระเบียบงาน จัดลำดับความสำคัญ และวางแผนเวลาในการเรียนรู้\",\n      \"text_en\": \"Identify how AI tools can assist in organizing study tasks, prioritizing steps, and scheduling learning time.\",\n      \"source_items\": [\"MAILSPT26-004\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI ตรวจสอบความเข้าใจและระบุช่องว่างความรู้ของตนเองในหัวข้อที่เรียน\",\n      \"text_en\": \"Use AI tools to assess one's own understanding and identify gaps in a topic.\",\n      \"source_items\": [\"MAILSPT26-002\"],\n      \"evidence\": [\"MAILSPT26-002-e02\", \"MAILSPT26-002-e03\", \"MAILSPT26-002-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI เพื่อรักษาแรงจูงใจและความมั่นใจเมื่อเผชิญกับงานการเรียนรู้ที่ยากลำบาก\",\n      \"text_en\": \"Use AI tools to maintain motivation and confidence when facing difficult learning tasks.\",\n      \"source_items\": [\"MAILSPT26-003\"],\n      \"evidence\": [\"MAILSPT26-003-e01\", \"MAILSPT26-003-e03\", \"MAILSPT26-003-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI แบ่งงานขนาดใหญ่เป็นขั้นตอนย่อยและสร้างตารางเวลาการเรียนรู้\",\n      \"text_en\": \"Use AI tools to break down assignments into manageable steps and create a study schedule.\",\n      \"source_items\": [\"MAILSPT26-004\"],\n      \"evidence\": [\"MAILSPT26-004-e03\", \"MAILSPT26-004-e05\", \"MAILSPT26-004-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจรับรู้และสะท้อนคิดถึงจุดบกพร่องในการเรียนรู้ของตนเองอย่างตรงไปตรงมาเมื่อใช้เครื่องมือ AI ประเมินตนเอง\",\n      \"text_en\": \"Be willing to reflect honestly on one's own learning gaps when using AI tools for self-assessment.\",\n      \"source_items\": [\"MAILSPT26-002\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบในการรักษาแรงจูงใจและวินัยการเรียนรู้ของตนเองอย่างต่อเนื่องโดยมี AI เป็นเครื่องมือสนับสนุน\",\n      \"text_en\": \"Take responsibility for sustaining one's own motivation and study discipline with AI support.\",\n      \"source_items\": [\"MAILSPT26-003\", \"MAILSPT26-004\"],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีใช้เครื่องมือ AI เพื่อตรวจสอบความเข้าใจและระบุช่องว่างในการเรียนรู้ของตนเอง",
+      "text_en": "Explain how AI tools can be used to check one's own understanding and identify learning gaps.",
+      "source_items": [
+       "MAILSPT26-002"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายแนวทางการใช้เครื่องมือ AI เพื่อเสริมสร้างแรงจูงใจและความมั่นใจเมื่อเผชิญกับงานที่ท้าทาย",
+      "text_en": "Describe ways AI tools can support motivation and confidence during challenging learning tasks.",
+      "source_items": [
+       "MAILSPT26-003"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุวิธีใช้เครื่องมือ AI เพื่อช่วยจัดระเบียบงาน จัดลำดับความสำคัญ และวางแผนเวลาในการเรียนรู้",
+      "text_en": "Identify how AI tools can assist in organizing study tasks, prioritizing steps, and scheduling learning time.",
+      "source_items": [
+       "MAILSPT26-004"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI ตรวจสอบความเข้าใจและระบุช่องว่างความรู้ของตนเองในหัวข้อที่เรียน",
+      "text_en": "Use AI tools to assess one's own understanding and identify gaps in a topic.",
+      "source_items": [
+       "MAILSPT26-002"
+      ],
+      "evidence": [
+       "MAILSPT26-002-e02",
+       "MAILSPT26-002-e03",
+       "MAILSPT26-002-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI เพื่อรักษาแรงจูงใจและความมั่นใจเมื่อเผชิญกับงานการเรียนรู้ที่ยากลำบาก",
+      "text_en": "Use AI tools to maintain motivation and confidence when facing difficult learning tasks.",
+      "source_items": [
+       "MAILSPT26-003"
+      ],
+      "evidence": [
+       "MAILSPT26-003-e01",
+       "MAILSPT26-003-e03",
+       "MAILSPT26-003-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI แบ่งงานขนาดใหญ่เป็นขั้นตอนย่อยและสร้างตารางเวลาการเรียนรู้",
+      "text_en": "Use AI tools to break down assignments into manageable steps and create a study schedule.",
+      "source_items": [
+       "MAILSPT26-004"
+      ],
+      "evidence": [
+       "MAILSPT26-004-e03",
+       "MAILSPT26-004-e05",
+       "MAILSPT26-004-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจรับรู้และสะท้อนคิดถึงจุดบกพร่องในการเรียนรู้ของตนเองอย่างตรงไปตรงมาเมื่อใช้เครื่องมือ AI ประเมินตนเอง",
+      "text_en": "Be willing to reflect honestly on one's own learning gaps when using AI tools for self-assessment.",
+      "source_items": [
+       "MAILSPT26-002"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบในการรักษาแรงจูงใจและวินัยการเรียนรู้ของตนเองอย่างต่อเนื่องโดยมี AI เป็นเครื่องมือสนับสนุน",
+      "text_en": "Take responsibility for sustaining one's own motivation and study discipline with AI support.",
+      "source_items": [
+       "MAILSPT26-003",
+       "MAILSPT26-004"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "unit": "C019",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "93b5f97e7ac920fef7cece6165bd6ef463506ca1fc3a72fb381e83e658b06c0d",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:59:02+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1653,
+    "candidatesTokenCount": 1079,
+    "totalTokenCount": 4232,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1653
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1079
+     }
+    ],
+    "thoughtsTokenCount": 1500,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีที่เครื่องมือ AI ช่วยสนับสนุนการทบทวนวรรณกรรมและการสร้างข้อค้นพบในการวิจัย\",\n      \"text_en\": \"Explain how AI tools support literature review and insight generation in research.\",\n      \"source_items\": [\"EDUCAUSE24-008\", \"EDUCAUSE24-020\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายแนวทางการใช้ AI แบบรู้สร้างเพื่อช่วยกำหนดหัวข้อและเลือกวิธีวิจัยที่เหมาะสม\",\n      \"text_en\": \"Describe how generative AI assists in formulating research topics and selecting research methods.\",\n      \"source_items\": [\"GAICSTR25-006\"],\n      \"evidence\": [\"GAICSTR25-006-e01\", \"GAICSTR25-006-e03\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุแนวทางการนำเครื่องมือ AI มาใช้ในการวิเคราะห์ข้อมูลวิจัยเชิงคุณภาพและเชิงปริมาณ\",\n      \"text_en\": \"Identify ways to apply AI tools in analysing qualitative and quantitative research data.\",\n      \"source_items\": [\"GAICSTR25-007\"],\n      \"evidence\": [\"GAICSTR25-007-e01\", \"GAICSTR25-007-e02\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI ในการทบทวนวรรณกรรมและสร้างข้อค้นพบทางการวิจัย\",\n      \"text_en\": \"Use AI tools to conduct literature reviews and generate research insights.\",\n      \"source_items\": [\"EDUCAUSE24-008\", \"EDUCAUSE24-020\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้ AI แบบรู้สร้างในการวางแผนการวิจัยและปรับปรุงแบบแผนการวิจัยตามข้อเสนอแนะ\",\n      \"text_en\": \"Use generative AI to plan research and refine research designs based on its feedback.\",\n      \"source_items\": [\"GAICSTR25-006\"],\n      \"evidence\": [\"GAICSTR25-006-e02\", \"GAICSTR25-006-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประยุกต์ใช้เครื่องมือ AI แบบรู้สร้างในการวิเคราะห์ข้อมูลวิจัยและตีความผลลัพธ์\",\n      \"text_en\": \"Apply generative AI tools to analyse research data and interpret results.\",\n      \"source_items\": [\"GAICSTR25-007\"],\n      \"evidence\": [\"GAICSTR25-007-e01\", \"GAICSTR25-007-e02\", \"GAICSTR25-007-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"อภิปรายข้อค้นพบจากการวิจัยที่เกี่ยวข้องกับ AI ร่วมกับผู้อื่น\",\n      \"text_en\": \"Discuss AI-related research findings with others.\",\n      \"source_items\": [\"SAIL26-013\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจรับข้อเสนอแนะจาก AI เพื่อนำมาปรับปรุงแบบแผนการวิจัยและกระบวนการวิเคราะห์ข้อมูล\",\n      \"text_en\": \"Be open to using AI feedback to improve research designs and analysis processes.\",\n      \"source_items\": [\"GAICSTR25-006\", \"GAICSTR25-007\"],\n      \"evidence\": [\"GAICSTR25-006-e04\", \"GAICSTR25-007-e04\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นเรียนรู้แนวคิดและเครื่องมือ AI ใหม่ๆ สำหรับการวิจัยด้วยตนเองอย่างต่อเนื่อง\",\n      \"text_en\": \"Commit to independently learning new AI concepts and tools for research.\",\n      \"source_items\": [\"SAIL26-013\"],\n      \"evidence\": [],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีที่เครื่องมือ AI ช่วยสนับสนุนการทบทวนวรรณกรรมและการสร้างข้อค้นพบในการวิจัย",
+      "text_en": "Explain how AI tools support literature review and insight generation in research.",
+      "source_items": [
+       "EDUCAUSE24-008",
+       "EDUCAUSE24-020"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายแนวทางการใช้ AI แบบรู้สร้างเพื่อช่วยกำหนดหัวข้อและเลือกวิธีวิจัยที่เหมาะสม",
+      "text_en": "Describe how generative AI assists in formulating research topics and selecting research methods.",
+      "source_items": [
+       "GAICSTR25-006"
+      ],
+      "evidence": [
+       "GAICSTR25-006-e01",
+       "GAICSTR25-006-e03"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุแนวทางการนำเครื่องมือ AI มาใช้ในการวิเคราะห์ข้อมูลวิจัยเชิงคุณภาพและเชิงปริมาณ",
+      "text_en": "Identify ways to apply AI tools in analysing qualitative and quantitative research data.",
+      "source_items": [
+       "GAICSTR25-007"
+      ],
+      "evidence": [
+       "GAICSTR25-007-e01",
+       "GAICSTR25-007-e02"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI ในการทบทวนวรรณกรรมและสร้างข้อค้นพบทางการวิจัย",
+      "text_en": "Use AI tools to conduct literature reviews and generate research insights.",
+      "source_items": [
+       "EDUCAUSE24-008",
+       "EDUCAUSE24-020"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้ AI แบบรู้สร้างในการวางแผนการวิจัยและปรับปรุงแบบแผนการวิจัยตามข้อเสนอแนะ",
+      "text_en": "Use generative AI to plan research and refine research designs based on its feedback.",
+      "source_items": [
+       "GAICSTR25-006"
+      ],
+      "evidence": [
+       "GAICSTR25-006-e02",
+       "GAICSTR25-006-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประยุกต์ใช้เครื่องมือ AI แบบรู้สร้างในการวิเคราะห์ข้อมูลวิจัยและตีความผลลัพธ์",
+      "text_en": "Apply generative AI tools to analyse research data and interpret results.",
+      "source_items": [
+       "GAICSTR25-007"
+      ],
+      "evidence": [
+       "GAICSTR25-007-e01",
+       "GAICSTR25-007-e02",
+       "GAICSTR25-007-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "อภิปรายข้อค้นพบจากการวิจัยที่เกี่ยวข้องกับ AI ร่วมกับผู้อื่น",
+      "text_en": "Discuss AI-related research findings with others.",
+      "source_items": [
+       "SAIL26-013"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจรับข้อเสนอแนะจาก AI เพื่อนำมาปรับปรุงแบบแผนการวิจัยและกระบวนการวิเคราะห์ข้อมูล",
+      "text_en": "Be open to using AI feedback to improve research designs and analysis processes.",
+      "source_items": [
+       "GAICSTR25-006",
+       "GAICSTR25-007"
+      ],
+      "evidence": [
+       "GAICSTR25-006-e04",
+       "GAICSTR25-007-e04"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นเรียนรู้แนวคิดและเครื่องมือ AI ใหม่ๆ สำหรับการวิจัยด้วยตนเองอย่างต่อเนื่อง",
+      "text_en": "Commit to independently learning new AI concepts and tools for research.",
+      "source_items": [
+       "SAIL26-013"
+      ],
+      "evidence": [],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

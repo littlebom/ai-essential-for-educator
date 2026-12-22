@@ -1,0 +1,12 @@
+CLUSTER C146 (1 item)
+
+- id: ZOU25-006 | source: ZOU25 | audience: educators, including school teachers
+  name: Mentoring with an AI facilitator
+  paraphrase: Uses AI as a mentoring aid to give students personalised guidance, support self-directed learning and respond to both their academic and emotional needs.
+
+NEARBY CLUSTERS (names of their items only)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C014 (5 items): Integration into Learning; Differentiating professional development; B-2: Personalization and Differentiation through AI; AI–Digital-Based Personalized Learning Design Competency; Differentiation and personalisation
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)

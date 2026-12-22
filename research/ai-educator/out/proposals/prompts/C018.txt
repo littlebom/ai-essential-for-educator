@@ -1,0 +1,18 @@
+CLUSTER C018 (3 items)
+
+- id: DEMATTHEWS26-019 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: foster collaborative learning that encourages experimentation and reflection
+  paraphrase: Fosters collaborative learning in which staff experiment with AI, evaluate it and reflect on it.
+- id: EDUCAUSE24-032 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Support for Academic AI Initiatives
+  paraphrase: Supports teaching staff and students in using generative AI responsibly and effectively for academic purposes.
+- id: GHAMRAWI25-016 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Cultivating experimentation and exploration
+  paraphrase: Encourages and empowers teachers and students to experiment and innovate with generative AI to improve learning.
+
+NEARBY CLUSTERS (names of their items only)
+- C025 (2 items): foster a culture of innovation, experimentation, and continuous improvement; Fostering a culture of innovation
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C109 (1 item): Preparing students with effective practices of GenAI (PS)

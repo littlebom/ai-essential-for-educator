@@ -1,0 +1,16 @@
+SKILL C028
+name (Thai): การเรียนรู้เรื่อง AI อย่างต่อเนื่อง
+definition (Thai): ติดตามความรู้ แนวโน้ม และแนวปฏิบัติที่ดีด้าน Generative AI อย่างสม่ำเสมอ ผ่านการอบรม การอ่าน และชุมชนนักปฏิบัติ และเป็นแบบอย่างของการเรียนรู้
+placed under: education administrators; university lecturers in education
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: DEMATTHEWS26-017 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Model ongoing learning about AI tools, practices, and ethics
+  paraphrase: Models curiosity and ongoing learning about AI tools, practices and ethics.
+- id: GAICSTR25-009 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI and its knowledge (GKG)
+  paraphrase: Keeps knowledge of generative AI current by regularly joining workshops and seminars, reading articles, and discussing its benefits and risks in the field.
+- id: GHAMRAWI25-024 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Participation in virtual communities of practice
+  paraphrase: Takes part in virtual communities of practice to keep up with emerging trends and good practices in generative AI.

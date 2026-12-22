@@ -1,0 +1,12 @@
+CLUSTER C104 (1 item)
+
+- id: SAIL26-012 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Associated Literacies and Learning
+  paraphrase: Connects AI literacy with digital, computational and data literacies, with attention to unequal access to technology and learning.
+
+NEARBY CLUSTERS (names of their items only)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)

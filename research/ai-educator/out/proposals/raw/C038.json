@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C038",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "2209614e5218a95f6cc480d2e790641800388782a44453af14a64294a332644a",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:09+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 912,
+    "candidatesTokenCount": 151,
+    "totalTokenCount": 1666,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 912
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 151
+     }
+    ],
+    "thoughtsTokenCount": 603,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวิเคราะห์อิทธิพลของระบบแนะนำด้วย AI\",\n  \"name_en\": \"Examining AI Recommendation Influence\",\n  \"definition_th\": \"วิเคราะห์ว่าระบบคาดการณ์และระบบแนะนำของ AI ใช้ข้อมูลส่วนบุคคลในการกำหนดสิ่งที่ผู้คนมองเห็นอย่างไร และประเมินว่าระบบเหล่านั้นสามารถเปิดกว้างหรือจำกัดมุมมองได้อย่างไร\",\n  \"definition_en\": \"Examine how predictive AI and recommendation systems use personal data to shape what people see, and evaluate how these systems can broaden or narrow perspectives.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวิเคราะห์อิทธิพลของระบบแนะนำด้วย AI",
+    "name_en": "Examining AI Recommendation Influence",
+    "definition_th": "วิเคราะห์ว่าระบบคาดการณ์และระบบแนะนำของ AI ใช้ข้อมูลส่วนบุคคลในการกำหนดสิ่งที่ผู้คนมองเห็นอย่างไร และประเมินว่าระบบเหล่านั้นสามารถเปิดกว้างหรือจำกัดมุมมองได้อย่างไร",
+    "definition_en": "Examine how predictive AI and recommendation systems use personal data to shape what people see, and evaluate how these systems can broaden or narrow perspectives.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C029",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "cb1376517edc6530c3a27cac912ed309d42a08508ee3b32467574aceb6ca5173",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:28+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 983,
+    "candidatesTokenCount": 152,
+    "totalTokenCount": 1669,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 983
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 152
+     }
+    ],
+    "thoughtsTokenCount": 534,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI เพื่อส่งเสริมการเรียนรู้ระดับองค์กร\",\n  \"name_en\": \"AI for Organizational Learning\",\n  \"definition_th\": \"ใช้เครื่องมือ AI เพื่อมีส่วนร่วมในชุมชนการเรียนรู้ทางวิชาชีพแบบร่วมมือ แลกเปลี่ยนความรู้ ประสบการณ์ และทรัพยากรกับเพื่อนร่วมงานหรือเพื่อนร่วมชั้น เพื่อส่งเสริมการเรียนรู้ร่วมกันและการปรับตัวอย่างต่อเนื่อง\",\n  \"definition_en\": \"Uses AI tools to participate in collaborative professional learning communities, exchange knowledge and resources with peers, and support shared learning and adaptation.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI เพื่อส่งเสริมการเรียนรู้ระดับองค์กร",
+    "name_en": "AI for Organizational Learning",
+    "definition_th": "ใช้เครื่องมือ AI เพื่อมีส่วนร่วมในชุมชนการเรียนรู้ทางวิชาชีพแบบร่วมมือ แลกเปลี่ยนความรู้ ประสบการณ์ และทรัพยากรกับเพื่อนร่วมงานหรือเพื่อนร่วมชั้น เพื่อส่งเสริมการเรียนรู้ร่วมกันและการปรับตัวอย่างต่อเนื่อง",
+    "definition_en": "Uses AI tools to participate in collaborative professional learning communities, exchange knowledge and resources with peers, and support shared learning and adaptation.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

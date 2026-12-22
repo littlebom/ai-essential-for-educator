@@ -1,0 +1,12 @@
+CLUSTER C047 (1 item)
+
+- id: AILLF26-002 | source: AILLF26 | audience: education administrators and leaders
+  name: Strategic Awareness
+  paraphrase: Assesses what AI adoption means for the institution, including organisational transformation, competitive positioning, curriculum adaptation, resource allocation and long-term governance.
+
+NEARBY CLUSTERS (names of their items only)
+- C128 (1 item): Strategic foresight
+- C076 (1 item): Impact Analysis
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C084 (1 item): Visionary thinking
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development

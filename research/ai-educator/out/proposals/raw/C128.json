@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C128",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "26766312ac9c6e383693df8edd1c1ad8542bc40461769b524707582aa1e3a0dc",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:17+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 885,
+    "candidatesTokenCount": 143,
+    "totalTokenCount": 1495,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 885
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 143
+     }
+    ],
+    "thoughtsTokenCount": 467,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การมองการณ์ไกลเชิงยุทธศาสตร์\",\n  \"name_en\": \"Strategic Foresight\",\n  \"definition_th\": \"สังเกตรูปแบบและแนวโน้มเพื่อคาดการณ์การเปลี่ยนแปลงในอนาคต รวมถึงพัฒนาการด้าน AI และใช้เครื่องมือการมองการณ์ไกลประกอบการวางยุทธศาสตร์และการตัดสินใจ\",\n  \"definition_en\": \"Spots patterns and trends to anticipate future developments, including those in AI, and applies foresight tools to inform strategy and decision-making.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การมองการณ์ไกลเชิงยุทธศาสตร์",
+    "name_en": "Strategic Foresight",
+    "definition_th": "สังเกตรูปแบบและแนวโน้มเพื่อคาดการณ์การเปลี่ยนแปลงในอนาคต รวมถึงพัฒนาการด้าน AI และใช้เครื่องมือการมองการณ์ไกลประกอบการวางยุทธศาสตร์และการตัดสินใจ",
+    "definition_en": "Spots patterns and trends to anticipate future developments, including those in AI, and applies foresight tools to inform strategy and decision-making.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

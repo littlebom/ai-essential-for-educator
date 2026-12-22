@@ -1,0 +1,16 @@
+SKILL C034
+name (Thai): การจัดการและลดความเสี่ยงจาก AI
+definition (Thai): ระบุ ประเมิน และลดความเสี่ยงและปัญหาที่เกิดจากการใช้ AI เช่น ความเป็นส่วนตัว ความซื่อตรงทางวิชาการ และการเข้าถึงอย่างเป็นธรรม ตามกรอบธรรมาภิบาลที่เกี่ยวข้อง
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: EDUCAUSE24-035 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Addressing AI Challenges
+  paraphrase: Deals with problems that generative AI raises, such as academic integrity, data privacy and fair access.
+- id: SAIL26-027 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Mitigating the Risks of AI
+  paraphrase: Applies ways of reducing AI risks, from basic privacy protections to strategies for safe, secure and reliable AI with ethical data handling.
+- id: TPQIAI-018 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Comply with the AI governance framework for risk management [original name: 70061 ปฏิบัติตามกรอบธรรมาภิบาลการใช้ปัญญาประดิษฐ์ (AI Governance Framework)]
+  paraphrase: Identifies, assesses and reduces the risks of using AI in an organisation, in line with an AI governance framework.

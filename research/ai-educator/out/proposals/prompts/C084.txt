@@ -1,0 +1,12 @@
+CLUSTER C084 (1 item)
+
+- id: GHAMRAWI25-001 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Visionary thinking
+  paraphrase: Envisions how generative AI can substantially improve educational practices and outcomes and sets a direction for its adoption.
+
+NEARBY CLUSTERS (names of their items only)
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C128 (1 item): Strategic foresight
+- C056 (1 item): Co-develop a shared AI vision aligned with school, district, and community values
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension

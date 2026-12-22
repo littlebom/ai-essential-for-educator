@@ -1,0 +1,12 @@
+CLUSTER C074 (1 item)
+
+- id: EDUCAUSE24-011 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Development of Personal AI Policies
+  paraphrase: Writes a personal policy for own ethical use of AI in study.
+
+NEARBY CLUSTERS (names of their items only)
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C033 (2 items): AI Policy; Identify AI-related policies for organisational use
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C032 (2 items): Goal-based AI Application and Development; A-2: Application Domains of AI

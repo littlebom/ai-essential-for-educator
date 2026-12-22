@@ -1,0 +1,68 @@
+SKILL C009
+name (Thai): ความเป็นธรรม ความทั่วถึง และความรับผิดชอบต่อสังคมในการใช้ AI
+definition (Thai): ตรวจและลดอคติของระบบ AI ส่งเสริมการเข้าถึงและการใช้ AI อย่างเท่าเทียมและทั่วถึง และสนับสนุนการออกแบบและใช้ AI เพื่อประโยชน์ของสังคม
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (9)
+- id: AILIT26-019 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.
+  paraphrase: Proposes and justifies changes to AI systems that better serve human well-being and society within technical, ethical and user constraints.
+  statements quoted from the source:
+    [AILIT26-019-e01] (K) 4.1: AI systems can influence decisions in many areas of daily life. They are increasingly used for tasks that have positive and negative impacts, including information filtering, recommendations, classifications and pattern recognition (Abendroth-Dias et al., 2025; Buolamwini & Gebru, 2018). Across all AI uses, humans must exercise agency and preserve the capacity to make intentional and autonomous decisions (Schlosser, 2019).
+    [AILIT26-019-e02] (K) 4.2: AI systems should be understood, audited and regulated to ensure that their use maximises benefits and minimises harm for individuals and society (Hutchinson & Mitchell, 2019).
+    [AILIT26-019-e03] (K) 4.3: Responsible and ethical AI design encompasses fairness, transparency, explainability, accountability, respect for privacy and legal compliance (Fjeld et al., 2020; Long & Magerko, 2020; Nezhad et al., 2025).
+    [AILIT26-019-e04] (S) Computational Thinking: Decompose problems and provide instructions in ways that allow AI systems to effectively contribute to solutions.
+    [AILIT26-019-e05] (S) Problem Solving: Determine if, when and how to use AI for a task by assessing its capabilities, risks and ethical implications.
+    [AILIT26-019-e06] (S) Self and Social Awareness: Recognise how AI influences personal choices, relationships and communities and reflect on its broader societal and environmental impacts.
+    [AILIT26-019-e07] (A) Learners thoughtfully examine how AI impacts individuals, communities and the environment. They weigh the potential opportunities and risks of using AI through the lens of its possible impacts, understanding that it can introduce unintended outcomes that vary for different groups of people. They also judge the effect AI tools can have on their own mental health, as well as others’ well-being. When considering whether or how to use AI, they adopt others’ perspectives and think about the ethical implications of their choices in the short- and long-term.
+    [AILIT26-019-e08] (A) Learners seek to use AI to address real-world challenges and embrace new opportunities. They experiment, try different approaches and think creatively to solve a problem. Learners see themselves as empowered users, decision makers and active creators of a world marked by AI, not just consumers of different technological solutions. They see potential for AI to be a powerful tool in their own lives and communities.
+    [AILIT26-019-e09] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-019-e10] Learners recognise that AI systems can be designed or adjusted to better support individuals, communities and the environment.
+    [AILIT26-019-e11] Learners propose specific design changes to improve an AI system for themselves and others.
+    [AILIT26-019-e12] Learners design and justify improvements to an AI system based on technical constraints, ethical considerations and user needs.
+- id: DEMATTHEWS26-001 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Audit tools for bias and fairness
+  paraphrase: Audits the AI tools used in the school to detect bias and check that they treat students and staff fairly.
+  statements quoted from the source:
+    [DEMATTHEWS26-001-e01] Audit tools for bias and fairness
+- id: DEMATTHEWS26-006 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: promote inclusive practices for historically marginalized groups
+  paraphrase: Promotes inclusive AI practices, particularly for historically marginalised groups.
+  statements quoted from the source:
+    [DEMATTHEWS26-006-e01] Promote inclusive practices, particularly for historically marginalized groups
+- id: DEMATTHEWS26-028 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: monitor AI tools for accuracy and fairness
+  paraphrase: Monitors the AI tools used in school operations for accuracy and fairness.
+  statements quoted from the source:
+    [DEMATTHEWS26-028-e01] Monitor AI tools for accuracy and fairness
+- id: INSAARD26-003 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Social Responsibility [original name: ความรับผิดชอบต่อสังคมในการใช้ปัญญาประดิษฐ์]
+  paraphrase: Considers the impact of AI on learners and society, promotes responsible use of AI for the common good, and attends to learners' equal access to AI technology.
+  statements quoted from the source:
+    [INSAARD26-003-e01] นักศึกษาคำนึงถึงผลกระทบของ AI ต่อผู้เรียนและสังคม
+    [INSAARD26-003-e02] นักศึกษาส่งเสริมการใช้ AI อย่างรับผิดชอบและเป็นประโยชน์ต่อส่วนรวม
+    [INSAARD26-003-e03] นักศึกษาคำนึงถึงความเท่าเทียมในการเข้าถึงเทคโนโลยี AI ของผู้เรียน
+- id: SAIL26-025 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Equity
+  paraphrase: Recognises that AI affects groups unequally and evaluates AI systems for equity, fairness and accessibility.
+- id: TPQIAI-022 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Evaluate fairness and bias of AI models [original name: 70081 ประเมินความเป็นธรรม (Fairness) และความลำเอียง (Bias) ของโมเดลปัญญาประดิษฐ์]
+  paraphrase: Examines AI model outputs for bias and fairness and proposes ways to reduce bias and increase fairness.
+- id: UNESCO-S-009 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: AI society citizenship
+  paraphrase: Forms critical views on AI's impact on human societies, promotes the design and use of AI for inclusive and sustainable development, and acts on civic values, social responsibility and lifelong curiosity as a citizen of an AI society.
+  statements quoted from the source:
+    [UNESCO-S-009-e01] Foster awareness of being a critical AI citizen: Enable students’ to gain evidence-based insights into the pervasive adoption of AI as a supporting infrastructure of social activities in human societies. Foster their awareness and critical views on challenges that human societies are facing, such as prioritizing the acceleration of AI innovation while sacrificing safety and inclusivity, or prioritizing safety first, or and inclusive access. Develop students’ skills in critiquing AI-amplified biases against females, marginalized ethnic groups and socio-economically disadvantaged people, and the effects of AI on social relationships, norms and structures. Help reveal the reasons behind AI’s profound impact on societies and assess how legal, ethical and social rules should be adapted to respond to the challenges.
+    [UNESCO-S-009-e02] Nurture personal and social responsibilities in AI societies: Encourage students to share their views on what desirable AI societies would look like and delineate the main responsibilities and obligations that citizens need to undertake in order to build an inclusive, sustainable and just AI society, from the perspectives of both users and designers of AI. Support students to continuously refine their personal responsibilities as AI society citizens. Challenge students to examine challenges in upholding ethical principles for the design and use of AI in complex authentic situations with an aim to reinforce the resilience of their human-centred mindset.
+    [UNESCO-S-009-e03] Nurture the sense of self-actualization as an AI citizen and the lifelong learning attitude to AI: Guide students to dynamically review the impact of the adoption of AI across sectors and the competency sets that living and working in an AI society may require. Reflect on personal goals in a society where AI is pervasive, and evaluate the roles of AI in relation to self-actualization. Support students to build an adaptive and persistent attitude towards the lifelong study of AI to support their self-actualization and personal contribution to the sustainable development of societies.
+- id: UNESCO-T-011 | source: UNESCO-T | audience: educators, including school teachers
+  name: Social responsibility
+  paraphrase: Participates in and contributes to building inclusive AI societies, promoting the design and use of AI for human welfare, inclusion and social justice on the basis of a critical understanding of AI's implications for societal norms.
+  statements quoted from the source:
+    [UNESCO-T-011-e01] Foster a critical understanding of the importance of protecting social and emotional well-being from commercially-driven AI manipulation; organize debates or research-based learning for teachers on how AI companies generate profits by reinforcing individual addiction and isolation, promoting individualism and selfishness, and the ranking of social identities; guide teachers to form dynamic and multifaceted understanding that ensuring human rights for all and promoting social justice are the cornerstones of AI ethics, and motivate them to frame and share critiques on the importance of counterbalancing commercial interests with the social-emotional well-being of humans and the health of non-human species across the planet.
+    [UNESCO-T-011-e02] Offer opportunities to reimagine safe, inclusive and just AI societies; organize workshops, group discussions and collaborative activities for teachers to contemplate what an inclusive, just and climate-friendly social order for the AI era may look like, what threats AI may pose to these social norms, and what compacts or regulations are available or should be developed.
+    [UNESCO-T-011-e03] Encourage the internalization of social responsibilities as citizens in an AI society by organizing hands-on workshops to define citizenship in the era of AI, by encouraging teachers to explore how their legal and social responsibilities may evolve, and by discussing ways to uphold and strengthen the core social rights and obligations that citizens in the era of AI need to assume.
+    [UNESCO-T-011-e04] Critically evaluate and reflect on the implications of AI for society at large, particularly how it might affect education, work, interpersonal interaction and human connections with each other and with the environment.
+    [UNESCO-T-011-e05] Actively contribute to the formation of policies related to AI in education at the institutional, local and/or national level including how to leverage the benefits of AI and mitigate its social and educational risks.
+    [UNESCO-T-011-e06] Personalize and actualize social and civic responsibilities in the era of AI and promote the development of such citizenship qualities through education.

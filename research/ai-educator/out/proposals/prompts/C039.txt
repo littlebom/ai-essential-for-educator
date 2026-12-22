@@ -1,0 +1,12 @@
+CLUSTER C039 (1 item)
+
+- id: AILIT26-005 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Engage with AI 5: Compare how AI systems consume energy and natural resources.
+  paraphrase: Describes the energy, water and material demands of AI systems and analyses how personal, design and business choices change that footprint.
+
+NEARBY CLUSTERS (names of their items only)
+- C021 (2 items): Engage with AI 1: Recognise AI’s role and influence in different contexts.; Engagement with AI
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C103 (1 item): Understanding AI in Use
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)

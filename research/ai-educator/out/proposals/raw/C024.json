@@ -1,0 +1,54 @@
+{
+ "cluster_id": "C024",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "41d2c609c6593fd1105db71e60660c55634bf810f9aecb3fdfa0e197889eb23c",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:04+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 880,
+    "candidatesTokenCount": 243,
+    "totalTokenCount": 1883,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 880
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 243
+     }
+    ],
+    "thoughtsTokenCount": 760,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การมีส่วนร่วมและรับฟังผู้มีส่วนได้ส่วนเสียด้าน AI\",\n  \"name_en\": \"Stakeholder Engagement and Feedback for AI\",\n  \"definition_th\": \"ส่งเสริมการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียอย่างต่อเนื่องผ่านการร่วมออกแบบ การประเมินผล และกลไกการรับฟังความคิดเห็น เพื่อให้การใช้ AI โครงการริเริ่ม และนโยบายด้าน AI ตอบสนองต่อความต้องการของชุมชนการศึกษาได้อย่างเหมาะสม\",\n  \"definition_en\": \"Engages stakeholders continuously through co-design, evaluation, and feedback mechanisms to ensure AI initiatives, use, and policies remain responsive to community needs.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [\n    {\n      \"cluster_id\": \"C054\",\n      \"reason_th\": \"เน้นการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในการออกแบบและปรับปรุงการดำเนินงานด้าน AI เช่นเดียวกัน จึงสามารถใช้ชุดความรู้ ทักษะ และเจตคติร่วมกันได้\"\n    }\n  ],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การมีส่วนร่วมและรับฟังผู้มีส่วนได้ส่วนเสียด้าน AI",
+    "name_en": "Stakeholder Engagement and Feedback for AI",
+    "definition_th": "ส่งเสริมการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียอย่างต่อเนื่องผ่านการร่วมออกแบบ การประเมินผล และกลไกการรับฟังความคิดเห็น เพื่อให้การใช้ AI โครงการริเริ่ม และนโยบายด้าน AI ตอบสนองต่อความต้องการของชุมชนการศึกษาได้อย่างเหมาะสม",
+    "definition_en": "Engages stakeholders continuously through co-design, evaluation, and feedback mechanisms to ensure AI initiatives, use, and policies remain responsive to community needs.",
+    "coherent": true,
+    "split": [],
+    "merge": [
+     {
+      "cluster_id": "C054",
+      "reason_th": "เน้นการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในการออกแบบและปรับปรุงการดำเนินงานด้าน AI เช่นเดียวกัน จึงสามารถใช้ชุดความรู้ ทักษะ และเจตคติร่วมกันได้"
+     }
+    ],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

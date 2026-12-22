@@ -1,0 +1,12 @@
+CLUSTER C087 (1 item)
+
+- id: GHAMRAWI25-008 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Focus on core educational values
+  paraphrase: Keeps the selection and implementation of generative AI solutions aligned with the school's core educational values and objectives.
+
+NEARBY CLUSTERS (names of their items only)
+- C056 (1 item): Co-develop a shared AI vision aligned with school, district, and community values
+- C070 (1 item): align operational tools with school improvement goals and district priorities
+- C059 (1 item): Align AI-supported platforms/practices to state, district, and school goals
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration

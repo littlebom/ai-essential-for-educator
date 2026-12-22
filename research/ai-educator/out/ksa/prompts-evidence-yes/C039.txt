@@ -1,0 +1,17 @@
+SKILL C039
+name (Thai): ความเข้าใจผลกระทบของ AI ต่อสิ่งแวดล้อม
+definition (Thai): อธิบายการใช้พลังงาน น้ำ และวัสดุของระบบ AI และวิเคราะห์ว่าการเลือกของผู้ใช้ ผู้ออกแบบ และธุรกิจเปลี่ยนผลกระทบนั้นอย่างไร
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (1)
+- id: AILIT26-005 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 5: Compare how AI systems consume energy and natural resources.
+  paraphrase: Describes the energy, water and material demands of AI systems and analyses how personal, design and business choices change that footprint.
+  statements quoted from the source:
+    [AILIT26-005-e01] (K) 1.5: AI requires significant resources, such as energy, minerals and water, to sustain computing power needs. The energy and infrastructure required to develop and sustain AI systems contribute to increased carbon emissions. The long-term sustainability impact of AI, both positive and negative, largely depends on how it is implemented and used (Bashir et al., 2024; Luccioni et al., 2025; United Nations Environment Programme, 2024).
+    [AILIT26-005-e02] (S) Self and Social Awareness: Recognise how AI influences personal choices, relationships and communities and reflect on its broader societal and environmental impacts.
+    [AILIT26-005-e03] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-005-e04] Learners recognise that computers and AI systems require resources to function.
+    [AILIT26-005-e05] Learners describe different ways that AI impacts the environment (e.g. hardware production, data centre development, water use, energy intensity).
+    [AILIT26-005-e06] Learners analyse how individual choices along with different design, deployment or business decisions can affect AI’s overall energy and resource use.

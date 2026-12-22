@@ -1,0 +1,10 @@
+framework_id,level,stated,stated_where,extracted,explanation
+AILLF26,items,,"sections 5.1-5.3 (pp.18-21); the source prints the three group sizes (4, 4, 4) but no total",12,4 AI literacy dimensions + 4 leadership domains + 4 operational competencies under Decision-Making. No other domain names competencies.
+AILLF26,evidence,,section 5 (pp.17-21) and Figure 2 (p.18),27,Further defining sentences or clauses that the source attaches to one item: 15 from the running text and 12 bullets printed inside Figure 2 (3 per leadership domain). Sentences reporting survey or interview findings are not taken. Technical Understanding and the four operational competencies have no evidence rows.
+AILLF26,AI literacy dimensions,4,"p.18 section 5.1 ""four interrelated dimensions""; p.19 section 5.2",4,
+AILLF26,leadership domains,4,"p.18 section 5.1 ""four interconnected leadership domains""; p.20 section 5.3 ""four interrelated domains""",4,
+AILLF26,operational competencies (Decision-Making),4,"p.20 section 5.3.2 ""four operational competencies""",4,
+AILLF26,unlinked evidence,,p.25 Table 9 (three role tiers; no number printed),3,"Table 9 rows written to AILLF26.unlinked-evidence.csv, one row per role tier; text_orig is the ""Primary AI Responsibilities"" cell (4, 4 and 5 comma-separated responsibilities = 13). The table is not attached to any dimension, domain or competency."
+AILLF26,Table 8 capability progression stages,,p.24 Table 8 (stages numbered 1 to 5),0,"Not extracted: Table 8 describes the capability stage of an institution, not of a person (""Proposed Institutional AI Capability Progression Model"")."
+AILLF26,guiding principles,5,"p.19 section 5.1 ""five guiding principles""",0,"Not extracted: the five principles (empirical grounding, systemic integration, operational orientation, context sensitivity, developmental progression) describe how the framework was designed, not what a leader knows or does."
+AILLF26,institutional implementation recommendations,,"pp.25-26 section 6.3, numbered 1 to 8",0,Not extracted: eight recommendations addressed to institutions.

@@ -1,0 +1,16 @@
+SKILL C085
+name (Thai): การปรับกลยุทธ์อย่างยืดหยุ่นเพื่อนำ AI มาใช้
+definition (Thai): วางแผนที่ยืดหยุ่น และปรับกลยุทธ์ แนวทาง และกิจกรรมได้เร็วเมื่อสถานการณ์เปลี่ยน เพื่อให้โครงการด้าน AI เข้ากับกรอบการทำงานที่มีอยู่
+placed under: education officers; education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: GHAMRAWI25-002 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Adaptability and flexibility
+  paraphrase: Adjusts strategies to changing circumstances so that generative AI initiatives fit into the school's existing frameworks.
+- id: UNESCO-CS22-003 | source: UNESCO-CS22 | audience: education officers and staff of education organisations | kind given by the source: A
+  name: Adaptability
+  paraphrase: Adapts the focus, approach and activities of projects, works flexibly and recovers from failure, questions existing rules and processes, and responds quickly to unexpected situations.
+- id: UNESCO-CS22-009 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Agile strategy
+  paraphrase: Plans long-term visions, projects and initiatives that stay flexible and adapts them rapidly during implementation when circumstances change.

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C030",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "b52975239c73b01c3716d5a1e9e8b94a619e0cfeb222fff8e2f4dc246b5d6f90",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:32+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 983,
+    "candidatesTokenCount": 141,
+    "totalTokenCount": 1623,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 983
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 141
+     }
+    ],
+    "thoughtsTokenCount": 499,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การจำแนกประเภทของ AI\",\n  \"name_en\": \"Classifying Types of AI\",\n  \"definition_th\": \"สามารถแยกแยะระบบ AI ออกจากระบบที่ไม่ใช่ AI และจำแนกประเภทของ AI ตามขีดความสามารถ จุดแข็ง ข้อจำกัด และความเหมาะสมในการใช้งาน\",\n  \"definition_en\": \"Distinguish AI from non-AI systems and classify different types of AI based on their capabilities, strengths, limitations, and suitable uses.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การจำแนกประเภทของ AI",
+    "name_en": "Classifying Types of AI",
+    "definition_th": "สามารถแยกแยะระบบ AI ออกจากระบบที่ไม่ใช่ AI และจำแนกประเภทของ AI ตามขีดความสามารถ จุดแข็ง ข้อจำกัด และความเหมาะสมในการใช้งาน",
+    "definition_en": "Distinguish AI from non-AI systems and classify different types of AI based on their capabilities, strengths, limitations, and suitable uses.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C122",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "960192c96c8c09c6d74da1d3e0d02eb35fc0dcc5dc53d0da43842dd2671a47f8",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:52+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 813,
+    "candidatesTokenCount": 155,
+    "totalTokenCount": 1511,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 813
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 155
+     }
+    ],
+    "thoughtsTokenCount": 543,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสร้างความไว้วางใจและการสื่อสารอย่างซื่อสัตย์\",\n  \"name_en\": \"Building Trust and Honest Communication\",\n  \"definition_th\": \"แบ่งปันข้อมูลและสารสนเทศกับเพื่อนร่วมงาน สื่อสารอย่างซื่อสัตย์และให้เกียรติ รับฟังผู้อื่น และยอมรับความผิดพลาดเพื่อสร้างความไว้วางใจในการทำงาน\",\n  \"definition_en\": \"Shares data and information openly with colleagues, communicates honestly and respectfully, listens to others, and admits mistakes to build trust.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การสร้างความไว้วางใจและการสื่อสารอย่างซื่อสัตย์",
+    "name_en": "Building Trust and Honest Communication",
+    "definition_th": "แบ่งปันข้อมูลและสารสนเทศกับเพื่อนร่วมงาน สื่อสารอย่างซื่อสัตย์และให้เกียรติ รับฟังผู้อื่น และยอมรับความผิดพลาดเพื่อสร้างความไว้วางใจในการทำงาน",
+    "definition_en": "Shares data and information openly with colleagues, communicates honestly and respectfully, listens to others, and admits mistakes to build trust.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

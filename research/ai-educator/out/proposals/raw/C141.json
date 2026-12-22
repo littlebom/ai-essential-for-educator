@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C141",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "dff6d78b36c90cc11055197c4e597a62faea04e995980c361de71fab1d2d7e40",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:28:09+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 884,
+    "candidatesTokenCount": 144,
+    "totalTokenCount": 1591,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 884
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 144
+     }
+    ],
+    "thoughtsTokenCount": 563,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความเข้าใจการประยุกต์ใช้ AI ในการศึกษา\",\n  \"name_en\": \"Understanding Educational AI Applications\",\n  \"definition_th\": \"อธิบายแนวทางการประยุกต์ใช้ AI และเทคโนโลยีดิจิทัลในการศึกษา รวมถึงผลกระทบทั้งเชิงบวกและเชิงลบต่อการศึกษาและชุมชนที่เกี่ยวข้องได้\",\n  \"definition_en\": \"Explains how AI and digital technologies can be applied in education, as well as their positive and negative impacts on education and its communities.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความเข้าใจการประยุกต์ใช้ AI ในการศึกษา",
+    "name_en": "Understanding Educational AI Applications",
+    "definition_th": "อธิบายแนวทางการประยุกต์ใช้ AI และเทคโนโลยีดิจิทัลในการศึกษา รวมถึงผลกระทบทั้งเชิงบวกและเชิงลบต่อการศึกษาและชุมชนที่เกี่ยวข้องได้",
+    "definition_en": "Explains how AI and digital technologies can be applied in education, as well as their positive and negative impacts on education and its communities.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

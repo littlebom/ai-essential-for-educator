@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C034",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "4ddaa8d8805e6a315ea7a3c121e4fb37ddecb0a97c2254d9fff16177aa20f62e",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:50+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1033,
+    "candidatesTokenCount": 174,
+    "totalTokenCount": 1711,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1033
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 174
+     }
+    ],
+    "thoughtsTokenCount": 504,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การจัดการและลดความเสี่ยงจาก AI\",\n  \"name_en\": \"Managing and Mitigating AI Risks\",\n  \"definition_th\": \"ระบุ ประเมิน และประยุกต์ใช้แนวทางในการลดความเสี่ยงจากการใช้ AI รวมถึงการคุ้มครองความเป็นส่วนตัว ความปลอดภัย ความมั่นคงปลอดภัย ความน่าเชื่อถือ และการจัดการข้อมูลอย่างมีจริยธรรม ให้สอดคล้องกับกรอบธรรมาภิบาล AI\",\n  \"definition_en\": \"Identify, assess, and apply strategies to reduce risks associated with AI use, including privacy protection, safety, security, reliability, and ethical data handling, in alignment with AI governance frameworks.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การจัดการและลดความเสี่ยงจาก AI",
+    "name_en": "Managing and Mitigating AI Risks",
+    "definition_th": "ระบุ ประเมิน และประยุกต์ใช้แนวทางในการลดความเสี่ยงจากการใช้ AI รวมถึงการคุ้มครองความเป็นส่วนตัว ความปลอดภัย ความมั่นคงปลอดภัย ความน่าเชื่อถือ และการจัดการข้อมูลอย่างมีจริยธรรม ให้สอดคล้องกับกรอบธรรมาภิบาล AI",
+    "definition_en": "Identify, assess, and apply strategies to reduce risks associated with AI use, including privacy protection, safety, security, reliability, and ethical data handling, in alignment with AI governance frameworks.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "cluster_id": "C007",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "6d0fba617603bae81a471733dfcc921d18e3fc4c11e344e51e71bb0c0dafc702",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:18:23+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1621,
+    "candidatesTokenCount": 473,
+    "totalTokenCount": 3095,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1621
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 473
+     }
+    ],
+    "thoughtsTokenCount": 1001,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประเมินและเลือกใช้เทคโนโลยีและเครื่องมือ AI\",\n  \"name_en\": \"AI Evaluation and Selection\",\n  \"definition_th\": \"ประเมินเทคโนโลยี เครื่องมือ และทรัพยากร AI ทั้งในด้านความเหมาะสมกับภารกิจหรือบริบททางการศึกษา ความถูกต้อง และความเสี่ยงทางจริยธรรม เช่น อคติและความเป็นส่วนตัว เพื่อเลือกใช้ได้อย่างเหมาะสม\",\n  \"definition_en\": \"Evaluates AI technologies, tools, and resources for task or educational suitability, accuracy, and ethical risks such as bias and privacy in order to select appropriate options.\",\n  \"coherent\": false,\n  \"split\": [\n    {\n      \"item_ids\": [\n        \"AILIT26-013\",\n        \"TPQIAI-020\",\n        \"YOON26-008\",\n        \"ZOU25-002\",\n        \"DEMATTHEWS26-014\"\n      ],\n      \"reason_th\": \"กลุ่มนี้เน้นการเปรียบเทียบ ประเมินความเหมาะสมทางเทคนิคหรือการจัดการเรียนรู้ และคัดเลือกเทคโนโลยี เครื่องมือ หรือสื่อ AI ให้ตรงกับภารกิจและผู้เรียน\"\n    },\n    {\n      \"item_ids\": [\n        \"AILLF26-003\",\n        \"EDUCAUSE24-006\",\n        \"EDUCAUSE24-018\",\n        \"EDUCAUSE24-030\",\n        \"SAIL26-026\"\n      ],\n      \"reason_th\": \"กลุ่มนี้เน้นการระบุและประเมินความเสี่ยงและผลกระทบทางจริยธรรมของระบบ AI เช่น อคติของอัลกอริทึม ความเป็นส่วนตัว ความปลอดภัยของข้อมูล และทรัพย์สินทางปัญญา\"\n    }\n  ],\n  \"merge\": [],\n  \"note_th\": \"คลัสเตอร์นี้รวมสองทักษะย่อยเข้าด้วยกัน คือ การประเมินและเลือกใช้เครื่องมือ/เทคโนโลยี AI กับการประเมินความเสี่ยงทางจริยธรรมของระบบ AI ซึ่งควรแยกเป็นคนละทักษะ\"\n}",
+   "parsed": {
+    "name_th": "การประเมินและเลือกใช้เทคโนโลยีและเครื่องมือ AI",
+    "name_en": "AI Evaluation and Selection",
+    "definition_th": "ประเมินเทคโนโลยี เครื่องมือ และทรัพยากร AI ทั้งในด้านความเหมาะสมกับภารกิจหรือบริบททางการศึกษา ความถูกต้อง และความเสี่ยงทางจริยธรรม เช่น อคติและความเป็นส่วนตัว เพื่อเลือกใช้ได้อย่างเหมาะสม",
+    "definition_en": "Evaluates AI technologies, tools, and resources for task or educational suitability, accuracy, and ethical risks such as bias and privacy in order to select appropriate options.",
+    "coherent": false,
+    "split": [
+     {
+      "item_ids": [
+       "AILIT26-013",
+       "TPQIAI-020",
+       "YOON26-008",
+       "ZOU25-002",
+       "DEMATTHEWS26-014"
+      ],
+      "reason_th": "กลุ่มนี้เน้นการเปรียบเทียบ ประเมินความเหมาะสมทางเทคนิคหรือการจัดการเรียนรู้ และคัดเลือกเทคโนโลยี เครื่องมือ หรือสื่อ AI ให้ตรงกับภารกิจและผู้เรียน"
+     },
+     {
+      "item_ids": [
+       "AILLF26-003",
+       "EDUCAUSE24-006",
+       "EDUCAUSE24-018",
+       "EDUCAUSE24-030",
+       "SAIL26-026"
+      ],
+      "reason_th": "กลุ่มนี้เน้นการระบุและประเมินความเสี่ยงและผลกระทบทางจริยธรรมของระบบ AI เช่น อคติของอัลกอริทึม ความเป็นส่วนตัว ความปลอดภัยของข้อมูล และทรัพย์สินทางปัญญา"
+     }
+    ],
+    "merge": [],
+    "note_th": "คลัสเตอร์นี้รวมสองทักษะย่อยเข้าด้วยกัน คือ การประเมินและเลือกใช้เครื่องมือ/เทคโนโลยี AI กับการประเมินความเสี่ยงทางจริยธรรมของระบบ AI ซึ่งควรแยกเป็นคนละทักษะ"
+   },
+   "error": ""
+  }
+ ]
+}

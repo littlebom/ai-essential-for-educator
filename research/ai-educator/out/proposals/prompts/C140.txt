@@ -1,0 +1,12 @@
+CLUSTER C140 (1 item)
+
+- id: UNESCO-S-012 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Iteration and feedback
+  paraphrase: Evaluates an AI model's humanistic appropriateness, methodological robustness and impact, improves datasets, algorithms and architectures in response to tests and feedback, and decides when an AI system should be shut down and how to mitigate its harm.
+
+NEARBY CLUSTERS (names of their items only)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C045 (1 item): Shape AI 2: Evaluate AI systems using defined criteria, expected outcomes, test cases and user feedback.
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)
+- C058 (1 item): monitor and adapt AI usage based on feedback, evolving needs, and new innovations
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms

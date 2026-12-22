@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C071",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "b84d1f45aab8fe9acc881d1b052e97c3042c7ffe4934d6afd1820910a827b4cb",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:26+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 946,
+    "candidatesTokenCount": 177,
+    "totalTokenCount": 1630,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 946
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 177
+     }
+    ],
+    "thoughtsTokenCount": 507,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การคิดเชิงอัลกอริทึมและการแยกส่วนปัญหา\",\n  \"name_en\": \"Algorithmic Thinking and Problem Decomposition\",\n  \"definition_th\": \"สามารถแยกย่อยปัญหาออกเป็นส่วน ๆ กำหนดขั้นตอนการทำงานในรูปแบบอัลกอริทึม ทดสอบขั้นตอนเหล่านั้น รวมถึงฝึกฝนหรือป้อนคำสั่งให้ระบบ AI ทำงานกับข้อมูลได้โดยไม่ต้องมีมนุษย์คอยกำกับทุกขั้นตอน\",\n  \"definition_en\": \"Decomposes problems into parts, expresses procedures as algorithms, tests them, and trains or prompts AI systems to act on data without step-by-step human direction.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การคิดเชิงอัลกอริทึมและการแยกส่วนปัญหา",
+    "name_en": "Algorithmic Thinking and Problem Decomposition",
+    "definition_th": "สามารถแยกย่อยปัญหาออกเป็นส่วน ๆ กำหนดขั้นตอนการทำงานในรูปแบบอัลกอริทึม ทดสอบขั้นตอนเหล่านั้น รวมถึงฝึกฝนหรือป้อนคำสั่งให้ระบบ AI ทำงานกับข้อมูลได้โดยไม่ต้องมีมนุษย์คอยกำกับทุกขั้นตอน",
+    "definition_en": "Decomposes problems into parts, expresses procedures as algorithms, tests them, and trains or prompts AI systems to act on data without step-by-step human direction.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

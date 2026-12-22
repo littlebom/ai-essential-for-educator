@@ -1,0 +1,37 @@
+SKILL C013a
+name (Thai): การใช้ AI เพื่อการพัฒนาวิชาชีพและการเรียนรู้ร่วมกัน
+definition (Thai): ใช้ AI สนับสนุนการเรียนรู้ทางวิชาชีพของตนเองอย่างต่อเนื่อง แลกเปลี่ยนเรียนรู้ในชุมชนวิชาชีพและองค์กร และพัฒนาบทบาททางวิชาชีพของตน
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (10)
+- id: DEMATTHEWS26-020 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: leverage AI-powered coaching/PD to personalize capacity building
+  paraphrase: Uses AI-powered coaching and professional development platforms to personalise capacity building.
+- id: GAICSTR25-008 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI and Professional Development (GPD)
+  paraphrase: Uses generative AI to identify and close gaps in teaching knowledge and skills and regularly updates professional, technological and pedagogical knowledge related to it.
+- id: INSAARD26-013 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI Enabling Lifelong Professional Learning [original name: การใช้ปัญญาประดิษฐ์ส่งเสริมการพัฒนาวิชาชีพอย่างต่อเนื่องตลอดชีวิต]
+  paraphrase: Uses AI to learn new knowledge, follow developments in the teaching profession, and plan own development towards becoming a professional teacher.
+- id: INSAARD26-014 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI to Enhance Organizational Learning [original name: การใช้ปัญญาประดิษฐ์เพื่อส่งเสริมการเรียนรู้ระดับองค์กร]
+  paraphrase: Uses AI to exchange learning with classmates or fellow professionals, support collaboration in a learning community, and share professional knowledge or experience.
+- id: INSAARD26-015 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI to Support Professional Transformation [original name: การใช้ AI เพื่อสนับสนุนการเปลี่ยนแปลงทางวิชาชีพ]
+  paraphrase: Adapts to changes in education brought about by AI, uses AI to solve problems in professional practice, and is ready to use AI to create future educational innovations.
+- id: TAICS24-006 | source: TAICS24 | audience: educators, including school teachers
+  name: Professional engagement (PEN)
+  paraphrase: Searches for and selects AI tools, seeks continuing professional development outside the organisation, shares AI teaching experience with colleagues and helps them design learning activities with AI.
+- id: TGAIC25-004 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: GenAI-related professional development and communication (GPD)
+  paraphrase: Keeps up with GenAI developments, shares GenAI-related practices and resources with colleagues and professional communities, and uses GenAI for routine tasks and for communicating with parents, students and colleagues.
+- id: UNESCO-T-005 | source: UNESCO-T | audience: educators, including school teachers
+  name: Enabling lifelong professional learning
+  paraphrase: Explores AI tools to support own professional development and reflective practice, assess own learning needs and personalise own learning pathway.
+- id: UNESCO-T-010 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI to enhance organizational learning
+  paraphrase: Uses AI tools to take part in collaborative professional learning communities, sharing resources, learning with peers and contributing to dynamic adaptation.
+- id: UNESCO-T-015 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI to support professional development
+  paraphrase: Customises and modifies AI tools for own professional development and continuously tests and validates strategies for using AI to meet own and the community's professional development needs.

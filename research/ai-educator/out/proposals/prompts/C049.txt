@@ -1,0 +1,12 @@
+CLUSTER C049 (1 item)
+
+- id: AILLF26-007 | source: AILLF26 | audience: education administrators and leaders
+  name: interpretation competence
+  paraphrase: Interprets algorithmic outputs when making AI-informed institutional decisions.
+
+NEARBY CLUSTERS (names of their items only)
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C143 (1 item): Competency in the Analysis and Use of Evaluation Data
+- C073 (1 item): Information & Mis/Disinformation

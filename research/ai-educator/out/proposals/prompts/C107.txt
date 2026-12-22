@@ -1,0 +1,12 @@
+CLUSTER C107 (1 item)
+
+- id: SAIL26-022 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Culture
+  paraphrase: Explains how AI relates to culture and values and analyses how AI design can reinforce or reduce inequities affecting Indigenous and disadvantaged groups.
+
+NEARBY CLUSTERS (names of their items only)
+- C020 (3 items): AI and Society; Identify social impacts of AI; Understanding Social Impacts of AI–Digital Technologies
+- C022 (2 items): Engage with AI 6: Explain how AI could be used to amplify societal biases.; AI Bias
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)
+- C021 (2 items): Engage with AI 1: Recognise AI’s role and influence in different contexts.; Engagement with AI

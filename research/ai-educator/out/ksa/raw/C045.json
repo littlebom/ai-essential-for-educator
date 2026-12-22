@@ -1,0 +1,167 @@
+{
+ "unit": "C045",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "ba6973d6d3a7dc0108f1c7dc9de0844079e009daf0ad3d987bf535b37a679d00",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:00:49+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 3093,
+    "candidatesTokenCount": 1218,
+    "totalTokenCount": 6710,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3093
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1218
+     }
+    ],
+    "thoughtsTokenCount": 2399,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความแตกต่างในการทำงานของระบบ AI ตามจุดประสงค์ ข้อมูลฝึกฝน และการออกแบบของมนุษย์\",\n      \"text_en\": \"Explain how AI systems operate differently based on their purpose, training data, and human design choices.\",\n      \"source_items\": [\"AILIT26-016\", \"AILIT26-017\"],\n      \"evidence\": [\"AILIT26-016-e02\", \"AILIT26-017-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุจุดประสงค์ กลุ่มผู้ใช้เป้าหมาย และข้อจำกัดของระบบ AI\",\n      \"text_en\": \"Identify the intended purpose, target users, and limitations of an AI system.\",\n      \"source_items\": [\"AILIT26-016\"],\n      \"evidence\": [\"AILIT26-016-e09\", \"AILIT26-016-e10\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายเกณฑ์และวิธีการประเมินประสิทธิภาพ ความน่าเชื่อถือ และความเหมาะสมทางจริยธรรมของระบบ AI\",\n      \"text_en\": \"Describe criteria and methods for evaluating an AI system's performance, robustness, and ethical appropriateness.\",\n      \"source_items\": [\"AILIT26-017\", \"UNESCO-S-012\"],\n      \"evidence\": [\"AILIT26-017-e08\", \"UNESCO-S-012-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินจุดเด่น ข้อจำกัด และผลกระทบที่อาจเกิดขึ้นของระบบ AI เทียบกับจุดประสงค์และข้อจำกัดของระบบ\",\n      \"text_en\": \"Assess an AI system's strengths, limitations, and potential impacts against its purpose and constraints.\",\n      \"source_items\": [\"AILIT26-016\"],\n      \"evidence\": [\"AILIT26-016-e04\", \"AILIT26-016-e11\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ทดสอบระบบ AI ด้วยเกณฑ์ที่กำหนด กรณีทดสอบ และข้อมูลป้อนกลับจากผู้ใช้เพื่อเปรียบเทียบประสิทธิภาพ\",\n      \"text_en\": \"Test an AI system using defined criteria, test cases, and user feedback to compare performance.\",\n      \"source_items\": [\"AILIT26-017\"],\n      \"evidence\": [\"AILIT26-017-e09\", \"AILIT26-017-e10\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เสนอแนวทางปรับปรุง ปรับโครงสร้าง หรือยุติการใช้งานระบบ AI ตามผลการประเมิน\",\n      \"text_en\": \"Propose improvements, reconfigurations, or shutdown measures for an AI system based on evaluation findings.\",\n      \"source_items\": [\"AILIT26-017\", \"UNESCO-S-012\"],\n      \"evidence\": [\"AILIT26-017-e10\", \"UNESCO-S-012-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"พร้อมตั้งคำถามต่อสมมติฐานเกี่ยวกับระบบ AI และประเมินผลลัพธ์โดยใช้เหตุผลและหลักฐาน\",\n      \"text_en\": \"Be willing to question assumptions about AI systems and appraise outputs using reasoning and evidence.\",\n      \"source_items\": [\"AILIT26-016\", \"AILIT26-017\"],\n      \"evidence\": [\"AILIT26-016-e07\", \"AILIT26-017-e07\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"แสดงความมุ่งมั่นและยืดหยุ่นในการปรับปรุงระบบ AI ตามข้อมูลป้อนกลับหรือผลลัพธ์ที่ไม่คาดคิด\",\n      \"text_en\": \"Show perseverance and flexibility when iterating on AI systems in response to feedback or unexpected outputs.\",\n      \"source_items\": [\"AILIT26-017\"],\n      \"evidence\": [\"AILIT26-017-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบในการป้องกันอันตรายโดยมุ่งมั่นที่จะยุติหรือบรรเทาผลกระทบจากระบบ AI ที่ไม่ปลอดภัย\",\n      \"text_en\": \"Take responsibility for preventing harm by committing to shut down or mitigate unsafe AI systems.\",\n      \"source_items\": [\"AILIT26-016\", \"UNESCO-S-012\"],\n      \"evidence\": [\"AILIT26-016-e08\", \"UNESCO-S-012-e02\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายความแตกต่างในการทำงานของระบบ AI ตามจุดประสงค์ ข้อมูลฝึกฝน และการออกแบบของมนุษย์",
+      "text_en": "Explain how AI systems operate differently based on their purpose, training data, and human design choices.",
+      "source_items": [
+       "AILIT26-016",
+       "AILIT26-017"
+      ],
+      "evidence": [
+       "AILIT26-016-e02",
+       "AILIT26-017-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุจุดประสงค์ กลุ่มผู้ใช้เป้าหมาย และข้อจำกัดของระบบ AI",
+      "text_en": "Identify the intended purpose, target users, and limitations of an AI system.",
+      "source_items": [
+       "AILIT26-016"
+      ],
+      "evidence": [
+       "AILIT26-016-e09",
+       "AILIT26-016-e10"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายเกณฑ์และวิธีการประเมินประสิทธิภาพ ความน่าเชื่อถือ และความเหมาะสมทางจริยธรรมของระบบ AI",
+      "text_en": "Describe criteria and methods for evaluating an AI system's performance, robustness, and ethical appropriateness.",
+      "source_items": [
+       "AILIT26-017",
+       "UNESCO-S-012"
+      ],
+      "evidence": [
+       "AILIT26-017-e08",
+       "UNESCO-S-012-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินจุดเด่น ข้อจำกัด และผลกระทบที่อาจเกิดขึ้นของระบบ AI เทียบกับจุดประสงค์และข้อจำกัดของระบบ",
+      "text_en": "Assess an AI system's strengths, limitations, and potential impacts against its purpose and constraints.",
+      "source_items": [
+       "AILIT26-016"
+      ],
+      "evidence": [
+       "AILIT26-016-e04",
+       "AILIT26-016-e11"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ทดสอบระบบ AI ด้วยเกณฑ์ที่กำหนด กรณีทดสอบ และข้อมูลป้อนกลับจากผู้ใช้เพื่อเปรียบเทียบประสิทธิภาพ",
+      "text_en": "Test an AI system using defined criteria, test cases, and user feedback to compare performance.",
+      "source_items": [
+       "AILIT26-017"
+      ],
+      "evidence": [
+       "AILIT26-017-e09",
+       "AILIT26-017-e10"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เสนอแนวทางปรับปรุง ปรับโครงสร้าง หรือยุติการใช้งานระบบ AI ตามผลการประเมิน",
+      "text_en": "Propose improvements, reconfigurations, or shutdown measures for an AI system based on evaluation findings.",
+      "source_items": [
+       "AILIT26-017",
+       "UNESCO-S-012"
+      ],
+      "evidence": [
+       "AILIT26-017-e10",
+       "UNESCO-S-012-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "พร้อมตั้งคำถามต่อสมมติฐานเกี่ยวกับระบบ AI และประเมินผลลัพธ์โดยใช้เหตุผลและหลักฐาน",
+      "text_en": "Be willing to question assumptions about AI systems and appraise outputs using reasoning and evidence.",
+      "source_items": [
+       "AILIT26-016",
+       "AILIT26-017"
+      ],
+      "evidence": [
+       "AILIT26-016-e07",
+       "AILIT26-017-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "แสดงความมุ่งมั่นและยืดหยุ่นในการปรับปรุงระบบ AI ตามข้อมูลป้อนกลับหรือผลลัพธ์ที่ไม่คาดคิด",
+      "text_en": "Show perseverance and flexibility when iterating on AI systems in response to feedback or unexpected outputs.",
+      "source_items": [
+       "AILIT26-017"
+      ],
+      "evidence": [
+       "AILIT26-017-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบในการป้องกันอันตรายโดยมุ่งมั่นที่จะยุติหรือบรรเทาผลกระทบจากระบบ AI ที่ไม่ปลอดภัย",
+      "text_en": "Take responsibility for preventing harm by committing to shut down or mitigate unsafe AI systems.",
+      "source_items": [
+       "AILIT26-016",
+       "UNESCO-S-012"
+      ],
+      "evidence": [
+       "AILIT26-016-e08",
+       "UNESCO-S-012-e02"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

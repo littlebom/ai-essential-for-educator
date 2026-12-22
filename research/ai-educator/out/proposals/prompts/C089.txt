@@ -1,0 +1,12 @@
+CLUSTER C089 (1 item)
+
+- id: GHAMRAWI25-014 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Communicating success and celebrating it
+  paraphrase: Communicates success stories and celebrates achievements in generative AI use to sustain stakeholders' motivation.
+
+NEARBY CLUSTERS (names of their items only)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C096 (1 item): Motivational Regulation (Motivate)
+- C051 (1 item): communication competence
+- C028 (2 items): GenAI and its knowledge (GKG); Participation in virtual communities of practice
+- C077 (1 item): Integration into Administrative Processes

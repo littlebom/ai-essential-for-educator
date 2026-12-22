@@ -1,0 +1,67 @@
+SKILL C016
+name (Thai): การวิเคราะห์ ตีความ และใช้ข้อมูลประกอบการตัดสินใจ
+definition (Thai): ประเมินคุณภาพของข้อมูล วิเคราะห์และตีความข้อมูลอย่างมีวิจารณญาณ รวมถึงข้อมูลที่ได้จากเครื่องมือ AI และดิจิทัล และใช้เป็นหลักฐานประกอบการตัดสินใจ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (5)
+- id: DP24-002 | source: DP24 | audience: general or learner audience (used here as the shared core)
+  name: Data Analysis & Inference
+  paraphrase: Examines datasets critically, judging their quality and context, and analyses, organises and draws conclusions from data, including with AI methods.
+- id: IJEM26-001 | source: IJEM26 | audience: education administrators and leaders
+  name: AI literacy and data competence
+  paraphrase: Understands AI systems and data and engages with them critically, including interpreting data and using evidence in decisions.
+  statements quoted from the source:
+    [IJEM26-001-e01] Data literacy, and digital skills among school leaders
+    [IJEM26-001-e02] Data-informed decision-making, digital competence
+    [IJEM26-001-e03] School leaders are expected to develop the capacity to interpret, and critically engage with AI systems and data-driven processes (Alkan et al., 2025; Ayasrah and Almulla, 2026; Bellibaş et al., 2025; Chen, 2025).
+    [IJEM26-001-e04] It goes beyond technical knowledge to include data-literacy, evidence-based decision-making, and the ability to navigate complex digital environments (Karakose and Tulubas, 2024; Milton and Al-Busaidi, 2023).
+    [IJEM26-001-e05] Furthermore, AI literacy is associated with self-efficacy, adaptability, and the ability to lead innovation and change.
+    [IJEM26-001-e06] AI literacy functions not only as a technical skill but also as a key driver of leadership transformation in digital environments.
+    [IJEM26-001-e07] Overall, AI literacy represents a main leadership competency that enables critical engagement with AI and supports data-driven leadership.
+- id: UNESCO-CS22-010 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Digital literacy
+  paraphrase: Uses ICTs and digital tools confidently and critically to meet public needs and addresses problems by using, analysing and interpreting data, including understanding how AI systems work and where they fall short.
+  statements quoted from the source:
+    [UNESCO-CS22-010-e01] recognizing and understanding the use of established and emerging digital technologies in the public sector
+    [UNESCO-CS22-010-e02] acknowledging that digital technology facilitates both administrative work inside government and interactions with the public
+    [UNESCO-CS22-010-e03] recognizing the difference between analog and digital work
+    [UNESCO-CS22-010-e04] using simple digital tools
+    [UNESCO-CS22-010-e05] ability to instruct others on the use of digital technologies
+    [UNESCO-CS22-010-e06] explaining the reason and benefits for using digital technologies to improve government processes or service delivery, and advocate that it is required for future government
+    [UNESCO-CS22-010-e07] creating and editing digital content internally and externally (e.g. using social media)
+    [UNESCO-CS22-010-e08] exploiting and interpreting data to make informed decisions and deliver assigned tasks
+    [UNESCO-CS22-010-e09] analyzing new digital technologies and comparing their effectiveness
+    [UNESCO-CS22-010-e10] adapting such technologies to solve challenges, considering the contextual framework of the country
+    [UNESCO-CS22-010-e11] visualizing data through static and dynamic tools
+    [UNESCO-CS22-010-e12] advanced understanding about the working of AI systems (e.g. neural network vs automated tasks)
+    [UNESCO-CS22-010-e13] recognizing and detecting where AI systems are used, and demonstrating proactivity in improving how to work with them (e.g. transparency advocate)
+    [UNESCO-CS22-010-e14] being able to publicly support the explanation of how AI systems may not provide the correct answer
+    [UNESCO-CS22-010-e15] complementing the weaknesses of AI with creative and critical human thinking (moving the effort to the creativity and decision making to compensate the most weak and dangerous aspects of AI)
+- id: UNESCO-CS22-011 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Data-driven decision-making
+  paraphrase: Understands, analyses, organises, uses and shares data to make informed decisions and evidence-led policy, and builds a data culture in the organisation.
+  statements quoted from the source:
+    [UNESCO-CS22-011-e01] understanding the relevance and impact of data on decision-making and policymaking, and the opportunities of using data in government
+    [UNESCO-CS22-011-e02] being aware of the risks associated with the use of digital technologies for social wellbeing and inclusion, as well as the environment
+    [UNESCO-CS22-011-e03] being aware of data protection standards, and potential risks related to data protection and privacy
+    [UNESCO-CS22-011-e04] performing simple activities through the availability of government data with the objective of addressing the needs of the public
+    [UNESCO-CS22-011-e05] identifying processes and tasks where data can add value
+    [UNESCO-CS22-011-e06] ensuring the creation of interoperable data sets that can be shared across the organisation
+    [UNESCO-CS22-011-e07] reusing data made available by others for relevant work tasks
+    [UNESCO-CS22-011-e08] focusing on creating data-driven solutions which do no harm
+    [UNESCO-CS22-011-e09] acting systemically upon government data resources with the objective of addressing the needs of the public
+    [UNESCO-CS22-011-e10] supporting development of a data strategy to improve service delivery
+    [UNESCO-CS22-011-e11] representing and advocating for data-driven policymaking
+    [UNESCO-CS22-011-e12] establishing a data culture in the organisation
+    [UNESCO-CS22-011-e13] being aware of the data value chain and how to manage each step
+    [UNESCO-CS22-011-e14] understanding the potential of existing data in the organisation for the development of AI systems, including data integrity, completeness, representativeness, usability, as well as the condition of the collection
+    [UNESCO-CS22-011-e15] acting on this potential of data available. This includes having an awareness of potential biases in it that could affect AI development
+    [UNESCO-CS22-011-e16] supporting the collection, organization, and understanding data for the use of AI applications in alignment with responsible and ethical principles
+- id: YOON26-011 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Communication and Data Utilization Competency
+  paraphrase: Exchanges opinions with students through AI-digital tools and data, explains how to interpret and use data generated in AI-digital activities, and organises student-generated data for use in instruction.
+  statements quoted from the source:
+    [YOON26-011-e01] Can exchange and share opinions with students using AI–digital tools and data
+    [YOON26-011-e02] Can explain how to interpret and utilize data generated during AI–digital activities to improve instructional effectiveness
+    [YOON26-011-e03] Can organize student-generated data into structured formats using AI–digital tools and apply it to instruction

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C074",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "85e4db10105a632dfd62d1a947a67c755e90c640cd0083ac432b27e0e0ae0f19",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:38+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 924,
+    "candidatesTokenCount": 119,
+    "totalTokenCount": 1612,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 924
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 119
+     }
+    ],
+    "thoughtsTokenCount": 569,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การกำหนดนโยบายการใช้ AI ส่วนบุคคล\",\n  \"name_en\": \"Personal AI Policy Development\",\n  \"definition_th\": \"สามารถเขียนนโยบายส่วนบุคคลเพื่อกำกับการใช้ AI อย่างมีจริยธรรมในการเรียนรู้ของตนเอง\",\n  \"definition_en\": \"Can write a personal policy to guide one's own ethical use of AI in study.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การกำหนดนโยบายการใช้ AI ส่วนบุคคล",
+    "name_en": "Personal AI Policy Development",
+    "definition_th": "สามารถเขียนนโยบายส่วนบุคคลเพื่อกำกับการใช้ AI อย่างมีจริยธรรมในการเรียนรู้ของตนเอง",
+    "definition_en": "Can write a personal policy to guide one's own ethical use of AI in study.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

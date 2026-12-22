@@ -1,0 +1,116 @@
+{
+ "unit": "C033",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "9066ce082563c47c1060c0d7dee4e88dd311924b922b42e2c2f1d1adc5b44435",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:02:35+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1254,
+    "candidatesTokenCount": 730,
+    "totalTokenCount": 2727,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1254
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 730
+     }
+    ],
+    "thoughtsTokenCount": 743,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายเหตุผลที่ AI ต้องมีการกำกับดูแลและตรวจสอบ\",\n      \"text_en\": \"Explain why AI requires governance and oversight.\",\n      \"source_items\": [\n        \"SAIL26-024\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายนโยบายและข้อบังคับด้าน AI ที่มีอยู่ในปัจจุบัน\",\n      \"text_en\": \"Describe existing AI policies and regulations.\",\n      \"source_items\": [\n        \"SAIL26-024\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุนโยบายด้าน AI ขององค์กรที่ครอบคลุมการใช้งานที่ยอมรับได้ ความมั่นคงปลอดภัย และความรับผิดชอบ\",\n      \"text_en\": \"Identify organisational AI policies covering acceptable use, security, safety, and accountability.\",\n      \"source_items\": [\n        \"TPQIAI-024\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"อภิปรายผลกระทบของ AI ต่อการกำกับดูแลโดยใช้แนวทางที่อิงหลักการ\",\n      \"text_en\": \"Discuss the effect of AI on governance using a principles-based approach.\",\n      \"source_items\": [\n        \"SAIL26-024\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ปฏิบัติตามนโยบายด้าน AI ขององค์กรเกี่ยวกับการใช้งานที่ยอมรับได้ ความปลอดภัย และความรับผิดชอบในการทำงาน\",\n      \"text_en\": \"Apply organisational AI policies on acceptable use, safety, and accountability in daily work.\",\n      \"source_items\": [\n        \"TPQIAI-024\"\n      ],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นความสำคัญของการกำกับดูแลและตรวจสอบเพื่อชี้นำการใช้ AI อย่างรับผิดชอบ\",\n      \"text_en\": \"Value governance and oversight in guiding responsible AI use.\",\n      \"source_items\": [\n        \"SAIL26-024\"\n      ],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นปฏิบัติตามนโยบายด้าน AI ขององค์กรด้านการใช้งานที่ยอมรับได้ ความปลอดภัย และความรับผิดชอบ\",\n      \"text_en\": \"Commit to following organisational AI policies on acceptable use, safety, and accountability.\",\n      \"source_items\": [\n        \"TPQIAI-024\"\n      ],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายเหตุผลที่ AI ต้องมีการกำกับดูแลและตรวจสอบ",
+      "text_en": "Explain why AI requires governance and oversight.",
+      "source_items": [
+       "SAIL26-024"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายนโยบายและข้อบังคับด้าน AI ที่มีอยู่ในปัจจุบัน",
+      "text_en": "Describe existing AI policies and regulations.",
+      "source_items": [
+       "SAIL26-024"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุนโยบายด้าน AI ขององค์กรที่ครอบคลุมการใช้งานที่ยอมรับได้ ความมั่นคงปลอดภัย และความรับผิดชอบ",
+      "text_en": "Identify organisational AI policies covering acceptable use, security, safety, and accountability.",
+      "source_items": [
+       "TPQIAI-024"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "อภิปรายผลกระทบของ AI ต่อการกำกับดูแลโดยใช้แนวทางที่อิงหลักการ",
+      "text_en": "Discuss the effect of AI on governance using a principles-based approach.",
+      "source_items": [
+       "SAIL26-024"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ปฏิบัติตามนโยบายด้าน AI ขององค์กรเกี่ยวกับการใช้งานที่ยอมรับได้ ความปลอดภัย และความรับผิดชอบในการทำงาน",
+      "text_en": "Apply organisational AI policies on acceptable use, safety, and accountability in daily work.",
+      "source_items": [
+       "TPQIAI-024"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นความสำคัญของการกำกับดูแลและตรวจสอบเพื่อชี้นำการใช้ AI อย่างรับผิดชอบ",
+      "text_en": "Value governance and oversight in guiding responsible AI use.",
+      "source_items": [
+       "SAIL26-024"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นปฏิบัติตามนโยบายด้าน AI ขององค์กรด้านการใช้งานที่ยอมรับได้ ความปลอดภัย และความรับผิดชอบ",
+      "text_en": "Commit to following organisational AI policies on acceptable use, safety, and accountability.",
+      "source_items": [
+       "TPQIAI-024"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

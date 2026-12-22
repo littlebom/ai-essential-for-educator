@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C042",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "e10d26f5f635052915f329336215e34744ef3879b99c9a88991ca92b582097a7",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:25+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 846,
+    "candidatesTokenCount": 122,
+    "totalTokenCount": 1431,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 846
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 122
+     }
+    ],
+    "thoughtsTokenCount": 463,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การแยกย่อยปัญหาเพื่อกำหนดการใช้ AI\", \"name_en\": \"Problem Decomposition for AI Use\", \"definition_th\": \"สามารถแยกย่อยปัญหาออกเป็นขั้นตอน และกำหนดว่าขั้นตอนใดควรให้มนุษย์หรือระบบ AI เป็นผู้ดำเนินการ โดยพิจารณาจากจุดแข็งของมนุษย์และขีดความสามารถของ AI\", \"definition_en\": \"Break a problem into smaller steps and assign each step to humans or AI systems based on their respective strengths and capabilities.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การแยกย่อยปัญหาเพื่อกำหนดการใช้ AI",
+    "name_en": "Problem Decomposition for AI Use",
+    "definition_th": "สามารถแยกย่อยปัญหาออกเป็นขั้นตอน และกำหนดว่าขั้นตอนใดควรให้มนุษย์หรือระบบ AI เป็นผู้ดำเนินการ โดยพิจารณาจากจุดแข็งของมนุษย์และขีดความสามารถของ AI",
+    "definition_en": "Break a problem into smaller steps and assign each step to humans or AI systems based on their respective strengths and capabilities.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

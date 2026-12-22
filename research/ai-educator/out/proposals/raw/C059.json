@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C059",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "af6f1e2556832caf9e452074e84e2074d3446b63ddc735bee331b8a426e5b519",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:35+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 920,
+    "candidatesTokenCount": 143,
+    "totalTokenCount": 1720,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 920
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 143
+     }
+    ],
+    "thoughtsTokenCount": 657,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเชื่อมโยงการใช้ AI ให้สอดคล้องกับเป้าหมายการศึกษา\",\n  \"name_en\": \"Aligning AI with Educational Goals\",\n  \"definition_th\": \"สามารถจัดวางและเชื่อมโยงแพลตฟอร์มและแนวปฏิบัติการสอนที่สนับสนุนด้วย AI ให้สอดคล้องกับเป้าหมายของสถานศึกษา เขตพื้นที่ และระดับนโยบาย\",\n  \"definition_en\": \"Aligns AI-supported instructional platforms and practices with school, district, and broader educational goals.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเชื่อมโยงการใช้ AI ให้สอดคล้องกับเป้าหมายการศึกษา",
+    "name_en": "Aligning AI with Educational Goals",
+    "definition_th": "สามารถจัดวางและเชื่อมโยงแพลตฟอร์มและแนวปฏิบัติการสอนที่สนับสนุนด้วย AI ให้สอดคล้องกับเป้าหมายของสถานศึกษา เขตพื้นที่ และระดับนโยบาย",
+    "definition_en": "Aligns AI-supported instructional platforms and practices with school, district, and broader educational goals.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

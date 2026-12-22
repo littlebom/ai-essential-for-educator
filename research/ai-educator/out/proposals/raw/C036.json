@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C036",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "c10fbcd744035f8a61492dbf4118cc756a91823dad61fc7cc9da4ca8c7249364",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:59+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 995,
+    "candidatesTokenCount": 161,
+    "totalTokenCount": 1828,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 995
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 161
+     }
+    ],
+    "thoughtsTokenCount": 672,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวิเคราะห์ข้อมูลและให้ข้อมูลป้อนกลับด้วย AI\",\n  \"name_en\": \"AI-Assisted Data-Driven Feedback\",\n  \"definition_th\": \"ใช้เครื่องมือวิเคราะห์การเรียนรู้และ AI เพื่อวิเคราะห์ข้อมูลผลการเรียน ให้ข้อมูลป้อนกลับที่เหมาะสมกับผู้เรียนแต่ละคน สนับสนุนให้ผู้เรียนนำข้อมูลป้อนกลับไปใช้ และนำไปปรับปรุงการจัดการเรียนการสอน\",\n  \"definition_en\": \"Uses learning analytics and AI tools to analyse student performance data, provide personalised feedback, help learners act on feedback, and improve the teaching and learning process.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวิเคราะห์ข้อมูลและให้ข้อมูลป้อนกลับด้วย AI",
+    "name_en": "AI-Assisted Data-Driven Feedback",
+    "definition_th": "ใช้เครื่องมือวิเคราะห์การเรียนรู้และ AI เพื่อวิเคราะห์ข้อมูลผลการเรียน ให้ข้อมูลป้อนกลับที่เหมาะสมกับผู้เรียนแต่ละคน สนับสนุนให้ผู้เรียนนำข้อมูลป้อนกลับไปใช้ และนำไปปรับปรุงการจัดการเรียนการสอน",
+    "definition_en": "Uses learning analytics and AI tools to analyse student performance data, provide personalised feedback, help learners act on feedback, and improve the teaching and learning process.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

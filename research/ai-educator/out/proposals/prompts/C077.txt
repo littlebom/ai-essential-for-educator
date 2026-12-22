@@ -1,0 +1,12 @@
+CLUSTER C077 (1 item)
+
+- id: EDUCAUSE24-031 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Integration into Administrative Processes
+  paraphrase: Builds generative AI tools into daily administrative work and finds ways they raise productivity and efficiency.
+
+NEARBY CLUSTERS (names of their items only)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C025 (2 items): foster a culture of innovation, experimentation, and continuous improvement; Fostering a culture of innovation
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C067 (1 item): Automate routine tasks (scheduling, attendance, basic communications)
+- C084 (1 item): Visionary thinking

@@ -1,0 +1,94 @@
+SKILL C008a
+name (Thai): การออกแบบและจัดการเรียนรู้โดยใช้ AI
+definition (Thai): บูรณาการ AI เข้ากับการออกแบบรายวิชา การจัดกิจกรรมการเรียนรู้ การเรียนรู้รายบุคคล และการวัดและประเมินผล เพื่อให้ผู้เรียนมีส่วนร่วมและบรรลุผลการเรียนรู้
+placed under: educators including teachers; university lecturers in education; education graduates
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (29)
+- id: EDUCAUSE24-007 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Integration into Learning
+  paraphrase: Builds AI tools into everyday study to personalise learning, organise study time and reach AI-based learning resources.
+- id: EDUCAUSE24-019 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Integration into Teaching
+  paraphrase: Builds AI tools into everyday teaching to personalise learning, manage course content and assess assignments designed with AI in mind.
+- id: EDUCAUSE24-021 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Course Design and Development
+  paraphrase: Applies AI tools to create and improve course content and to develop new teaching strategies.
+- id: GAICSTR25-003 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Student Interaction (GSI)
+  paraphrase: Uses generative AI to make classroom discussion and teaching more interactive, facilitates students' interaction with it, and designs interactive learning activities that raise participation and interest.
+- id: GAICSTR25-004 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Learning Design (GLD)
+  paraphrase: Uses generative AI to create and improve courseware and learning resources, including multimedia, that meet student needs and support diverse learning environments.
+- id: GAICSTR25-005 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Assessment (GAS)
+  paraphrase: Uses generative AI to facilitate assessment and student self-assessment, designs assessment methods, and evaluates student learning in generative-AI-supported environments.
+- id: GHAMRAWI25-017 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Differentiating professional development
+  paraphrase: Provides differentiated professional development that matches staff members' diverse needs and interests in generative AI.
+- id: INSAARD26-010 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI-Assisted Teaching [original name: การจัดการเรียนการสอนโดยมีปัญญาประดิษฐ์ช่วยสนับสนุน]
+  paraphrase: Uses AI to help design learning activities, develop learning media suited to learners, and support the teaching practicum.
+- id: INSAARD26-011 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI–Pedagogy Integration [original name: การบูรณาการปัญญาประดิษฐ์กับศาสตร์การสอน]
+  paraphrase: Integrates AI into approaches to learning management, matches the choice of AI to learner characteristics, and designs activities that encourage learners to use AI creatively.
+- id: INSAARD26-012 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI-Enhanced Pedagogical Transformation [original name: การเปลี่ยนแปลงการสอนด้วยปัญญาประดิษฐ์]
+  paraphrase: Uses AI to develop new forms of learning and to foster analytical thinking and problem solving, and is ready to use AI to raise the quality of future learning management.
+- id: PINGMUANG26-003 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Pedagogy
+  paraphrase: Designs, organises, demonstrates and evaluates learning activities that use AI, and sets and explains boundaries for learners' AI use.
+- id: TAICS24-002 | source: TAICS24 | audience: educators, including school teachers
+  name: AI pedagogy (AIP)
+  paraphrase: Selects AI tools that strengthen subject content, teaching and student learning, teaches lessons that combine subject, AI tools and teaching approaches, and helps colleagues do the same.
+- id: TAICS24-003 | source: TAICS24 | audience: educators, including school teachers
+  name: AI assessment (AIA)
+  paraphrase: Uses and chooses AI tools for assessment for learning and student self-assessment, and designs and carries out assessment of student learning in AI-based environments.
+- id: TGAIC25-002 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Pedagogical compatibility of GenAI in teaching (PC)
+  paraphrase: Aligns the pedagogical use of GenAI tools with teaching and learning objectives, pedagogical approaches and students' needs when designing learning activities.
+- id: UNESCO-T-004 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI-assisted teaching
+  paraphrase: Identifies and uses the pedagogical benefits of AI tools for subject-specific lesson planning, teaching and assessment while mitigating their risks.
+- id: UNESCO-T-009 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI–pedagogy integration
+  paraphrase: Integrates AI into the design and facilitation of student-centred learning to foster engagement, differentiated learning and teacher–student interaction and to build students' empathy, critical thinking and problem-solving.
+- id: UNESCO-T-014 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI-enhanced pedagogical innovation
+  paraphrase: Assesses critically AI's impact on teaching, learning and assessment, plans and facilitates AI-immersed learning scenarios for subject-specific or interdisciplinary learning, and uses data and feedback to keep exploring student-centred pedagogical innovation.
+- id: UZHETH25-004 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: B-2: Personalization and Differentiation through AI
+  paraphrase: Uses AI to personalise and differentiate teaching for diverse student needs, evaluates how well AI tools personalise learning content, and adapts strategies to the results.
+- id: UZHETH25-005 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: B-3: Promoting Engagement and Active Learning with AI
+  paraphrase: Uses AI tools to increase interaction and activate students, integrating interactive AI elements into courses and designing AI-supported activities that promote active learning and critical thinking.
+- id: UZHETH25-006 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: B-4: Applying AI in Assessment
+  paraphrase: Uses AI tools to design, conduct and evaluate assessments, considers what AI means for existing assessment formats, and adapts assessment strategies to new conditions.
+- id: YOON26-005 | source: YOON26 | audience: educators, including school teachers
+  name: Curriculum Reconstruction Using AI–Digital Teaching Practices
+  paraphrase: Identifies the instructional goals and achievement standards that AI-digital teaching practices can serve and reconstructs curriculum goals, content and methods, including personalised learning based on student learning data.
+- id: YOON26-006 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital-Based Personalized Learning Design Competency
+  paraphrase: Analyses learners' characteristics and learning levels with AI-digital tools and designs personalised learning environments, activities and tasks that fit them.
+- id: YOON26-007 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital-Based Designing Evaluation Competency
+  paraphrase: Analyses learner and teaching-learning data with AI-digital tools to plan evaluation strategies and select or develop evaluation methods and tools suited to the learning goals and the learners.
+- id: YOON26-009 | source: YOON26 | audience: educators, including school teachers
+  name: Competency in Utilizing AI–Digital-Based Teaching and Learning Media
+  paraphrase: Selects AI-digital tools and resources that match individual learners' levels, guides students in using them, and collects feedback after use to suggest improvements.
+- id: ZOU25-005 | source: ZOU25 | audience: educators, including school teachers
+  name: Teaching with AI tools
+  paraphrase: Integrates AI tools such as intelligent tutoring systems, adaptive platforms and natural language processing into teaching to personalise learning, give immediate feedback and support collaborative and inclusive learning.
+- id: ZOU25-006 | source: ZOU25 | audience: educators, including school teachers
+  name: Mentoring with an AI facilitator
+  paraphrase: Uses AI as a mentoring aid to give students personalised guidance, support self-directed learning and respond to both their academic and emotional needs.
+- id: ZOU25-007 | source: ZOU25 | audience: educators, including school teachers
+  name: Designing and implementing AI-enhanced assessment
+  paraphrase: Designs and carries out assessments that take generative AI into account, such as creative, contextual, authentic, staged and in-class tasks and tasks in which students use and critically analyse generative AI tools.
+- id: ZOU25-010 | source: ZOU25 | audience: educators, including school teachers
+  name: Differentiation and personalisation
+  paraphrase: Uses AI tools to differentiate and personalise learning so that learners follow pathways suited to their profiles and goals and progress at their own pace.
+- id: ZOU25-011 | source: ZOU25 | audience: educators, including school teachers
+  name: Actively engaging learners
+  paraphrase: Selects and uses AI tools such as chatbots, writing assistants and storytelling platforms to turn passive learning into active practice and guide students to evaluate AI feedback critically.

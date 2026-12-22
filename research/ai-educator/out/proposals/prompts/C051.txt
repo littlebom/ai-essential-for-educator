@@ -1,0 +1,12 @@
+CLUSTER C051 (1 item)
+
+- id: AILLF26-010 | source: AILLF26 | audience: education administrators and leaders
+  name: communication competence
+  paraphrase: Communicates AI-informed decisions transparently to institutional stakeholders.
+
+NEARBY CLUSTERS (names of their items only)
+- C053 (1 item): ensure transparency in AI decision-making models
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C092 (1 item): Collaboration and communication
+- C072 (1 item): Digital Communication & Expression

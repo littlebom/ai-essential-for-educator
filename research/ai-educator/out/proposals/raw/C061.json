@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C061",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "5029ac1e2cc0656c7f4030a6774bf24695a31c59ea74a45aa3a1c377e7032a87",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:44+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 934,
+    "candidatesTokenCount": 143,
+    "totalTokenCount": 1682,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 934
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 143
+     }
+    ],
+    "thoughtsTokenCount": 605,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเป็นแบบอย่างการเรียนรู้ด้าน AI อย่างต่อเนื่อง\",\n  \"name_en\": \"Modeling Ongoing AI Learning\",\n  \"definition_th\": \"แสดงความใฝ่รู้และมุ่งมั่นในการเรียนรู้อย่างต่อเนื่องเกี่ยวกับเครื่องมือ แนวปฏิบัติ และจริยธรรมด้าน AI เพื่อเป็นแบบอย่างที่ดีแก่ผู้อื่น\",\n  \"definition_en\": \"Demonstrates curiosity and engages in ongoing learning about AI tools, practices, and ethics, serving as a role model for others.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเป็นแบบอย่างการเรียนรู้ด้าน AI อย่างต่อเนื่อง",
+    "name_en": "Modeling Ongoing AI Learning",
+    "definition_th": "แสดงความใฝ่รู้และมุ่งมั่นในการเรียนรู้อย่างต่อเนื่องเกี่ยวกับเครื่องมือ แนวปฏิบัติ และจริยธรรมด้าน AI เพื่อเป็นแบบอย่างที่ดีแก่ผู้อื่น",
+    "definition_en": "Demonstrates curiosity and engages in ongoing learning about AI tools, practices, and ethics, serving as a role model for others.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

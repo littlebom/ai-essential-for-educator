@@ -1,0 +1,73 @@
+{
+ "cluster_id": "C003",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "0a2df29f821217726f4de767b4c6209413a2ef33076dcb117d918c9ea99ce171",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:17:57+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1918,
+    "candidatesTokenCount": 464,
+    "totalTokenCount": 3782,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1918
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 464
+     }
+    ],
+    "thoughtsTokenCount": 1400,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเลือกและประยุกต์ใช้เครื่องมือ AI\",\n  \"name_en\": \"Selecting and Applying AI Tools\",\n  \"definition_th\": \"เลือกใช้เครื่องมือ AI ที่เหมาะสม รวมถึงเขียนและปรับปรุงคำสั่ง (prompt) ได้อย่างมีประสิทธิภาพ เพื่อสนับสนุนการเรียนรู้ การสอน การสร้างสื่อ และการทำงานในบริบทเฉพาะด้านอย่างคล่องแคล่วและมีวิจารณญาณ\",\n  \"definition_en\": \"Selects appropriate AI tools and writes or refines effective prompts to support learning, teaching, content creation, and work-related tasks. Integrates AI into specific contexts proficiently and reflectively.\",\n  \"coherent\": false,\n  \"split\": [\n    {\n      \"item_ids\": [\n        \"AILIT26-010\",\n        \"EDUCAUSE24-002\",\n        \"EDUCAUSE24-014\",\n        \"GAILPT26-001\",\n        \"INSAARD26-008\",\n        \"SAIL26-014\",\n        \"TEDU-AIL26-002\",\n        \"TPQIAI-016\",\n        \"UNESCO-S-007\",\n        \"UNESCO-T-008\",\n        \"UZHETH25-003\",\n        \"ZOU25-001\"\n      ],\n      \"reason_th\": \"กลุ่มนี้มุ่งเน้นการเลือกใช้เครื่องมือ AI และการเขียนหรือปรับปรุงคำสั่ง (prompt) เพื่อประยุกต์ใช้ในการเรียนรู้ การสอน การสร้างสื่อ และการทำงาน\"\n    },\n    {\n      \"item_ids\": [\n        \"YOON26-015\"\n      ],\n      \"reason_th\": \"รายการนี้มุ่งเน้นการระบุปัญหา ออกแบบ และดำเนินการวิจัยเชิงปฏิบัติการร่วมกับผู้อื่นเพื่อพัฒนาการใช้เทคโนโลยี AI ในการศึกษา ซึ่งต่างจากการประยุกต์ใช้เครื่องมือ AI โดยตรง\"\n    }\n  ],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเลือกและประยุกต์ใช้เครื่องมือ AI",
+    "name_en": "Selecting and Applying AI Tools",
+    "definition_th": "เลือกใช้เครื่องมือ AI ที่เหมาะสม รวมถึงเขียนและปรับปรุงคำสั่ง (prompt) ได้อย่างมีประสิทธิภาพ เพื่อสนับสนุนการเรียนรู้ การสอน การสร้างสื่อ และการทำงานในบริบทเฉพาะด้านอย่างคล่องแคล่วและมีวิจารณญาณ",
+    "definition_en": "Selects appropriate AI tools and writes or refines effective prompts to support learning, teaching, content creation, and work-related tasks. Integrates AI into specific contexts proficiently and reflectively.",
+    "coherent": false,
+    "split": [
+     {
+      "item_ids": [
+       "AILIT26-010",
+       "EDUCAUSE24-002",
+       "EDUCAUSE24-014",
+       "GAILPT26-001",
+       "INSAARD26-008",
+       "SAIL26-014",
+       "TEDU-AIL26-002",
+       "TPQIAI-016",
+       "UNESCO-S-007",
+       "UNESCO-T-008",
+       "UZHETH25-003",
+       "ZOU25-001"
+      ],
+      "reason_th": "กลุ่มนี้มุ่งเน้นการเลือกใช้เครื่องมือ AI และการเขียนหรือปรับปรุงคำสั่ง (prompt) เพื่อประยุกต์ใช้ในการเรียนรู้ การสอน การสร้างสื่อ และการทำงาน"
+     },
+     {
+      "item_ids": [
+       "YOON26-015"
+      ],
+      "reason_th": "รายการนี้มุ่งเน้นการระบุปัญหา ออกแบบ และดำเนินการวิจัยเชิงปฏิบัติการร่วมกับผู้อื่นเพื่อพัฒนาการใช้เทคโนโลยี AI ในการศึกษา ซึ่งต่างจากการประยุกต์ใช้เครื่องมือ AI โดยตรง"
+     }
+    ],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

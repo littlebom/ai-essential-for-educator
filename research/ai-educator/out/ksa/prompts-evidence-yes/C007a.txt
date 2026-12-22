@@ -1,0 +1,45 @@
+SKILL C007a
+name (Thai): การประเมินและคัดเลือกเทคโนโลยี AI ให้เหมาะกับงาน
+definition (Thai): เปรียบเทียบและประเมินเทคโนโลยี เครื่องมือ และทรัพยากร AI ตามความเหมาะสมกับเป้าหมาย ความถูกต้องทางการสอน อคติ และความเป็นส่วนตัวของข้อมูล แล้วเลือกสิ่งที่เหมาะกับงาน
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (5)
+- id: AILIT26-013 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.
+  paraphrase: Selects a suitable AI approach, such as rule-based or machine learning, by comparing how different systems work and what each does well.
+  statements quoted from the source:
+    [AILIT26-013-e01] (K) 1.2: Machines “learn” by inferring how to generate outputs in response to patterns in the data they were trained on and new information they receive. They do so with varying levels of autonomy, adaptiveness and accuracy (Russell & Norvig, 2022). These outputs can take the form of predictions, content or recommendations that influence physical or virtual environments.
+    [AILIT26-013-e02] (K) 1.4: There are many types of AI systems, which operate differently depending on their purpose, programming and training data (Burrell, 2016; Russell & Norvig, 2022). Depending on the type of tool, users may know they are interacting with AI; at other times, AI systems may operate in the background or as part of a tool and its influence is not evident (Bender et al., 2021).
+    [AILIT26-013-e03] (S) Computational Thinking: Decompose problems and provide instructions in ways that allow AI systems to effectively contribute to solutions.
+    [AILIT26-013-e04] (S) Problem Solving: Determine if, when and how to use AI for a task by assessing its capabilities, risks and ethical implications.
+    [AILIT26-013-e05] (A) Learners show perseverance and flexibility when working with AI. They are open to diverse ideas and perspectives. They know how to reframe problems and approaches in response to biased outputs and unpredictable behaviours. Rather than simply accepting the output that comes from an AI tool, adaptable learners understand that learning with AI is an iterative process shaped by feedback and revision. They recognise that there are many possible ways to solve a problem.
+    [AILIT26-013-e06] (A) Learners are eager to explore what AI can and cannot do today and how it might evolve in the future. They want to understand how AI affects their personal lives and future careers. They consider learning an ongoing process and embrace experimenting, believing meaningful discoveries arise from exploration.
+    [AILIT26-013-e07] Learners recognise that some types of AI systems can be programmed with specific rules to accomplish tasks, while others can learn patterns from data.
+    [AILIT26-013-e08] Learners identify the benefits and drawbacks of using a rules-based approach and a machine learning approach to solve a problem.
+    [AILIT26-013-e09] Learners evaluate when AI is an effective approach for a task by considering factors such as context, data availability and quality, efficiency, transparency, desired outcomes and potential impacts.
+- id: DEMATTHEWS26-014 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: evaluate AI tools for pedagogy, relevance, bias, and data privacy
+  paraphrase: Evaluates AI tools regularly for pedagogical soundness, instructional relevance, algorithmic bias and data privacy.
+  statements quoted from the source:
+    [DEMATTHEWS26-014-e01] Regularly evaluate AI tools for pedagogical soundness, instructional relevance, algorithmic bias, and data privacy
+- id: TPQIAI-020 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Select AI technologies [original name: 70071 เลือกใช้เทคโนโลยีปัญญาประดิษฐ์]
+  paraphrase: Analyses, compares and evaluates AI technologies in order to choose among them.
+- id: YOON26-008 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Technology Evaluation, Selection, and Development Competency
+  paraphrase: Explores and assesses AI-digital technologies, data, services and content for educational suitability, selects those that fit the learning goals and learners, and revises them to align with instructional goals.
+  statements quoted from the source:
+    [YOON26-008-e01] Can explore and identify AI–digital technologies, data, services, and content suitable for the subject content, teachers’ characteristics, and evaluation and assess their educational applicability and effectiveness
+    [YOON26-008-e02] Can select AI–digital technologies, data, services, and content appropriate for the learning goals and learners’ characteristics based on evaluation results
+    [YOON26-008-e03] Can revise and reorganize selected AI–digital technologies, data, services, and content to align with instructional goals and effectively utilize them
+- id: ZOU25-002 | source: ZOU25 | audience: educators, including school teachers
+  name: Selecting AI-generated digital resources
+  paraphrase: Evaluates and selects AI-generated resources that are accurate, free from bias, aligned with the curriculum and suited to students' needs and preferences.
+  statements quoted from the source:
+    [ZOU25-002-e01] Recognises a range of GAI-generated resources and begins to identify relevant educational materials
+    [ZOU25-002-e02] Begins evaluating resources for subject alignment, relevance and appropriateness for students' needs
+    [ZOU25-002-e03] Selects resources that accurately represent subject matter, free from biases; considers student engagement factors
+    [ZOU25-002-e04] Critically evaluates resources, ensuring relevance, accuracy and alignment with curriculum and students' preferences
+    [ZOU25-002-e05] Supports colleagues in identifying high-quality resources; establishes guidelines for resource selection
+    [ZOU25-002-e06] Develops frameworks for evaluating and selecting GAI-generated resources across diverse educational contexts

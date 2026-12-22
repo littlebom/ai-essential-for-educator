@@ -1,0 +1,251 @@
+{
+ "unit": "C013a",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "334435c2fbf320f966183befba8c5a3fc7ca46a04f9274aaf28d0d3934ed19f6",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:57:23+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 4186,
+    "candidatesTokenCount": 2015,
+    "totalTokenCount": 8637,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4186
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2015
+     }
+    ],
+    "thoughtsTokenCount": 2436,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายแนวทางการใช้เครื่องมือ AI เพื่อสนับสนุนการประเมินตนเองและการเรียนรู้ทางวิชาชีพอย่างต่อเนื่อง\",\n      \"text_en\": \"Explain how AI tools can support self-assessment and continuous professional learning.\",\n      \"source_items\": [\"UNESCO-T-005\", \"DEMATTHEWS26-020\", \"GAICSTR25-008\"],\n      \"evidence\": [\"UNESCO-T-005-e02\", \"UNESCO-T-005-e03\", \"DEMATTHEWS26-020-e01\", \"GAICSTR25-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุบทบาทและสมรรถนะทางวิชาชีพทางการศึกษาที่เปลี่ยนแปลงไปในยุค AI\",\n      \"text_en\": \"Identify evolving professional roles and competencies required in education in the AI era.\",\n      \"source_items\": [\"UNESCO-T-005\", \"UNESCO-T-010\"],\n      \"evidence\": [\"UNESCO-T-005-e01\", \"UNESCO-T-005-e05\", \"UNESCO-T-005-e06\", \"UNESCO-T-010-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความเสี่ยงจากอคติของอัลกอริทึมและปัญหาความเป็นส่วนตัวเมื่อใช้ AI เพื่อการเรียนรู้ทางวิชาชีพ\",\n      \"text_en\": \"Describe risks of algorithmic bias and privacy issues when using AI for professional learning.\",\n      \"source_items\": [\"UNESCO-T-005\", \"UNESCO-T-010\"],\n      \"evidence\": [\"UNESCO-T-005-e04\", \"UNESCO-T-010-e04\", \"UNESCO-T-010-e08\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีใช้ AI เพื่อส่งเสริมการแลกเปลี่ยนความรู้และการทำงานร่วมกันในชุมชนการเรียนรู้ทางวิชาชีพ\",\n      \"text_en\": \"Explain how AI facilitates knowledge sharing and collaboration within professional learning communities.\",\n      \"source_items\": [\"INSAARD26-014\", \"UNESCO-T-010\", \"UNESCO-T-015\"],\n      \"evidence\": [\"INSAARD26-014-e01\", \"INSAARD26-014-e02\", \"INSAARD26-014-e03\", \"UNESCO-T-015-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI เพื่อระบุช่องว่างทางสมรรถนะในการปฏิบัติงานทางวิชาชีพของตนเอง\",\n      \"text_en\": \"Use AI tools to identify competency gaps in own professional practice.\",\n      \"source_items\": [\"GAICSTR25-008\", \"INSAARD26-013\", \"UNESCO-T-005\", \"DEMATTHEWS26-020\"],\n      \"evidence\": [\"GAICSTR25-008-e01\", \"INSAARD26-013-e03\", \"UNESCO-T-005-e02\", \"DEMATTHEWS26-020-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เลือกใช้เครื่องมือ AI ที่เหมาะสมเพื่อสนับสนุนการเรียนรู้ทางวิชาชีพอย่างต่อเนื่อง\",\n      \"text_en\": \"Select appropriate AI tools to support ongoing professional learning.\",\n      \"source_items\": [\"TAICS24-006\", \"UNESCO-T-005\", \"UNESCO-T-010\", \"INSAARD26-013\"],\n      \"evidence\": [\"TAICS24-006-e01\", \"UNESCO-T-005-e08\", \"UNESCO-T-010-e07\", \"INSAARD26-013-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แบ่งปันแนวปฏิบัติและทรัพยากรที่เกี่ยวข้องกับ AI ร่วมกับเพื่อนร่วมงานในชุมชนวิชาชีพ\",\n      \"text_en\": \"Share AI-supported practices and resources with colleagues in professional communities.\",\n      \"source_items\": [\"TAICS24-006\", \"TGAIC25-004\", \"INSAARD26-014\"],\n      \"evidence\": [\"TAICS24-006-e03\", \"TGAIC25-004-e01\", \"INSAARD26-014-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประยุกต์ใช้เครื่องมือ AI เพื่อแก้ปัญหาในการปฏิบัติงานทางวิชาชีพ\",\n      \"text_en\": \"Apply AI tools to solve problems in professional practice.\",\n      \"source_items\": [\"INSAARD26-015\", \"TGAIC25-004\"],\n      \"evidence\": [\"INSAARD26-015-e02\", \"TGAIC25-004-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินความเสี่ยงด้านจริยธรรมของแพลตฟอร์ม AI ที่ใช้เพื่อการเรียนรู้ทางวิชาชีพ\",\n      \"text_en\": \"Evaluate ethical risks of AI platforms used for professional learning.\",\n      \"source_items\": [\"UNESCO-T-010\"],\n      \"evidence\": [\"UNESCO-T-010-e04\", \"UNESCO-T-010-e08\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นเรียนรู้ทางวิชาชีพตลอดชีวิตเพื่อก้าวทันความก้าวหน้าของ AI\",\n      \"text_en\": \"Be committed to lifelong professional learning to keep pace with AI developments.\",\n      \"source_items\": [\"UNESCO-T-005\", \"TAICS24-006\", \"GAICSTR25-008\"],\n      \"evidence\": [\"UNESCO-T-005-e01\", \"TAICS24-006-e02\", \"GAICSTR25-008-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจปรับบทบาททางวิชาชีพให้สอดคล้องกับการเปลี่ยนแปลงที่เกิดจาก AI\",\n      \"text_en\": \"Be open to adapting professional roles in response to AI-driven changes.\",\n      \"source_items\": [\"INSAARD26-015\", \"UNESCO-T-015\"],\n      \"evidence\": [\"INSAARD26-015-e01\", \"UNESCO-T-015-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของการเรียนรู้ร่วมกันกับเพื่อนร่วมงานในการใช้ AI เพื่อพัฒนาวิชาชีพ\",\n      \"text_en\": \"Value collaborative learning with colleagues when exploring AI for professional growth.\",\n      \"source_items\": [\"TAICS24-006\", \"UNESCO-T-010\", \"UNESCO-T-015\"],\n      \"evidence\": [\"TAICS24-006-e04\", \"UNESCO-T-010-e01\", \"UNESCO-T-015-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ตระหนักถึงการรักษาบทบาทและสิทธิของมนุษย์เมื่อใช้ AI เพื่อการพัฒนาวิชาชีพ\",\n      \"text_en\": \"Be careful to uphold human agency when using AI for professional development.\",\n      \"source_items\": [\"UNESCO-T-005\", \"UNESCO-T-010\"],\n      \"evidence\": [\"UNESCO-T-005-e01\", \"UNESCO-T-010-e01\", \"UNESCO-T-010-e05\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายแนวทางการใช้เครื่องมือ AI เพื่อสนับสนุนการประเมินตนเองและการเรียนรู้ทางวิชาชีพอย่างต่อเนื่อง",
+      "text_en": "Explain how AI tools can support self-assessment and continuous professional learning.",
+      "source_items": [
+       "UNESCO-T-005",
+       "DEMATTHEWS26-020",
+       "GAICSTR25-008"
+      ],
+      "evidence": [
+       "UNESCO-T-005-e02",
+       "UNESCO-T-005-e03",
+       "DEMATTHEWS26-020-e01",
+       "GAICSTR25-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุบทบาทและสมรรถนะทางวิชาชีพทางการศึกษาที่เปลี่ยนแปลงไปในยุค AI",
+      "text_en": "Identify evolving professional roles and competencies required in education in the AI era.",
+      "source_items": [
+       "UNESCO-T-005",
+       "UNESCO-T-010"
+      ],
+      "evidence": [
+       "UNESCO-T-005-e01",
+       "UNESCO-T-005-e05",
+       "UNESCO-T-005-e06",
+       "UNESCO-T-010-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความเสี่ยงจากอคติของอัลกอริทึมและปัญหาความเป็นส่วนตัวเมื่อใช้ AI เพื่อการเรียนรู้ทางวิชาชีพ",
+      "text_en": "Describe risks of algorithmic bias and privacy issues when using AI for professional learning.",
+      "source_items": [
+       "UNESCO-T-005",
+       "UNESCO-T-010"
+      ],
+      "evidence": [
+       "UNESCO-T-005-e04",
+       "UNESCO-T-010-e04",
+       "UNESCO-T-010-e08"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีใช้ AI เพื่อส่งเสริมการแลกเปลี่ยนความรู้และการทำงานร่วมกันในชุมชนการเรียนรู้ทางวิชาชีพ",
+      "text_en": "Explain how AI facilitates knowledge sharing and collaboration within professional learning communities.",
+      "source_items": [
+       "INSAARD26-014",
+       "UNESCO-T-010",
+       "UNESCO-T-015"
+      ],
+      "evidence": [
+       "INSAARD26-014-e01",
+       "INSAARD26-014-e02",
+       "INSAARD26-014-e03",
+       "UNESCO-T-015-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI เพื่อระบุช่องว่างทางสมรรถนะในการปฏิบัติงานทางวิชาชีพของตนเอง",
+      "text_en": "Use AI tools to identify competency gaps in own professional practice.",
+      "source_items": [
+       "GAICSTR25-008",
+       "INSAARD26-013",
+       "UNESCO-T-005",
+       "DEMATTHEWS26-020"
+      ],
+      "evidence": [
+       "GAICSTR25-008-e01",
+       "INSAARD26-013-e03",
+       "UNESCO-T-005-e02",
+       "DEMATTHEWS26-020-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เลือกใช้เครื่องมือ AI ที่เหมาะสมเพื่อสนับสนุนการเรียนรู้ทางวิชาชีพอย่างต่อเนื่อง",
+      "text_en": "Select appropriate AI tools to support ongoing professional learning.",
+      "source_items": [
+       "TAICS24-006",
+       "UNESCO-T-005",
+       "UNESCO-T-010",
+       "INSAARD26-013"
+      ],
+      "evidence": [
+       "TAICS24-006-e01",
+       "UNESCO-T-005-e08",
+       "UNESCO-T-010-e07",
+       "INSAARD26-013-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "แบ่งปันแนวปฏิบัติและทรัพยากรที่เกี่ยวข้องกับ AI ร่วมกับเพื่อนร่วมงานในชุมชนวิชาชีพ",
+      "text_en": "Share AI-supported practices and resources with colleagues in professional communities.",
+      "source_items": [
+       "TAICS24-006",
+       "TGAIC25-004",
+       "INSAARD26-014"
+      ],
+      "evidence": [
+       "TAICS24-006-e03",
+       "TGAIC25-004-e01",
+       "INSAARD26-014-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประยุกต์ใช้เครื่องมือ AI เพื่อแก้ปัญหาในการปฏิบัติงานทางวิชาชีพ",
+      "text_en": "Apply AI tools to solve problems in professional practice.",
+      "source_items": [
+       "INSAARD26-015",
+       "TGAIC25-004"
+      ],
+      "evidence": [
+       "INSAARD26-015-e02",
+       "TGAIC25-004-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินความเสี่ยงด้านจริยธรรมของแพลตฟอร์ม AI ที่ใช้เพื่อการเรียนรู้ทางวิชาชีพ",
+      "text_en": "Evaluate ethical risks of AI platforms used for professional learning.",
+      "source_items": [
+       "UNESCO-T-010"
+      ],
+      "evidence": [
+       "UNESCO-T-010-e04",
+       "UNESCO-T-010-e08"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นเรียนรู้ทางวิชาชีพตลอดชีวิตเพื่อก้าวทันความก้าวหน้าของ AI",
+      "text_en": "Be committed to lifelong professional learning to keep pace with AI developments.",
+      "source_items": [
+       "UNESCO-T-005",
+       "TAICS24-006",
+       "GAICSTR25-008"
+      ],
+      "evidence": [
+       "UNESCO-T-005-e01",
+       "TAICS24-006-e02",
+       "GAICSTR25-008-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจปรับบทบาททางวิชาชีพให้สอดคล้องกับการเปลี่ยนแปลงที่เกิดจาก AI",
+      "text_en": "Be open to adapting professional roles in response to AI-driven changes.",
+      "source_items": [
+       "INSAARD26-015",
+       "UNESCO-T-015"
+      ],
+      "evidence": [
+       "INSAARD26-015-e01",
+       "UNESCO-T-015-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของการเรียนรู้ร่วมกันกับเพื่อนร่วมงานในการใช้ AI เพื่อพัฒนาวิชาชีพ",
+      "text_en": "Value collaborative learning with colleagues when exploring AI for professional growth.",
+      "source_items": [
+       "TAICS24-006",
+       "UNESCO-T-010",
+       "UNESCO-T-015"
+      ],
+      "evidence": [
+       "TAICS24-006-e04",
+       "UNESCO-T-010-e01",
+       "UNESCO-T-015-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ตระหนักถึงการรักษาบทบาทและสิทธิของมนุษย์เมื่อใช้ AI เพื่อการพัฒนาวิชาชีพ",
+      "text_en": "Be careful to uphold human agency when using AI for professional development.",
+      "source_items": [
+       "UNESCO-T-005",
+       "UNESCO-T-010"
+      ],
+      "evidence": [
+       "UNESCO-T-005-e01",
+       "UNESCO-T-010-e01",
+       "UNESCO-T-010-e05"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

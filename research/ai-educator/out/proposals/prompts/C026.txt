@@ -1,0 +1,15 @@
+CLUSTER C026 (2 items)
+
+- id: DEMATTHEWS26-021 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: identify and leverage external partners to support PD
+  paraphrase: Identifies external partners and works with them to support professional development on AI.
+- id: GHAMRAWI25-022 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Facilitating partnerships
+  paraphrase: Seeks out and develops partnerships that support the implementation of generative AI initiatives in the school.
+
+NEARBY CLUSTERS (names of their items only)
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C056 (1 item): Co-develop a shared AI vision aligned with school, district, and community values
+- C057 (1 item): create strategic plans that align AI tools with improvement strategies

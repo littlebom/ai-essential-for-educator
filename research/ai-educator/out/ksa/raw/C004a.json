@@ -1,0 +1,235 @@
+{
+ "unit": "C004a",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "07afd8de1d52ddd3634161b3e78f66da463eb79e9ebd88b7772f27e158c55742",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:57:08+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 3537,
+    "candidatesTokenCount": 1938,
+    "totalTokenCount": 8396,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3537
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1938
+     }
+    ],
+    "thoughtsTokenCount": 2921,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายลักษณะการทำงานของระบบ AI และเครื่องมือ Generative AI ประเภทต่าง ๆ\",\n      \"text_en\": \"Explain how different types of AI systems and generative AI tools operate.\",\n      \"source_items\": [\"AILIT26-009\", \"GAICSTR25-001\", \"TAICS24-001\"],\n      \"evidence\": [\"AILIT26-009-e01\", \"GAICSTR25-001-e03\", \"TAICS24-001-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุแพลตฟอร์ม Generative AI สำหรับข้อความ ภาพ เสียง และวิดีโอ พร้อมทั้งขีดความสามารถและข้อจำกัดของเครื่องมือ\",\n      \"text_en\": \"Identify common generative AI platforms for text, image, audio, and video along with their capabilities and limitations.\",\n      \"source_items\": [\"EDUCAUSE24-026\", \"GHAMRAWI25-006\", \"AILIT26-008\", \"TGAIC25-001\"],\n      \"evidence\": [\"AILIT26-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายสิ่งที่ AI ทำได้ เช่น การสร้างเนื้อหา เทียบกับคุณสมบัติของมนุษย์ที่ AI ไม่มี เช่น การคิดวิเคราะห์\",\n      \"text_en\": \"Describe tasks AI can perform, such as content creation, versus human qualities it lacks, such as critical thinking.\",\n      \"source_items\": [\"AILIT26-008\"],\n      \"evidence\": [\"AILIT26-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ตระหนักถึงศักยภาพของ AI ในการสร้างทรัพยากรที่ปรับให้เหมาะกับความต้องการที่หลากหลายของผู้เรียน\",\n      \"text_en\": \"Recognise the potential of AI to create adaptive resources that support diverse learner needs.\",\n      \"source_items\": [\"ZOU25-009\"],\n      \"evidence\": [\"ZOU25-009-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เลือกเครื่องมือและโมเดล Generative AI ที่เหมาะสมกับงานหรือปัญหาทางการศึกษา\",\n      \"text_en\": \"Select an appropriate generative AI tool and model for a specific educational task or problem.\",\n      \"source_items\": [\"EDUCAUSE24-026\", \"GAICSTR25-001\", \"TAICS24-001\", \"TGAIC25-001\", \"TPQIAI-017\", \"GHAMRAWI25-006\"],\n      \"evidence\": [\"GAICSTR25-001-e04\", \"TAICS24-001-e04\", \"TGAIC25-001-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ตั้งค่าพื้นฐานของเครื่องมือ AI ให้สอดคล้องกับลักษณะการใช้งาน\",\n      \"text_en\": \"Configure basic settings of AI tools to match the intended use.\",\n      \"source_items\": [\"TPQIAI-017\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI สร้างเนื้อหา สื่อ หรือต้นแบบในรูปแบบที่หลากหลาย เช่น ข้อความ ภาพ และเสียง\",\n      \"text_en\": \"Use AI tools to generate content, media, or prototypes in various formats such as text, images, and audio.\",\n      \"source_items\": [\"AILIT26-009\", \"GAICSTR25-001\", \"INSAARD26-009\", \"TAICS24-001\"],\n      \"evidence\": [\"AILIT26-009-e06\", \"AILIT26-009-e07\", \"GAICSTR25-001-e02\", \"INSAARD26-009-e01\", \"TAICS24-001-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ผสมผสานผลลัพธ์จากเครื่องมือ AI หลายประเภทเข้ากับแนวคิดของตนเองเพื่อพัฒนาผลงานที่สร้างสรรค์\",\n      \"text_en\": \"Integrate outputs from multiple AI tools with own ideas to develop original work.\",\n      \"source_items\": [\"AILIT26-008\", \"AILIT26-009\", \"INSAARD26-009\"],\n      \"evidence\": [\"AILIT26-008-e06\", \"AILIT26-008-e07\", \"AILIT26-009-e08\", \"INSAARD26-009-e02\", \"INSAARD26-009-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI สร้างสื่อที่ปรับให้เหมาะกับความต้องการที่หลากหลาย โดยคำนึงถึงจริยธรรมและความเป็นส่วนตัวของข้อมูล\",\n      \"text_en\": \"Use AI tools to create adaptive materials for diverse needs while respecting ethics and data privacy.\",\n      \"source_items\": [\"ZOU25-009\"],\n      \"evidence\": [\"ZOU25-009-e02\", \"ZOU25-009-e03\", \"ZOU25-009-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"กระตือรือร้นที่จะทดลองใช้เครื่องมือ AI ที่หลากหลายเพื่อสำรวจแนวคิดและโอกาสใหม่ ๆ\",\n      \"text_en\": \"Be eager to experiment with different AI tools to explore new ideas and creative possibilities.\",\n      \"source_items\": [\"AILIT26-008\", \"AILIT26-009\"],\n      \"evidence\": [\"AILIT26-008-e03\", \"AILIT26-009-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"แสดงความอดทนและความยืดหยุ่นในการปรับปรุงวิธีการใช้งานเมื่อได้รับผลลัพธ์จาก AI ที่ไม่คาดคิด\",\n      \"text_en\": \"Show perseverance and flexibility when refining approaches in response to unpredictable AI outputs.\",\n      \"source_items\": [\"AILIT26-008\", \"AILIT26-009\"],\n      \"evidence\": [\"AILIT26-008-e04\", \"AILIT26-009-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของบทบาทตนเองในฐานะผู้สร้างสรรค์ที่ใช้ AI เป็นเครื่องมือ มิใช่เพียงผู้บริโภคเทคโนโลยี\",\n      \"text_en\": \"Value one's role as an active creator who uses AI as a tool rather than a passive consumer.\",\n      \"source_items\": [\"AILIT26-008\"],\n      \"evidence\": [\"AILIT26-008-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดรับมุมมองที่หลากหลายและมองการทำงานร่วมกับ AI เป็นกระบวนการเรียนรู้อย่างต่อเนื่อง\",\n      \"text_en\": \"Be open to diverse perspectives and view working with AI as an ongoing, iterative learning process.\",\n      \"source_items\": [\"AILIT26-008\", \"AILIT26-009\"],\n      \"evidence\": [\"AILIT26-008-e04\", \"AILIT26-009-e05\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายลักษณะการทำงานของระบบ AI และเครื่องมือ Generative AI ประเภทต่าง ๆ",
+      "text_en": "Explain how different types of AI systems and generative AI tools operate.",
+      "source_items": [
+       "AILIT26-009",
+       "GAICSTR25-001",
+       "TAICS24-001"
+      ],
+      "evidence": [
+       "AILIT26-009-e01",
+       "GAICSTR25-001-e03",
+       "TAICS24-001-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุแพลตฟอร์ม Generative AI สำหรับข้อความ ภาพ เสียง และวิดีโอ พร้อมทั้งขีดความสามารถและข้อจำกัดของเครื่องมือ",
+      "text_en": "Identify common generative AI platforms for text, image, audio, and video along with their capabilities and limitations.",
+      "source_items": [
+       "EDUCAUSE24-026",
+       "GHAMRAWI25-006",
+       "AILIT26-008",
+       "TGAIC25-001"
+      ],
+      "evidence": [
+       "AILIT26-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายสิ่งที่ AI ทำได้ เช่น การสร้างเนื้อหา เทียบกับคุณสมบัติของมนุษย์ที่ AI ไม่มี เช่น การคิดวิเคราะห์",
+      "text_en": "Describe tasks AI can perform, such as content creation, versus human qualities it lacks, such as critical thinking.",
+      "source_items": [
+       "AILIT26-008"
+      ],
+      "evidence": [
+       "AILIT26-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ตระหนักถึงศักยภาพของ AI ในการสร้างทรัพยากรที่ปรับให้เหมาะกับความต้องการที่หลากหลายของผู้เรียน",
+      "text_en": "Recognise the potential of AI to create adaptive resources that support diverse learner needs.",
+      "source_items": [
+       "ZOU25-009"
+      ],
+      "evidence": [
+       "ZOU25-009-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เลือกเครื่องมือและโมเดล Generative AI ที่เหมาะสมกับงานหรือปัญหาทางการศึกษา",
+      "text_en": "Select an appropriate generative AI tool and model for a specific educational task or problem.",
+      "source_items": [
+       "EDUCAUSE24-026",
+       "GAICSTR25-001",
+       "TAICS24-001",
+       "TGAIC25-001",
+       "TPQIAI-017",
+       "GHAMRAWI25-006"
+      ],
+      "evidence": [
+       "GAICSTR25-001-e04",
+       "TAICS24-001-e04",
+       "TGAIC25-001-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ตั้งค่าพื้นฐานของเครื่องมือ AI ให้สอดคล้องกับลักษณะการใช้งาน",
+      "text_en": "Configure basic settings of AI tools to match the intended use.",
+      "source_items": [
+       "TPQIAI-017"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI สร้างเนื้อหา สื่อ หรือต้นแบบในรูปแบบที่หลากหลาย เช่น ข้อความ ภาพ และเสียง",
+      "text_en": "Use AI tools to generate content, media, or prototypes in various formats such as text, images, and audio.",
+      "source_items": [
+       "AILIT26-009",
+       "GAICSTR25-001",
+       "INSAARD26-009",
+       "TAICS24-001"
+      ],
+      "evidence": [
+       "AILIT26-009-e06",
+       "AILIT26-009-e07",
+       "GAICSTR25-001-e02",
+       "INSAARD26-009-e01",
+       "TAICS24-001-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ผสมผสานผลลัพธ์จากเครื่องมือ AI หลายประเภทเข้ากับแนวคิดของตนเองเพื่อพัฒนาผลงานที่สร้างสรรค์",
+      "text_en": "Integrate outputs from multiple AI tools with own ideas to develop original work.",
+      "source_items": [
+       "AILIT26-008",
+       "AILIT26-009",
+       "INSAARD26-009"
+      ],
+      "evidence": [
+       "AILIT26-008-e06",
+       "AILIT26-008-e07",
+       "AILIT26-009-e08",
+       "INSAARD26-009-e02",
+       "INSAARD26-009-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI สร้างสื่อที่ปรับให้เหมาะกับความต้องการที่หลากหลาย โดยคำนึงถึงจริยธรรมและความเป็นส่วนตัวของข้อมูล",
+      "text_en": "Use AI tools to create adaptive materials for diverse needs while respecting ethics and data privacy.",
+      "source_items": [
+       "ZOU25-009"
+      ],
+      "evidence": [
+       "ZOU25-009-e02",
+       "ZOU25-009-e03",
+       "ZOU25-009-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "กระตือรือร้นที่จะทดลองใช้เครื่องมือ AI ที่หลากหลายเพื่อสำรวจแนวคิดและโอกาสใหม่ ๆ",
+      "text_en": "Be eager to experiment with different AI tools to explore new ideas and creative possibilities.",
+      "source_items": [
+       "AILIT26-008",
+       "AILIT26-009"
+      ],
+      "evidence": [
+       "AILIT26-008-e03",
+       "AILIT26-009-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "แสดงความอดทนและความยืดหยุ่นในการปรับปรุงวิธีการใช้งานเมื่อได้รับผลลัพธ์จาก AI ที่ไม่คาดคิด",
+      "text_en": "Show perseverance and flexibility when refining approaches in response to unpredictable AI outputs.",
+      "source_items": [
+       "AILIT26-008",
+       "AILIT26-009"
+      ],
+      "evidence": [
+       "AILIT26-008-e04",
+       "AILIT26-009-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของบทบาทตนเองในฐานะผู้สร้างสรรค์ที่ใช้ AI เป็นเครื่องมือ มิใช่เพียงผู้บริโภคเทคโนโลยี",
+      "text_en": "Value one's role as an active creator who uses AI as a tool rather than a passive consumer.",
+      "source_items": [
+       "AILIT26-008"
+      ],
+      "evidence": [
+       "AILIT26-008-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดรับมุมมองที่หลากหลายและมองการทำงานร่วมกับ AI เป็นกระบวนการเรียนรู้อย่างต่อเนื่อง",
+      "text_en": "Be open to diverse perspectives and view working with AI as an ongoing, iterative learning process.",
+      "source_items": [
+       "AILIT26-008",
+       "AILIT26-009"
+      ],
+      "evidence": [
+       "AILIT26-008-e04",
+       "AILIT26-009-e05"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

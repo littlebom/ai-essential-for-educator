@@ -1,0 +1,29 @@
+SKILL C018
+name (Thai): การสร้างวัฒนธรรมการทดลองและนวัตกรรมด้าน AI
+definition (Thai): ส่งเสริมและสนับสนุนให้บุคลากรและผู้เรียนทดลอง ประเมิน และสะท้อนคิดเกี่ยวกับการใช้ AI และสร้างวัฒนธรรมองค์กรที่เปิดรับนวัตกรรมและการปรับปรุงอย่างต่อเนื่อง
+placed under: education officers; education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (5)
+- id: DEMATTHEWS26-011 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: foster a culture of innovation, experimentation, and continuous improvement
+  paraphrase: Fosters a school culture of innovation, experimentation and continuous improvement.
+  statements quoted from the source:
+    [DEMATTHEWS26-011-e01] Foster a culture of innovation, experimentation, and continuous improvement
+- id: DEMATTHEWS26-019 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: foster collaborative learning that encourages experimentation and reflection
+  paraphrase: Fosters collaborative learning in which staff experiment with AI, evaluate it and reflect on it.
+  statements quoted from the source:
+    [DEMATTHEWS26-019-e01] Foster collaborative learning environments that encourage AI experimentation, evaluation, and reflection
+- id: EDUCAUSE24-032 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Support for Academic AI Initiatives
+  paraphrase: Supports teaching staff and students in using generative AI responsibly and effectively for academic purposes.
+- id: GHAMRAWI25-003 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Fostering a culture of innovation
+  paraphrase: Builds a school culture that encourages staff to experiment with generative AI technologies and methods.
+  statements quoted from the source:
+    [GHAMRAWI25-003-e01] Fostering a culture of innovation was identified as essential for nurturing creativity and embracing technological advancements in education.
+    [GHAMRAWI25-003-e02] Therefore, by fostering a culture of innovation, schools can harness the transformative potential of GAI to address educational challenges and enhance learning outcomes effectively.
+- id: GHAMRAWI25-016 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Cultivating experimentation and exploration
+  paraphrase: Encourages and empowers teachers and students to experiment and innovate with generative AI to improve learning.

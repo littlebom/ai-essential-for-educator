@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C068",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "f5e5593ec568d1be67804364c3f5d44d223c7114f71ccd4fc21e243ba4f9108b",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:14+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 889,
+    "candidatesTokenCount": 113,
+    "totalTokenCount": 1333,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 889
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 113
+     }
+    ],
+    "thoughtsTokenCount": 331,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การใช้ AI เพื่อติดตามการปฏิบัติตามกฎระเบียบ งบประมาณ และทรัพยากร\", \"name_en\": \"AI for Compliance, Budgeting, and Resources\", \"definition_th\": \"สามารถใช้เครื่องมือ AI เพื่อสนับสนุนการติดตามการปฏิบัติตามกฎระเบียบ การจัดทำงบประมาณ และการจัดสรรทรัพยากร\", \"definition_en\": \"Uses AI tools to support compliance tracking, budgeting, and resource allocation.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การใช้ AI เพื่อติดตามการปฏิบัติตามกฎระเบียบ งบประมาณ และทรัพยากร",
+    "name_en": "AI for Compliance, Budgeting, and Resources",
+    "definition_th": "สามารถใช้เครื่องมือ AI เพื่อสนับสนุนการติดตามการปฏิบัติตามกฎระเบียบ การจัดทำงบประมาณ และการจัดสรรทรัพยากร",
+    "definition_en": "Uses AI tools to support compliance tracking, budgeting, and resource allocation.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

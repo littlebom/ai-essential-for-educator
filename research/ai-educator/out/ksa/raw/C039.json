@@ -1,0 +1,132 @@
+{
+ "unit": "C039",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "4f039cdea8e7b8f1416686724866b18ed53c3372f644c4e59a0a31fe5ec22be0",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:03:06+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1526,
+    "candidatesTokenCount": 892,
+    "totalTokenCount": 3671,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1526
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 892
+     }
+    ],
+    "thoughtsTokenCount": 1253,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายว่าระบบ AI ต้องใช้พลังงาน น้ำ และแร่ธาตุในปริมาณมากเพื่อการทำงาน\",\n      \"text_en\": \"Explain that AI systems require significant energy, water, and mineral resources to operate.\",\n      \"source_items\": [\"AILIT26-005\"],\n      \"evidence\": [\"AILIT26-005-e01\", \"AILIT26-005-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายว่าโครงสร้างพื้นฐานของ AI เช่น การผลิตฮาร์ดแวร์และศูนย์ข้อมูล ก่อให้เกิดการปล่อยคาร์บอนและผลกระทบต่อสิ่งแวดล้อมอย่างไร\",\n      \"text_en\": \"Describe how AI infrastructure, such as hardware production and data centres, contributes to carbon emissions and environmental impact.\",\n      \"source_items\": [\"AILIT26-005\"],\n      \"evidence\": [\"AILIT26-005-e01\", \"AILIT26-005-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายว่าผลกระทบด้านความยั่งยืนในระยะยาวของ AI ขึ้นอยู่กับวิธีการนำไปใช้และการใช้งาน\",\n      \"text_en\": \"Explain that the long-term sustainability impact of AI depends on how it is implemented and used.\",\n      \"source_items\": [\"AILIT26-005\"],\n      \"evidence\": [\"AILIT26-005-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์ว่าการเลือกส่วนบุคคล รวมถึงการตัดสินใจด้านการออกแบบ การติดตั้ง และธุรกิจ ส่งผลต่อการใช้พลังงานและทรัพยากรของ AI อย่างไร\",\n      \"text_en\": \"Analyse how individual, design, deployment, and business choices affect AI's overall energy and resource consumption.\",\n      \"source_items\": [\"AILIT26-005\"],\n      \"evidence\": [\"AILIT26-005-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"สะท้อนคิดถึงผลกระทบต่อสิ่งแวดล้อมในวงกว้างของ AI เมื่อตัดสินใจเกี่ยวกับการใช้งาน\",\n      \"text_en\": \"Reflect on the broader environmental impacts of AI when making decisions about its use.\",\n      \"source_items\": [\"AILIT26-005\"],\n      \"evidence\": [\"AILIT26-005-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบต่อการเลือกใช้ AI ของตนเอง โดยคำนึงถึงผลกระทบต่อสิ่งแวดล้อมทั้งที่ตั้งใจและไม่ตั้งใจ\",\n      \"text_en\": \"Take responsibility for personal AI use choices by considering their intended and unintended environmental effects.\",\n      \"source_items\": [\"AILIT26-005\"],\n      \"evidence\": [\"AILIT26-005-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นที่จะป้องกันอันตรายต่อสิ่งแวดล้อมด้วยการตัดสินใจอย่างโปร่งใสและมีข้อมูล รวมถึงการเลือกไม่ใช้ AI เมื่อเหมาะสม\",\n      \"text_en\": \"Commit to preventing environmental harm by making informed, transparent decisions, including choosing not to use AI when appropriate.\",\n      \"source_items\": [\"AILIT26-005\"],\n      \"evidence\": [\"AILIT26-005-e03\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายว่าระบบ AI ต้องใช้พลังงาน น้ำ และแร่ธาตุในปริมาณมากเพื่อการทำงาน",
+      "text_en": "Explain that AI systems require significant energy, water, and mineral resources to operate.",
+      "source_items": [
+       "AILIT26-005"
+      ],
+      "evidence": [
+       "AILIT26-005-e01",
+       "AILIT26-005-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายว่าโครงสร้างพื้นฐานของ AI เช่น การผลิตฮาร์ดแวร์และศูนย์ข้อมูล ก่อให้เกิดการปล่อยคาร์บอนและผลกระทบต่อสิ่งแวดล้อมอย่างไร",
+      "text_en": "Describe how AI infrastructure, such as hardware production and data centres, contributes to carbon emissions and environmental impact.",
+      "source_items": [
+       "AILIT26-005"
+      ],
+      "evidence": [
+       "AILIT26-005-e01",
+       "AILIT26-005-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายว่าผลกระทบด้านความยั่งยืนในระยะยาวของ AI ขึ้นอยู่กับวิธีการนำไปใช้และการใช้งาน",
+      "text_en": "Explain that the long-term sustainability impact of AI depends on how it is implemented and used.",
+      "source_items": [
+       "AILIT26-005"
+      ],
+      "evidence": [
+       "AILIT26-005-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์ว่าการเลือกส่วนบุคคล รวมถึงการตัดสินใจด้านการออกแบบ การติดตั้ง และธุรกิจ ส่งผลต่อการใช้พลังงานและทรัพยากรของ AI อย่างไร",
+      "text_en": "Analyse how individual, design, deployment, and business choices affect AI's overall energy and resource consumption.",
+      "source_items": [
+       "AILIT26-005"
+      ],
+      "evidence": [
+       "AILIT26-005-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "สะท้อนคิดถึงผลกระทบต่อสิ่งแวดล้อมในวงกว้างของ AI เมื่อตัดสินใจเกี่ยวกับการใช้งาน",
+      "text_en": "Reflect on the broader environmental impacts of AI when making decisions about its use.",
+      "source_items": [
+       "AILIT26-005"
+      ],
+      "evidence": [
+       "AILIT26-005-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบต่อการเลือกใช้ AI ของตนเอง โดยคำนึงถึงผลกระทบต่อสิ่งแวดล้อมทั้งที่ตั้งใจและไม่ตั้งใจ",
+      "text_en": "Take responsibility for personal AI use choices by considering their intended and unintended environmental effects.",
+      "source_items": [
+       "AILIT26-005"
+      ],
+      "evidence": [
+       "AILIT26-005-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นที่จะป้องกันอันตรายต่อสิ่งแวดล้อมด้วยการตัดสินใจอย่างโปร่งใสและมีข้อมูล รวมถึงการเลือกไม่ใช้ AI เมื่อเหมาะสม",
+      "text_en": "Commit to preventing environmental harm by making informed, transparent decisions, including choosing not to use AI when appropriate.",
+      "source_items": [
+       "AILIT26-005"
+      ],
+      "evidence": [
+       "AILIT26-005-e03"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

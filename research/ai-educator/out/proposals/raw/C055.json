@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C055",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "b9e2b8e7501caad9ac1c8d668a70dbb19c9f8b4d773ffd8467abe2d04fbd2edf",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:19+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 918,
+    "candidatesTokenCount": 118,
+    "totalTokenCount": 1510,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 918
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 118
+     }
+    ],
+    "thoughtsTokenCount": 474,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การส่งเสริมแนวปฏิบัติ AI ที่ครอบคลุมทุกกลุ่ม\",\n  \"name_en\": \"Promoting Inclusive AI Practices\",\n  \"definition_th\": \"ส่งเสริมแนวปฏิบัติในการใช้ AI ที่ครอบคลุมทุกกลุ่ม โดยเฉพาะกลุ่มที่เคยถูกกีดกันหรือกลุ่มเปราะบาง\",\n  \"definition_en\": \"Promotes inclusive AI practices, particularly for historically marginalized groups.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การส่งเสริมแนวปฏิบัติ AI ที่ครอบคลุมทุกกลุ่ม",
+    "name_en": "Promoting Inclusive AI Practices",
+    "definition_th": "ส่งเสริมแนวปฏิบัติในการใช้ AI ที่ครอบคลุมทุกกลุ่ม โดยเฉพาะกลุ่มที่เคยถูกกีดกันหรือกลุ่มเปราะบาง",
+    "definition_en": "Promotes inclusive AI practices, particularly for historically marginalized groups.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

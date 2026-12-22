@@ -1,0 +1,12 @@
+CLUSTER C064 (1 item)
+
+- id: DEMATTHEWS26-023 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: apply human judgment to AI-generated analyses and insights
+  paraphrase: Applies human judgment to all AI-generated data analyses and insights.
+
+NEARBY CLUSTERS (names of their items only)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C050 (1 item): integration competence
+- C094 (1 item): Human-AI leadership symbiosis

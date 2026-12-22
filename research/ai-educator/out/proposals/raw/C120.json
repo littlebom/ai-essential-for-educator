@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C120",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "dcab48da3e3e4ee67cce261f560cdbc4803f6480dfba078f8cee524be42469ae",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:45+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 870,
+    "candidatesTokenCount": 163,
+    "totalTokenCount": 1580,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 870
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 163
+     }
+    ],
+    "thoughtsTokenCount": 547,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"หลักการทำงานของการเรียนรู้ของเครื่อง\",\n  \"name_en\": \"Machine Learning Principles\",\n  \"definition_th\": \"อธิบายประเภทของการเรียนรู้ของเครื่อง ได้แก่ การเรียนรู้แบบมีผู้สอน แบบไม่มีผู้สอน และการเรียนรู้แบบเสริมกำลัง รวมถึงกลุ่มอัลกอริทึมพื้นฐาน เช่น การถดถอย การจำแนกประเภท การจัดกลุ่ม และการลดมิติข้อมูล\",\n  \"definition_en\": \"Explains the types of machine learning, including supervised, unsupervised, and reinforcement learning, as well as common algorithm families such as regression, classification, clustering, and dimensionality reduction.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "หลักการทำงานของการเรียนรู้ของเครื่อง",
+    "name_en": "Machine Learning Principles",
+    "definition_th": "อธิบายประเภทของการเรียนรู้ของเครื่อง ได้แก่ การเรียนรู้แบบมีผู้สอน แบบไม่มีผู้สอน และการเรียนรู้แบบเสริมกำลัง รวมถึงกลุ่มอัลกอริทึมพื้นฐาน เช่น การถดถอย การจำแนกประเภท การจัดกลุ่ม และการลดมิติข้อมูล",
+    "definition_en": "Explains the types of machine learning, including supervised, unsupervised, and reinforcement learning, as well as common algorithm families such as regression, classification, clustering, and dimensionality reduction.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C091",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "b4e5ce39762fd56047baeb766d52e53123c24c86890ce65c16a5e45d8e24adc3",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:45+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 892,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 1779,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 892
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 138
+     }
+    ],
+    "thoughtsTokenCount": 749,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การส่งเสริมชุมชนนักปฏิบัติเสมือนจริงด้าน AI\",\n  \"name_en\": \"Promoting AI Communities of Practice\",\n  \"definition_th\": \"ส่งเสริมการมีส่วนร่วมในชุมชนนักปฏิบัติเสมือนจริง เพื่อแลกเปลี่ยนความรู้ ทรัพยากร และแนวปฏิบัติที่ดีในการใช้ AI เชิงสร้างสรรค์\",\n  \"definition_en\": \"Promotes participation in virtual communities of practice to share insights, resources, and good practices in using generative AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การส่งเสริมชุมชนนักปฏิบัติเสมือนจริงด้าน AI",
+    "name_en": "Promoting AI Communities of Practice",
+    "definition_th": "ส่งเสริมการมีส่วนร่วมในชุมชนนักปฏิบัติเสมือนจริง เพื่อแลกเปลี่ยนความรู้ ทรัพยากร และแนวปฏิบัติที่ดีในการใช้ AI เชิงสร้างสรรค์",
+    "definition_en": "Promotes participation in virtual communities of practice to share insights, resources, and good practices in using generative AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

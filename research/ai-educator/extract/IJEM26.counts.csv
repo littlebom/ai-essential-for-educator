@@ -1,0 +1,5 @@
+framework_id,level,stated,stated_where,extracted,explanation
+IJEM26,levels,3,"abstract p.124; p.131 (""seven dimensions across three levels"")",3,"Used as parent_path: individual (3 dimensions), organizational (3), systemic (1)."
+IJEM26,items,7,"abstract p.124; p.126; p.131 (""The proposed framework consists of seven dimensions across three levels"")",7,
+IJEM26,evidence,,not stated,55,"14 cells of Table 2 (columns ""Description"" and ""Key focus"" for each of the 7 dimensions; the column ""Representative studies"" holds citations only and was not taken) plus 41 sentences from the dimension's own subsection under ""Emerging dimensions"" (pp.128-131). Sentences were chosen by Claude: those that say what the dimension consists of or what leaders, schools or systems do or need; sentences that only report the state of the literature, readiness gaps or concerns were not taken."
+IJEM26,unlinked evidence,,p.131-132,4,"The sentence defining the three levels and the three lead-in lines of the level lists (parent level), kept in IJEM26.unlinked-evidence.csv because they describe a level, not one dimension."

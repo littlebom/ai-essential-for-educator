@@ -1,0 +1,90 @@
+SKILL C002a
+name (Thai): การตรวจสอบและประเมินผลลัพธ์จาก AI
+definition (Thai): ตรวจความถูกต้อง ความน่าเชื่อถือ และความเหมาะสมของผลลัพธ์และเครื่องมือ AI เทียบกับแหล่งที่เชื่อถือได้และเกณฑ์ของงาน แล้วตัดสินว่าจะใช้ แก้ไข หรือไม่ใช้ โดยรับผิดชอบต่อผลที่นำไปใช้
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (11)
+- id: AILIT26-003 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.
+  paraphrase: Checks AI outputs against trusted sources and task requirements and justifies whether to keep, change or discard them.
+  statements quoted from the source:
+    [AILIT26-003-e01] (K) 3.1: AI can perform tasks like pattern recognition, automation and content creation. It lacks emotions, ethical reasoning, critical thinking, context and originality despite simulating those in its outputs (Burrell, 2016; Heintz, 2022; Huckins, 2023; Weidinger et al., 2021).
+    [AILIT26-003-e02] (K) 3.2: The capability of generative AI, particularly large language models (LLMs), to produce highly advanced content can make fact and fabrication hard to distinguish, increasing risks of dis/misinformation, “hallucinations,” misrepresentation and manipulation (Weidinger et al., 2021).
+    [AILIT26-003-e03] (S) Critical Thinking: Evaluate AI use and AI-generated content for accuracy, fairness and bias to make informed and ethical decisions.
+    [AILIT26-003-e04] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-003-e05] Learners understand why AI-generated outputs should be verified and recognise how they can verify the content themselves.
+    [AILIT26-003-e06] Learners verify AI-generated outputs for accuracy and relevance by consulting trusted sources and considering task-specific expectations.
+    [AILIT26-003-e07] Learners assess AI-generated outputs and justify decisions to accept, revise or reject them.
+- id: AILIT26-015 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Manage AI 4: Monitor and evaluate AI use throughout a problem-solving process.
+  paraphrase: Tracks AI use during problem solving against success criteria and adjusts human and AI roles or corrects outputs when results fall short.
+  statements quoted from the source:
+    [AILIT26-015-e01] (K) 4.1: AI systems can influence decisions in many areas of daily life. They are increasingly used for tasks that have positive and negative impacts, including information filtering, recommendations, classifications and pattern recognition (Abendroth-Dias et al., 2025; Buolamwini & Gebru, 2018). Across all AI uses, humans must exercise agency and preserve the capacity to make intentional and autonomous decisions (Schlosser, 2019).
+    [AILIT26-015-e02] (S) Collaboration: Guide interactions with AI by communicating clearly, providing feedback and navigating shared tasks.
+    [AILIT26-015-e03] (S) Problem Solving: Determine if, when and how to use AI for a task by assessing its capabilities, risks and ethical implications.
+    [AILIT26-015-e04] (A) Learners show perseverance and flexibility when working with AI. They are open to diverse ideas and perspectives. They know how to reframe problems and approaches in response to biased outputs and unpredictable behaviours. Rather than simply accepting the output that comes from an AI tool, adaptable learners understand that learning with AI is an iterative process shaped by feedback and revision. They recognise that there are many possible ways to solve a problem.
+    [AILIT26-015-e05] (A) Learners question the assumptions and narratives surrounding AI use to determine how AI might factor into their own lives. They critically appraise AI tools and outputs, weigh the opportunities and risks of using AI, and test new claims using reasoning and evidence. They apply a discerning lens to evaluate new technology across different use cases.
+    [AILIT26-015-e06] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-015-e07] Learners recognise that they should make decisions about AI use that support accountability, learning and fairness.
+    [AILIT26-015-e08] Learners compare AI outputs to desired results and know when to redirect AI systems or improve outputs themselves.
+    [AILIT26-015-e09] Learners establish checkpoints based on human and AI roles, monitor progress against success criteria and adjust roles accordingly.
+- id: AILLF26-008 | source: AILLF26 | audience: education administrators and leaders
+  name: critical evaluation competence
+  paraphrase: Identifies the potential biases and limitations of AI outputs used in decision-making.
+- id: EDUCAUSE24-004 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Critical Evaluation of AI Tools
+  paraphrase: Judges how effective and reliable different AI tools are by fact-checking them, verifying source credibility and checking the quality of what they generate.
+- id: EDUCAUSE24-016 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Critical Evaluation of AI Tools
+  paraphrase: Judges how effective and reliable different AI tools are by fact-checking them and verifying source credibility to appraise generated content.
+- id: EDUCAUSE24-028 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Critical Assessment of AI Tools
+  paraphrase: Creates rubrics and other assessment instruments fitted to particular tasks and uses them to judge how effective and reliable generative AI tools are for administrative and support work.
+- id: GAILPT26-002 | source: GAILPT26 | audience: education students and graduates (pre-service teachers)
+  name: Reflective Verification and Responsibility
+  paraphrase: Checks AI answers and explanations for correctness before accepting them, knows AI can be wrong, and considers responsible data use and the effects of AI on people and society.
+  statements quoted from the source:
+    [GAILPT26-002-e01] I always check if AI answers are correct.
+    [GAILPT26-002-e02] I think carefully before accepting AI outputs.
+    [GAILPT26-002-e03] I think about the effects of AI on people and society.
+    [GAILPT26-002-e04] I know that AI data should be used responsibly.
+    [GAILPT26-002-e05] I know that AI answers may not always be correct.
+    [GAILPT26-002-e06] I double-check AI explanations before using them.
+- id: INSAARD26-002 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Human Accountability [original name: ความรับผิดชอบของมนุษย์ต่อการใช้ปัญญาประดิษฐ์]
+  paraphrase: Takes responsibility for the effects of using AI by checking the accuracy of AI output before using it and correcting errors that arise from its use.
+  statements quoted from the source:
+    [INSAARD26-002-e01] นักศึกษาตระหนักถึงความรับผิดชอบต่อผลกระทบที่อาจเกิดจากการใช้ AI
+    [INSAARD26-002-e02] นักศึกษาตรวจสอบความถูกต้องของข้อมูลที่ได้จาก AI ก่อนนำไปใช้
+    [INSAARD26-002-e03] นักศึกษาสามารถปรับปรุงหรือแก้ไขข้อผิดพลาดที่เกิดจากการใช้ AI ได้
+- id: MAILSPT26-005 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Critical Evaluation (Evaluate)
+  paraphrase: Checks AI-generated information for accuracy, relevance and agreement with reliable academic sources before accepting or using it.
+  statements quoted from the source:
+    [MAILSPT26-005-e01] I verify important facts provided by AI tools before including them in my work.
+    [MAILSPT26-005-e02] I judge whether an AI-generated answer is relevant to the task requirements.
+    [MAILSPT26-005-e03] I check whether AI-generated information is accurate before using it.
+    [MAILSPT26-005-e04] I compare AI-generated answers with reliable academic sources.
+    [MAILSPT26-005-e05] I question AI-generated information instead of accepting it immediately.
+    [MAILSPT26-005-e06] I decide whether AI-generated suggestions are appropriate for the academic context.
+- id: TEDU-AIL26-003 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: Evaluation & AI ethics
+  paraphrase: Judges AI critically by verifying AI-generated content against its known limitations and by recognising the ethical and societal implications of AI such as bias, transparency, privacy and misuse.
+  statements quoted from the source:
+    [TEDU-AIL26-003-e01] Educators should learn to critically assess AI-generated content instead of taking AI outputs at the face value.
+    [TEDU-AIL26-003-e02] hallucination (i.e., when AI confidently produces false or non-existing answers which seem to be correct or logical at the first sight)
+    [TEDU-AIL26-003-e03] context insensitivity (i.e., inability of AI systems to be conscious or understand context)
+    [TEDU-AIL26-003-e04] the role of training dataset in algorithmic accuracy
+    [TEDU-AIL26-003-e05] Educators should use this critical literacy to validate or verify AI-generated content through fact-checking or cross-referencing with authoritative sources (Peng et al., 2023; Stahl and Eke, 2024).
+    [TEDU-AIL26-003-e06] This competency addresses ethical and societal implications of AI technologies.
+    [TEDU-AIL26-003-e07] fairness and algorithmic bias
+    [TEDU-AIL26-003-e08] transparency and explainability (XAI)
+    [TEDU-AIL26-003-e09] privacy
+    [TEDU-AIL26-003-e10] data protection
+    [TEDU-AIL26-003-e11] AI’s impact on agency, autonomy, and well-being
+    [TEDU-AIL26-003-e12] environmental and societal effects
+    [TEDU-AIL26-003-e13] malicious uses of AI
+- id: TPQIAI-011 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Evaluate the results of using AI [original name: 70041 ประเมินผลลัพธ์ของการใช้ปัญญาประดิษฐ์]
+  paraphrase: Checks AI outputs for accuracy, source reliability, consistency and explainability.

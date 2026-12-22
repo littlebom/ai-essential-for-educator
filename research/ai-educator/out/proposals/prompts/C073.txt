@@ -1,0 +1,12 @@
+CLUSTER C073 (1 item)
+
+- id: DP24-006 | source: DP24 | audience: audience not yet assigned
+  name: Information & Mis/Disinformation
+  paraphrase: Judges the credibility and accuracy of AI outputs and data, spotting false or misleading information and using reliable evidence.
+
+NEARBY CLUSTERS (names of their items only)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)

@@ -1,0 +1,45 @@
+CLUSTER C004 (12 items)
+
+- id: AILIT26-008 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.
+  paraphrase: Uses AI tools to widen own thinking, comparing AI suggestions with own ideas and combining them deliberately into original solutions.
+- id: EDUCAUSE24-026 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: AI Platforms and Tools
+  paraphrase: Knows the common generative AI platforms for text, image, audio and video and selects the right tool for an institutional need.
+- id: GAICSTR25-001 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI Knowledge (AIK)
+  paraphrase: Identifies and explains generative AI tools, uses them to generate needed content, and selects an appropriate tool for the problem at hand.
+- id: GHAMRAWI25-006 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Technological proficiency
+  paraphrase: Understands the capabilities and limitations of generative AI tools well enough to select and apply them.
+- id: INSAARD26-009 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Creating with AI [original name: การสร้างสรรค์ผลงานด้วยปัญญาประดิษฐ์]
+  paraphrase: Uses AI to create learning media, creative work, and new ideas or educational innovations.
+- id: SAIL26-016 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Using and Creating AI Tools
+  paraphrase: Uses, adapts and combines AI tools to complete tasks and build basic applications, reflecting on output and following the steps of model development.
+- id: TAICS24-001 | source: TAICS24 | audience: educators, including school teachers
+  name: AI knowledge (AIK)
+  paraphrase: Recognises which tools are AI-based, explains what AI is, creates content with AI and chooses the right AI tool for a task.
+- id: TGAIC25-001 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Technological proficiency of GenAI (TP)
+  paraphrase: Knows the functions and affordances of GenAI tools and chooses and uses suitable ones, for example to create lesson materials.
+- id: TPQIAI-017 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Configure the use of AI tools [original name: 70052 กำหนดค่าการใช้งานเครื่องมือปัญญาประดิษฐ์]
+  paraphrase: Compares AI tools, chooses a suitable tool and generative model, and sets its basic configuration.
+- id: UNESCO-S-011 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Creating AI tools
+  paraphrase: Customises existing AI toolkits to create task-based AI tools using knowledge of data and algorithms, applies human-centred and ethical considerations when assessing AI resources and testing own tools, and uses adaptivity, communication and teamwork skills in co-creation.
+- id: UNESCO-T-013 | source: UNESCO-T | audience: educators, including school teachers
+  name: Creating with AI
+  paraphrase: Customises or modifies AI tools, using stronger conceptual knowledge and operational skills, to create inclusive AI-assisted learning environments and address broader educational challenges.
+- id: ZOU25-009 | source: ZOU25 | audience: educators, including school teachers
+  name: Accessibility and inclusion
+  paraphrase: Uses AI to create adaptive learning resources and environments that accommodate different learner needs, while attending to ethics and data privacy so that AI does not widen inequalities.
+
+NEARBY CLUSTERS (names of their items only)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C032 (2 items): Goal-based AI Application and Development; A-2: Application Domains of AI
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools

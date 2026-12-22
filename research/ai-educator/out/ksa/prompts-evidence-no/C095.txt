@@ -1,0 +1,16 @@
+SKILL C095
+name (Thai): การใช้ AI กำกับการเรียนรู้ของตนเอง
+definition (Thai): ใช้เครื่องมือ AI ตรวจความเข้าใจของตนเอง รักษาแรงจูงใจ และวางแผนและจัดระเบียบการเรียน
+placed under: education graduates
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: MAILSPT26-002 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Metacognitive Monitoring (Monitor)
+  paraphrase: Uses AI tools to check their own understanding of a topic, notice gaps and confusion, and review progress while working on a learning task.
+- id: MAILSPT26-003 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Motivational Regulation (Motivate)
+  paraphrase: Uses AI tools to keep up their own motivation, effort and confidence when study tasks feel difficult or unappealing.
+- id: MAILSPT26-004 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Behavioral Regulation (Regulate)
+  paraphrase: Uses AI tools to plan and organise their own study by identifying resources, dividing assignments into steps, setting priorities and scheduling time.

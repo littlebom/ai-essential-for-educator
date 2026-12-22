@@ -1,0 +1,157 @@
+{
+ "unit": "C022",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "ed2fa44e1a3409160dc752f614ec857cbad66fb7c57ac2459d7df328b20450d0",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:02:10+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 2017,
+    "candidatesTokenCount": 1102,
+    "totalTokenCount": 4796,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2017
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1102
+     }
+    ],
+    "thoughtsTokenCount": 1677,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายว่าอคติทางสังคมแทรกซึมเข้าสู่ระบบ AI ผ่านข้อมูลฝึกสอนและการออกแบบอัลกอริทึมได้อย่างไร\",\n      \"text_en\": \"Explain how societal biases enter AI systems through training data and algorithm design.\",\n      \"source_items\": [\"AILIT26-006\", \"SAIL26-023\"],\n      \"evidence\": [\"AILIT26-006-e02\", \"AILIT26-006-e08\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายว่าผลลัพธ์จาก AI ที่มีอคติสร้างผลกระทบที่ไม่เป็นธรรมต่อกลุ่มคนต่างๆ ในสังคมได้อย่างไร\",\n      \"text_en\": \"Describe how biased AI outputs create unfair outcomes for different groups in society.\",\n      \"source_items\": [\"AILIT26-006\"],\n      \"evidence\": [\"AILIT26-006-e02\", \"AILIT26-006-e09\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุวิธีลดอคติในระบบ AI ด้วยการทำให้ชุดข้อมูลมีความหลากหลายมากขึ้น\",\n      \"text_en\": \"Identify ways to reduce bias in AI systems by making datasets more diverse.\",\n      \"source_items\": [\"SAIL26-023\", \"AILIT26-006\"],\n      \"evidence\": [\"AILIT26-006-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินเนื้อหาที่ AI สร้างขึ้นด้านความเป็นธรรมและอคติก่อนนำไปใช้ในงานการศึกษา\",\n      \"text_en\": \"Evaluate AI-generated content for fairness and bias before using it in educational work.\",\n      \"source_items\": [\"AILIT26-006\"],\n      \"evidence\": [\"AILIT26-006-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์ว่าระบบ AI ที่องค์กรนำไปใช้ส่งผลต่อโอกาสหรือการรับรู้ของสาธารณชนต่อกลุ่มคนเฉพาะอย่างไร\",\n      \"text_en\": \"Analyse how AI systems deployed by institutions shape opportunities or public perceptions for specific groups.\",\n      \"source_items\": [\"AILIT26-006\"],\n      \"evidence\": [\"AILIT26-006-e10\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เสนอแนวทางที่เป็นรูปธรรมในการทำให้ชุดข้อมูลมีความหลากหลายมากขึ้นเพื่อลดอคติในระบบ AI\",\n      \"text_en\": \"Propose practical ways to make datasets more diverse to mitigate bias in AI systems.\",\n      \"source_items\": [\"SAIL26-023\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ระมัดระวังในการพิจารณาว่าเครื่องมือ AI อาจสร้างผลลัพธ์ที่ไม่ตั้งใจและไม่เป็นธรรมต่อกลุ่มคนต่างๆ\",\n      \"text_en\": \"Be careful to consider how AI tools may produce unintended, unfair outcomes for different groups.\",\n      \"source_items\": [\"AILIT26-006\"],\n      \"evidence\": [\"AILIT26-006-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบในการป้องกันอันตรายจากการใช้ AI ที่มีอคติ รวมถึงการเลือกไม่ใช้ AI เมื่อจำเป็น\",\n      \"text_en\": \"Take responsibility for preventing harm from biased AI use, including choosing not to use AI.\",\n      \"source_items\": [\"AILIT26-006\"],\n      \"evidence\": [\"AILIT26-006-e07\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับความโปร่งใสและการตัดสินใจของมนุษย์เมื่อพิจารณาว่าจะใช้ระบบ AI หรือไม่\",\n      \"text_en\": \"Value transparency and human agency when deciding whether to use AI systems.\",\n      \"source_items\": [\"AILIT26-006\"],\n      \"evidence\": [\"AILIT26-006-e03\", \"AILIT26-006-e07\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายว่าอคติทางสังคมแทรกซึมเข้าสู่ระบบ AI ผ่านข้อมูลฝึกสอนและการออกแบบอัลกอริทึมได้อย่างไร",
+      "text_en": "Explain how societal biases enter AI systems through training data and algorithm design.",
+      "source_items": [
+       "AILIT26-006",
+       "SAIL26-023"
+      ],
+      "evidence": [
+       "AILIT26-006-e02",
+       "AILIT26-006-e08"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายว่าผลลัพธ์จาก AI ที่มีอคติสร้างผลกระทบที่ไม่เป็นธรรมต่อกลุ่มคนต่างๆ ในสังคมได้อย่างไร",
+      "text_en": "Describe how biased AI outputs create unfair outcomes for different groups in society.",
+      "source_items": [
+       "AILIT26-006"
+      ],
+      "evidence": [
+       "AILIT26-006-e02",
+       "AILIT26-006-e09"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุวิธีลดอคติในระบบ AI ด้วยการทำให้ชุดข้อมูลมีความหลากหลายมากขึ้น",
+      "text_en": "Identify ways to reduce bias in AI systems by making datasets more diverse.",
+      "source_items": [
+       "SAIL26-023",
+       "AILIT26-006"
+      ],
+      "evidence": [
+       "AILIT26-006-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินเนื้อหาที่ AI สร้างขึ้นด้านความเป็นธรรมและอคติก่อนนำไปใช้ในงานการศึกษา",
+      "text_en": "Evaluate AI-generated content for fairness and bias before using it in educational work.",
+      "source_items": [
+       "AILIT26-006"
+      ],
+      "evidence": [
+       "AILIT26-006-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์ว่าระบบ AI ที่องค์กรนำไปใช้ส่งผลต่อโอกาสหรือการรับรู้ของสาธารณชนต่อกลุ่มคนเฉพาะอย่างไร",
+      "text_en": "Analyse how AI systems deployed by institutions shape opportunities or public perceptions for specific groups.",
+      "source_items": [
+       "AILIT26-006"
+      ],
+      "evidence": [
+       "AILIT26-006-e10"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เสนอแนวทางที่เป็นรูปธรรมในการทำให้ชุดข้อมูลมีความหลากหลายมากขึ้นเพื่อลดอคติในระบบ AI",
+      "text_en": "Propose practical ways to make datasets more diverse to mitigate bias in AI systems.",
+      "source_items": [
+       "SAIL26-023"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ระมัดระวังในการพิจารณาว่าเครื่องมือ AI อาจสร้างผลลัพธ์ที่ไม่ตั้งใจและไม่เป็นธรรมต่อกลุ่มคนต่างๆ",
+      "text_en": "Be careful to consider how AI tools may produce unintended, unfair outcomes for different groups.",
+      "source_items": [
+       "AILIT26-006"
+      ],
+      "evidence": [
+       "AILIT26-006-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบในการป้องกันอันตรายจากการใช้ AI ที่มีอคติ รวมถึงการเลือกไม่ใช้ AI เมื่อจำเป็น",
+      "text_en": "Take responsibility for preventing harm from biased AI use, including choosing not to use AI.",
+      "source_items": [
+       "AILIT26-006"
+      ],
+      "evidence": [
+       "AILIT26-006-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับความโปร่งใสและการตัดสินใจของมนุษย์เมื่อพิจารณาว่าจะใช้ระบบ AI หรือไม่",
+      "text_en": "Value transparency and human agency when deciding whether to use AI systems.",
+      "source_items": [
+       "AILIT26-006"
+      ],
+      "evidence": [
+       "AILIT26-006-e03",
+       "AILIT26-006-e07"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

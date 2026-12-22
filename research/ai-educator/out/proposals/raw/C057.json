@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C057",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "9846fe6a70301b192dfbc92f9dd44bb7216be8d1dc98dd32440309b1d0d571a1",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:28+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 948,
+    "candidatesTokenCount": 134,
+    "totalTokenCount": 1710,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 948
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 134
+     }
+    ],
+    "thoughtsTokenCount": 628,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวางแผนเชิงกลยุทธ์เพื่อบูรณาการ AI\",\n  \"name_en\": \"Strategic Planning for AI Alignment\",\n  \"definition_th\": \"สามารถจัดทำแผนเชิงกลยุทธ์ที่เชื่อมโยงการใช้เครื่องมือ AI ให้สอดคล้องกับแผนและกลยุทธ์การพัฒนาขององค์กรได้\",\n  \"definition_en\": \"Can create strategic plans that align AI tools with organizational improvement plans and strategies.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวางแผนเชิงกลยุทธ์เพื่อบูรณาการ AI",
+    "name_en": "Strategic Planning for AI Alignment",
+    "definition_th": "สามารถจัดทำแผนเชิงกลยุทธ์ที่เชื่อมโยงการใช้เครื่องมือ AI ให้สอดคล้องกับแผนและกลยุทธ์การพัฒนาขององค์กรได้",
+    "definition_en": "Can create strategic plans that align AI tools with organizational improvement plans and strategies.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

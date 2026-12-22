@@ -1,0 +1,12 @@
+CLUSTER C132 (1 item)
+
+- id: UNESCO-CS22-014 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Legal, regulatory and ethical frameworks
+  paraphrase: Judges whether a digital transformation initiative conforms to human-rights standards and existing law or needs new law, and drafts and implements legal and ethical frameworks for digital technologies.
+
+NEARBY CLUSTERS (names of their items only)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C139 (1 item): Ethics by design
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)

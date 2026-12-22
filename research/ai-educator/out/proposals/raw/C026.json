@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C026",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "48cc7dbb9f038cdad47b90275018536a09e77597d581fda37287b7e9bb8c6a7a",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:14+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 949,
+    "candidatesTokenCount": 128,
+    "totalTokenCount": 1475,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 949
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 128
+     }
+    ],
+    "thoughtsTokenCount": 398,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสร้างความร่วมมือกับภาคีภายนอกด้าน AI\",\n  \"name_en\": \"Building External AI Partnerships\",\n  \"definition_th\": \"สามารถระบุ สร้าง และทำงานร่วมกับภาคีภายนอกเพื่อสนับสนุนการดำเนินงานและการพัฒนาวิชาชีพด้าน AI ในสถานศึกษา\",\n  \"definition_en\": \"Identifies, develops, and collaborates with external partners to support AI initiatives and professional development in educational institutions.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การสร้างความร่วมมือกับภาคีภายนอกด้าน AI",
+    "name_en": "Building External AI Partnerships",
+    "definition_th": "สามารถระบุ สร้าง และทำงานร่วมกับภาคีภายนอกเพื่อสนับสนุนการดำเนินงานและการพัฒนาวิชาชีพด้าน AI ในสถานศึกษา",
+    "definition_en": "Identifies, develops, and collaborates with external partners to support AI initiatives and professional development in educational institutions.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

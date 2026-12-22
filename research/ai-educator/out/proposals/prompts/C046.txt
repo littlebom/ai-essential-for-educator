@@ -1,0 +1,12 @@
+CLUSTER C046 (1 item)
+
+- id: AILIT26-018 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Shape AI 3: Design AI systems with attention to how data sources, selection and information flow influence behaviour and outputs.
+  paraphrase: Designs AI systems while considering how the choice, collection and properties of data affect model behaviour, performance and impact.
+
+NEARBY CLUSTERS (names of their items only)
+- C031 (2 items): AI and Data; Explain the importance of data for AI processing
+- C138 (1 item): Architecture design
+- C105 (1 item): AI in Projects
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)

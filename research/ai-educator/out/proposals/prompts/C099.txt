@@ -1,0 +1,12 @@
+CLUSTER C099 (1 item)
+
+- id: SAIL26-003 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI as a Technology
+  paraphrase: Explains what sets AI apart from other technologies and how algorithms drive AI tools, and judges AI models for fairness.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C110 (1 item): Explain how artificial intelligence works
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)

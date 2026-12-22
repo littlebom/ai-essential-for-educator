@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C078",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "20c76be0d64e16fc2675ad3479432839ff4ca0ece2ddbe113d72224480619694",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:53+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 844,
+    "candidatesTokenCount": 119,
+    "totalTokenCount": 1560,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 844
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 119
+     }
+    ],
+    "thoughtsTokenCount": 597,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การพัฒนานโยบายและแนวปฏิบัติการใช้ Generative AI\",\n  \"name_en\": \"Generative AI Policy and Guideline Development\",\n  \"definition_th\": \"มีส่วนร่วมในการร่างและพัฒนานโยบายและแนวปฏิบัติขององค์กรสำหรับการใช้งาน Generative AI\",\n  \"definition_en\": \"Contribute to drafting and developing institutional policies and guidelines for the use of generative AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การพัฒนานโยบายและแนวปฏิบัติการใช้ Generative AI",
+    "name_en": "Generative AI Policy and Guideline Development",
+    "definition_th": "มีส่วนร่วมในการร่างและพัฒนานโยบายและแนวปฏิบัติขององค์กรสำหรับการใช้งาน Generative AI",
+    "definition_en": "Contribute to drafting and developing institutional policies and guidelines for the use of generative AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C106",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "c2f9349d02cc192b03e371a3b814cd4f166b2825c330a2390e83d652bb09df4f",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:49+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 899,
+    "candidatesTokenCount": 115,
+    "totalTokenCount": 1643,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 899
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 115
+     }
+    ],
+    "thoughtsTokenCount": 629,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การจัดการข้อมูลสำหรับแอปพลิเคชัน AI\", \"name_en\": \"Data Management for AI Applications\", \"definition_th\": \"อธิบายได้ว่าแอปพลิเคชัน AI พึ่งพาชุดข้อมูลอย่างไร รวมทั้งสามารถเตรียมและจัดการข้อมูลสำหรับนำไปใช้ในแอปพลิเคชัน AI ได้\", \"definition_en\": \"Explains how AI applications rely on datasets, and prepares and manages data for use in AI applications.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การจัดการข้อมูลสำหรับแอปพลิเคชัน AI",
+    "name_en": "Data Management for AI Applications",
+    "definition_th": "อธิบายได้ว่าแอปพลิเคชัน AI พึ่งพาชุดข้อมูลอย่างไร รวมทั้งสามารถเตรียมและจัดการข้อมูลสำหรับนำไปใช้ในแอปพลิเคชัน AI ได้",
+    "definition_en": "Explains how AI applications rely on datasets, and prepares and manages data for use in AI applications.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

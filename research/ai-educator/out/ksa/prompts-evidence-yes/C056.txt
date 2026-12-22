@@ -1,0 +1,28 @@
+SKILL C056
+name (Thai): การกำหนดวิสัยทัศน์ร่วมด้าน AI
+definition (Thai): มองเห็นว่า AI จะยกระดับการศึกษาได้อย่างไร และร่วมกับผู้เกี่ยวข้องกำหนดวิสัยทัศน์และทิศทางการนำ AI มาใช้ ที่สอดคล้องกับเป้าหมายของสถานศึกษาและชุมชน
+placed under: education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: DEMATTHEWS26-008 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Co-develop a shared AI vision aligned with school, district, and community values
+  paraphrase: Develops with others a shared vision for AI integration that matches the school vision, district goals and community values.
+  statements quoted from the source:
+    [DEMATTHEWS26-008-e01] Collaboratively develop a shared AI integration vision aligned with the school vision, district goals, and community values
+- id: GHAMRAWI25-001 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Visionary thinking
+  paraphrase: Envisions how generative AI can substantially improve educational practices and outcomes and sets a direction for its adoption.
+  statements quoted from the source:
+    [GHAMRAWI25-001-e01] Visionary thinking emerged as a pivotal leadership trait among school leaders who successfully integrated GAI into their educational environments.
+    [GHAMRAWI25-001-e02] Principals underscored the importance of setting ambitious yet practical goals for GAI adoption.
+    [GHAMRAWI25-001-e03] This perspective highlights how visionary leaders envision GAI as a catalyst for transformative change rather than just a technological tool.
+    [GHAMRAWI25-001-e04] Such statements underscore how visionary thinking motivates leaders to align technological integration with broader educational objectives, fostering innovation and student-centered approaches.
+- id: GHAMRAWI25-021 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Collaboration and communication
+  paraphrase: Facilitates open communication among educators, administrators, industry experts and researchers to build a shared vision for generative AI.
+  statements quoted from the source:
+    [GHAMRAWI25-021-e01] Collaboration and communication skills were identified as essential traits enabling school leaders to foster a supportive environment for GAI adoption and implementation.
+    [GHAMRAWI25-021-e02] Principals emphasized the importance of building partnerships and effectively communicating the benefits of GAI to various stakeholders.
+    [GHAMRAWI25-021-e03] This collaborative approach facilitated shared decision-making and collective ownership of GAI initiatives.
+    [GHAMRAWI25-021-e04] These examples highlight how effective collaboration and communication enable leaders to create a culture of trust and innovation, essential for successful GAI integration in schools.

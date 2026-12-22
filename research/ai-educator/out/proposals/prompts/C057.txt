@@ -1,0 +1,12 @@
+CLUSTER C057 (1 item)
+
+- id: DEMATTHEWS26-009 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: create strategic plans that align AI tools with improvement strategies
+  paraphrase: Creates strategic plans that align AI tools with the school's improvement plans and strategies.
+
+NEARBY CLUSTERS (names of their items only)
+- C026 (2 items): identify and leverage external partners to support PD; Facilitating partnerships
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools

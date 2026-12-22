@@ -1,0 +1,58 @@
+SKILL C003a
+name (Thai): การเลือกและใช้เครื่องมือ AI ในงาน
+definition (Thai): เลือกเครื่องมือ AI ที่เหมาะกับงาน เขียนคำสั่ง (prompt) และปรับผลลัพธ์ และนำไปใช้ในงานของตน เช่น งานเอกสาร การค้นข้อมูล การนำเสนอ และการเตรียมการสอน
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (17)
+- id: AILIT26-010 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.
+  paraphrase: Prompts generative AI for feedback, revises work through repeated exchanges, and reflects on how that feedback influences own ideas and creative process.
+- id: EDUCAUSE24-002 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Application of AI Tools
+  paraphrase: Uses AI tools competently for study, including prompt writing and AI-based study aids, tutors and research assistants.
+- id: EDUCAUSE24-014 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Application of AI Tools
+  paraphrase: Uses AI tools competently in own academic and administrative work, including prompt writing and AI-based teaching aids, tutors and research assistants.
+- id: GAILPT26-001 | source: GAILPT26 | audience: education students and graduates (pre-service teachers)
+  name: Instructional Application and Engagement
+  paraphrase: Uses generative AI tools to prepare lessons, write clear prompts, find teaching materials and save time, and stays interested in exploring and improving AI skills.
+- id: INSAARD26-008 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Application Skills [original name: ทักษะการประยุกต์ใช้ปัญญาประดิษฐ์]
+  paraphrase: Selects AI tools that fit an educational task, writes prompts that produce the intended output, and applies AI to support own learning.
+- id: SAIL26-014 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Selecting and Applying AI
+  paraphrase: Chooses AI tools and methods that fit a given task or context and applies them, including in creative ways.
+- id: TEDU-AIL26-002 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: AI Application or AI-enhanced teaching
+  paraphrase: Integrates AI tools and generative AI platforms into subject-specific teaching to generate content, support the teacher's work and support students, and writes effective prompts.
+- id: TPQIAI-006 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Prompt generative AI [original name: 70024 ให้คำสั่งกับปัญญาประดิษฐ์เชิงสร้างสรรค์ (Prompt for Generative AI)]
+  paraphrase: Writes prompts for generative AI using zero-shot and few-shot techniques.
+- id: TPQIAI-012 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support word processing work [original name: 70042 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านการประมวลผลคำ (Word Processing)]
+  paraphrase: Uses AI for text tasks such as summarising, translating and grammar checking.
+- id: TPQIAI-013 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support spreadsheet work [original name: 70043 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านตารางคำนวณ (Spreadsheet)]
+  paraphrase: Uses AI to analyse spreadsheet data and to suggest formulas.
+- id: TPQIAI-014 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support presentation work [original name: 70044 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านงานนำเสนอ (Presentation)]
+  paraphrase: Uses AI to produce content for, and help design, presentations.
+- id: TPQIAI-015 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support information search [original name: 70045 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านการค้นหาข้อมูล (Information Search)]
+  paraphrase: Uses AI to search for information, check references and explain what was found.
+- id: TPQIAI-016 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Apply AI tools to specialised tasks [original name: 70051 ประยุกต์ใช้เครื่องมือปัญญาประดิษฐ์สำหรับงานเฉพาะด้าน]
+  paraphrase: Refines generative AI prompts and integrates AI tools into job-specific tasks.
+- id: UNESCO-S-007 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Application skills
+  paraphrase: Builds age-appropriate knowledge of data, AI algorithms and programming with transferable application skills, and critically evaluates and uses free or open-source AI tools, programming libraries and datasets.
+- id: UNESCO-T-008 | source: UNESCO-T | audience: educators, including school teachers
+  name: Application skills
+  paraphrase: Operates AI tools adopted in educational settings proficiently and deepens knowledge of AI technology categories and practical data and algorithm skills suited to the teaching role, applying ethical principles in practice.
+- id: UZHETH25-003 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: B-1: Using AI to Support Instructional Planning and Preparation
+  paraphrase: Uses AI tools to plan and prepare teaching and to create and adapt materials, integrating them systematically into planning and developing new AI-supported planning approaches while reflecting on instructional quality.
+- id: ZOU25-001 | source: ZOU25 | audience: educators, including school teachers
+  name: Creating AI-generated digital resources
+  paraphrase: Creates or co-creates accurate and ethical digital teaching resources with generative AI by designing and iteratively refining prompts so that the output fits curriculum requirements, learning objectives and student levels.

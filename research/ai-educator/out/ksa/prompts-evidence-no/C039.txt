@@ -1,0 +1,10 @@
+SKILL C039
+name (Thai): ความเข้าใจผลกระทบของ AI ต่อสิ่งแวดล้อม
+definition (Thai): อธิบายการใช้พลังงาน น้ำ และวัสดุของระบบ AI และวิเคราะห์ว่าการเลือกของผู้ใช้ ผู้ออกแบบ และธุรกิจเปลี่ยนผลกระทบนั้นอย่างไร
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (1)
+- id: AILIT26-005 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 5: Compare how AI systems consume energy and natural resources.
+  paraphrase: Describes the energy, water and material demands of AI systems and analyses how personal, design and business choices change that footprint.

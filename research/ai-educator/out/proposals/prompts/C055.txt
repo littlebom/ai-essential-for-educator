@@ -1,0 +1,12 @@
+CLUSTER C055 (1 item)
+
+- id: DEMATTHEWS26-006 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: promote inclusive practices for historically marginalized groups
+  paraphrase: Promotes inclusive AI practices, particularly for historically marginalised groups.
+
+NEARBY CLUSTERS (names of their items only)
+- C108 (1 item): AI and Cultural Diversity
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C091 (1 item): Participation in virtual communities of practice

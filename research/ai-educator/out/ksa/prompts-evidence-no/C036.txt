@@ -1,0 +1,16 @@
+SKILL C036
+name (Thai): การวิเคราะห์ข้อมูลการเรียนรู้และให้ข้อมูลป้อนกลับด้วย AI
+definition (Thai): ใช้ AI วิเคราะห์หลักฐานและข้อมูลการประเมินผลของผู้เรียน และใช้ผลนั้นให้ข้อมูลป้อนกลับและปรับการสอน
+placed under: educators including teachers
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: YOON26-012 | source: YOON26 | audience: educators, including school teachers
+  name: Competency in the Analysis and Use of Evaluation Data
+  paraphrase: Analyses learning data from AI-digital tools, such as dashboards, to identify student achievement and evaluate learning status, and adjusts teaching and learning strategies from the results.
+- id: YOON26-013 | source: YOON26 | audience: educators, including school teachers
+  name: Competency in Providing Feedback Using Data
+  paraphrase: Gives learners tailored, personalised feedback based on performance and achievement data from AI-digital tools and improves the teaching and learning process from the analysed outcomes.
+- id: ZOU25-008 | source: ZOU25 | audience: educators, including school teachers
+  name: Analysing evidence and providing feedback with AI assistance
+  paraphrase: Uses learning analytics, performance prediction tools and AI-generated feedback to understand student performance, target support and help students engage with and act on feedback.

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C145",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "733b6d3b00f825f8d4f33df756b5245228cbdf2d3969746a8c8499cd80470e65",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:28:25+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 962,
+    "candidatesTokenCount": 151,
+    "totalTokenCount": 1678,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 962
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 151
+     }
+    ],
+    "thoughtsTokenCount": 565,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การปรับปรุงสื่อดิจิทัลที่สร้างด้วย AI\", \"name_en\": \"Modifying AI-Generated Digital Resources\", \"definition_th\": \"ปรับปรุงทรัพยากรดิจิทัลที่สร้างด้วย AI ให้มีความถูกต้อง เหมาะสมตามหลักจริยธรรม และสอดคล้องกับแผนการจัดการเรียนรู้ ผลลัพธ์การเรียนรู้ที่คาดหวัง รวมถึงความต้องการและความสนใจของผู้เรียน\", \"definition_en\": \"Adapt selected AI-generated digital resources to ensure they are accurate, ethical, and aligned with lesson plans, intended learning outcomes, and learners' needs and interests.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การปรับปรุงสื่อดิจิทัลที่สร้างด้วย AI",
+    "name_en": "Modifying AI-Generated Digital Resources",
+    "definition_th": "ปรับปรุงทรัพยากรดิจิทัลที่สร้างด้วย AI ให้มีความถูกต้อง เหมาะสมตามหลักจริยธรรม และสอดคล้องกับแผนการจัดการเรียนรู้ ผลลัพธ์การเรียนรู้ที่คาดหวัง รวมถึงความต้องการและความสนใจของผู้เรียน",
+    "definition_en": "Adapt selected AI-generated digital resources to ensure they are accurate, ethical, and aligned with lesson plans, intended learning outcomes, and learners' needs and interests.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

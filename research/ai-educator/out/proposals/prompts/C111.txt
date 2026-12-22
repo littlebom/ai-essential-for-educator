@@ -1,0 +1,12 @@
+CLUSTER C111 (1 item)
+
+- id: TPQIAI-004 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain the AI technology landscape [original name: 70022 อธิบายขอบเขตของเทคโนโลยีปัญญาประดิษฐ์ (AI Technology Landscape)]
+  paraphrase: Outlines the main AI technology areas, from machine learning, deep learning, natural language processing and computer vision to generative and agentic AI.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C030 (2 items): Types of AI; Classify types of artificial intelligence
+- C099 (1 item): AI as a Technology
+- C100 (1 item): AI in Context

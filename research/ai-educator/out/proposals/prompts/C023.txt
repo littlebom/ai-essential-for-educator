@@ -1,0 +1,15 @@
+CLUSTER C023 (2 items)
+
+- id: AILIT26-012 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Manage AI 1: Decide whether to use AI systems based on the nature of the task.
+  paraphrase: Decides whether AI is the right tool for a task by weighing the task's complexity, the need for human judgement and the ethical implications.
+- id: SAIL26-010 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Critical Application of AI
+  paraphrase: Judges when AI is or is not appropriate for a task and how well it supports decision-making and problem-solving.
+
+NEARBY CLUSTERS (names of their items only)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C075 (1 item): Critical Assessment of AI Tools
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)

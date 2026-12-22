@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C092",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "a0d51a71fcb1a85151344ecb3fc4972ca6c22545b1e2f26d1547db691218db4f",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:49+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 881,
+    "candidatesTokenCount": 228,
+    "totalTokenCount": 1848,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 881
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 228
+     }
+    ],
+    "thoughtsTokenCount": 739,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสื่อสารและการสร้างความร่วมมือเพื่อวิสัยทัศน์ด้าน AI\",\n  \"name_en\": \"Collaborative Communication for AI Vision\",\n  \"definition_th\": \"สามารถอำนวยความสะดวกในการสื่อสารอย่างเปิดกว้างและสร้างความร่วมมือระหว่างผู้มีส่วนได้ส่วนเสียที่หลากหลาย เช่น ผู้สอน ผู้บริหาร ผู้เชี่ยวชาญในอุตสาหกรรม และนักวิจัย เพื่อร่วมกันสร้างวิสัยทัศน์ด้าน Generative AI\",\n  \"definition_en\": \"Facilitates open communication and collaboration among diverse stakeholders, including educators, administrators, industry experts, and researchers, to build a shared vision for generative AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"มีเนื้อหาใกล้เคียงกับกลุ่ม C056 ในด้านการร่วมสร้างวิสัยทัศน์ด้าน AI แต่กลุ่มนี้เน้นที่ทักษะการสื่อสารและสร้างความร่วมมือกับผู้มีส่วนได้ส่วนเสียที่หลากหลายรวมถึงผู้เชี่ยวชาญและนักวิจัยภายนอก\"\n}",
+   "parsed": {
+    "name_th": "การสื่อสารและการสร้างความร่วมมือเพื่อวิสัยทัศน์ด้าน AI",
+    "name_en": "Collaborative Communication for AI Vision",
+    "definition_th": "สามารถอำนวยความสะดวกในการสื่อสารอย่างเปิดกว้างและสร้างความร่วมมือระหว่างผู้มีส่วนได้ส่วนเสียที่หลากหลาย เช่น ผู้สอน ผู้บริหาร ผู้เชี่ยวชาญในอุตสาหกรรม และนักวิจัย เพื่อร่วมกันสร้างวิสัยทัศน์ด้าน Generative AI",
+    "definition_en": "Facilitates open communication and collaboration among diverse stakeholders, including educators, administrators, industry experts, and researchers, to build a shared vision for generative AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": "มีเนื้อหาใกล้เคียงกับกลุ่ม C056 ในด้านการร่วมสร้างวิสัยทัศน์ด้าน AI แต่กลุ่มนี้เน้นที่ทักษะการสื่อสารและสร้างความร่วมมือกับผู้มีส่วนได้ส่วนเสียที่หลากหลายรวมถึงผู้เชี่ยวชาญและนักวิจัยภายนอก"
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+CLUSTER C066 (1 item)
+
+- id: DEMATTHEWS26-025 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: invite stakeholders into data-informed decision processes
+  paraphrase: Invites stakeholders to take part in data-informed decision-making.
+
+NEARBY CLUSTERS (names of their items only)
+- C090 (1 item): Engaging stakeholders early
+- C130 (1 item): Data-driven decision-making
+- C051 (1 item): communication competence
+- C093 (1 item): Engaging stakeholders early
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms

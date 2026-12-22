@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C073",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "55aed94c473f367c3bbf3cda7ffb1e93f22092dcf0f97be92f0d938997faae09",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:34+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 927,
+    "candidatesTokenCount": 144,
+    "totalTokenCount": 1623,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 927
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 144
+     }
+    ],
+    "thoughtsTokenCount": 552,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประเมินความน่าเชื่อถือของข้อมูลจาก AI\",\n  \"name_en\": \"Evaluating AI Information Credibility\",\n  \"definition_th\": \"ประเมินความน่าเชื่อถือและความถูกต้องของผลลัพธ์และข้อมูลจาก AI รวมถึงระบุข้อมูลที่ผิดพลาดหรือบิดเบือนโดยอ้างอิงหลักฐานที่เชื่อถือได้\",\n  \"definition_en\": \"Evaluates the credibility and accuracy of AI outputs and data, identifies false or misleading information, and uses reliable evidence.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การประเมินความน่าเชื่อถือของข้อมูลจาก AI",
+    "name_en": "Evaluating AI Information Credibility",
+    "definition_th": "ประเมินความน่าเชื่อถือและความถูกต้องของผลลัพธ์และข้อมูลจาก AI รวมถึงระบุข้อมูลที่ผิดพลาดหรือบิดเบือนโดยอ้างอิงหลักฐานที่เชื่อถือได้",
+    "definition_en": "Evaluates the credibility and accuracy of AI outputs and data, identifies false or misleading information, and uses reliable evidence.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

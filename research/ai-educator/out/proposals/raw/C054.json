@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C054",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "5375b23e93d85bf6e1abfa5681f46fcae927d6be47b0bde4fbb36dff24efcb4a",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:15+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 847,
+    "candidatesTokenCount": 131,
+    "totalTokenCount": 1569,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 847
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 131
+     }
+    ],
+    "thoughtsTokenCount": 591,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในการพัฒนาเครื่องมือ AI\",\n  \"name_en\": \"Stakeholder Involvement in AI Tools\",\n  \"definition_th\": \"เปิดโอกาสให้ผู้มีส่วนได้ส่วนเสียที่หลากหลายเข้ามามีส่วนร่วมในการคัดเลือก ออกแบบ และปรับปรุงพัฒนาเครื่องมือ AI\",\n  \"definition_en\": \"Involves diverse stakeholders in the selection, design, and refinement of AI tools.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในการพัฒนาเครื่องมือ AI",
+    "name_en": "Stakeholder Involvement in AI Tools",
+    "definition_th": "เปิดโอกาสให้ผู้มีส่วนได้ส่วนเสียที่หลากหลายเข้ามามีส่วนร่วมในการคัดเลือก ออกแบบ และปรับปรุงพัฒนาเครื่องมือ AI",
+    "definition_en": "Involves diverse stakeholders in the selection, design, and refinement of AI tools.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

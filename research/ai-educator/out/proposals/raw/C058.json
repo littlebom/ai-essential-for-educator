@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C058",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "7705096f0b955741c88d6ba894c2aabe4b3f711424fafe2f2b003624d283d8ac",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:32+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 852,
+    "candidatesTokenCount": 130,
+    "totalTokenCount": 1422,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 852
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 130
+     }
+    ],
+    "thoughtsTokenCount": 440,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การติดตามและปรับปรุงการใช้ AI\",\n  \"name_en\": \"Monitoring and Adapting AI Usage\",\n  \"definition_th\": \"ติดตามการใช้งาน AI และปรับเปลี่ยนการนำไปใช้ให้สอดคล้องกับข้อเสนอแนะ ความต้องการที่เปลี่ยนแปลงไป และนวัตกรรมใหม่ๆ\",\n  \"definition_en\": \"Monitors how AI is used and adapts its application in response to feedback, changing needs, and emerging innovations.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การติดตามและปรับปรุงการใช้ AI",
+    "name_en": "Monitoring and Adapting AI Usage",
+    "definition_th": "ติดตามการใช้งาน AI และปรับเปลี่ยนการนำไปใช้ให้สอดคล้องกับข้อเสนอแนะ ความต้องการที่เปลี่ยนแปลงไป และนวัตกรรมใหม่ๆ",
+    "definition_en": "Monitors how AI is used and adapts its application in response to feedback, changing needs, and emerging innovations.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

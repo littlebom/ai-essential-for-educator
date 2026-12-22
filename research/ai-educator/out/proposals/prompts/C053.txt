@@ -1,0 +1,12 @@
+CLUSTER C053 (1 item)
+
+- id: DEMATTHEWS26-004 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: ensure transparency in AI decision-making models
+  paraphrase: Ensures that the models by which AI tools reach decisions are transparent to those affected.
+
+NEARBY CLUSTERS (names of their items only)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C051 (1 item): communication competence
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)

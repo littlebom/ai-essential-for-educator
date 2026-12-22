@@ -1,0 +1,12 @@
+CLUSTER C067 (1 item)
+
+- id: DEMATTHEWS26-026 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Automate routine tasks (scheduling, attendance, basic communications)
+  paraphrase: Automates routine administrative tasks such as scheduling, attendance reporting and basic communications with AI.
+
+NEARBY CLUSTERS (names of their items only)
+- C077 (1 item): Integration into Administrative Processes
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C014 (5 items): Integration into Learning; Differentiating professional development; B-2: Personalization and Differentiation through AI; AI–Digital-Based Personalized Learning Design Competency; Differentiation and personalisation
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)

@@ -1,0 +1,26 @@
+{
+ "by_kind": {
+  "A": 111,
+  "K": 126,
+  "S": 142
+ },
+ "cost_usd_from_reported_usage": 1.1691,
+ "evidence_sent": "yes",
+ "inferred": 72,
+ "price_usd_per_1m_input_output": [
+  1.5,
+  7.5
+ ],
+ "skills": 43,
+ "skills_answered_for_another_prompt": [],
+ "skills_with_statements": 43,
+ "skills_without_a_valid_answer": [],
+ "statements": 379,
+ "usage_totals_reported_by_the_api": {
+  "candidatesTokenCount": 53827,
+  "promptTokenCount": 112602,
+  "requests": 43,
+  "thoughtsTokenCount": 79537,
+  "totalTokenCount": 245966
+ }
+}

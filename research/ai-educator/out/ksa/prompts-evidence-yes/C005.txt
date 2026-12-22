@@ -1,0 +1,154 @@
+SKILL C005
+name (Thai): ความเข้าใจพื้นฐานเกี่ยวกับ AI
+definition (Thai): อธิบายแนวคิดพื้นฐาน ศัพท์ เทคโนโลยี และหลักการทำงานของ AI และ Generative AI รวมถึง machine learning ด้วยภาษาที่ถูกต้อง
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (20)
+- id: AILIT26-002 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 2: Describe how AI systems perform tasks using language that addresses and clarifies common misconceptions.
+  paraphrase: Explains in accurate, non-humanising language how AI systems carry out tasks, so that common misunderstandings about AI are corrected.
+  statements quoted from the source:
+    [AILIT26-002-e01] (K) 1.3: GenAI uses probabilities to generate advanced outputs across various modalities (e.g. text, audio, visuals) but lacks authentic human understanding and intent (Bender et al., 2021; Ng et al., 2021).
+    [AILIT26-002-e02] (K) 1.4: There are many types of AI systems, which operate differently depending on their purpose, programming and training data (Burrell, 2016; Russell & Norvig, 2022). Depending on the type of tool, users may know they are interacting with AI; at other times, AI systems may operate in the background or as part of a tool and its influence is not evident (Bender et al., 2021).
+    [AILIT26-002-e03] (S) Communication: Describe how AI works in a way that promotes transparency, avoids anthropomorphism and encourages responsible use.
+    [AILIT26-002-e04] (A) Learners question the assumptions and narratives surrounding AI use to determine how AI might factor into their own lives. They critically appraise AI tools and outputs, weigh the opportunities and risks of using AI, and test new claims using reasoning and evidence. They apply a discerning lens to evaluate new technology across different use cases.
+    [AILIT26-002-e05] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-002-e06] Learners know AI is a non-human tool that produces outputs based on patterns of data and lacks authentic context or understanding.
+    [AILIT26-002-e07] Learners accurately describe how a specific AI tool carries out a task in order to address commonly-held misconceptions about how AI works.
+    [AILIT26-002-e08] Learners explain how different AI systems work using language that does not attribute human traits or abilities, knowing that their phrasing shapes understanding.
+- id: AILLF26-001 | source: AILLF26 | audience: education administrators and leaders
+  name: Technical Understanding
+  paraphrase: Understands foundational AI concepts such as machine learning, generative AI, natural language processing, data analytics and algorithmic limitations well enough to evaluate what AI systems can and cannot do in educational settings.
+- id: EDUCAUSE24-001 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Fundamentals of AI
+  paraphrase: Understands the basic ideas behind AI, such as machine learning, language processing and neural networks, well enough to see how AI works and where it applies in academic fields.
+- id: EDUCAUSE24-013 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Fundamentals of AI
+  paraphrase: Understands the basic ideas behind AI, such as machine learning, language processing and neural networks, and how they bear on academic disciplines.
+- id: EDUCAUSE24-025 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Fundamentals of Generative AI
+  paraphrase: Understands what generative AI is, roughly how it works, and how it may affect and be used in higher education institutions.
+- id: INSAARD26-007 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Basic AI Techniques and Applications [original name: เทคนิคพื้นฐานและการประยุกต์ใช้ปัญญาประดิษฐ์]
+  paraphrase: Knows the basic concepts and working principles of AI, its role in education, and the AI tools that can be used for learning and teaching.
+  statements quoted from the source:
+    [INSAARD26-007-e01] นักศึกษามีความรู้พื้นฐานเกี่ยวกับแนวคิดและหลักการทำงานของ AI
+    [INSAARD26-007-e02] นักศึกษาเข้าใจบทบาทของ AI ในการจัดการศึกษา
+    [INSAARD26-007-e03] นักศึกษารู้จักเครื่องมือ AI ที่สามารถนำมาใช้ในการเรียนรู้และการสอนได้
+- id: PINGMUANG26-002 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Fundamental Comprehension
+  paraphrase: Explains how AI and generative AI work, classifies AI types and capabilities, tells AI-generated content from human-made content, and justifies the choice of AI tools for learning design.
+  statements quoted from the source:
+    [PINGMUANG26-002-e01] I can explain the basic functioning of AI (e.g., social media and e-commerce platforms) in digital services and applications.
+    [PINGMUANG26-002-e02] I can describe the processing work of Gen-AI from the information students read or listen to generated by Gen-AI processing.
+    [PINGMUANG26-002-e03] I can specify the working characteristics of each type of AI (e.g., text-based, image-based, video-based).
+    [PINGMUANG26-002-e04] I can point out the differences between the content generated by AI and the content created by humans.
+    [PINGMUANG26-002-e05] I can classify the information I have read or heard according to each AI working type.
+    [PINGMUANG26-002-e06] I can identify guidelines for selecting AI usage according to AI capability levels (e.g., specialized Gen-AI and multimodal Gen-AI).
+    [PINGMUANG26-002-e07] I can explain why I chose particular AI services or tools as the assistance for designing a course’s learning and teaching assistants.
+    [PINGMUANG26-002-e08] I can identify observation points to distinguish the content parts resulting from AI usage.
+    [PINGMUANG26-002-e09] I can clearly explain the reasons to confirm that the perceived content comes from AI.
+    [PINGMUANG26-002-e10] I scrutinize the appropriateness before using AI in the learning design.
+    [PINGMUANG26-002-e11] I can share knowledge about AI applications that can be used in educational contexts.
+    [PINGMUANG26-002-e12] I explain the benefits and limitations of using AI to support usage and learning management.
+- id: SAIL26-003 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI as a Technology
+  paraphrase: Explains what sets AI apart from other technologies and how algorithms drive AI tools, and judges AI models for fairness.
+- id: SAIL26-006 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Terms and Features
+  paraphrase: Uses common AI vocabulary correctly to explain how models are trained and how model architectures limit what they can do.
+- id: SAIL26-018 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Technologies
+  paraphrase: Recognises the main AI technologies such as machine learning, language and vision systems, and explains how algorithms and data underpin them.
+- id: TEDU-AIL26-001 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: Foundational knowledge of AI
+  paraphrase: Understands basic AI concepts, including definitions and types of AI, its history and subfields, data and machine learning techniques, and the applications of AI in education.
+  statements quoted from the source:
+    [TEDU-AIL26-001-e01] definitions and types of AI (narrow AI, general AI, super-intelligence)
+    [TEDU-AIL26-001-e02] differences between human and machine intelligence
+    [TEDU-AIL26-001-e03] The history and evolution of AI
+    [TEDU-AIL26-001-e04] AI subfields or domains (machine learning, natural language processing, computer vision)
+    [TEDU-AIL26-001-e05] big data concepts (e.g., 5Vs of data, data-algorithm relationship, data quality)
+    [TEDU-AIL26-001-e06] knowledge representation
+    [TEDU-AIL26-001-e07] machine learning techniques (supervised, unsupervised, reinforcement learning, artificial neural networks, deep learning)
+    [TEDU-AIL26-001-e08] natural language processing (e.g., LLMs)
+    [TEDU-AIL26-001-e09] applications of AI in education (intelligent tutoring systems, adaptive learning systems, learning analytics, automated scoring, eye-tracking, pedagogical games)
+- id: TPQIAI-001 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify basic concepts of artificial intelligence [original name: 70011 ระบุแนวคิดพื้นฐานของปัญญาประดิษฐ์]
+  paraphrase: States what AI means and recognises its role in everyday technology such as smartphones and social media.
+- id: TPQIAI-003 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain how artificial intelligence works [original name: 70021 อธิบายกระบวนการทำงานของปัญญาประดิษฐ์]
+  paraphrase: Describes the main processes by which AI operates, namely perception, representation and reasoning, learning and natural interaction, together with its societal impact.
+- id: TPQIAI-004 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain the AI technology landscape [original name: 70022 อธิบายขอบเขตของเทคโนโลยีปัญญาประดิษฐ์ (AI Technology Landscape)]
+  paraphrase: Outlines the main AI technology areas, from machine learning, deep learning, natural language processing and computer vision to generative and agentic AI.
+- id: TPQIAI-021 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain how machine learning works [original name: 70072 อธิบายหลักการทำงานของการเรียนรู้ของเครื่อง (Machine Learning)]
+  paraphrase: Explains the kinds of machine learning (supervised, unsupervised, reinforcement) and common algorithm families such as regression, classification, clustering and dimensionality reduction.
+- id: UNESCO-CS22-015 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: AI fundamentals
+  paraphrase: Knows the opportunities, risks and limitations of AI technologies, such as algorithmic bias and poor explainability, and reviews, evaluates and develops AI systems alone or with external partners.
+  statements quoted from the source:
+    [UNESCO-CS22-015-e01] understanding what AI is and how it differs from other technologies
+    [UNESCO-CS22-015-e02] having a basic awareness of the opportunities of this technology for the organisation
+    [UNESCO-CS22-015-e03] having a more advanced knowledge of what AI is, how to potentially apply this technology in their own working environment
+    [UNESCO-CS22-015-e04] discussing the implications of this technology in a meaningful way
+    [UNESCO-CS22-015-e05] contextualizing AI to initiate new projects leveraging AI tools
+    [UNESCO-CS22-015-e06] awareness of the potential environmental damage caused by AI technologies
+    [UNESCO-CS22-015-e07] interpreting, evaluating and understanding the decisions made during the development of AI technologies
+    [UNESCO-CS22-015-e08] reviewing, managing and understanding the design considerations of the AI system
+    [UNESCO-CS22-015-e09] recruiting and assigning the right people and skillsets to AI projects
+    [UNESCO-CS22-015-e10] mastering knowledge about the latest AI technologies to develop, interpret, evaluate, maintain, and implement AI systems
+    [UNESCO-CS22-015-e11] working and integrating AI technologies to their best possible extent
+    [UNESCO-CS22-015-e12] adopting additional activities to ensure AI risks are minimized, such as calculating for algorithmic bias, introducing AI transparency mechanisms and accountability
+- id: UNESCO-S-003 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: AI foundations
+  paraphrase: Explains basic AI concepts, particularly data and algorithms, and connects this knowledge with everyday life, a human-centred mindset and ethical principles through understanding how AI works and interacts with humans.
+  statements quoted from the source:
+    [UNESCO-S-003-e01] Exemplify the definition and scope of AI: Based on examples of AI tools (e.g. for facial recognition, social media recommendations, pattern analyses underlying scientific data, medical diagnoses, self-driving cars and predicting the risk of loan defaults), facilitate students to understand what AI is and is not; guide students to find and share exemplar tools under the main categories of AI technologies and explain their main functions and techniques in an age-appropriate manner.
+    [UNESCO-S-003-e02] Develop conceptual knowledge on how AI is trained based on data and algorithms: Foster students’ example-based abstraction of conceptual knowledge on how machine-learning models are trained using data and algorithms; help students to develop an age-appropriate understanding of the three types of AI algorithms, namely, supervised learning, unsupervised learning and reinforcement learning. This should include how data behind the three types of AI algorithms are acquired and labelled. Debunk the claims that AI will automate the programming of algorithms and that humans do not need to learn about algorithms.
+    [UNESCO-S-003-e03] Foster open-minded thinking on AI and an interdisciplinary foundation for AI: Enable students to gain appropriate knowledge on AI methods and research topics such as the uses of artificial neural networks and the difference between strong AI and weak AI. Offer extended learning opportunities on data and algorithms to students who have strong interests and abilities in AI. Guide students to understand the interplay between knowledge on AI and knowledge in STEM, languages and social studies, and invite them to solidify related interdisciplinary knowledge and the reflections on the reciprocal impact of AI on related subjects.
+    [UNESCO-S-003-e04] Concretize human-centred considerations in the design and use of AI: Organize tool-based reflections on AI to give form to students’ understanding of its impact on life, work and societal relationships. Highlight humans’ roles in the key steps of the AI life cycle (e.g. researchers, architecture engineers, data engineers, data workers, beta testers, regulators of ethics and safety, specialists in human–AI interfaces and auditors of system compliance). Guide students toward a deep familiarity with the main ethical issues related to the use of data for training AI systems.
+- id: UNESCO-T-003 | source: UNESCO-T | audience: educators, including school teachers
+  name: Basic AI techniques and applications
+  paraphrase: Explains what AI is, how AI models are trained on data and algorithms and what the main categories of AI technology are, and checks whether specific AI tools suit education before operating validated ones.
+  statements quoted from the source:
+    [UNESCO-T-003-e01] Adapt the level of difficulty of basic conceptual knowledge on AI according to teachers’ responsibilities and prior experience with AI; illustrate how a specific AI tool is developed based on data and algorithms; and explain the basic methods used by AI tools to process data to generate their outputs.
+    [UNESCO-T-003-e02] Support the hands-on operation of AI tools that are relevant to teachers’ responsibilities to give a basic understanding of how these tools work; guide them to experience different types of AI tools and help them understand the technological advances of AI from previous generations of ICT tools, as well as the functional features of different categories of AI tools.
+    [UNESCO-T-003-e03] Support users’ testing of AI tools by introducing a rudimentary method for analysing the reliability and appropriateness of specific AI tools for local contexts and engaging teachers in trialing of the method.
+    [UNESCO-T-003-e04] Support teachers to establish their own collection of AI tools, starting from recommending basic exemplar tools and guiding them to curate trustable AI relevant to their needs and local contexts with a particular consideration of open-source tools.
+    [UNESCO-T-003-e05] Demonstrate conceptual knowledge appropriate to their competencies and responsibilities on how AI systems are developed using data, algorithms and computing architecture; acquire relevant understanding and skills on data, algorithms and programming; and exemplify key steps including problem-scoping, design, training, testing, deployment, feedback and iteration.
+    [UNESCO-T-003-e06] Exemplify what AI is and is not, the main categories of AI techniques and AI technologies, the novel capabilities that AI could actualize compared to previous generations of ICT tools, and the core functions of various categories of AI tools.
+    [UNESCO-T-003-e07] Locate and operate AI tools that are necessary for their daily work in local contexts.
+    [UNESCO-T-003-e08] Explain the importance of evaluating AI tools to ensure their accessibility, inclusivity, and reliability; undertake basic analyses of the appropriateness of specific AI tools for education in local contexts with particular attention to the impact on students with special needs.
+    [UNESCO-T-003-e09] Start consolidating a personal collection of trustable AI tools that are necessary for life and work and relevant to the local language and culture. Investigate the extent to which locally relevant open-source AI tools are available or not.
+- id: UZHETH25-001 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: A-1: Fundamentals of Artificial Intelligence
+  paraphrase: Understands what AI is and how AI models work and are trained, recognises and compares AI technologies, and critically analyses their potentials, limitations and risks for higher education.
+  statements quoted from the source:
+    [UZHETH25-001-e01] (K) Definitions of AI and related terms.
+    [UZHETH25-001-e02] (K) Basic functioning of AI models.
+    [UZHETH25-001-e03] (K) Training processes of AI models and the role of different datasets.
+    [UZHETH25-001-e04] (K) Commonly used methods for applying models.
+    [UZHETH25-001-e05] (K) Expertise in advanced AI concepts and architecture.
+    [UZHETH25-001-e06] (S) Recognition of AI applications in everyday life and in educational settings.
+    [UZHETH25-001-e07] (S) Understanding the differences between various types of AI and traditional digital technologies.
+    [UZHETH25-001-e08] (S) Comparison and evaluation of different AI technologies and approaches.
+    [UZHETH25-001-e09] (S) Assessment of the suitability and limitations of specific AI tools for teaching and research purposes.
+    [UZHETH25-001-e10] (S) Critical analysis of the potentials and risks of emerging AI technologies in higher education.
+    [UZHETH25-001-e11] (S) Design of AI-based solutions for specific challenges.
+    [UZHETH25-001-e12] (S) Analysis of the limitations of various AI systems in real-world application contexts.
+    [UZHETH25-001-e13] (A) Openness toward AI as a relevant technology for higher education teaching.
+    [UZHETH25-001-e14] (A) Awareness of the transformative potential of AI.
+    [UZHETH25-001-e15] (A) Curiosity to explore the functioning and application areas of AI in greater depth.
+    [UZHETH25-001-e16] (A) Critical evaluation of AI tools.
+    [UZHETH25-001-e17] (A) Proactive engagement with the societal implications of AI.
+    [UZHETH25-001-e18] (A) Commitment to promoting a well-informed understanding of AI.
+- id: YOON26-001 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Basic Knowledge of AI–Digital Technologies
+  paraphrase: Explains the basic concepts and principles of AI and digital technologies, how AI-digital systems operate and how they are used in education.
+  statements quoted from the source:
+    [YOON26-001-e01] Can explain the basic concepts and principles of AI–digital technologies
+    [YOON26-001-e02] Can explain how AI–digital-based systems operate
+    [YOON26-001-e03] Can describe cases where AI–digital technologies are used educationally

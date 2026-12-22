@@ -1,0 +1,9 @@
+framework_id,level,stated,stated_where,extracted,explanation
+UNESCO-CS22,competency domains,3,"p.8 executive summary (""three major Competency Domains""); p.16 (""Three Competency Domains"")",3,
+UNESCO-CS22,attitudes,5,"p.8; p.16 (""Five Attitudes""); p.19",5,
+UNESCO-CS22,competencies,,,14,the source prints no total; 4 in Digital Planning and Design + 6 in Data Use and Governance + 4 in Digital Management and Execution; the same 14 names appear in Figure #2 (p.18)
+UNESCO-CS22,proficiency levels,3,"p.16 (""Three Proficiency Levels"": Basic, Intermediate, Advanced); p.8 names them Basic, Medium and Advanced",3,"every competency also has a fourth heading 'AI-Specific' (p.8 calls it an 'AI-specific level', p.17 'AI-specific competencies'); its bullets are extracted and marked in the locator"
+UNESCO-CS22,items,,,19,14 competencies + 5 attitudes; the source prints no combined total
+UNESCO-CS22,evidence,,,182,"'Demonstration of' bullets of the 14 competencies: Basic Level 33, Intermediate Level 41, Advanced Level 58, AI-Specific 50; attitudes have no levels and no evidence rows; the source prints no totals"
+UNESCO-CS22,examples (not extracted),,,0,"82 top-level example bullets are printed under the levels of the competencies (none for Iteration) and 10 under the attitudes; illustrative personas, not extracted"
+UNESCO-CS22,attitude description bullets (inside desc_orig),,,0,"15 bullets are printed in the 'Description' of the five attitudes; they are kept inside desc_orig, not as evidence rows"

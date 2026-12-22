@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C113",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "9888e00ed6cc2bfe03c5ec83e6175cd5be965dbfbd1e0c77903e5019f00a0ec7",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:20+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 975,
+    "candidatesTokenCount": 147,
+    "totalTokenCount": 1597,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 975
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 147
+     }
+    ],
+    "thoughtsTokenCount": 475,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การระบุข้อจำกัดของ AI\",\n  \"name_en\": \"Identification of AI Limitations\",\n  \"definition_th\": \"สามารถระบุข้อจำกัดของ AI ในด้านต่าง ๆ เช่น ความโปร่งใส อคติ ความเป็นส่วนตัว จริยธรรม ความมั่นคงปลอดภัยไซเบอร์ ทรัพยากรการคำนวณ และความคิดสร้างสรรค์\",\n  \"definition_en\": \"Identify the limitations of AI in areas such as transparency, bias, privacy, ethics, cybersecurity, computing resources, and creativity.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การระบุข้อจำกัดของ AI",
+    "name_en": "Identification of AI Limitations",
+    "definition_th": "สามารถระบุข้อจำกัดของ AI ในด้านต่าง ๆ เช่น ความโปร่งใส อคติ ความเป็นส่วนตัว จริยธรรม ความมั่นคงปลอดภัยไซเบอร์ ทรัพยากรการคำนวณ และความคิดสร้างสรรค์",
+    "definition_en": "Identify the limitations of AI in areas such as transparency, bias, privacy, ethics, cybersecurity, computing resources, and creativity.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

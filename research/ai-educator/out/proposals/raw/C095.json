@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C095",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "98af13c3fa464ca214ff2315eee5a8395ecc6d9d7298b7f294d52a04ad42e382",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:02+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 930,
+    "candidatesTokenCount": 154,
+    "totalTokenCount": 1670,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 930
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 154
+     }
+    ],
+    "thoughtsTokenCount": 586,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การกำกับติดตามการเรียนรู้ของตนเองด้วย AI\",\n  \"name_en\": \"AI-Supported Metacognitive Monitoring\",\n  \"definition_th\": \"ใช้เครื่องมือ AI เพื่อตรวจสอบความเข้าใจของตนเองในหัวข้อที่ศึกษา ระบุช่องว่างหรือจุดที่ยังสับสน และทบทวนความก้าวหน้าระหว่างการทำภารกิจการเรียนรู้\",\n  \"definition_en\": \"Uses AI tools to check one's own understanding of a topic, identify gaps or confusion, and review learning progress while working on a task.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การกำกับติดตามการเรียนรู้ของตนเองด้วย AI",
+    "name_en": "AI-Supported Metacognitive Monitoring",
+    "definition_th": "ใช้เครื่องมือ AI เพื่อตรวจสอบความเข้าใจของตนเองในหัวข้อที่ศึกษา ระบุช่องว่างหรือจุดที่ยังสับสน และทบทวนความก้าวหน้าระหว่างการทำภารกิจการเรียนรู้",
+    "definition_en": "Uses AI tools to check one's own understanding of a topic, identify gaps or confusion, and review learning progress while working on a task.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

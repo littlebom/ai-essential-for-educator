@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C043",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "ac092595e22d9e0ba67042e7726a7c8165201c5351ebb2772aa17cd6aa1e2f65",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:29+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 931,
+    "candidatesTokenCount": 152,
+    "totalTokenCount": 1784,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 931
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 152
+     }
+    ],
+    "thoughtsTokenCount": 701,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การติดตามและประเมินผลการใช้ AI\",\n  \"name_en\": \"Monitoring and Evaluating AI Use\",\n  \"definition_th\": \"ติดตามและประเมินผลการใช้ AI ตลอดกระบวนการแก้ปัญหาเทียบกับเกณฑ์ความสำเร็จ รวมถึงปรับบทบาทของมนุษย์และ AI หรือแก้ไขผลลัพธ์เมื่อผลที่ได้ยังไม่เป็นไปตามเป้าหมาย\",\n  \"definition_en\": \"Monitors and evaluates the use of AI throughout a problem-solving process against success criteria. Adjusts human and AI roles or corrects outputs when results fall short.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การติดตามและประเมินผลการใช้ AI",
+    "name_en": "Monitoring and Evaluating AI Use",
+    "definition_th": "ติดตามและประเมินผลการใช้ AI ตลอดกระบวนการแก้ปัญหาเทียบกับเกณฑ์ความสำเร็จ รวมถึงปรับบทบาทของมนุษย์และ AI หรือแก้ไขผลลัพธ์เมื่อผลที่ได้ยังไม่เป็นไปตามเป้าหมาย",
+    "definition_en": "Monitors and evaluates the use of AI throughout a problem-solving process against success criteria. Adjusts human and AI roles or corrects outputs when results fall short.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

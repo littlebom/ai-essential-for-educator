@@ -1,0 +1,10 @@
+framework_id,level,stated,stated_where,extracted,explanation
+DP24,items,6,"p.7, title of Table 2 (""six AI Literacy practices"")",6,"Items are the six AI Literacy Practices, name only (rule L4)."
+DP24,evidence,,,0,"verbatim_ok=no: rule L4, no evidence rows are stored"
+DP24,AI Literacy Practices,6,"p.7, title of Table 2 (""six AI Literacy practices"")",6,
+DP24,look-fors (Table 2),,,0,"Not stored (verbatim_ok=no, rule L4). 23 bullets counted in the ""Student Look Fors"" column of Table 2 (pp.7-8): 4, 4, 4, 3, 4, 4 in row order. The source prints no count."
+DP24,practice descriptions (Table 2),,,0,"Not stored (verbatim_ok=no, rule L4). 6 description cells, one per practice."
+DP24,Core Values,2,"p.15, section ""Core Values"" (""two core values"")",0,"Not extracted as items: the register limits extraction to the AI Literacy Practices (rule L6), and the source presents these as underlying principles, not practices. Named Centering Human Judgment and Centering Justice (pp.15-17); Table 1 (p.6) prints the first as ""Human Judgment""."
+DP24,Modes of Engagement,3,"p.5 (""three Modes of Engagement"") and Figure 1",0,"Not extracted as items: the register limits extraction to the AI Literacy Practices (rule L6); these are the framework's dimensions of engagement (Understand, Evaluate, Use), not itemised abilities."
+DP24,Types of Use,3,"p.6, p.17 and p.18 (""three Types of Use""); Table 4, p.18",0,"Not extracted as items: the register limits extraction to the AI Literacy Practices (rule L6); these are purposes of use (Interact, Create, Problem Solve), not itemised abilities."
+DP24,practice applications by type of use (Tables 5-7),,,0,"Not stored (verbatim_ok=no, rule L4). Tables 5, 6 and 7 (pp.19-22) each give one application cell for each of the 6 practices: 18 cells counted. The source prints no count."

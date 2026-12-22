@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C082",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "11c2afebd58bcdf3d6744c18c0d2b3c7d7c3bb6a2d9f57950ca493f0c903e626",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:09+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 923,
+    "candidatesTokenCount": 143,
+    "totalTokenCount": 1560,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 923
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 143
+     }
+    ],
+    "thoughtsTokenCount": 494,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ Generative AI เพื่อการออกแบบการวิจัย\",\n  \"name_en\": \"Generative AI for Research Design\",\n  \"definition_th\": \"สามารถใช้ Generative AI ในการกำหนดหัวข้อวิจัย วางแผนการวิจัย เลือกระเบียบวิธีวิจัยที่เหมาะสม และปรับปรุงการออกแบบการวิจัยตามข้อเสนอแนะที่ได้รับ\",\n  \"definition_en\": \"Uses generative AI to formulate research topics, plan research, select appropriate research methods, and refine the research design based on its feedback.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ Generative AI เพื่อการออกแบบการวิจัย",
+    "name_en": "Generative AI for Research Design",
+    "definition_th": "สามารถใช้ Generative AI ในการกำหนดหัวข้อวิจัย วางแผนการวิจัย เลือกระเบียบวิธีวิจัยที่เหมาะสม และปรับปรุงการออกแบบการวิจัยตามข้อเสนอแนะที่ได้รับ",
+    "definition_en": "Uses generative AI to formulate research topics, plan research, select appropriate research methods, and refine the research design based on its feedback.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

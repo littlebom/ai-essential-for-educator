@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C107",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "2e0891c304cff2032325adc7d2f3c269fa7d4934b734cf1dc0d6607ba0d91e91",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:53+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 932,
+    "candidatesTokenCount": 157,
+    "totalTokenCount": 1755,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 932
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 157
+     }
+    ],
+    "thoughtsTokenCount": 666,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"AI กับวัฒนธรรมและความเท่าเทียม\",\n  \"name_en\": \"AI, Culture, and Equity\",\n  \"definition_th\": \"อธิบายความสัมพันธ์ระหว่าง AI กับวัฒนธรรมและค่านิยม และวิเคราะห์ได้ว่าการออกแบบ AI สามารถตอกย้ำหรือลดความไม่เท่าเทียมที่ส่งผลต่อกลุ่มชาติพันธุ์พื้นเมืองและกลุ่มผู้ด้อยโอกาสได้อย่างไร\",\n  \"definition_en\": \"Explains how AI relates to culture and values, and analyses how AI design can reinforce or reduce inequities affecting Indigenous and disadvantaged groups.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "AI กับวัฒนธรรมและความเท่าเทียม",
+    "name_en": "AI, Culture, and Equity",
+    "definition_th": "อธิบายความสัมพันธ์ระหว่าง AI กับวัฒนธรรมและค่านิยม และวิเคราะห์ได้ว่าการออกแบบ AI สามารถตอกย้ำหรือลดความไม่เท่าเทียมที่ส่งผลต่อกลุ่มชาติพันธุ์พื้นเมืองและกลุ่มผู้ด้อยโอกาสได้อย่างไร",
+    "definition_en": "Explains how AI relates to culture and values, and analyses how AI design can reinforce or reduce inequities affecting Indigenous and disadvantaged groups.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

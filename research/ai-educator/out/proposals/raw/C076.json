@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C076",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "4f7159693c8fc85a44cfc902b016822f174c066130d08f0c7401e91a939922b6",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:46+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 884,
+    "candidatesTokenCount": 119,
+    "totalTokenCount": 1480,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 884
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 119
+     }
+    ],
+    "thoughtsTokenCount": 477,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวิเคราะห์ผลกระทบของ Generative AI\",\n  \"name_en\": \"Generative AI Impact Analysis\",\n  \"definition_th\": \"ประเมินประโยชน์และความท้าทายที่ Generative AI นำมาสู่การดำเนินงานขององค์กรและบริการสำหรับผู้เรียน\",\n  \"definition_en\": \"Assesses the benefits and challenges that generative AI brings to institutional operations and student services.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวิเคราะห์ผลกระทบของ Generative AI",
+    "name_en": "Generative AI Impact Analysis",
+    "definition_th": "ประเมินประโยชน์และความท้าทายที่ Generative AI นำมาสู่การดำเนินงานขององค์กรและบริการสำหรับผู้เรียน",
+    "definition_en": "Assesses the benefits and challenges that generative AI brings to institutional operations and student services.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "unit": "C057",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "039af32179934469552892ba5c263099f126536e0d15d8951c2cd42e0b346b34",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:59:44+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1643,
+    "candidatesTokenCount": 1099,
+    "totalTokenCount": 4109,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1643
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1099
+     }
+    ],
+    "thoughtsTokenCount": 1367,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่าการจัดให้การใช้ AI สอดคล้องกับค่านิยมหลักทางการศึกษาช่วยสร้างความไว้วางใจและลดแรงต้านจากผู้มีส่วนได้ส่วนเสียอย่างไร\",\n      \"text_en\": \"Explain how aligning AI integration with core educational values helps build trust and reduce resistance among stakeholders.\",\n      \"source_items\": [\n        \"GHAMRAWI25-008\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-008-e02\",\n        \"GHAMRAWI25-008-e03\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุความเชื่อมโยงระหว่างเครื่องมือและแนวปฏิบัติด้าน AI กับแผนพัฒนา เป้าหมายของสถานศึกษา และมาตรฐานความเป็นส่วนตัวของข้อมูล\",\n      \"text_en\": \"Identify how AI tools and practices relate to school improvement plans, institutional goals, and data privacy standards.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-009\",\n        \"DEMATTHEWS26-013\",\n        \"DEMATTHEWS26-029\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-009-e01\",\n        \"DEMATTHEWS26-013-e01\",\n        \"DEMATTHEWS26-029-e01\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จัดทำแผนกลยุทธ์เพื่อบูรณาการ AI ให้สอดคล้องกับแผนพัฒนาและยุทธศาสตร์ของสถานศึกษา\",\n      \"text_en\": \"Create strategic plans that align AI integration with school improvement plans and strategies.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-009\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-009-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จัดให้แพลตฟอร์มและแนวปฏิบัติการสอนที่ใช้ AI สอดคล้องกับเป้าหมายของสถานศึกษา เขตพื้นที่ และระดับชาติ\",\n      \"text_en\": \"Align AI-supported instructional platforms and practices with school, district, and national goals.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-013\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-013-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จัดให้เครื่องมือ AI ด้านการปฏิบัติการสอดคล้องกับเป้าหมายการพัฒนาสถานศึกษา ลำดับความสำคัญของต้นสังกัด และมาตรฐานความเป็นส่วนตัวของข้อมูล\",\n      \"text_en\": \"Align operational AI tools with school improvement goals, district priorities, and data privacy standards.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-029\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-029-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับค่านิยมหลักทางการศึกษาเป็นอันดับแรกเมื่อคัดเลือกและนำเทคโนโลยี AI มาใช้ในสถานศึกษา\",\n      \"text_en\": \"Prioritize core educational values when selecting and integrating AI technologies into the school.\",\n      \"source_items\": [\n        \"GHAMRAWI25-008\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-008-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นส่งเสริมความโปร่งใสและความเห็นพ้องร่วมกันในหมู่ผู้มีส่วนได้ส่วนเสียเมื่อจัดวางการใช้ AI ให้สอดคล้องกับลำดับความสำคัญทางการศึกษา\",\n      \"text_en\": \"Commit to fostering transparency and shared consensus among school stakeholders when aligning AI with educational priorities.\",\n      \"source_items\": [\n        \"GHAMRAWI25-008\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-008-e02\",\n        \"GHAMRAWI25-008-e03\"\n      ],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่าการจัดให้การใช้ AI สอดคล้องกับค่านิยมหลักทางการศึกษาช่วยสร้างความไว้วางใจและลดแรงต้านจากผู้มีส่วนได้ส่วนเสียอย่างไร",
+      "text_en": "Explain how aligning AI integration with core educational values helps build trust and reduce resistance among stakeholders.",
+      "source_items": [
+       "GHAMRAWI25-008"
+      ],
+      "evidence": [
+       "GHAMRAWI25-008-e02",
+       "GHAMRAWI25-008-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุความเชื่อมโยงระหว่างเครื่องมือและแนวปฏิบัติด้าน AI กับแผนพัฒนา เป้าหมายของสถานศึกษา และมาตรฐานความเป็นส่วนตัวของข้อมูล",
+      "text_en": "Identify how AI tools and practices relate to school improvement plans, institutional goals, and data privacy standards.",
+      "source_items": [
+       "DEMATTHEWS26-009",
+       "DEMATTHEWS26-013",
+       "DEMATTHEWS26-029"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-009-e01",
+       "DEMATTHEWS26-013-e01",
+       "DEMATTHEWS26-029-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "จัดทำแผนกลยุทธ์เพื่อบูรณาการ AI ให้สอดคล้องกับแผนพัฒนาและยุทธศาสตร์ของสถานศึกษา",
+      "text_en": "Create strategic plans that align AI integration with school improvement plans and strategies.",
+      "source_items": [
+       "DEMATTHEWS26-009"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-009-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จัดให้แพลตฟอร์มและแนวปฏิบัติการสอนที่ใช้ AI สอดคล้องกับเป้าหมายของสถานศึกษา เขตพื้นที่ และระดับชาติ",
+      "text_en": "Align AI-supported instructional platforms and practices with school, district, and national goals.",
+      "source_items": [
+       "DEMATTHEWS26-013"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-013-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จัดให้เครื่องมือ AI ด้านการปฏิบัติการสอดคล้องกับเป้าหมายการพัฒนาสถานศึกษา ลำดับความสำคัญของต้นสังกัด และมาตรฐานความเป็นส่วนตัวของข้อมูล",
+      "text_en": "Align operational AI tools with school improvement goals, district priorities, and data privacy standards.",
+      "source_items": [
+       "DEMATTHEWS26-029"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-029-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับค่านิยมหลักทางการศึกษาเป็นอันดับแรกเมื่อคัดเลือกและนำเทคโนโลยี AI มาใช้ในสถานศึกษา",
+      "text_en": "Prioritize core educational values when selecting and integrating AI technologies into the school.",
+      "source_items": [
+       "GHAMRAWI25-008"
+      ],
+      "evidence": [
+       "GHAMRAWI25-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นส่งเสริมความโปร่งใสและความเห็นพ้องร่วมกันในหมู่ผู้มีส่วนได้ส่วนเสียเมื่อจัดวางการใช้ AI ให้สอดคล้องกับลำดับความสำคัญทางการศึกษา",
+      "text_en": "Commit to fostering transparency and shared consensus among school stakeholders when aligning AI with educational priorities.",
+      "source_items": [
+       "GHAMRAWI25-008"
+      ],
+      "evidence": [
+       "GHAMRAWI25-008-e02",
+       "GHAMRAWI25-008-e03"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

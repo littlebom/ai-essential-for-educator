@@ -1,0 +1,12 @@
+CLUSTER C097 (1 item)
+
+- id: MAILSPT26-004 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Behavioral Regulation (Regulate)
+  paraphrase: Uses AI tools to plan and organise their own study by identifying resources, dividing assignments into steps, setting priorities and scheduling time.
+
+NEARBY CLUSTERS (names of their items only)
+- C014 (5 items): Integration into Learning; Differentiating professional development; B-2: Personalization and Differentiation through AI; AI–Digital-Based Personalized Learning Design Competency; Differentiation and personalisation
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C074 (1 item): Development of Personal AI Policies
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)

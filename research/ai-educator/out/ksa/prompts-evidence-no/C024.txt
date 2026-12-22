@@ -1,0 +1,25 @@
+SKILL C024
+name (Thai): การมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในการนำ AI มาใช้
+definition (Thai): ดึงผู้มีส่วนได้ส่วนเสียที่หลากหลายเข้ามามีส่วนร่วมตั้งแต่ต้นและต่อเนื่อง ในการเลือก ออกแบบ ประเมิน และปรับนโยบายการใช้ AI และรับฟังข้อมูลป้อนกลับ
+placed under: education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (6)
+- id: DEMATTHEWS26-005 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: involve diverse stakeholders in selection, design, and refinement
+  paraphrase: Involves diverse stakeholders in selecting, designing and refining AI tools.
+- id: DEMATTHEWS26-010 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: continuously engage stakeholders in co-design, evaluation, and policy refinement
+  paraphrase: Engages stakeholders continuously in co-designing, evaluating and refining AI use and AI policies.
+- id: DEMATTHEWS26-025 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: invite stakeholders into data-informed decision processes
+  paraphrase: Invites stakeholders to take part in data-informed decision-making.
+- id: GHAMRAWI25-015 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Engaging stakeholders early
+  paraphrase: Engages stakeholders early and inclusively to secure their buy-in and participation in generative AI initiatives.
+- id: GHAMRAWI25-020 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Stakeholder engagement and feedback mechanisms
+  paraphrase: Uses stakeholder engagement and feedback mechanisms to keep generative AI initiatives responsive to the school community's needs.
+- id: GHAMRAWI25-025 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Engaging stakeholders early
+  paraphrase: Engages stakeholders early and proactively to build trust and align efforts around the school's goals for generative AI.

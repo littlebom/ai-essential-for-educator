@@ -1,0 +1,30 @@
+SKILL C035
+name (Thai): การวิเคราะห์และแก้ปัญหาในการใช้เทคโนโลยี AI และดิจิทัล
+definition (Thai): วิเคราะห์หาสาเหตุของปัญหา รวมถึงปัญหาทางเทคนิคของเครื่องมือ AI และดิจิทัล และตัดสินใจแก้ไขด้วยตนเองหรือร่วมกับผู้เชี่ยวชาญ
+placed under: education officers; educators including teachers
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: UNESCO-CS22-007 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Problem identification and solutions
+  paraphrase: Analyses a problem in depth to find its root cause from the users' perspective, applies critical thinking, and decides on and implements solutions, including judging where digital or AI technology fits.
+  statements quoted from the source:
+    [UNESCO-CS22-007-e01] awareness that the solutions they develop address specific problems faced by the users or beneficiaries of digital services
+    [UNESCO-CS22-007-e02] understanding that each problem can be unpacked into different sub-problems and can have different entry points for developing solutions
+    [UNESCO-CS22-007-e03] using simple diagnostic techniques to understand problems and find their possible causes
+    [UNESCO-CS22-007-e04] using simple techniques for developing innovative solutions
+    [UNESCO-CS22-007-e05] awareness of how new digital technologies can address problems
+    [UNESCO-CS22-007-e06] mastering and applying specific approaches and tools to unpack problems and identify root causes
+    [UNESCO-CS22-007-e07] applying ideation methods and techniques
+    [UNESCO-CS22-007-e08] examining how new technology can address persistent problems
+    [UNESCO-CS22-007-e09] coaching team members on how to identify problems and root causes
+    [UNESCO-CS22-007-e10] ability to identify and specify problems where AI technologies can provide a solution
+    [UNESCO-CS22-007-e11] understanding of the underlying datasets available and whether they are appropriate to be used for the purposes of AI
+    [UNESCO-CS22-007-e12] awareness of the risks of using AI technologies, and ability to develop ways to mitigate them (including understanding the limitations of the application of AI systems, and their use in decision-making and to provide evidence for policymaking)
+- id: YOON26-010 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Technical Problem Diagnosis Competency
+  paraphrase: Identifies the causes of technical problems with AI-digital tools and solves them during teaching and learning, alone or with IT experts and colleagues.
+  statements quoted from the source:
+    [YOON26-010-e01] Can identify the causes of technical problems when using AI–digital tools
+    [YOON26-010-e02] Can collaborate with IT experts or colleagues to solve technical issues during teaching and learning
+    [YOON26-010-e03] Can solve technical problems during teaching and learning activities using AI–digital tools

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C033",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "821af78bc1378ad8de00e5684cadc30bffb8727a666ebc9d9b017cfb5ffcb619",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:46+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 997,
+    "candidatesTokenCount": 158,
+    "totalTokenCount": 1685,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 997
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 158
+     }
+    ],
+    "thoughtsTokenCount": 530,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความเข้าใจนโยบายและธรรมาภิบาลด้าน AI\",\n  \"name_en\": \"Understanding AI Policies and Governance\",\n  \"definition_th\": \"เข้าใจความจำเป็นของการกำกับดูแล AI รวมถึงสามารถระบุและอธิบายนโยบายและกฎระเบียบด้าน AI ที่มีอยู่ ทั้งในส่วนการใช้งานที่เหมาะสม ความมั่นคงปลอดภัย และความรับผิดชอบ\",\n  \"definition_en\": \"Understands the need for AI governance and oversight, and identifies and describes existing AI policies and regulations, including those covering acceptable use, security, safety, and accountability.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความเข้าใจนโยบายและธรรมาภิบาลด้าน AI",
+    "name_en": "Understanding AI Policies and Governance",
+    "definition_th": "เข้าใจความจำเป็นของการกำกับดูแล AI รวมถึงสามารถระบุและอธิบายนโยบายและกฎระเบียบด้าน AI ที่มีอยู่ ทั้งในส่วนการใช้งานที่เหมาะสม ความมั่นคงปลอดภัย และความรับผิดชอบ",
+    "definition_en": "Understands the need for AI governance and oversight, and identifies and describes existing AI policies and regulations, including those covering acceptable use, security, safety, and accountability.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

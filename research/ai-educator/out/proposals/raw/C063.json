@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C063",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "0539ec1ff20df4b983b3b7c9c953e9ac14f6ebeb2a5993ed04593b06b8072eed",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:52+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 855,
+    "candidatesTokenCount": 124,
+    "totalTokenCount": 1385,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 855
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 124
+     }
+    ],
+    "thoughtsTokenCount": 406,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การติดตามตัวชี้วัดเชิงกลยุทธ์ด้วย AI\",\n  \"name_en\": \"Monitoring Strategic KPIs with AI\",\n  \"definition_th\": \"ใช้เครื่องมือ AI ในการติดตามตัวชี้วัดผลการดำเนินงานหลักในแผนกลยุทธ์และระบบข้อมูล\",\n  \"definition_en\": \"Uses AI tools to monitor key performance indicators within strategic plans and data systems.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การติดตามตัวชี้วัดเชิงกลยุทธ์ด้วย AI",
+    "name_en": "Monitoring Strategic KPIs with AI",
+    "definition_th": "ใช้เครื่องมือ AI ในการติดตามตัวชี้วัดผลการดำเนินงานหลักในแผนกลยุทธ์และระบบข้อมูล",
+    "definition_en": "Uses AI tools to monitor key performance indicators within strategic plans and data systems.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

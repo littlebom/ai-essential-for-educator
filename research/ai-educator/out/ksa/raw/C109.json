@@ -1,0 +1,112 @@
+{
+ "unit": "C109",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "7377887b46e4f6833844fa5756459ec79e736264197240b2c834be99fa63b62b",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:03:14+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1201,
+    "candidatesTokenCount": 679,
+    "totalTokenCount": 3224,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1201
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 679
+     }
+    ],
+    "thoughtsTokenCount": 1344,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุทักษะการรู้ดิจิทัลที่ผู้เรียนต้องมีเพื่อใช้งานในสภาพแวดล้อมที่ขับเคลื่อนด้วย AI\",\n      \"text_en\": \"Identify the digital literacy skills students need to navigate AI-driven environments.\",\n      \"source_items\": [\n        \"TGAIC25-003\"\n      ],\n      \"evidence\": [\n        \"TGAIC25-003-e01\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายแนวทางที่ Generative AI ช่วยสนับสนุนการเรียนรู้และการทำงานในอนาคตของผู้เรียน\",\n      \"text_en\": \"Describe how Generative AI supports student learning and future work.\",\n      \"source_items\": [\n        \"TGAIC25-003\"\n      ],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ Generative AI เพื่อสอนทักษะการรู้ดิจิทัลให้แก่ผู้เรียน\",\n      \"text_en\": \"Use Generative AI tools to teach digital literacy to students.\",\n      \"source_items\": [\n        \"TGAIC25-003\"\n      ],\n      \"evidence\": [\n        \"TGAIC25-003-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แนะนำผู้เรียนในการพัฒนาทักษะเพื่อปรับตัวในสภาพแวดล้อมที่ขับเคลื่อนด้วย AI\",\n      \"text_en\": \"Guide students to develop skills for navigating AI-driven environments.\",\n      \"source_items\": [\n        \"TGAIC25-003\"\n      ],\n      \"evidence\": [\n        \"TGAIC25-003-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นความสำคัญของการเตรียมความพร้อมผู้เรียนสำหรับสภาพแวดล้อมที่ขับเคลื่อนด้วย AI\",\n      \"text_en\": \"Value the importance of preparing students for AI-driven environments.\",\n      \"source_items\": [\n        \"TGAIC25-003\"\n      ],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นส่งเสริมทัศนคติที่ดีต่อการใช้ Generative AI ให้แก่ผู้เรียน\",\n      \"text_en\": \"Be committed to fostering positive attitudes toward Generative AI among students.\",\n      \"source_items\": [\n        \"TGAIC25-003\"\n      ],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "ระบุทักษะการรู้ดิจิทัลที่ผู้เรียนต้องมีเพื่อใช้งานในสภาพแวดล้อมที่ขับเคลื่อนด้วย AI",
+      "text_en": "Identify the digital literacy skills students need to navigate AI-driven environments.",
+      "source_items": [
+       "TGAIC25-003"
+      ],
+      "evidence": [
+       "TGAIC25-003-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายแนวทางที่ Generative AI ช่วยสนับสนุนการเรียนรู้และการทำงานในอนาคตของผู้เรียน",
+      "text_en": "Describe how Generative AI supports student learning and future work.",
+      "source_items": [
+       "TGAIC25-003"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ Generative AI เพื่อสอนทักษะการรู้ดิจิทัลให้แก่ผู้เรียน",
+      "text_en": "Use Generative AI tools to teach digital literacy to students.",
+      "source_items": [
+       "TGAIC25-003"
+      ],
+      "evidence": [
+       "TGAIC25-003-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "แนะนำผู้เรียนในการพัฒนาทักษะเพื่อปรับตัวในสภาพแวดล้อมที่ขับเคลื่อนด้วย AI",
+      "text_en": "Guide students to develop skills for navigating AI-driven environments.",
+      "source_items": [
+       "TGAIC25-003"
+      ],
+      "evidence": [
+       "TGAIC25-003-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นความสำคัญของการเตรียมความพร้อมผู้เรียนสำหรับสภาพแวดล้อมที่ขับเคลื่อนด้วย AI",
+      "text_en": "Value the importance of preparing students for AI-driven environments.",
+      "source_items": [
+       "TGAIC25-003"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นส่งเสริมทัศนคติที่ดีต่อการใช้ Generative AI ให้แก่ผู้เรียน",
+      "text_en": "Be committed to fostering positive attitudes toward Generative AI among students.",
+      "source_items": [
+       "TGAIC25-003"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

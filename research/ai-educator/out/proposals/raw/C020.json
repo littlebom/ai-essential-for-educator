@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C020",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "aa986f063739d734524174cfb614a7773b54550b4fb6a9c672f537ea450c1f55",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:44+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1070,
+    "candidatesTokenCount": 162,
+    "totalTokenCount": 1855,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1070
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 162
+     }
+    ],
+    "thoughtsTokenCount": 623,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเข้าใจผลกระทบของ AI ต่อสังคม\",\n  \"name_en\": \"Understanding Social Impacts of AI\",\n  \"definition_th\": \"ระบุ อธิบาย และชั่งน้ำหนักผลกระทบทั้งเชิงบวกและเชิงลบของ AI ต่อสังคม รวมถึงด้านการทำงาน วัฒนธรรม ความเท่าเทียม และชีวิตประจำวัน ตลอดจนแนวทางลดความเสี่ยงทางสังคม\",\n  \"definition_en\": \"Identifies, explains, and weighs the positive and negative impacts of AI on society, including work, culture, equality, and daily life, as well as ways to mitigate societal risks.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเข้าใจผลกระทบของ AI ต่อสังคม",
+    "name_en": "Understanding Social Impacts of AI",
+    "definition_th": "ระบุ อธิบาย และชั่งน้ำหนักผลกระทบทั้งเชิงบวกและเชิงลบของ AI ต่อสังคม รวมถึงด้านการทำงาน วัฒนธรรม ความเท่าเทียม และชีวิตประจำวัน ตลอดจนแนวทางลดความเสี่ยงทางสังคม",
+    "definition_en": "Identifies, explains, and weighs the positive and negative impacts of AI on society, including work, culture, equality, and daily life, as well as ways to mitigate societal risks.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+CLUSTER C036 (2 items)
+
+- id: YOON26-013 | source: YOON26 | audience: educators, including school teachers
+  name: Competency in Providing Feedback Using Data
+  paraphrase: Gives learners tailored, personalised feedback based on performance and achievement data from AI-digital tools and improves the teaching and learning process from the analysed outcomes.
+- id: ZOU25-008 | source: ZOU25 | audience: educators, including school teachers
+  name: Analysing evidence and providing feedback with AI assistance
+  paraphrase: Uses learning analytics, performance prediction tools and AI-generated feedback to understand student performance, target support and help students engage with and act on feedback.
+
+NEARBY CLUSTERS (names of their items only)
+- C143 (1 item): Competency in the Analysis and Use of Evaluation Data
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C014 (5 items): Integration into Learning; Differentiating professional development; B-2: Personalization and Differentiation through AI; AI–Digital-Based Personalized Learning Design Competency; Differentiation and personalisation

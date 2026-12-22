@@ -1,0 +1,12 @@
+CLUSTER C109 (1 item)
+
+- id: TGAIC25-003 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Preparing students with effective practices of GenAI (PS)
+  paraphrase: Prepares students with the GenAI knowledge, skills and attitudes they need for GenAI-supported learning and future work, including digital literacy for AI-driven environments.
+
+NEARBY CLUSTERS (names of their items only)
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension

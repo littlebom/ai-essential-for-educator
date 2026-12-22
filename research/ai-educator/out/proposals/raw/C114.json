@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C114",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "5f601ecf297a1c61d2624e45e59ca46ce7ea20a0d5f306ca955df2c2e343bfac",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:24+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1004,
+    "candidatesTokenCount": 153,
+    "totalTokenCount": 1605,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1004
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 153
+     }
+    ],
+    "thoughtsTokenCount": 448,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การระบุสถานการณ์ที่ AI อาจทำงานผิดพลาด\",\n  \"name_en\": \"Identifying Potential AI Malfunctions\",\n  \"definition_th\": \"สามารถระบุสถานการณ์ที่ระบบ AI อาจทำงานผิดพลาดหรือสร้างผลลัพธ์ที่ไม่ถูกต้อง เช่น ในการรู้จำภาพหรือเสียง การแปลภาษา การพยากรณ์ การสร้างข้อมูล และการตัดสินใจ\",\n  \"definition_en\": \"Recognises situations in which AI systems may malfunction or produce errors, such as in image or speech recognition, translation, prediction, generated information, and decision-making.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การระบุสถานการณ์ที่ AI อาจทำงานผิดพลาด",
+    "name_en": "Identifying Potential AI Malfunctions",
+    "definition_th": "สามารถระบุสถานการณ์ที่ระบบ AI อาจทำงานผิดพลาดหรือสร้างผลลัพธ์ที่ไม่ถูกต้อง เช่น ในการรู้จำภาพหรือเสียง การแปลภาษา การพยากรณ์ การสร้างข้อมูล และการตัดสินใจ",
+    "definition_en": "Recognises situations in which AI systems may malfunction or produce errors, such as in image or speech recognition, translation, prediction, generated information, and decision-making.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

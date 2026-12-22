@@ -1,0 +1,37 @@
+SKILL C004a
+name (Thai): ความชำนาญในการใช้เครื่องมือ AI สร้างสรรค์งาน
+definition (Thai): รู้จักแพลตฟอร์มและเครื่องมือ Generative AI ประเภทต่าง ๆ ตั้งค่าและใช้งานได้คล่อง และใช้สร้าง พัฒนา และผสมผสานแนวคิด เนื้อหา และสื่อ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (10)
+- id: AILIT26-008 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.
+  paraphrase: Uses AI tools to widen own thinking, comparing AI suggestions with own ideas and combining them deliberately into original solutions.
+- id: AILIT26-009 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Create with AI 2: Visualise, prototype and combine ideas using different types of AI systems.
+  paraphrase: Produces images, stories, models or prototypes with several kinds of AI tools and combines their outputs into a finished product.
+- id: EDUCAUSE24-026 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: AI Platforms and Tools
+  paraphrase: Knows the common generative AI platforms for text, image, audio and video and selects the right tool for an institutional need.
+- id: GAICSTR25-001 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI Knowledge (AIK)
+  paraphrase: Identifies and explains generative AI tools, uses them to generate needed content, and selects an appropriate tool for the problem at hand.
+- id: GHAMRAWI25-006 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Technological proficiency
+  paraphrase: Understands the capabilities and limitations of generative AI tools well enough to select and apply them.
+- id: INSAARD26-009 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Creating with AI [original name: การสร้างสรรค์ผลงานด้วยปัญญาประดิษฐ์]
+  paraphrase: Uses AI to create learning media, creative work, and new ideas or educational innovations.
+- id: TAICS24-001 | source: TAICS24 | audience: educators, including school teachers
+  name: AI knowledge (AIK)
+  paraphrase: Recognises which tools are AI-based, explains what AI is, creates content with AI and chooses the right AI tool for a task.
+- id: TGAIC25-001 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Technological proficiency of GenAI (TP)
+  paraphrase: Knows the functions and affordances of GenAI tools and chooses and uses suitable ones, for example to create lesson materials.
+- id: TPQIAI-017 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Configure the use of AI tools [original name: 70052 กำหนดค่าการใช้งานเครื่องมือปัญญาประดิษฐ์]
+  paraphrase: Compares AI tools, chooses a suitable tool and generative model, and sets its basic configuration.
+- id: ZOU25-009 | source: ZOU25 | audience: educators, including school teachers
+  name: Accessibility and inclusion
+  paraphrase: Uses AI to create adaptive learning resources and environments that accommodate different learner needs, while attending to ethics and data privacy so that AI does not widen inequalities.

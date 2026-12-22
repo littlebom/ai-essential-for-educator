@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C108",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "52cb56abe418e99977eeeb20bfe651ae8dd71c11b9fd8f77eb6fc5e422f7d79b",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:59+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 945,
+    "candidatesTokenCount": 149,
+    "totalTokenCount": 1679,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 945
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 149
+     }
+    ],
+    "thoughtsTokenCount": 585,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"AI กับความหลากหลายทางวัฒนธรรม\",\n  \"name_en\": \"AI and Cultural Diversity\",\n  \"definition_th\": \"สามารถอภิปรายผลกระทบของ AI ต่อความหลากหลายทางวัฒนธรรมและวัฒนธรรมของชนกลุ่มน้อย และสนับสนุนการใช้ AI อย่างครอบคลุมที่หลีกเลี่ยงอคติและการเลือกปฏิบัติทางวัฒนธรรม\",\n  \"definition_en\": \"Can discuss how AI affects cultural diversity and minority cultures, and advocate for inclusive AI that avoids cultural bias and discrimination.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "AI กับความหลากหลายทางวัฒนธรรม",
+    "name_en": "AI and Cultural Diversity",
+    "definition_th": "สามารถอภิปรายผลกระทบของ AI ต่อความหลากหลายทางวัฒนธรรมและวัฒนธรรมของชนกลุ่มน้อย และสนับสนุนการใช้ AI อย่างครอบคลุมที่หลีกเลี่ยงอคติและการเลือกปฏิบัติทางวัฒนธรรม",
+    "definition_en": "Can discuss how AI affects cultural diversity and minority cultures, and advocate for inclusive AI that avoids cultural bias and discrimination.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

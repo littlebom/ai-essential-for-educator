@@ -1,0 +1,272 @@
+{
+ "unit": "C008a",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "ed729844cae54a8ad4ad19448b4240e7bb61a2eb8ea43dcf0578a82023907744",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:55:36+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 9425,
+    "candidatesTokenCount": 2542,
+    "totalTokenCount": 14881,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 9425
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2542
+     }
+    ],
+    "thoughtsTokenCount": 2914,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายแนวทางการบูรณาการเครื่องมือ AI เข้ากับการออกแบบรายวิชา กลยุทธ์การสอน และกิจกรรมการเรียนรู้เพื่อบรรลุผลการเรียนรู้\",\n      \"text_en\": \"Explain how AI tools can be integrated into course design, teaching strategies, and learning activities to achieve learning outcomes.\",\n      \"source_items\": [\"EDUCAUSE24-021\", \"UNESCO-T-004\", \"TAICS24-002\", \"TGAIC25-002\"],\n      \"evidence\": [\"UNESCO-T-004-e06\", \"UNESCO-T-004-e07\", \"TGAIC25-002-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีที่เครื่องมือ AI ช่วยส่งเสริมการมีปฏิสัมพันธ์ การเรียนรู้เชิงรุก และการคิดขั้นสูงของผู้เรียนในชั้นเรียน\",\n      \"text_en\": \"Describe how AI tools promote student interaction, active learning, and higher-order thinking in the classroom.\",\n      \"source_items\": [\"UZHETH25-005\", \"ZOU25-011\", \"UNESCO-T-009\"],\n      \"evidence\": [\"UZHETH25-005-e01\", \"UZHETH25-005-e02\", \"ZOU25-011-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุโอกาสและข้อจำกัดของการใช้ AI เพื่อจัดการเรียนรู้รายบุคคลและวิเคราะห์ความต้องการที่หลากหลายของผู้เรียน\",\n      \"text_en\": \"Identify opportunities and limitations of using AI to personalise instruction and analyse diverse learner needs.\",\n      \"source_items\": [\"UZHETH25-004\", \"ZOU25-010\", \"YOON26-006\"],\n      \"evidence\": [\"UZHETH25-004-e01\", \"UZHETH25-004-e02\", \"ZOU25-010-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความเป็นไปได้ ข้อจำกัด และผลกระทบของการใช้ AI ในการออกแบบ ดำเนินการ และประเมินผลการเรียนรู้ของผู้เรียน\",\n      \"text_en\": \"Explain the possibilities, limitations, and implications of using AI in designing, conducting, and evaluating student assessments.\",\n      \"source_items\": [\"UZHETH25-006\", \"ZOU25-007\", \"UNESCO-T-009\"],\n      \"evidence\": [\"UZHETH25-006-e01\", \"UZHETH25-006-e03\", \"UZHETH25-006-e04\", \"UNESCO-T-009-e07\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ออกแบบเนื้อหารายวิชา สื่อการเรียนรู้ และกลยุทธ์การสอนโดยใช้เครื่องมือ AI ให้สอดคล้องกับวัตถุประสงค์การเรียนรู้\",\n      \"text_en\": \"Design course content, learning resources, and teaching strategies using AI tools aligned with learning objectives.\",\n      \"source_items\": [\"EDUCAUSE24-021\", \"GAICSTR25-004\", \"INSAARD26-010\", \"TGAIC25-002\", \"YOON26-005\"],\n      \"evidence\": [\"GAICSTR25-004-e01\", \"GAICSTR25-004-e02\", \"INSAARD26-010-e02\", \"TGAIC25-002-e01\", \"YOON26-005-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จัดกิจกรรมการเรียนรู้เชิงโต้ตอบที่สนับสนุนด้วย AI เพื่อเพิ่มการมีส่วนร่วม ความร่วมมือ และการคิดเชิงวิพากษ์ของผู้เรียน\",\n      \"text_en\": \"Facilitate AI-supported interactive learning activities that increase student participation, collaboration, and critical thinking.\",\n      \"source_items\": [\"GAICSTR25-003\", \"UZHETH25-005\", \"ZOU25-011\", \"INSAARD26-011\", \"INSAARD26-012\", \"UNESCO-T-014\"],\n      \"evidence\": [\"GAICSTR25-003-e04\", \"UZHETH25-005-e04\", \"UZHETH25-005-e07\", \"ZOU25-011-e04\", \"INSAARD26-012-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI เพื่อปรับเส้นทางการเรียนรู้ ภาระงาน และการให้คำปรึกษาให้เหมาะกับลักษณะและความต้องการของผู้เรียนรายบุคคล\",\n      \"text_en\": \"Use AI tools to personalise learning pathways, tasks, and mentoring based on individual learner characteristics and needs.\",\n      \"source_items\": [\"UZHETH25-004\", \"YOON26-006\", \"YOON26-009\", \"ZOU25-005\", \"ZOU25-006\", \"ZOU25-010\"],\n      \"evidence\": [\"UZHETH25-004-e05\", \"YOON26-006-e02\", \"YOON26-006-e03\", \"ZOU25-006-e03\", \"ZOU25-010-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ออกแบบและดำเนินการวัดและประเมินผลด้วย AI รวมถึงการประเมินตนเองของผู้เรียน พร้อมปรับกลยุทธ์ตามข้อมูลการเรียนรู้\",\n      \"text_en\": \"Design and conduct AI-supported assessments, including student self-assessment, and adapt strategies based on learning data.\",\n      \"source_items\": [\"GAICSTR25-005\", \"TAICS24-003\", \"UZHETH25-006\", \"YOON26-007\", \"ZOU25-007\", \"EDUCAUSE24-019\"],\n      \"evidence\": [\"GAICSTR25-005-e02\", \"GAICSTR25-005-e03\", \"TAICS24-003-e01\", \"UZHETH25-006-e07\", \"UZHETH25-006-e08\", \"YOON26-007-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"กำหนดและอธิบายแนวทางปฏิบัติที่ชัดเจนเพื่อให้ผู้เรียนใช้ AI ในกิจกรรมการเรียนรู้ได้อย่างเหมาะสมและรับผิดชอบ\",\n      \"text_en\": \"Establish and explain clear guidelines for learners' appropriate and responsible use of AI in learning activities.\",\n      \"source_items\": [\"PINGMUANG26-003\", \"YOON26-009\"],\n      \"evidence\": [\"PINGMUANG26-003-e06\", \"PINGMUANG26-003-e07\", \"YOON26-009-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจทดลองรูปแบบการมีปฏิสัมพันธ์และนวัตกรรมการสอนใหม่ ๆ ที่เสริมด้วย AI เพื่อกระตุ้นการมีส่วนร่วมของผู้เรียน\",\n      \"text_en\": \"Be open to experimenting with new forms of AI-enhanced interaction and pedagogical innovation to engage learners.\",\n      \"source_items\": [\"UZHETH25-005\", \"INSAARD26-012\"],\n      \"evidence\": [\"UZHETH25-005-e09\", \"UZHETH25-005-e11\", \"INSAARD26-012-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับความต้องการที่หลากหลายของผู้เรียนและมุ่งมั่นสร้างสภาพแวดล้อมการเรียนรู้รายบุคคลที่สนับสนุนด้วย AI\",\n      \"text_en\": \"Value diverse learner needs and commit to creating personalised learning environments supported by AI.\",\n      \"source_items\": [\"UZHETH25-004\"],\n      \"evidence\": [\"UZHETH25-004-e08\", \"UZHETH25-004-e09\", \"UZHETH25-004-e10\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดรับการบูรณาการ AI ในการวัดและประเมินผลโดยชั่งน้ำหนักทั้งประโยชน์และข้อจำกัดเพื่อพัฒนาการประเมินอย่างต่อเนื่อง\",\n      \"text_en\": \"Be open to integrating AI into assessment while balancing its benefits and limitations for continuous improvement.\",\n      \"source_items\": [\"UZHETH25-006\"],\n      \"evidence\": [\"UZHETH25-006-e10\", \"UZHETH25-006-e11\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ยึดมั่นในคุณค่าที่เน้นมนุษย์เป็นศูนย์กลาง ความครอบคลุม และหลักจริยธรรมในการบูรณาการ AI สู่การจัดการเรียนรู้\",\n      \"text_en\": \"Uphold human-centred values, inclusion, and ethical principles when integrating AI into teaching and learning.\",\n      \"source_items\": [\"UNESCO-T-004\", \"UNESCO-T-009\", \"UNESCO-T-014\"],\n      \"evidence\": [\"UNESCO-T-004-e05\", \"UNESCO-T-009-e05\", \"UNESCO-T-014-e02\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [\"EDUCAUSE24-007\", \"GHAMRAWI25-017\"],\n  \"note_th\": \"ไม่ได้นำ EDUCAUSE24-007 (มุ่งเน้นผู้เรียนทั่วไปในการจัดการการเรียนของตนเอง) และ GHAMRAWI25-017 (มุ่งเน้นผู้บริหารในการจัดอบรมพัฒนาวิชาชีพครู) มาใช้ เนื่องจากไม่สอดคล้องกับกลุ่มเป้าหมายของทักษะนี้\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายแนวทางการบูรณาการเครื่องมือ AI เข้ากับการออกแบบรายวิชา กลยุทธ์การสอน และกิจกรรมการเรียนรู้เพื่อบรรลุผลการเรียนรู้",
+      "text_en": "Explain how AI tools can be integrated into course design, teaching strategies, and learning activities to achieve learning outcomes.",
+      "source_items": [
+       "EDUCAUSE24-021",
+       "UNESCO-T-004",
+       "TAICS24-002",
+       "TGAIC25-002"
+      ],
+      "evidence": [
+       "UNESCO-T-004-e06",
+       "UNESCO-T-004-e07",
+       "TGAIC25-002-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีที่เครื่องมือ AI ช่วยส่งเสริมการมีปฏิสัมพันธ์ การเรียนรู้เชิงรุก และการคิดขั้นสูงของผู้เรียนในชั้นเรียน",
+      "text_en": "Describe how AI tools promote student interaction, active learning, and higher-order thinking in the classroom.",
+      "source_items": [
+       "UZHETH25-005",
+       "ZOU25-011",
+       "UNESCO-T-009"
+      ],
+      "evidence": [
+       "UZHETH25-005-e01",
+       "UZHETH25-005-e02",
+       "ZOU25-011-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุโอกาสและข้อจำกัดของการใช้ AI เพื่อจัดการเรียนรู้รายบุคคลและวิเคราะห์ความต้องการที่หลากหลายของผู้เรียน",
+      "text_en": "Identify opportunities and limitations of using AI to personalise instruction and analyse diverse learner needs.",
+      "source_items": [
+       "UZHETH25-004",
+       "ZOU25-010",
+       "YOON26-006"
+      ],
+      "evidence": [
+       "UZHETH25-004-e01",
+       "UZHETH25-004-e02",
+       "ZOU25-010-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความเป็นไปได้ ข้อจำกัด และผลกระทบของการใช้ AI ในการออกแบบ ดำเนินการ และประเมินผลการเรียนรู้ของผู้เรียน",
+      "text_en": "Explain the possibilities, limitations, and implications of using AI in designing, conducting, and evaluating student assessments.",
+      "source_items": [
+       "UZHETH25-006",
+       "ZOU25-007",
+       "UNESCO-T-009"
+      ],
+      "evidence": [
+       "UZHETH25-006-e01",
+       "UZHETH25-006-e03",
+       "UZHETH25-006-e04",
+       "UNESCO-T-009-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ออกแบบเนื้อหารายวิชา สื่อการเรียนรู้ และกลยุทธ์การสอนโดยใช้เครื่องมือ AI ให้สอดคล้องกับวัตถุประสงค์การเรียนรู้",
+      "text_en": "Design course content, learning resources, and teaching strategies using AI tools aligned with learning objectives.",
+      "source_items": [
+       "EDUCAUSE24-021",
+       "GAICSTR25-004",
+       "INSAARD26-010",
+       "TGAIC25-002",
+       "YOON26-005"
+      ],
+      "evidence": [
+       "GAICSTR25-004-e01",
+       "GAICSTR25-004-e02",
+       "INSAARD26-010-e02",
+       "TGAIC25-002-e01",
+       "YOON26-005-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จัดกิจกรรมการเรียนรู้เชิงโต้ตอบที่สนับสนุนด้วย AI เพื่อเพิ่มการมีส่วนร่วม ความร่วมมือ และการคิดเชิงวิพากษ์ของผู้เรียน",
+      "text_en": "Facilitate AI-supported interactive learning activities that increase student participation, collaboration, and critical thinking.",
+      "source_items": [
+       "GAICSTR25-003",
+       "UZHETH25-005",
+       "ZOU25-011",
+       "INSAARD26-011",
+       "INSAARD26-012",
+       "UNESCO-T-014"
+      ],
+      "evidence": [
+       "GAICSTR25-003-e04",
+       "UZHETH25-005-e04",
+       "UZHETH25-005-e07",
+       "ZOU25-011-e04",
+       "INSAARD26-012-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI เพื่อปรับเส้นทางการเรียนรู้ ภาระงาน และการให้คำปรึกษาให้เหมาะกับลักษณะและความต้องการของผู้เรียนรายบุคคล",
+      "text_en": "Use AI tools to personalise learning pathways, tasks, and mentoring based on individual learner characteristics and needs.",
+      "source_items": [
+       "UZHETH25-004",
+       "YOON26-006",
+       "YOON26-009",
+       "ZOU25-005",
+       "ZOU25-006",
+       "ZOU25-010"
+      ],
+      "evidence": [
+       "UZHETH25-004-e05",
+       "YOON26-006-e02",
+       "YOON26-006-e03",
+       "ZOU25-006-e03",
+       "ZOU25-010-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ออกแบบและดำเนินการวัดและประเมินผลด้วย AI รวมถึงการประเมินตนเองของผู้เรียน พร้อมปรับกลยุทธ์ตามข้อมูลการเรียนรู้",
+      "text_en": "Design and conduct AI-supported assessments, including student self-assessment, and adapt strategies based on learning data.",
+      "source_items": [
+       "GAICSTR25-005",
+       "TAICS24-003",
+       "UZHETH25-006",
+       "YOON26-007",
+       "ZOU25-007",
+       "EDUCAUSE24-019"
+      ],
+      "evidence": [
+       "GAICSTR25-005-e02",
+       "GAICSTR25-005-e03",
+       "TAICS24-003-e01",
+       "UZHETH25-006-e07",
+       "UZHETH25-006-e08",
+       "YOON26-007-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "กำหนดและอธิบายแนวทางปฏิบัติที่ชัดเจนเพื่อให้ผู้เรียนใช้ AI ในกิจกรรมการเรียนรู้ได้อย่างเหมาะสมและรับผิดชอบ",
+      "text_en": "Establish and explain clear guidelines for learners' appropriate and responsible use of AI in learning activities.",
+      "source_items": [
+       "PINGMUANG26-003",
+       "YOON26-009"
+      ],
+      "evidence": [
+       "PINGMUANG26-003-e06",
+       "PINGMUANG26-003-e07",
+       "YOON26-009-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจทดลองรูปแบบการมีปฏิสัมพันธ์และนวัตกรรมการสอนใหม่ ๆ ที่เสริมด้วย AI เพื่อกระตุ้นการมีส่วนร่วมของผู้เรียน",
+      "text_en": "Be open to experimenting with new forms of AI-enhanced interaction and pedagogical innovation to engage learners.",
+      "source_items": [
+       "UZHETH25-005",
+       "INSAARD26-012"
+      ],
+      "evidence": [
+       "UZHETH25-005-e09",
+       "UZHETH25-005-e11",
+       "INSAARD26-012-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับความต้องการที่หลากหลายของผู้เรียนและมุ่งมั่นสร้างสภาพแวดล้อมการเรียนรู้รายบุคคลที่สนับสนุนด้วย AI",
+      "text_en": "Value diverse learner needs and commit to creating personalised learning environments supported by AI.",
+      "source_items": [
+       "UZHETH25-004"
+      ],
+      "evidence": [
+       "UZHETH25-004-e08",
+       "UZHETH25-004-e09",
+       "UZHETH25-004-e10"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดรับการบูรณาการ AI ในการวัดและประเมินผลโดยชั่งน้ำหนักทั้งประโยชน์และข้อจำกัดเพื่อพัฒนาการประเมินอย่างต่อเนื่อง",
+      "text_en": "Be open to integrating AI into assessment while balancing its benefits and limitations for continuous improvement.",
+      "source_items": [
+       "UZHETH25-006"
+      ],
+      "evidence": [
+       "UZHETH25-006-e10",
+       "UZHETH25-006-e11"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ยึดมั่นในคุณค่าที่เน้นมนุษย์เป็นศูนย์กลาง ความครอบคลุม และหลักจริยธรรมในการบูรณาการ AI สู่การจัดการเรียนรู้",
+      "text_en": "Uphold human-centred values, inclusion, and ethical principles when integrating AI into teaching and learning.",
+      "source_items": [
+       "UNESCO-T-004",
+       "UNESCO-T-009",
+       "UNESCO-T-014"
+      ],
+      "evidence": [
+       "UNESCO-T-004-e05",
+       "UNESCO-T-009-e05",
+       "UNESCO-T-014-e02"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [
+     "EDUCAUSE24-007",
+     "GHAMRAWI25-017"
+    ],
+    "note_th": "ไม่ได้นำ EDUCAUSE24-007 (มุ่งเน้นผู้เรียนทั่วไปในการจัดการการเรียนของตนเอง) และ GHAMRAWI25-017 (มุ่งเน้นผู้บริหารในการจัดอบรมพัฒนาวิชาชีพครู) มาใช้ เนื่องจากไม่สอดคล้องกับกลุ่มเป้าหมายของทักษะนี้"
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "unit": "C024",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "24461b6907aaf83868a85da3c21761763176399f835d6f84e9e2e02be770b008",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:58:14+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1790,
+    "candidatesTokenCount": 1401,
+    "totalTokenCount": 4941,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1790
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1401
+     }
+    ],
+    "thoughtsTokenCount": 1750,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายเหตุผลที่การมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียตั้งแต่ต้นช่วยสร้างความโปร่งใส การตัดสินใจร่วมกัน และความเป็นเจ้าของในการนำ AI มาใช้\",\n      \"text_en\": \"Explain why early stakeholder engagement builds transparency, shared decision-making, and a sense of ownership in AI adoption.\",\n      \"source_items\": [\n        \"GHAMRAWI25-015\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-015-e01\",\n        \"GHAMRAWI25-015-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุขั้นตอนการเลือก ออกแบบ ประเมิน และปรับปรุงนโยบาย AI ที่ผู้มีส่วนได้ส่วนเสียที่หลากหลายควรเข้ามามีส่วนร่วม\",\n      \"text_en\": \"Identify the stages of AI tool selection, design, evaluation, and policy refinement where diverse stakeholders should participate.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-005\",\n        \"DEMATTHEWS26-010\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-005-e01\",\n        \"DEMATTHEWS26-010-e01\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีที่กลไกการรับฟังข้อมูลป้อนกลับช่วยให้การนำ AI มาใช้สอดคล้องกับความต้องการของทุกคนในชุมชนการศึกษา\",\n      \"text_en\": \"Describe how feedback mechanisms help align AI initiatives with the needs of all members of the educational community.\",\n      \"source_items\": [\n        \"GHAMRAWI25-020\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-020-e01\",\n        \"GHAMRAWI25-020-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ดึงผู้มีส่วนได้ส่วนเสียที่หลากหลายเข้ามามีส่วนร่วมในการเลือก ออกแบบ และปรับปรุงเครื่องมือ AI\",\n      \"text_en\": \"Involve diverse stakeholders in selecting, designing, and refining AI tools.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-005\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-005-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประสานความร่วมมือกับผู้มีส่วนได้ส่วนเสียอย่างต่อเนื่องในการร่วมออกแบบ ประเมิน และปรับปรุงการใช้และนโยบาย AI\",\n      \"text_en\": \"Engage stakeholders continuously in co-designing, evaluating, and refining AI usage and policies.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-010\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-010-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เชิญผู้มีส่วนได้ส่วนเสียเข้าร่วมกระบวนการตัดสินใจโดยใช้ข้อมูลเป็นฐานในการนำ AI มาใช้\",\n      \"text_en\": \"Invite stakeholders to participate in data-informed decision-making processes for AI implementation.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-025\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-025-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จัดทำกลไกการรับฟังข้อมูลป้อนกลับเพื่อรวบรวมความเห็นของผู้มีส่วนได้ส่วนเสียและปรับการนำ AI มาใช้ให้ตอบสนองความต้องการของชุมชน\",\n      \"text_en\": \"Establish feedback mechanisms to gather stakeholder input and keep AI initiatives responsive to community needs.\",\n      \"source_items\": [\n        \"GHAMRAWI25-020\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-020-e01\",\n        \"GHAMRAWI25-020-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียตั้งแต่ต้นและเชิงรุกเพื่อสร้างความไว้วางใจและประสานความร่วมมือสู่เป้าหมายด้าน AI\",\n      \"text_en\": \"Value early and proactive stakeholder engagement to build trust and align efforts around AI goals.\",\n      \"source_items\": [\n        \"GHAMRAWI25-015\",\n        \"GHAMRAWI25-025\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-015-e01\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจรับฟังมุมมองและข้อมูลป้อนกลับที่หลากหลายของผู้มีส่วนได้ส่วนเสียในการตัดสินใจนำ AI มาใช้\",\n      \"text_en\": \"Be open to diverse stakeholder perspectives and feedback when making decisions about AI adoption.\",\n      \"source_items\": [\n        \"DEMATTHEWS26-005\",\n        \"GHAMRAWI25-020\"\n      ],\n      \"evidence\": [\n        \"DEMATTHEWS26-005-e01\",\n        \"GHAMRAWI25-020-e02\"\n      ],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายเหตุผลที่การมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียตั้งแต่ต้นช่วยสร้างความโปร่งใส การตัดสินใจร่วมกัน และความเป็นเจ้าของในการนำ AI มาใช้",
+      "text_en": "Explain why early stakeholder engagement builds transparency, shared decision-making, and a sense of ownership in AI adoption.",
+      "source_items": [
+       "GHAMRAWI25-015"
+      ],
+      "evidence": [
+       "GHAMRAWI25-015-e01",
+       "GHAMRAWI25-015-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุขั้นตอนการเลือก ออกแบบ ประเมิน และปรับปรุงนโยบาย AI ที่ผู้มีส่วนได้ส่วนเสียที่หลากหลายควรเข้ามามีส่วนร่วม",
+      "text_en": "Identify the stages of AI tool selection, design, evaluation, and policy refinement where diverse stakeholders should participate.",
+      "source_items": [
+       "DEMATTHEWS26-005",
+       "DEMATTHEWS26-010"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-005-e01",
+       "DEMATTHEWS26-010-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีที่กลไกการรับฟังข้อมูลป้อนกลับช่วยให้การนำ AI มาใช้สอดคล้องกับความต้องการของทุกคนในชุมชนการศึกษา",
+      "text_en": "Describe how feedback mechanisms help align AI initiatives with the needs of all members of the educational community.",
+      "source_items": [
+       "GHAMRAWI25-020"
+      ],
+      "evidence": [
+       "GHAMRAWI25-020-e01",
+       "GHAMRAWI25-020-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ดึงผู้มีส่วนได้ส่วนเสียที่หลากหลายเข้ามามีส่วนร่วมในการเลือก ออกแบบ และปรับปรุงเครื่องมือ AI",
+      "text_en": "Involve diverse stakeholders in selecting, designing, and refining AI tools.",
+      "source_items": [
+       "DEMATTHEWS26-005"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-005-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประสานความร่วมมือกับผู้มีส่วนได้ส่วนเสียอย่างต่อเนื่องในการร่วมออกแบบ ประเมิน และปรับปรุงการใช้และนโยบาย AI",
+      "text_en": "Engage stakeholders continuously in co-designing, evaluating, and refining AI usage and policies.",
+      "source_items": [
+       "DEMATTHEWS26-010"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-010-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เชิญผู้มีส่วนได้ส่วนเสียเข้าร่วมกระบวนการตัดสินใจโดยใช้ข้อมูลเป็นฐานในการนำ AI มาใช้",
+      "text_en": "Invite stakeholders to participate in data-informed decision-making processes for AI implementation.",
+      "source_items": [
+       "DEMATTHEWS26-025"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-025-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จัดทำกลไกการรับฟังข้อมูลป้อนกลับเพื่อรวบรวมความเห็นของผู้มีส่วนได้ส่วนเสียและปรับการนำ AI มาใช้ให้ตอบสนองความต้องการของชุมชน",
+      "text_en": "Establish feedback mechanisms to gather stakeholder input and keep AI initiatives responsive to community needs.",
+      "source_items": [
+       "GHAMRAWI25-020"
+      ],
+      "evidence": [
+       "GHAMRAWI25-020-e01",
+       "GHAMRAWI25-020-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียตั้งแต่ต้นและเชิงรุกเพื่อสร้างความไว้วางใจและประสานความร่วมมือสู่เป้าหมายด้าน AI",
+      "text_en": "Value early and proactive stakeholder engagement to build trust and align efforts around AI goals.",
+      "source_items": [
+       "GHAMRAWI25-015",
+       "GHAMRAWI25-025"
+      ],
+      "evidence": [
+       "GHAMRAWI25-015-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจรับฟังมุมมองและข้อมูลป้อนกลับที่หลากหลายของผู้มีส่วนได้ส่วนเสียในการตัดสินใจนำ AI มาใช้",
+      "text_en": "Be open to diverse stakeholder perspectives and feedback when making decisions about AI adoption.",
+      "source_items": [
+       "DEMATTHEWS26-005",
+       "GHAMRAWI25-020"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-005-e01",
+       "GHAMRAWI25-020-e02"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

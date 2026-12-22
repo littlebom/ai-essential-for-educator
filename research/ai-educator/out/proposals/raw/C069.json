@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C069",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "605202e4a609ba65f92be10fae170d8fbaeb6ee1ee11f88ef2ea787cc6ad5a75",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:17+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 892,
+    "candidatesTokenCount": 123,
+    "totalTokenCount": 1556,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 892
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 123
+     }
+    ],
+    "thoughtsTokenCount": 541,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การติดตามตรวจสอบความแม่นยำและความเป็นธรรมของเครื่องมือ AI\",\n  \"name_en\": \"Monitoring AI Accuracy and Fairness\",\n  \"definition_th\": \"ติดตามตรวจสอบเครื่องมือ AI ที่นำมาใช้ในการดำเนินงานเพื่อให้มั่นใจในความแม่นยำและความเป็นธรรม\",\n  \"definition_en\": \"Monitors AI tools used in operations to ensure their accuracy and fairness.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การติดตามตรวจสอบความแม่นยำและความเป็นธรรมของเครื่องมือ AI",
+    "name_en": "Monitoring AI Accuracy and Fairness",
+    "definition_th": "ติดตามตรวจสอบเครื่องมือ AI ที่นำมาใช้ในการดำเนินงานเพื่อให้มั่นใจในความแม่นยำและความเป็นธรรม",
+    "definition_en": "Monitors AI tools used in operations to ensure their accuracy and fairness.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

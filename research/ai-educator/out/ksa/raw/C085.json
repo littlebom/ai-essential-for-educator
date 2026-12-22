@@ -1,0 +1,145 @@
+{
+ "unit": "C085",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "b941547a78686f2e27fdd2f657a1077b60b9728dae26004b4742009f959dda81",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:01:30+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1707,
+    "candidatesTokenCount": 1090,
+    "totalTokenCount": 4459,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1707
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1090
+     }
+    ],
+    "thoughtsTokenCount": 1662,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"แยกความแตกต่างระหว่างการวางแผนแบบดั้งเดิมและการวางแผนแบบคล่องตัวในการออกแบบโครงการด้าน AI\",\n      \"text_en\": \"Distinguish between traditional waterfall planning and agile planning when designing AI initiatives.\",\n      \"source_items\": [\n        \"UNESCO-CS22-009\"\n      ],\n      \"evidence\": [\n        \"UNESCO-CS22-009-e03\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความสำคัญของความยืดหยุ่นและการปรับตัวในการนำ AI มาบูรณาการเข้ากับกรอบการทำงานที่มีอยู่\",\n      \"text_en\": \"Explain why flexibility and adaptability are important when integrating AI into existing educational frameworks.\",\n      \"source_items\": [\n        \"GHAMRAWI25-002\",\n        \"UNESCO-CS22-009\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-002-e01\",\n        \"UNESCO-CS22-009-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ปรับกลยุทธ์การนำ AI มาใช้อย่างรวดเร็วเมื่อสถานการณ์ทางเทคโนโลยีหรือบริบทขององค์กรเปลี่ยนแปลง\",\n      \"text_en\": \"Adjust AI implementation strategies rapidly when technological or organizational circumstances change.\",\n      \"source_items\": [\n        \"GHAMRAWI25-002\",\n        \"UNESCO-CS22-009\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-002-e02\",\n        \"GHAMRAWI25-002-e03\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แบ่งโครงการด้าน AI ขนาดใหญ่ออกเป็นงานย่อยที่จัดการได้และดำเนินการให้เสร็จเป็นรอบสั้นๆ\",\n      \"text_en\": \"Break down large AI projects into manageable tasks completed in short iterations.\",\n      \"source_items\": [\n        \"UNESCO-CS22-009\"\n      ],\n      \"evidence\": [\n        \"UNESCO-CS22-009-e04\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประยุกต์ใช้กระบวนการพัฒนาแบบคล่องตัวเพื่อให้มีการทดสอบโครงการนำร่องด้าน AI อย่างเพียงพอตั้งแต่ระยะเริ่มต้น\",\n      \"text_en\": \"Apply agile development processes to ensure sufficient early testing of experimental AI initiatives.\",\n      \"source_items\": [\n        \"UNESCO-CS22-009\"\n      ],\n      \"evidence\": [\n        \"UNESCO-CS22-009-e07\",\n        \"UNESCO-CS22-009-e08\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจยอมรับความไม่แน่นอนในการวางแผนและปรับเปลี่ยนโครงการด้าน AI\",\n      \"text_en\": \"Be willing to embrace uncertainty when planning and adapting AI initiatives.\",\n      \"source_items\": [\n        \"GHAMRAWI25-002\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-002-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดกว้างต่อการตั้งคำถามกับกฎระเบียบและกระบวนการเดิมเพื่อตอบสนองต่อสถานการณ์ที่ไม่คาดคิดได้อย่างรวดเร็ว\",\n      \"text_en\": \"Be open to questioning existing rules and processes to respond quickly to unexpected situations.\",\n      \"source_items\": [\n        \"UNESCO-CS22-003\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับการพัฒนาอย่างต่อเนื่องและการตอบสนองต่อความเปลี่ยนแปลงของเทคโนโลยี AI\",\n      \"text_en\": \"Value continuous improvement and responsiveness to the dynamic nature of AI technologies.\",\n      \"source_items\": [\n        \"GHAMRAWI25-002\"\n      ],\n      \"evidence\": [\n        \"GHAMRAWI25-002-e04\"\n      ],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "แยกความแตกต่างระหว่างการวางแผนแบบดั้งเดิมและการวางแผนแบบคล่องตัวในการออกแบบโครงการด้าน AI",
+      "text_en": "Distinguish between traditional waterfall planning and agile planning when designing AI initiatives.",
+      "source_items": [
+       "UNESCO-CS22-009"
+      ],
+      "evidence": [
+       "UNESCO-CS22-009-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความสำคัญของความยืดหยุ่นและการปรับตัวในการนำ AI มาบูรณาการเข้ากับกรอบการทำงานที่มีอยู่",
+      "text_en": "Explain why flexibility and adaptability are important when integrating AI into existing educational frameworks.",
+      "source_items": [
+       "GHAMRAWI25-002",
+       "UNESCO-CS22-009"
+      ],
+      "evidence": [
+       "GHAMRAWI25-002-e01",
+       "UNESCO-CS22-009-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ปรับกลยุทธ์การนำ AI มาใช้อย่างรวดเร็วเมื่อสถานการณ์ทางเทคโนโลยีหรือบริบทขององค์กรเปลี่ยนแปลง",
+      "text_en": "Adjust AI implementation strategies rapidly when technological or organizational circumstances change.",
+      "source_items": [
+       "GHAMRAWI25-002",
+       "UNESCO-CS22-009"
+      ],
+      "evidence": [
+       "GHAMRAWI25-002-e02",
+       "GHAMRAWI25-002-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "แบ่งโครงการด้าน AI ขนาดใหญ่ออกเป็นงานย่อยที่จัดการได้และดำเนินการให้เสร็จเป็นรอบสั้นๆ",
+      "text_en": "Break down large AI projects into manageable tasks completed in short iterations.",
+      "source_items": [
+       "UNESCO-CS22-009"
+      ],
+      "evidence": [
+       "UNESCO-CS22-009-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประยุกต์ใช้กระบวนการพัฒนาแบบคล่องตัวเพื่อให้มีการทดสอบโครงการนำร่องด้าน AI อย่างเพียงพอตั้งแต่ระยะเริ่มต้น",
+      "text_en": "Apply agile development processes to ensure sufficient early testing of experimental AI initiatives.",
+      "source_items": [
+       "UNESCO-CS22-009"
+      ],
+      "evidence": [
+       "UNESCO-CS22-009-e07",
+       "UNESCO-CS22-009-e08"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจยอมรับความไม่แน่นอนในการวางแผนและปรับเปลี่ยนโครงการด้าน AI",
+      "text_en": "Be willing to embrace uncertainty when planning and adapting AI initiatives.",
+      "source_items": [
+       "GHAMRAWI25-002"
+      ],
+      "evidence": [
+       "GHAMRAWI25-002-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดกว้างต่อการตั้งคำถามกับกฎระเบียบและกระบวนการเดิมเพื่อตอบสนองต่อสถานการณ์ที่ไม่คาดคิดได้อย่างรวดเร็ว",
+      "text_en": "Be open to questioning existing rules and processes to respond quickly to unexpected situations.",
+      "source_items": [
+       "UNESCO-CS22-003"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับการพัฒนาอย่างต่อเนื่องและการตอบสนองต่อความเปลี่ยนแปลงของเทคโนโลยี AI",
+      "text_en": "Value continuous improvement and responsiveness to the dynamic nature of AI technologies.",
+      "source_items": [
+       "GHAMRAWI25-002"
+      ],
+      "evidence": [
+       "GHAMRAWI25-002-e04"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

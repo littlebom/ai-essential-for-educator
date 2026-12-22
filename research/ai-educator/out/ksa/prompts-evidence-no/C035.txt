@@ -1,0 +1,13 @@
+SKILL C035
+name (Thai): การวิเคราะห์และแก้ปัญหาในการใช้เทคโนโลยี AI และดิจิทัล
+definition (Thai): วิเคราะห์หาสาเหตุของปัญหา รวมถึงปัญหาทางเทคนิคของเครื่องมือ AI และดิจิทัล และตัดสินใจแก้ไขด้วยตนเองหรือร่วมกับผู้เชี่ยวชาญ
+placed under: education officers; educators including teachers
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: UNESCO-CS22-007 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Problem identification and solutions
+  paraphrase: Analyses a problem in depth to find its root cause from the users' perspective, applies critical thinking, and decides on and implements solutions, including judging where digital or AI technology fits.
+- id: YOON26-010 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Technical Problem Diagnosis Competency
+  paraphrase: Identifies the causes of technical problems with AI-digital tools and solves them during teaching and learning, alone or with IT experts and colleagues.

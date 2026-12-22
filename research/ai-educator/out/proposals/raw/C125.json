@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C125",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "4516a4ed6ab68b40745e8708a828d1fa8f6210721a9a701e82cc5683a10a396a",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:05+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 924,
+    "candidatesTokenCount": 161,
+    "totalTokenCount": 1741,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 924
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 161
+     }
+    ],
+    "thoughtsTokenCount": 656,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความใฝ่รู้และการสังเคราะห์แนวคิดข้ามศาสตร์\",\n  \"name_en\": \"Curiosity and cross-disciplinary idea synthesis\",\n  \"definition_th\": \"ประยุกต์ใช้แนวคิดจากศาสตร์ที่หลากหลาย ปรับปรุงและสังเคราะห์แนวคิดของผู้อื่น รวมถึงสืบค้นแนวทางแก้ไขปัญหาจากต่างประเทศควบคู่กับการมีส่วนร่วมกับผู้มีส่วนได้ส่วนเสียภายนอก\",\n  \"definition_en\": \"Applies ideas across different fields, improves upon and synthesises others' ideas, and seeks solutions used in other countries while engaging external stakeholders.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความใฝ่รู้และการสังเคราะห์แนวคิดข้ามศาสตร์",
+    "name_en": "Curiosity and cross-disciplinary idea synthesis",
+    "definition_th": "ประยุกต์ใช้แนวคิดจากศาสตร์ที่หลากหลาย ปรับปรุงและสังเคราะห์แนวคิดของผู้อื่น รวมถึงสืบค้นแนวทางแก้ไขปัญหาจากต่างประเทศควบคู่กับการมีส่วนร่วมกับผู้มีส่วนได้ส่วนเสียภายนอก",
+    "definition_en": "Applies ideas across different fields, improves upon and synthesises others' ideas, and seeks solutions used in other countries while engaging external stakeholders.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

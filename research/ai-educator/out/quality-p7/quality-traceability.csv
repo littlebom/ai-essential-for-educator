@@ -1,0 +1,13 @@
+check,failures
+statement ids used twice,0
+statements of a unit that is not a skill,0
+statements without a source item,0
+source items cited that are not in items.csv,0
+source items cited that are not in the statement's skill,0
+quoted statements cited that are not in evidence.csv,0
+quoted statements cited whose item the statement does not cite,0
+skills without statements,0
+"skills missing K, S or A",0
+statements with empty Thai or English text,0
+source items of the framework with no locator in items.csv,0
+quoted statements cited with no locator in evidence.csv,0

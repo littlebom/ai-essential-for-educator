@@ -1,0 +1,12 @@
+CLUSTER C037 (1 item)
+
+- id: AILIT26-002 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Engage with AI 2: Describe how AI systems perform tasks using language that addresses and clarifies common misconceptions.
+  paraphrase: Explains in accurate, non-humanising language how AI systems carry out tasks, so that common misunderstandings about AI are corrected.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C102 (1 item): AI Terms and Features
+- C098 (1 item): People, Organisations, and AI
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension

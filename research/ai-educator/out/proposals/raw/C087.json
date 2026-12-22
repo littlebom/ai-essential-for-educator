@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C087",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "cbff6c0d206f5784d2e8a87aabf0d7fc65f4f8c7d7720870ce1704eacb78ae9c",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:29+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 892,
+    "candidatesTokenCount": 142,
+    "totalTokenCount": 1688,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 892
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 142
+     }
+    ],
+    "thoughtsTokenCount": 654,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเลือกและใช้ AI ตามค่านิยมหลักทางการศึกษา\",\n  \"name_en\": \"Aligning AI with Educational Values\",\n  \"definition_th\": \"สามารถคัดเลือกและนำโซลูชัน AI เชิงสร้างสรรค์มาประยุกต์ใช้ให้สอดคล้องกับค่านิยมหลักและวัตถุประสงค์ทางการศึกษา\",\n  \"definition_en\": \"Selects and implements generative AI solutions in ways that remain aligned with core educational values and objectives.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเลือกและใช้ AI ตามค่านิยมหลักทางการศึกษา",
+    "name_en": "Aligning AI with Educational Values",
+    "definition_th": "สามารถคัดเลือกและนำโซลูชัน AI เชิงสร้างสรรค์มาประยุกต์ใช้ให้สอดคล้องกับค่านิยมหลักและวัตถุประสงค์ทางการศึกษา",
+    "definition_en": "Selects and implements generative AI solutions in ways that remain aligned with core educational values and objectives.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

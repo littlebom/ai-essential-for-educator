@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C096",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "90e6b7d778ecaee70da53ff0d770fce6fd82989d837d2f22fb119331f46a6f18",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:07+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 879,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 1648,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 879
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 138
+     }
+    ],
+    "thoughtsTokenCount": 631,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การกำกับแรงจูงใจด้วย AI\",\n  \"name_en\": \"AI-Assisted Motivational Regulation\",\n  \"definition_th\": \"ใช้เครื่องมือ AI เพื่อรักษาแรงจูงใจ ความพยายาม และความมั่นใจของตนเองเมื่อต้องเผชิญกับภาระงานที่ยากหรือไม่น่าสนใจ\",\n  \"definition_en\": \"Uses AI tools to maintain one's own motivation, effort, and confidence when facing difficult or unappealing tasks.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การกำกับแรงจูงใจด้วย AI",
+    "name_en": "AI-Assisted Motivational Regulation",
+    "definition_th": "ใช้เครื่องมือ AI เพื่อรักษาแรงจูงใจ ความพยายาม และความมั่นใจของตนเองเมื่อต้องเผชิญกับภาระงานที่ยากหรือไม่น่าสนใจ",
+    "definition_en": "Uses AI tools to maintain one's own motivation, effort, and confidence when facing difficult or unappealing tasks.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

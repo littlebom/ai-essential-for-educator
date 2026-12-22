@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C139",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "fd790c959e59d4511a840f2b7e9e3e37416c89aade39e7b53e6f12bafd7c5e3e",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:59+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 917,
+    "candidatesTokenCount": 190,
+    "totalTokenCount": 1754,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 917
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 190
+     }
+    ],
+    "thoughtsTokenCount": 647,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การออกแบบ AI บนฐานจริยธรรม\",\n  \"name_en\": \"AI Ethics by Design\",\n  \"definition_th\": \"สามารถนำแนวคิดการออกแบบบนฐานจริยธรรมมาประยุกต์ใช้ตลอดวงจรชีวิตของ AI โดยประเมินความสอดคล้องของเครื่องมือ AI กับกฎระเบียบด้านจริยธรรม และทบทวนกฎระเบียบด้าน AI ด้วยกรอบจริยธรรมแบบมีส่วนร่วมจากหลายภาคส่วนเพื่อนำไปปรับปรุง\",\n  \"definition_en\": \"Adopt an ethics-by-design approach across the AI life cycle by assessing whether AI tools comply with ethical regulations and reviewing AI regulations with a multi-stakeholder ethical matrix to inform their adaptation.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การออกแบบ AI บนฐานจริยธรรม",
+    "name_en": "AI Ethics by Design",
+    "definition_th": "สามารถนำแนวคิดการออกแบบบนฐานจริยธรรมมาประยุกต์ใช้ตลอดวงจรชีวิตของ AI โดยประเมินความสอดคล้องของเครื่องมือ AI กับกฎระเบียบด้านจริยธรรม และทบทวนกฎระเบียบด้าน AI ด้วยกรอบจริยธรรมแบบมีส่วนร่วมจากหลายภาคส่วนเพื่อนำไปปรับปรุง",
+    "definition_en": "Adopt an ethics-by-design approach across the AI life cycle by assessing whether AI tools comply with ethical regulations and reviewing AI regulations with a multi-stakeholder ethical matrix to inform their adaptation.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

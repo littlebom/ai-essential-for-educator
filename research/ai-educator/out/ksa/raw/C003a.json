@@ -1,0 +1,237 @@
+{
+ "unit": "C003a",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "af2b8fca58a1f26ce8b7274d2c9b7ada1a213fe792a7e04f1d720a1a1727d49d",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:56:14+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 5259,
+    "candidatesTokenCount": 1950,
+    "totalTokenCount": 10935,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5259
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1950
+     }
+    ],
+    "thoughtsTokenCount": 3726,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายหน้าที่พื้นฐานและศักยภาพของเครื่องมือ AI ในการสนับสนุนงานทางการศึกษา\",\n      \"text_en\": \"Describe the basic functions and potential of AI tools for supporting educational work.\",\n      \"source_items\": [\"ZOU25-001\", \"UZHETH25-003\", \"UNESCO-T-008\"],\n      \"evidence\": [\"ZOU25-001-e01\", \"UZHETH25-003-e01\", \"UZHETH25-003-e02\", \"UNESCO-T-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุเทคนิคการเขียนคำสั่ง (prompt) ที่มีประสิทธิภาพ เช่น การให้บริบท การกำหนดบทบาท หรือการให้ตัวอย่าง\",\n      \"text_en\": \"Identify effective prompting techniques, such as providing context, assigning roles, or using examples.\",\n      \"source_items\": [\"TEDU-AIL26-002\", \"TPQIAI-006\"],\n      \"evidence\": [\"TEDU-AIL26-002-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายสาเหตุที่ระบบ AI สามารถสร้างผลลัพธ์ต่างกันจากข้อมูลนำเข้าเดียวกันตามการออกแบบและพารามิเตอร์\",\n      \"text_en\": \"Explain how AI systems can generate different outputs from the same input based on design and parameters.\",\n      \"source_items\": [\"AILIT26-010\"],\n      \"evidence\": [\"AILIT26-010-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"จำแนกประเภทของเทคนิค AI ที่ใช้ทั่วไป เช่น AI เชิงทำนายและ AI เชิงสร้างสรรค์ รวมถึงการใช้งาน\",\n      \"text_en\": \"Distinguish common categories of AI techniques, such as predictive and generative AI, and their uses.\",\n      \"source_items\": [\"UNESCO-T-008\", \"UNESCO-S-007\"],\n      \"evidence\": [\"UNESCO-T-008-e01\", \"UNESCO-S-007-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เลือกใช้เครื่องมือ AI ที่เหมาะสมกับภาระงานและบริบทในงานทางการศึกษา\",\n      \"text_en\": \"Select AI tools that fit specific tasks and contexts in educational work.\",\n      \"source_items\": [\"INSAARD26-008\", \"SAIL26-014\"],\n      \"evidence\": [\"INSAARD26-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เขียนคำสั่ง (prompt) ที่ชัดเจนเพื่อให้ได้ผลลัพธ์ตามต้องการจากเครื่องมือ AI เชิงสร้างสรรค์\",\n      \"text_en\": \"Write clear prompts to obtain intended outputs from generative AI tools.\",\n      \"source_items\": [\"INSAARD26-008\", \"GAILPT26-001\", \"AILIT26-010\"],\n      \"evidence\": [\"INSAARD26-008-e02\", \"GAILPT26-001-e06\", \"AILIT26-010-e07\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ปรับปรุงผลลัพธ์จาก AI ผ่านการเขียนคำสั่งซ้ำอย่างต่อเนื่องให้สอดคล้องกับเป้าหมายของงาน\",\n      \"text_en\": \"Refine AI-generated outputs through iterative prompting to meet work goals.\",\n      \"source_items\": [\"AILIT26-010\", \"ZOU25-001\", \"TPQIAI-016\"],\n      \"evidence\": [\"AILIT26-010-e08\", \"ZOU25-001-e03\", \"ZOU25-001-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ใช้เครื่องมือ AI สนับสนุนงานเอกสาร การวิเคราะห์ข้อมูล การออกแบบงานนำเสนอ และการค้นหาข้อมูล\",\n      \"text_en\": \"Use AI tools to support document processing, data analysis, presentation design, and information search.\",\n      \"source_items\": [\"TPQIAI-012\", \"TPQIAI-013\", \"TPQIAI-014\", \"TPQIAI-015\", \"EDUCAUSE24-002\", \"EDUCAUSE24-014\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"บูรณาการเครื่องมือ AI เข้ากับการวางแผนงานและการสร้างเนื้อหาเพื่อเพิ่มประสิทธิภาพการทำงาน\",\n      \"text_en\": \"Integrate AI tools into work planning and content creation to improve efficiency.\",\n      \"source_items\": [\"UZHETH25-003\", \"TEDU-AIL26-002\", \"GAILPT26-001\"],\n      \"evidence\": [\"UZHETH25-003-e06\", \"UZHETH25-003-e07\", \"TEDU-AIL26-002-e01\", \"GAILPT26-001-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดรับการสำรวจเครื่องมือ AI ใหม่ ๆ และพัฒนาทักษะการใช้ AI ของตนเอง\",\n      \"text_en\": \"Be open to exploring new AI tools and improving personal AI skills.\",\n      \"source_items\": [\"GAILPT26-001\", \"UZHETH25-003\"],\n      \"evidence\": [\"GAILPT26-001-e03\", \"GAILPT26-001-e05\", \"GAILPT26-001-e07\", \"UZHETH25-003-e11\", \"UZHETH25-003-e15\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"แสดงความมุ่งมั่นและยืดหยุ่นในการปรับคำสั่งและแนวทางเมื่อผลลัพธ์จาก AI ไม่เป็นไปตามคาดหมาย\",\n      \"text_en\": \"Show perseverance and flexibility when refining prompts and approaches in response to unpredictable AI outputs.\",\n      \"source_items\": [\"AILIT26-010\"],\n      \"evidence\": [\"AILIT26-010-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"สะท้อนคิดอย่างมีวิจารณญาณต่อผลการใช้ AI ที่มีต่อคุณภาพงานและความคิดของตนเอง\",\n      \"text_en\": \"Reflect critically on how AI use affects work quality and personal ideas.\",\n      \"source_items\": [\"UZHETH25-003\", \"AILIT26-010\"],\n      \"evidence\": [\"UZHETH25-003-e14\", \"AILIT26-010-e09\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของศักยภาพ AI ในการช่วยลดภาระงานและแก้ไขปัญหาในบริบทจริง\",\n      \"text_en\": \"Value the potential of AI to streamline tasks and address real-world challenges.\",\n      \"source_items\": [\"AILIT26-010\", \"UZHETH25-003\"],\n      \"evidence\": [\"AILIT26-010-e06\", \"UZHETH25-003-e12\", \"UZHETH25-003-e13\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายหน้าที่พื้นฐานและศักยภาพของเครื่องมือ AI ในการสนับสนุนงานทางการศึกษา",
+      "text_en": "Describe the basic functions and potential of AI tools for supporting educational work.",
+      "source_items": [
+       "ZOU25-001",
+       "UZHETH25-003",
+       "UNESCO-T-008"
+      ],
+      "evidence": [
+       "ZOU25-001-e01",
+       "UZHETH25-003-e01",
+       "UZHETH25-003-e02",
+       "UNESCO-T-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุเทคนิคการเขียนคำสั่ง (prompt) ที่มีประสิทธิภาพ เช่น การให้บริบท การกำหนดบทบาท หรือการให้ตัวอย่าง",
+      "text_en": "Identify effective prompting techniques, such as providing context, assigning roles, or using examples.",
+      "source_items": [
+       "TEDU-AIL26-002",
+       "TPQIAI-006"
+      ],
+      "evidence": [
+       "TEDU-AIL26-002-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายสาเหตุที่ระบบ AI สามารถสร้างผลลัพธ์ต่างกันจากข้อมูลนำเข้าเดียวกันตามการออกแบบและพารามิเตอร์",
+      "text_en": "Explain how AI systems can generate different outputs from the same input based on design and parameters.",
+      "source_items": [
+       "AILIT26-010"
+      ],
+      "evidence": [
+       "AILIT26-010-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "จำแนกประเภทของเทคนิค AI ที่ใช้ทั่วไป เช่น AI เชิงทำนายและ AI เชิงสร้างสรรค์ รวมถึงการใช้งาน",
+      "text_en": "Distinguish common categories of AI techniques, such as predictive and generative AI, and their uses.",
+      "source_items": [
+       "UNESCO-T-008",
+       "UNESCO-S-007"
+      ],
+      "evidence": [
+       "UNESCO-T-008-e01",
+       "UNESCO-S-007-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เลือกใช้เครื่องมือ AI ที่เหมาะสมกับภาระงานและบริบทในงานทางการศึกษา",
+      "text_en": "Select AI tools that fit specific tasks and contexts in educational work.",
+      "source_items": [
+       "INSAARD26-008",
+       "SAIL26-014"
+      ],
+      "evidence": [
+       "INSAARD26-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เขียนคำสั่ง (prompt) ที่ชัดเจนเพื่อให้ได้ผลลัพธ์ตามต้องการจากเครื่องมือ AI เชิงสร้างสรรค์",
+      "text_en": "Write clear prompts to obtain intended outputs from generative AI tools.",
+      "source_items": [
+       "INSAARD26-008",
+       "GAILPT26-001",
+       "AILIT26-010"
+      ],
+      "evidence": [
+       "INSAARD26-008-e02",
+       "GAILPT26-001-e06",
+       "AILIT26-010-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ปรับปรุงผลลัพธ์จาก AI ผ่านการเขียนคำสั่งซ้ำอย่างต่อเนื่องให้สอดคล้องกับเป้าหมายของงาน",
+      "text_en": "Refine AI-generated outputs through iterative prompting to meet work goals.",
+      "source_items": [
+       "AILIT26-010",
+       "ZOU25-001",
+       "TPQIAI-016"
+      ],
+      "evidence": [
+       "AILIT26-010-e08",
+       "ZOU25-001-e03",
+       "ZOU25-001-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ใช้เครื่องมือ AI สนับสนุนงานเอกสาร การวิเคราะห์ข้อมูล การออกแบบงานนำเสนอ และการค้นหาข้อมูล",
+      "text_en": "Use AI tools to support document processing, data analysis, presentation design, and information search.",
+      "source_items": [
+       "TPQIAI-012",
+       "TPQIAI-013",
+       "TPQIAI-014",
+       "TPQIAI-015",
+       "EDUCAUSE24-002",
+       "EDUCAUSE24-014"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "บูรณาการเครื่องมือ AI เข้ากับการวางแผนงานและการสร้างเนื้อหาเพื่อเพิ่มประสิทธิภาพการทำงาน",
+      "text_en": "Integrate AI tools into work planning and content creation to improve efficiency.",
+      "source_items": [
+       "UZHETH25-003",
+       "TEDU-AIL26-002",
+       "GAILPT26-001"
+      ],
+      "evidence": [
+       "UZHETH25-003-e06",
+       "UZHETH25-003-e07",
+       "TEDU-AIL26-002-e01",
+       "GAILPT26-001-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดรับการสำรวจเครื่องมือ AI ใหม่ ๆ และพัฒนาทักษะการใช้ AI ของตนเอง",
+      "text_en": "Be open to exploring new AI tools and improving personal AI skills.",
+      "source_items": [
+       "GAILPT26-001",
+       "UZHETH25-003"
+      ],
+      "evidence": [
+       "GAILPT26-001-e03",
+       "GAILPT26-001-e05",
+       "GAILPT26-001-e07",
+       "UZHETH25-003-e11",
+       "UZHETH25-003-e15"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "แสดงความมุ่งมั่นและยืดหยุ่นในการปรับคำสั่งและแนวทางเมื่อผลลัพธ์จาก AI ไม่เป็นไปตามคาดหมาย",
+      "text_en": "Show perseverance and flexibility when refining prompts and approaches in response to unpredictable AI outputs.",
+      "source_items": [
+       "AILIT26-010"
+      ],
+      "evidence": [
+       "AILIT26-010-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "สะท้อนคิดอย่างมีวิจารณญาณต่อผลการใช้ AI ที่มีต่อคุณภาพงานและความคิดของตนเอง",
+      "text_en": "Reflect critically on how AI use affects work quality and personal ideas.",
+      "source_items": [
+       "UZHETH25-003",
+       "AILIT26-010"
+      ],
+      "evidence": [
+       "UZHETH25-003-e14",
+       "AILIT26-010-e09"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของศักยภาพ AI ในการช่วยลดภาระงานและแก้ไขปัญหาในบริบทจริง",
+      "text_en": "Value the potential of AI to streamline tasks and address real-world challenges.",
+      "source_items": [
+       "AILIT26-010",
+       "UZHETH25-003"
+      ],
+      "evidence": [
+       "AILIT26-010-e06",
+       "UZHETH25-003-e12",
+       "UZHETH25-003-e13"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

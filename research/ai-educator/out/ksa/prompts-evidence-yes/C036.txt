@@ -1,0 +1,31 @@
+SKILL C036
+name (Thai): การวิเคราะห์ข้อมูลการเรียนรู้และให้ข้อมูลป้อนกลับด้วย AI
+definition (Thai): ใช้ AI วิเคราะห์หลักฐานและข้อมูลการประเมินผลของผู้เรียน และใช้ผลนั้นให้ข้อมูลป้อนกลับและปรับการสอน
+placed under: educators including teachers
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: YOON26-012 | source: YOON26 | audience: educators, including school teachers
+  name: Competency in the Analysis and Use of Evaluation Data
+  paraphrase: Analyses learning data from AI-digital tools, such as dashboards, to identify student achievement and evaluate learning status, and adjusts teaching and learning strategies from the results.
+  statements quoted from the source:
+    [YOON26-012-e01] Can identify students’ achievements by analyzing learning data (dashboards) provided by AI–digital tools
+    [YOON26-012-e02] Can comprehensively evaluate students’ learning status using data provided by AI–digital tools
+    [YOON26-012-e03] Can reflect on and reconstruct teaching and learning strategies based on feedback and analysis results from AI–digital tools
+- id: YOON26-013 | source: YOON26 | audience: educators, including school teachers
+  name: Competency in Providing Feedback Using Data
+  paraphrase: Gives learners tailored, personalised feedback based on performance and achievement data from AI-digital tools and improves the teaching and learning process from the analysed outcomes.
+  statements quoted from the source:
+    [YOON26-013-e01] Can provide tailored feedback to learners based on their performance using AI–digital analysis tools
+    [YOON26-013-e02] Can provide personalized feedback to students based on their achievements using AI–digital tools
+    [YOON26-013-e03] Can improve the teaching and learning process based on learning outcomes analyzed using AI–digital tools
+- id: ZOU25-008 | source: ZOU25 | audience: educators, including school teachers
+  name: Analysing evidence and providing feedback with AI assistance
+  paraphrase: Uses learning analytics, performance prediction tools and AI-generated feedback to understand student performance, target support and help students engage with and act on feedback.
+  statements quoted from the source:
+    [ZOU25-008-e01] Understands basics of AI in data analysis and feedback, such as learning analytics and predictive tools
+    [ZOU25-008-e02] Explores AI tools for initial performance analysis and simple feedback mechanisms on student work
+    [ZOU25-008-e03] Integrates learning analytics and performance prediction tools to identify trends, provide targeted interventions and improve feedback quality
+    [ZOU25-008-e04] Utilises AI-generated feedback and advanced analytics to deliver personalised, responsive and actionable insights on student progress
+    [ZOU25-008-e05] Coaches others on using AI for formative feedback and evidence analysis; establishes best practices for effective feedback engagement
+    [ZOU25-008-e06] Innovates in feedback delivery, developing new AI-driven strategies to foster self-directed learning and improve feedback responsiveness

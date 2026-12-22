@@ -1,0 +1,15 @@
+CLUSTER C030 (2 items)
+
+- id: SAIL26-007 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Types of AI
+  paraphrase: Tells AI from non-AI systems and compares the main kinds of AI, their strengths, limits and suitable uses.
+- id: TPQIAI-002 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Classify types of artificial intelligence [original name: 70012 จำแนกประเภทของปัญญาประดิษฐ์]
+  paraphrase: Distinguishes narrow, general and super AI.
+
+NEARBY CLUSTERS (names of their items only)
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C044 (1 item): Shape AI 1: Investigate how an AI system is intended to work, whom it is designed for and what its limitations are.
+- C113 (1 item): Identify limitations of AI

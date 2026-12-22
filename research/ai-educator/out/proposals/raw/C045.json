@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C045",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "293c1750bcfe92ce72df02d224b6db6cb322e0371c0a1a32fe2564c35ac57548",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:38+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 950,
+    "candidatesTokenCount": 146,
+    "totalTokenCount": 1736,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 950
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 146
+     }
+    ],
+    "thoughtsTokenCount": 640,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประเมินและปรับปรุงระบบ AI\",\n  \"name_en\": \"Evaluating and Improving AI Systems\",\n  \"definition_th\": \"ทดสอบและประเมินระบบ AI ตามเกณฑ์ที่กำหนด ผลลัพธ์ที่คาดหวัง กรณีทดสอบ และความคิดเห็นของผู้ใช้ พร้อมนำผลการประเมินมาใช้เสนอแนวทางปรับปรุงระบบ\",\n  \"definition_en\": \"Test and evaluate AI systems against defined criteria, expected outcomes, test cases, and user feedback, and use the findings to propose improvements.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การประเมินและปรับปรุงระบบ AI",
+    "name_en": "Evaluating and Improving AI Systems",
+    "definition_th": "ทดสอบและประเมินระบบ AI ตามเกณฑ์ที่กำหนด ผลลัพธ์ที่คาดหวัง กรณีทดสอบ และความคิดเห็นของผู้ใช้ พร้อมนำผลการประเมินมาใช้เสนอแนวทางปรับปรุงระบบ",
+    "definition_en": "Test and evaluate AI systems against defined criteria, expected outcomes, test cases, and user feedback, and use the findings to propose improvements.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

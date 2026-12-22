@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C046",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "df74f62aa848491c27953db901a20427ade785a944bd0560b6ec9d271d08c185",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:42+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 913,
+    "candidatesTokenCount": 148,
+    "totalTokenCount": 1482,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 913
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 148
+     }
+    ],
+    "thoughtsTokenCount": 421,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การออกแบบระบบ AI โดยคำนึงถึงข้อมูล\",\n  \"name_en\": \"Data-Aware AI System Design\",\n  \"definition_th\": \"ออกแบบระบบ AI โดยคำนึงถึงแหล่งที่มา การคัดเลือก การเก็บรวบรวม และคุณสมบัติของข้อมูลที่ส่งผลต่อพฤติกรรม ประสิทธิภาพ และผลลัพธ์ของโมเดล\",\n  \"definition_en\": \"Designs AI systems with attention to how data sources, selection, collection, and properties influence model behavior, performance, and outputs.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การออกแบบระบบ AI โดยคำนึงถึงข้อมูล",
+    "name_en": "Data-Aware AI System Design",
+    "definition_th": "ออกแบบระบบ AI โดยคำนึงถึงแหล่งที่มา การคัดเลือก การเก็บรวบรวม และคุณสมบัติของข้อมูลที่ส่งผลต่อพฤติกรรม ประสิทธิภาพ และผลลัพธ์ของโมเดล",
+    "definition_en": "Designs AI systems with attention to how data sources, selection, collection, and properties influence model behavior, performance, and outputs.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

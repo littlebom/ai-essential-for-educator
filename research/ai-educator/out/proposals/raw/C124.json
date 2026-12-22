@@ -1,0 +1,54 @@
+{
+ "cluster_id": "C124",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "3abf4a72974cbb5e4546060d37454819df15fa2fce73f0f67bb938a0deaea88d",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:00+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 859,
+    "candidatesTokenCount": 173,
+    "totalTokenCount": 1733,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 859
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 173
+     }
+    ],
+    "thoughtsTokenCount": 701,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"ความสามารถในการปรับตัวและความยืดหยุ่น\", \"name_en\": \"Adaptability and Flexibility\", \"definition_th\": \"ปรับเปลี่ยนเป้าหมาย แนวทาง และกิจกรรมของโครงการ ทำงานอย่างยืดหยุ่น ฟื้นตัวจากความล้มเหลว ตั้งคำถามต่อกฎระเบียบและกระบวนการเดิม และตอบสนองต่อสถานการณ์ที่ไม่คาดคิดได้อย่างรวดเร็ว\", \"definition_en\": \"Adapts project focus, approaches, and activities, works flexibly, recovers from failure, questions existing rules and processes, and responds quickly to unexpected situations.\", \"coherent\": true, \"split\": [], \"merge\": [{\"cluster_id\": \"C085\", \"reason_th\": \"เป็นทักษะด้านการปรับตัวและความยืดหยุ่นในการทำงานเช่นเดียวกัน\"}], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "ความสามารถในการปรับตัวและความยืดหยุ่น",
+    "name_en": "Adaptability and Flexibility",
+    "definition_th": "ปรับเปลี่ยนเป้าหมาย แนวทาง และกิจกรรมของโครงการ ทำงานอย่างยืดหยุ่น ฟื้นตัวจากความล้มเหลว ตั้งคำถามต่อกฎระเบียบและกระบวนการเดิม และตอบสนองต่อสถานการณ์ที่ไม่คาดคิดได้อย่างรวดเร็ว",
+    "definition_en": "Adapts project focus, approaches, and activities, works flexibly, recovers from failure, questions existing rules and processes, and responds quickly to unexpected situations.",
+    "coherent": true,
+    "split": [],
+    "merge": [
+     {
+      "cluster_id": "C085",
+      "reason_th": "เป็นทักษะด้านการปรับตัวและความยืดหยุ่นในการทำงานเช่นเดียวกัน"
+     }
+    ],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

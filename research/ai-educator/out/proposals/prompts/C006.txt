@@ -1,0 +1,42 @@
+CLUSTER C006 (11 items)
+
+- id: AILIT26-011 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.
+  paraphrase: Assesses how AI-generated content affects authenticity, copyright and creators' rights, and applies attribution, permission or non-use accordingly in own work.
+- id: EDUCAUSE24-012 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Vigilance in AI Application
+  paraphrase: Stays alert to ethical concerns while using AI and is transparent about it, including declaring and citing AI-assisted work.
+- id: EDUCAUSE24-024 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Vigilance in AI Application
+  paraphrase: Stays alert to ethical concerns while using AI and is transparent about it, including declaring and citing AI-assisted work.
+- id: INSAARD26-004 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Ethical Principles [original name: หลักการทางจริยธรรมในการใช้ปัญญาประดิษฐ์]
+  paraphrase: Knows the ethical principles for using AI and applies them by respecting other people's rights, privacy and dignity and by using AI transparently and with academic honesty.
+- id: MAILSPT26-001 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Ethical Use
+  paraphrase: Uses AI tools in coursework honestly by following course rules and academic integrity policies, doing independent work where required, and not presenting AI-generated work as their own.
+- id: PINGMUANG26-004 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Ethical Use
+  paraphrase: Uses AI ethically and critically by respecting copyright, privacy, institutional rules and provider conditions, disclosing AI use, supervising learners' use, and thinking independently before turning to AI.
+- id: TPQIAI-010 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Comply with ethics and laws related to AI [original name: 70034 ปฏิบัติตามหลักจริยธรรมและกฎหมายที่เกี่ยวข้องกับปัญญาประดิษฐ์ (Ethic and Law)]
+  paraphrase: Follows AI ethics principles and the relevant Thai laws, such as those on defamation, liability, copyright, computer crime, personal data, labour and electronic transactions, when using AI.
+- id: UNESCO-S-002 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Embodied ethics
+  paraphrase: Understands the basic ethical issues of AI and its potential impact on human rights, social justice, inclusion, equity and climate change, and applies key ethical principles (do no harm, proportionality, non-discrimination, human determination, transparency) in own reflection and use of AI tools.
+- id: UNESCO-T-002 | source: UNESCO-T | audience: educators, including school teachers
+  name: Ethical principles
+  paraphrase: Understands the basic ethical issues of AI and the principles for ethical human–AI interaction, including human rights, human agency, linguistic and cultural diversity, inclusion and environmental sustainability.
+- id: UZHETH25-007 | source: UZHETH25 | audience: university lecturers in education
+  name: C-1: Fundamental Ethical Principles in the Use of AI
+  paraphrase: Knows ethical principles, challenges and legal frameworks for AI, applies them in one's own practice, and develops and promotes strategies and standards for the ethical use of AI.
+- id: YOON26-017 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Copyright Protection Competency
+  paraphrase: Shows awareness of copyright protection when using AI-digital content, explains how to avoid copyright violations when using or creating content with AI tools, and teaches learners about user rights and responsibilities.
+
+NEARBY CLUSTERS (names of their items only)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)

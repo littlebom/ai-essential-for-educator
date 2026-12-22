@@ -1,0 +1,65 @@
+{
+ "cluster_id": "C013",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "c545d00fad41e96606003feb0522c12fd1d33b3ba66d87f63a9c406d6908123d",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:05+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1278,
+    "candidatesTokenCount": 365,
+    "totalTokenCount": 2657,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1278
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 365
+     }
+    ],
+    "thoughtsTokenCount": 1014,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI เพื่อการพัฒนาวิชาชีพ\",\n  \"name_en\": \"AI for Professional Development\",\n  \"definition_th\": \"ใช้เครื่องมือและแพลตฟอร์ม AI เพื่อสนับสนุนการพัฒนาวิชาชีพอย่างต่อเนื่อง เสริมสร้างศักยภาพเฉพาะบุคคล แลกเปลี่ยนเรียนรู้แนวปฏิบัติกับเพื่อนร่วมงาน และปรับตัวต่อการเปลี่ยนแปลงทางวิชาชีพ\",\n  \"definition_en\": \"Uses AI tools and platforms to support continuous professional development, personalise capacity building, share practices with colleagues, and adapt to professional changes.\",\n  \"coherent\": false,\n  \"split\": [\n    {\n      \"item_ids\": [\n        \"DEMATTHEWS26-020\",\n        \"INSAARD26-015\",\n        \"TAICS24-006\",\n        \"UNESCO-T-015\"\n      ],\n      \"reason_th\": \"มุ่งเน้นการใช้ AI เพื่อการพัฒนาวิชาชีพ การเสริมสร้างศักยภาพ การมีส่วนร่วมทางวิชาชีพ และการปรับตัวต่อการเปลี่ยนแปลงในวิชาชีพ\"\n    },\n    {\n      \"item_ids\": [\n        \"EDUCAUSE24-021\"\n      ],\n      \"reason_th\": \"มุ่งเน้นการใช้ AI เพื่อการออกแบบและพัฒนารายวิชา รวมถึงกลยุทธ์การสอน ซึ่งแตกต่างจากการพัฒนาวิชาชีพของบุคลากร\"\n    }\n  ],\n  \"merge\": [],\n  \"note_th\": \"กลุ่มรายการหลัก (4 รายการ) มีความใกล้เคียงกับคลัสเตอร์ C017 ซึ่งเกี่ยวกับการใช้ AI เพื่อการพัฒนาวิชาชีพและการเรียนรู้ตลอดชีวิต\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI เพื่อการพัฒนาวิชาชีพ",
+    "name_en": "AI for Professional Development",
+    "definition_th": "ใช้เครื่องมือและแพลตฟอร์ม AI เพื่อสนับสนุนการพัฒนาวิชาชีพอย่างต่อเนื่อง เสริมสร้างศักยภาพเฉพาะบุคคล แลกเปลี่ยนเรียนรู้แนวปฏิบัติกับเพื่อนร่วมงาน และปรับตัวต่อการเปลี่ยนแปลงทางวิชาชีพ",
+    "definition_en": "Uses AI tools and platforms to support continuous professional development, personalise capacity building, share practices with colleagues, and adapt to professional changes.",
+    "coherent": false,
+    "split": [
+     {
+      "item_ids": [
+       "DEMATTHEWS26-020",
+       "INSAARD26-015",
+       "TAICS24-006",
+       "UNESCO-T-015"
+      ],
+      "reason_th": "มุ่งเน้นการใช้ AI เพื่อการพัฒนาวิชาชีพ การเสริมสร้างศักยภาพ การมีส่วนร่วมทางวิชาชีพ และการปรับตัวต่อการเปลี่ยนแปลงในวิชาชีพ"
+     },
+     {
+      "item_ids": [
+       "EDUCAUSE24-021"
+      ],
+      "reason_th": "มุ่งเน้นการใช้ AI เพื่อการออกแบบและพัฒนารายวิชา รวมถึงกลยุทธ์การสอน ซึ่งแตกต่างจากการพัฒนาวิชาชีพของบุคลากร"
+     }
+    ],
+    "merge": [],
+    "note_th": "กลุ่มรายการหลัก (4 รายการ) มีความใกล้เคียงกับคลัสเตอร์ C017 ซึ่งเกี่ยวกับการใช้ AI เพื่อการพัฒนาวิชาชีพและการเรียนรู้ตลอดชีวิต"
+   },
+   "error": ""
+  }
+ ]
+}

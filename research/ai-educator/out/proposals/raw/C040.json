@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C040",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "c86cf33a35a60db961ae583ef40ccca61de53f5bf204394658ec6f7dff808b42",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:17+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1049,
+    "candidatesTokenCount": 167,
+    "totalTokenCount": 1711,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1049
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 167
+     }
+    ],
+    "thoughtsTokenCount": 495,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประเมินการใช้ AI ตามหลักจริยธรรม\",\n  \"name_en\": \"Ethical Evaluation of AI Use\",\n  \"definition_th\": \"ผู้ที่มีทักษะนี้สามารถประเมินได้ว่าการใช้ AI ในบริบทหนึ่งๆ สอดคล้องกับหลักจริยธรรมและคุณค่าความเป็นมนุษย์หรือไม่ โดยชั่งน้ำหนักผลได้ผลเสียและพิจารณาว่าใครได้รับประโยชน์หรือได้รับผลกระทบ\",\n  \"definition_en\": \"A person with this skill can judge whether a particular use of AI aligns with ethical principles and human values, weighing trade-offs and considering who benefits or is harmed.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การประเมินการใช้ AI ตามหลักจริยธรรม",
+    "name_en": "Ethical Evaluation of AI Use",
+    "definition_th": "ผู้ที่มีทักษะนี้สามารถประเมินได้ว่าการใช้ AI ในบริบทหนึ่งๆ สอดคล้องกับหลักจริยธรรมและคุณค่าความเป็นมนุษย์หรือไม่ โดยชั่งน้ำหนักผลได้ผลเสียและพิจารณาว่าใครได้รับประโยชน์หรือได้รับผลกระทบ",
+    "definition_en": "A person with this skill can judge whether a particular use of AI aligns with ethical principles and human values, weighing trade-offs and considering who benefits or is harmed.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

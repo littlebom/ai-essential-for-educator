@@ -1,0 +1,112 @@
+SKILL C002b
+name (Thai): อำนาจและความรับผิดชอบของมนุษย์ และการพิจารณาเชิงจริยธรรมต่อ AI
+definition (Thai): ตระหนักว่า AI อยู่ภายใต้การนำของมนุษย์ คงอำนาจการตัดสินใจและความรับผิดชอบไว้ที่มนุษย์ และวิเคราะห์ว่าการใช้ระบบ AI สอดคล้องกับหลักจริยธรรมและคุณค่าของมนุษย์หรือไม่ รวมถึงความเสี่ยงของระบบ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (16)
+- id: AILIT26-007 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 7: Analyse how well the use of an AI system aligns with ethical principles and human values.
+  paraphrase: Judges whether a particular use of AI is consistent with ethical principles and human values, weighing trade-offs and who gains or is harmed.
+  statements quoted from the source:
+    [AILIT26-007-e01] (K) 1.4: There are many types of AI systems, which operate differently depending on their purpose, programming and training data (Burrell, 2016; Russell & Norvig, 2022). Depending on the type of tool, users may know they are interacting with AI; at other times, AI systems may operate in the background or as part of a tool and its influence is not evident (Bender et al., 2021).
+    [AILIT26-007-e02] (K) 4.1: AI systems can influence decisions in many areas of daily life. They are increasingly used for tasks that have positive and negative impacts, including information filtering, recommendations, classifications and pattern recognition (Abendroth-Dias et al., 2025; Buolamwini & Gebru, 2018). Across all AI uses, humans must exercise agency and preserve the capacity to make intentional and autonomous decisions (Schlosser, 2019).
+    [AILIT26-007-e03] (K) 4.3: Responsible and ethical AI design encompasses fairness, transparency, explainability, accountability, respect for privacy and legal compliance (Fjeld et al., 2020; Long & Magerko, 2020; Nezhad et al., 2025).
+    [AILIT26-007-e04] (S) Critical Thinking: Evaluate AI use and AI-generated content for accuracy, fairness and bias to make informed and ethical decisions.
+    [AILIT26-007-e05] (S) Problem Solving: Determine if, when and how to use AI for a task by assessing its capabilities, risks and ethical implications.
+    [AILIT26-007-e06] (S) Self and Social Awareness: Recognise how AI influences personal choices, relationships and communities and reflect on its broader societal and environmental impacts.
+    [AILIT26-007-e07] (A) Learners question the assumptions and narratives surrounding AI use to determine how AI might factor into their own lives. They critically appraise AI tools and outputs, weigh the opportunities and risks of using AI, and test new claims using reasoning and evidence. They apply a discerning lens to evaluate new technology across different use cases.
+    [AILIT26-007-e08] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-007-e09] Learners recognise that ethical AI use depends on a number of factors that include AI system design, development and a user’s own intentions.
+    [AILIT26-007-e10] Learners identify when AI use may have unintended impacts or implications that are different from a user’s immediate goals.
+    [AILIT26-007-e11] Learners evaluate the use of AI according to multiple ethical principles, considering trade-offs and who may benefit or be harmed.
+- id: AILLF26-003 | source: AILLF26 | audience: education administrators and leaders
+  name: Ethical Sensitivity
+  paraphrase: Recognises and evaluates the ethical risks of AI systems, including algorithmic bias, privacy, explainability, accountability, surveillance and academic integrity.
+  statements quoted from the source:
+    [AILLF26-003-e01] Ethical Sensitivity concerns an individual’s ability to recognise and evaluate ethical issues associated with AI
+- id: DP24-005 | source: DP24 | audience: general or learner audience (used here as the shared core)
+  name: Ethics & Impact
+  paraphrase: Questions the biases and values embedded in AI outputs and weighs what AI gains and costs people, society and the environment before deciding to use it.
+- id: EDUCAUSE24-006 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Ethical Evaluation
+  paraphrase: Considers the ethics of AI use in academic work, including privacy, data security and algorithmic bias.
+- id: EDUCAUSE24-018 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Ethical Evaluation
+  paraphrase: Considers the ethics of AI use in academic work, including privacy, data security and algorithmic bias.
+- id: EDUCAUSE24-030 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Ethical Evaluation
+  paraphrase: Weighs the ethical implications of generative AI in higher education, including privacy, data security and bias.
+- id: INSAARD26-001 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Human Agency [original name: การมีอำนาจในการตัดสินใจและกำกับการใช้ AI ของมนุษย์]
+  paraphrase: Recognises that AI supports rather than replaces the teacher, and uses own judgement when weighing AI advice and deciding how to use AI in an educational context.
+  statements quoted from the source:
+    [INSAARD26-001-e01] นักศึกษาตระหนักว่า AI เป็นเครื่องมือที่ช่วยสนับสนุนการจัดการเรียนรู้ มิใช่ทดแทนบทบาทของครู
+    [INSAARD26-001-e02] นักศึกษาสามารถใช้วิจารณญาณในการพิจารณาข้อมูลหรือคำแนะนำที่ได้รับจาก AI
+    [INSAARD26-001-e03] นักศึกษาสามารถตัดสินใจเลือกใช้ AI ได้อย่างเหมาะสมตามบริบททางการศึกษา
+- id: SAIL26-021 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Ethical Issues in AI
+  paraphrase: Identifies ethical concerns in AI such as bias, fairness and transparency, and evaluates them in the design and use of AI.
+- id: SAIL26-026 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Risks of AI Systems
+  paraphrase: Identifies and assesses the risks of AI systems, such as privacy, security, fraud, misuse, data handling and intellectual property.
+- id: TAICS24-005 | source: TAICS24 | audience: educators, including school teachers
+  name: Human-centred education (HCE)
+  paraphrase: Assess the benefits and risks of an AI tool, recognise that humans are responsible for AI bias and explain how AI affects society.
+  statements quoted from the source:
+    [TAICS24-005-e01] I can assess the benefits of an AI tool.
+    [TAICS24-005-e02] I can assess the risks of an AI tool.
+    [TAICS24-005-e03] I recognise human is responsible for AI bias.
+    [TAICS24-005-e04] I can explain how AI impact our society.
+- id: UNESCO-S-001 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Human agency
+  paraphrase: Recognises that AI is human-led and that its creators' decisions shape its impact on human rights, human–AI interaction, lives and societies, and understands why human agency and human control must be protected throughout the design, provision and use of AI.
+  statements quoted from the source:
+    [UNESCO-S-001-e01] Foster an understanding that AI is human-led: Based on selected AI tools, explain to students that AI is human-led; facilitate students to develop a stepwise and integral comprehension of human agency which may cover principles on data ownership and data privacy, protection of human rights in collecting and processing data, explainability of AI methods, human control in deployment, and human determination in using AI for decision-making. Guide students to understand that AI cannot replace human thinking or intellectual development.
+    [UNESCO-S-001-e02] Facilitate an understanding on the necessity of exercising sufficient human control over AI: Expose students to real-world scenarios and guide students to experience the consequences of human oversight in controlling AI (e.g. weak regulations failing to prevent the design and production of harmful AI tools, the institutional use of AI to substitute for humans when making high-stakes decisions, and the absence of human validation of the accuracy of AI outputs). Help students to grasp the necessity of exercising human control over AI systems at regulatory, institutional and individual levels to protect human safety, morality and dignity.
+    [UNESCO-S-001-e03] Nurture critical thinking on the dynamic relationship between human agency and machine agency: Expose students to real-world cases in which AI can support human agency and human decision loops, support students to understand how humans can properly interact with AI to enhance human capacities. Guide students in holding conflict-based debates on dynamic boundaries between human agency and AI agency, revealing situations in which a certain extent of machine agency might be needed (e.g. detecting medical patterns that are undetectable for human doctors in diagnosing rare diseases, auto spell check and autocorrection when humans draft reports, auto captioning or automating video-production in the development of course materials, automatic language translation, etc.). Foster a critical view that while human agency must be upheld when using AI to make high-stakes decisions, the relationship between human and machine agency in real-world situations should be examined based on the specific needs and contextual factors involved.
+- id: UNESCO-S-005 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Human accountability
+  paraphrase: Recognises human accountability as a legal obligation of AI creators and providers and as own legal and social responsibility when designing or using AI, refuses to cede high-stakes decisions to AI, and resists inflated claims that AI can replace human thinking and decision-making.
+  statements quoted from the source:
+    [UNESCO-S-005-e01] Develop a view that human accountability is a legal obligation of AI creators and AI service providers: Leveraging prior knowledge on the human-led AI life cycle and real-world lawsuits, guide students to understand that human AI creators and service providers, and institutions deploying AI tools, are accountable for legal issues, violations and infringements that the AI system or service may cause. Explain how to hold AI creators, providers and institutional users to assume human accountability for safety incidents, ethical risks in designing and training AI, and misuses of the AI service to control users. Guide students to understand what human accountabilities they should assume themselves when learning how to create AI tools or design AI systems.
+    [UNESCO-S-005-e02] Generate the understanding that human accountability is a legal and social responsibility when using AI in making decisions about humanity: Guide students to analyse the capabilities of AI tools used to assist decision-making. Critically interrogate the genuine capabilities of certain AI tools and debunk the hype around AI’s supposed ability to make decisions. Assist students to evaluate the consequences of the institutional use of AI to make decisions about humans in complex situations such as profiling the aptitude of students to take up further learning opportunities or determining the employability of job candidates. Lead discussions on why human accountability in using AI is essential to safeguard human rights and human dignity. Facilitate students to understand why we should not use AI to replace humans when making high-stakes decisions, for example to assess the values, infer the emotions or predict the aptitudes of a natural person. AI algorithms should not be used to assign students’ scores (as happened during COVID-19) or decide on university admissions.
+    [UNESCO-S-005-e03] Nurture the personal attitude that human accountability requires personal competencies to steer the purposeful use of AI: Guide students to interrogate how the automation of literature reviews, writing and artistic creation may undermine human thinking processes and intellectual development. Guide students to discuss concrete actions that they can take to protect themselves and their peers from the use of AI outputs or predictions to usurp human thought, intellectual practices and continuous capacity enhancement.
+- id: UNESCO-S-010 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Ethics by design
+  paraphrase: Adopts an ethics-by-design approach across the AI life cycle, assessing whether AI tools comply with ethical regulations and reviewing AI regulations with a multi-stakeholder ethical matrix to inform their adaptation.
+  statements quoted from the source:
+    [UNESCO-S-010-e01] Build awareness and understanding on ‘ethics by design’: Provide conflict-based learning opportunities so students can apply an integral set of ethical principles throughout the life cycle of the design and creation of AI. Guide students to assess the ethical properness of AI tools when they are under conceptualization, anti-bias measures in data collection and engineering, discrimination-free methods for training machine learning, human-centred ‘guardrails’ for generating AI outputs, and the inclusive testing and auditing of AI tools.
+    [UNESCO-S-010-e02] Develop a critical attitude to the ethics-by-design principles behind existing AI systems and algorithms: Provide students with opportunities to take a holistic approach to applying principles and regulations to the evaluation of the ‘ethics by design’ of specific AI systems or tools. Develop their critical thinking skills by requesting them to propose recommendations to the creators of AI systems to remedy any identified violations of ethical principles or regulations, and mitigate any harms their AI tools have caused.
+    [UNESCO-S-010-e03] Cultivating social responsibilities to uphold ‘ethics by design’ in regulations on AI: Drawing on selected AI regulations, guide students to evaluate how they align with the ethics-by-design approach and the extent to which corresponding measures are sufficient in monitoring and regulating typical ethical risks embedded in algorithms and AI systems. Enhance students’ awareness of, and skills in carrying out, their social responsibilities by guiding them to recommend modifications of existing local regulations or draft proposals on the development of regulations to govern ethics by design in their communities.
+- id: UNESCO-T-001 | source: UNESCO-T | audience: educators, including school teachers
+  name: Human agency
+  paraphrase: Recognises that AI is human-led and that its creators' decisions affect human autonomy and rights, and protects human agency when evaluating and using AI tools.
+  statements quoted from the source:
+    [UNESCO-T-001-e01] Foster critical thinking on AI by organizing teachers to discuss and take perspectives on the dilemma of benefits offered by AI versus the risks of diminishing human autonomy and human agency; use specific AI tools as examples to support teachers to critically examine the benefits, limitations and risks of AI in local educational settings and with respect to their own responsibilities.
+    [UNESCO-T-001-e02] Illustrate key steps in the life cycle of AI systems and guide teachers to understand how corporate and individual decisions of creators may affect the impact of AI.
+    [UNESCO-T-001-e03] Highlight how overreliance on AI can undermine thinking skills and human agency.
+    [UNESCO-T-001-e04] Offer practices of writing basic tips to help protect human agency when using AI in education, with a specific focus on students with special needs.
+    [UNESCO-T-001-e05] Critically reflect on the benefits, limitations and risks of specific AI tools in their local educational settings and the subject areas and grade levels they teach.
+    [UNESCO-T-001-e06] Demonstrate an awareness that AI is human-led and the corporate and individual decisions of AI creators affect the impacts on human rights, human agency, individual lives, and societies.
+    [UNESCO-T-001-e07] Outline the role of humans in the basic steps involved in AI development, from the collection and processing of data to the design of algorithms and functionalities of an AI system, to the deployment and use of AI tools.
+    [UNESCO-T-001-e08] Understand the need to use basic measures to protect human agency in key steps regarding the design and use of AI systems by ensuring respect for data ownership, collection of data with consent, anti-bias data labelling and cleaning, discrimination-free AI algorithms, and user-friendly functions and interfaces.
+- id: UNESCO-T-006 | source: UNESCO-T | audience: educators, including school teachers
+  name: Human accountability
+  paraphrase: Upholds human accountability and human determination in deploying and using AI, and critically assesses AI's role in human–AI decision loops and overhyped claims that AI can replace humans in high-stakes educational decisions.
+  statements quoted from the source:
+    [UNESCO-T-006-e01] Deepen teachers’ understanding of the risks related to the absence of human accountability through examination of use cases of AI for decision loops in educational management, assessment, teaching strategies and student interactions with AI, enriching and consolidating their views on the importance of human accountability as a core part of the entire life cycle of AI.
+    [UNESCO-T-006-e02] Develop the understanding that human accountability is a legal obligation by encouraging teachers to debate whether humans or AI should take accountability in AI-assisted decision loops; guide teachers to conduct reviews on how local and international regulatory frameworks define human accountability in the design of AI and the provision of AI services including in education.
+    [UNESCO-T-006-e03] Build associations between human accountability and teachers’ rights by highlighting the changing roles and responsibilities of teachers, while emphasizing that the central role of teachers is not replicable and that their accountabilities and autonomy cannot be usurped by AI; support teachers to review whether local policies protect teachers’ rights and accountability in the AI era.
+    [UNESCO-T-006-e04] Uncover risks related to the absence of users’ accountability by encouraging teachers to examine explainable limitations of specific AI tools (such as that AI cannot understand the real world or make judgements on values), as well as the unexplainable hallucinations, incorrect answers and misrepresentations of facts in the current generation of AI tools; discuss the risks AI poses to student learning, especially for those with special needs (weakening their intellectual development, critical thinking abilities, human interactions, knowledge constructions and ability to formulate and express independent opinions).
+    [UNESCO-T-006-e05] Understand that human accountability in human–AI decision loops is a legal obligation.
+    [UNESCO-T-006-e06] Apply local and/or international regulatory frameworks to examine whether the design or use of a specific AI tool diminishes human accountability.
+    [UNESCO-T-006-e07] Make reference to international or local policies to defend teachers’ accountability in using AI in education and demonstrate resistance to the use of AI outputs and predictions to usurp human teachers’ decisions and students’ thinking processes, knowledge construction and self-expression.
+    [UNESCO-T-006-e08] Demonstrate teachers’ accountability in the decision loops including when determining the appropriateness of AI tools in teaching, designing age-appropriate pedagogical methodologies and providing necessary human interaction to encourage autonomous learning processes with specific support for those with special needs.
+- id: YOON26-004 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Ethical Practice of AI–Digital Technologies
+  paraphrase: Explains the ethical issues of using AI and digital technologies, discusses problems such as discrimination, bias, algorithm transparency and privacy from several perspectives, and proposes practical solutions.
+  statements quoted from the source:
+    [YOON26-004-e01] Can explain the ethical issues and importance of sound digital ethical practices when using AI–digital technologies
+    [YOON26-004-e02] Can examine and discuss ethical problems such as discrimination, bias, algorithm transparency, and privacy from multiple perspectives
+    [YOON26-004-e03] Can propose practical solutions to ethical problems that arise when using AI–digital technologies

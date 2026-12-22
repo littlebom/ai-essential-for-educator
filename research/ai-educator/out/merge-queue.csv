@@ -1,0 +1,16 @@
+unit_a,name_a,size_a,unit_b,name_b,size_b,links_at_threshold,owner_same_pilot_pairs,model,sources_in_both,state
+C001,การใช้ AI อย่างปลอดภัยและมีความรับผิดชอบ,39,C002b,ความรับผิดชอบของมนุษย์และประเด็นจริยธรรมของ AI,16,22,P08,,AILIT26|DP24|EDUCAUSE24|INSAARD26|SAIL26|TAICS24|UNESCO-S|UNESCO-T|YOON26,separate_before_a_later_merge
+C003a,การเลือกและประยุกต์ใช้เครื่องมือ AI,17,C008a,การบูรณาการ AI กับศาสตร์การสอน,29,20,,,EDUCAUSE24|INSAARD26|UNESCO-T|UZHETH25|ZOU25,separate_before_a_later_merge
+C003a,การเลือกและประยุกต์ใช้เครื่องมือ AI,17,C004a,การใช้เครื่องมือ AI สร้างเนื้อหาและสื่อ,10,16,P40,,AILIT26|EDUCAUSE24|INSAARD26|TPQIAI|ZOU25,separate_before_a_later_merge
+C003a,การเลือกและประยุกต์ใช้เครื่องมือ AI,17,C004b,การปรับแต่งและพัฒนาเครื่องมือ AI,6,13,P09|P41,,AILIT26|SAIL26|UNESCO-S|UNESCO-T|ZOU25,separate_before_a_later_merge
+C004a,การใช้เครื่องมือ AI สร้างเนื้อหาและสื่อ,10,C004b,การปรับแต่งและพัฒนาเครื่องมือ AI,6,12,,,AILIT26|ZOU25,not_asked_parts_of_one_split
+C001,การใช้ AI อย่างปลอดภัยและมีความรับผิดชอบ,39,C002a,การตรวจและประเมินผลลัพธ์จาก AI,11,11,,,AILIT26|EDUCAUSE24|INSAARD26|MAILSPT26|TPQIAI,separate_before_a_later_merge
+C002a,การตรวจและประเมินผลลัพธ์จาก AI,11,C002b,ความรับผิดชอบของมนุษย์และประเด็นจริยธรรมของ AI,16,11,P04|P44,,AILIT26|AILLF26|EDUCAUSE24|INSAARD26,not_asked_parts_of_one_split
+C003a,การเลือกและประยุกต์ใช้เครื่องมือ AI,17,C032,การประยุกต์ใช้และพัฒนา AI ตามเป้าหมาย,3,11,,,SAIL26|UZHETH25,separate_before_a_later_merge
+C002a,การตรวจและประเมินผลลัพธ์จาก AI,11,C010b,การประเมินผลกระทบและข้อจำกัดของ AI,6,10,P37,model_note,EDUCAUSE24|TPQIAI,separate_before_a_later_merge
+C004a,การใช้เครื่องมือ AI สร้างเนื้อหาและสื่อ,10,C005,ความเข้าใจพื้นฐานเกี่ยวกับ AI,20,7,,,AILIT26|EDUCAUSE24|INSAARD26|TPQIAI,separate_before_a_later_merge
+C007a,การประเมินและคัดเลือกเทคโนโลยี AI ให้เหมาะกับงาน,5,C008a,การบูรณาการ AI กับศาสตร์การสอน,29,6,,,YOON26|ZOU25,separate_before_a_later_merge
+C003a,การเลือกและประยุกต์ใช้เครื่องมือ AI,17,C005,ความเข้าใจพื้นฐานเกี่ยวกับ AI,20,5,,,AILIT26|EDUCAUSE24|INSAARD26|SAIL26|TEDU-AIL26|TPQIAI|UNESCO-S|UNESCO-T|UZHETH25,separate_before_a_later_merge
+C005,ความเข้าใจพื้นฐานเกี่ยวกับ AI,20,C016,การวิเคราะห์และตีความข้อมูลอย่างมีวิจารณญาณ,5,1,P35,,UNESCO-CS22|YOON26,separate_before_a_later_merge
+C002a,การตรวจและประเมินผลลัพธ์จาก AI,11,C035,การวิเคราะห์และแก้ไขปัญหาด้าน AI และดิจิทัล,2,0,P17,,,separate_before_a_later_merge
+C002a,การตรวจและประเมินผลลัพธ์จาก AI,11,C036,การวิเคราะห์ข้อมูลและให้ข้อมูลป้อนกลับด้วย AI,3,0,P32,,,separate_before_a_later_merge

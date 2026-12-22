@@ -1,0 +1,12 @@
+CLUSTER C068 (1 item)
+
+- id: DEMATTHEWS26-027 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: use AI for compliance tracking, budgeting, and resource allocation
+  paraphrase: Uses AI tools to support compliance tracking, budgeting and resource allocation.
+
+NEARBY CLUSTERS (names of their items only)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C034 (2 items): Mitigating the Risks of AI; Comply with the AI governance framework for risk management
+- C019 (3 items): Research Enhancement; Research Enhancement; AI in Research
+- C116 (1 item): Use AI to support spreadsheet work

@@ -1,0 +1,177 @@
+{
+ "unit": "C004b",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "f75a9642181cd97395cdec85239008d052538a28a8cf276f54f6ad200bd23459",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:57:51+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 3653,
+    "candidatesTokenCount": 1407,
+    "totalTokenCount": 7044,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3653
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1407
+     }
+    ],
+    "thoughtsTokenCount": 1984,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่าแหล่งที่มา การคัดเลือก และคุณสมบัติของชุดข้อมูลส่งผลต่อพฤติกรรม ประสิทธิภาพ และผลกระทบของโมเดล AI อย่างไร\",\n      \"text_en\": \"Explain how data sources, selection, and dataset properties affect AI model behaviour, performance, and impact.\",\n      \"source_items\": [\"AILIT26-018\", \"UNESCO-S-008\"],\n      \"evidence\": [\"AILIT26-018-e01\", \"AILIT26-018-e02\", \"AILIT26-018-e10\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายองค์ประกอบและขั้นตอนการพัฒนาระบบ AI ในระดับข้อมูล อัลกอริทึม โมเดล และส่วนติดต่อผู้ใช้ได้\",\n      \"text_en\": \"Describe the components and development steps of an AI system across data, algorithm, model, and interface layers.\",\n      \"source_items\": [\"SAIL26-016\", \"UNESCO-S-008\"],\n      \"evidence\": [\"UNESCO-S-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"เปรียบเทียบข้อดี ข้อจำกัด และความเสี่ยงของเครื่องมือ AI แบบโอเพนซอร์ส เชิงพาณิชย์ และแบบโลว์โค้ดสำหรับงานเฉพาะได้\",\n      \"text_en\": \"Compare advantages, limitations, and risks of open-source, commercial, and low-code AI tools for specific tasks.\",\n      \"source_items\": [\"UNESCO-S-011\", \"UNESCO-T-013\"],\n      \"evidence\": [\"UNESCO-S-011-e01\", \"UNESCO-T-013-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ปรับแต่งเครื่องมือหรือชุดเครื่องมือ AI ที่มีอยู่โดยใช้ความรู้ด้านข้อมูลและอัลกอริทึมเพื่อแก้ปัญหางานเฉพาะ\",\n      \"text_en\": \"Customise existing AI tools or toolkits using data and algorithm knowledge to address specific tasks.\",\n      \"source_items\": [\"SAIL26-016\", \"UNESCO-S-011\", \"UNESCO-T-013\"],\n      \"evidence\": [\"UNESCO-S-011-e01\", \"UNESCO-T-013-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ออกแบบและสร้างต้นแบบระบบหรือแอปพลิเคชัน AI อย่างง่ายโดยคำนึงถึงหลักการยึดมนุษย์เป็นศูนย์กลางและจริยธรรม\",\n      \"text_en\": \"Design and build a simple AI prototype or application that applies human-centred and ethical principles.\",\n      \"source_items\": [\"SAIL26-016\", \"UNESCO-S-008\"],\n      \"evidence\": [\"UNESCO-S-008-e01\", \"UNESCO-S-008-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ทดสอบและประเมินเครื่องมือ AI ที่สร้างหรือปรับแต่งขึ้นในด้านความเสถียร ความง่ายในการใช้งาน ความถูกต้อง และอคติที่อาจเกิดขึ้น\",\n      \"text_en\": \"Test and evaluate self-crafted or modified AI tools for robustness, usability, accuracy, and potential bias.\",\n      \"source_items\": [\"UNESCO-S-011\", \"UNESCO-T-013\", \"ZOU25-003\"],\n      \"evidence\": [\"UNESCO-S-011-e03\", \"UNESCO-T-013-e07\", \"ZOU25-003-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจทดลองและสร้างสรรค์เครื่องมือ AI เพื่อแก้ปัญหาในโลกจริง แทนการเป็นผู้ใช้งานเครื่องมือที่มีอยู่เพียงอย่างเดียว\",\n      \"text_en\": \"Be willing to experiment and create AI solutions to address real-world challenges rather than only consuming existing tools.\",\n      \"source_items\": [\"AILIT26-018\", \"UNESCO-T-013\"],\n      \"evidence\": [\"AILIT26-018-e06\", \"UNESCO-T-013-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบในการป้องกันอันตราย อคติ และผลกระทบเชิงลบต่อสิ่งแวดล้อมเมื่อออกแบบหรือปรับแต่งเครื่องมือ AI\",\n      \"text_en\": \"Take responsibility for preventing harm, bias, and negative environmental impacts when designing or modifying AI tools.\",\n      \"source_items\": [\"AILIT26-018\", \"UNESCO-S-008\"],\n      \"evidence\": [\"AILIT26-018-e07\", \"UNESCO-S-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับความครอบคลุม ความโปร่งใส และความเหมาะสมทางวัฒนธรรมเมื่อปรับแต่งเครื่องมือ AI สำหรับผู้ใช้ที่หลากหลาย\",\n      \"text_en\": \"Value inclusivity, transparency, and cultural appropriateness when adapting AI tools for diverse users.\",\n      \"source_items\": [\"AILIT26-018\", \"UNESCO-T-013\", \"ZOU25-003\"],\n      \"evidence\": [\"AILIT26-018-e07\", \"UNESCO-T-013-e01\", \"ZOU25-003-e04\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่าแหล่งที่มา การคัดเลือก และคุณสมบัติของชุดข้อมูลส่งผลต่อพฤติกรรม ประสิทธิภาพ และผลกระทบของโมเดล AI อย่างไร",
+      "text_en": "Explain how data sources, selection, and dataset properties affect AI model behaviour, performance, and impact.",
+      "source_items": [
+       "AILIT26-018",
+       "UNESCO-S-008"
+      ],
+      "evidence": [
+       "AILIT26-018-e01",
+       "AILIT26-018-e02",
+       "AILIT26-018-e10"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายองค์ประกอบและขั้นตอนการพัฒนาระบบ AI ในระดับข้อมูล อัลกอริทึม โมเดล และส่วนติดต่อผู้ใช้ได้",
+      "text_en": "Describe the components and development steps of an AI system across data, algorithm, model, and interface layers.",
+      "source_items": [
+       "SAIL26-016",
+       "UNESCO-S-008"
+      ],
+      "evidence": [
+       "UNESCO-S-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "เปรียบเทียบข้อดี ข้อจำกัด และความเสี่ยงของเครื่องมือ AI แบบโอเพนซอร์ส เชิงพาณิชย์ และแบบโลว์โค้ดสำหรับงานเฉพาะได้",
+      "text_en": "Compare advantages, limitations, and risks of open-source, commercial, and low-code AI tools for specific tasks.",
+      "source_items": [
+       "UNESCO-S-011",
+       "UNESCO-T-013"
+      ],
+      "evidence": [
+       "UNESCO-S-011-e01",
+       "UNESCO-T-013-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ปรับแต่งเครื่องมือหรือชุดเครื่องมือ AI ที่มีอยู่โดยใช้ความรู้ด้านข้อมูลและอัลกอริทึมเพื่อแก้ปัญหางานเฉพาะ",
+      "text_en": "Customise existing AI tools or toolkits using data and algorithm knowledge to address specific tasks.",
+      "source_items": [
+       "SAIL26-016",
+       "UNESCO-S-011",
+       "UNESCO-T-013"
+      ],
+      "evidence": [
+       "UNESCO-S-011-e01",
+       "UNESCO-T-013-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ออกแบบและสร้างต้นแบบระบบหรือแอปพลิเคชัน AI อย่างง่ายโดยคำนึงถึงหลักการยึดมนุษย์เป็นศูนย์กลางและจริยธรรม",
+      "text_en": "Design and build a simple AI prototype or application that applies human-centred and ethical principles.",
+      "source_items": [
+       "SAIL26-016",
+       "UNESCO-S-008"
+      ],
+      "evidence": [
+       "UNESCO-S-008-e01",
+       "UNESCO-S-008-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ทดสอบและประเมินเครื่องมือ AI ที่สร้างหรือปรับแต่งขึ้นในด้านความเสถียร ความง่ายในการใช้งาน ความถูกต้อง และอคติที่อาจเกิดขึ้น",
+      "text_en": "Test and evaluate self-crafted or modified AI tools for robustness, usability, accuracy, and potential bias.",
+      "source_items": [
+       "UNESCO-S-011",
+       "UNESCO-T-013",
+       "ZOU25-003"
+      ],
+      "evidence": [
+       "UNESCO-S-011-e03",
+       "UNESCO-T-013-e07",
+       "ZOU25-003-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจทดลองและสร้างสรรค์เครื่องมือ AI เพื่อแก้ปัญหาในโลกจริง แทนการเป็นผู้ใช้งานเครื่องมือที่มีอยู่เพียงอย่างเดียว",
+      "text_en": "Be willing to experiment and create AI solutions to address real-world challenges rather than only consuming existing tools.",
+      "source_items": [
+       "AILIT26-018",
+       "UNESCO-T-013"
+      ],
+      "evidence": [
+       "AILIT26-018-e06",
+       "UNESCO-T-013-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบในการป้องกันอันตราย อคติ และผลกระทบเชิงลบต่อสิ่งแวดล้อมเมื่อออกแบบหรือปรับแต่งเครื่องมือ AI",
+      "text_en": "Take responsibility for preventing harm, bias, and negative environmental impacts when designing or modifying AI tools.",
+      "source_items": [
+       "AILIT26-018",
+       "UNESCO-S-008"
+      ],
+      "evidence": [
+       "AILIT26-018-e07",
+       "UNESCO-S-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับความครอบคลุม ความโปร่งใส และความเหมาะสมทางวัฒนธรรมเมื่อปรับแต่งเครื่องมือ AI สำหรับผู้ใช้ที่หลากหลาย",
+      "text_en": "Value inclusivity, transparency, and cultural appropriateness when adapting AI tools for diverse users.",
+      "source_items": [
+       "AILIT26-018",
+       "UNESCO-T-013",
+       "ZOU25-003"
+      ],
+      "evidence": [
+       "AILIT26-018-e07",
+       "UNESCO-T-013-e01",
+       "ZOU25-003-e04"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

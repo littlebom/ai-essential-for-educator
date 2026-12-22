@@ -1,0 +1,128 @@
+{
+ "unit": "C030",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "d4336e83e19f24afa85efeea4ac77255b05d2c854b0cbe1583aba9fc78f2e3d7",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:02:27+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1210,
+    "candidatesTokenCount": 812,
+    "totalTokenCount": 2962,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1210
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 812
+     }
+    ],
+    "thoughtsTokenCount": 940,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความแตกต่างระหว่างระบบ AI กับระบบที่ไม่ใช่ AI\",\n      \"text_en\": \"Explain the difference between AI systems and non-AI systems.\",\n      \"source_items\": [\"SAIL26-007\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายประเภทหลักของ AI ได้แก่ AI เฉพาะทาง AI ทั่วไป และ AI ขั้นสูง\",\n      \"text_en\": \"Describe the main types of AI, including narrow, general, and super AI.\",\n      \"source_items\": [\"SAIL26-007\", \"TPQIAI-002\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุจุดแข็ง ข้อจำกัด และการใช้งานที่เหมาะสมของ AI แต่ละประเภท\",\n      \"text_en\": \"Identify the strengths, limitations, and suitable uses of different types of AI.\",\n      \"source_items\": [\"SAIL26-007\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แยกแยะระบบ AI ออกจากระบบที่ไม่ใช่ AI ในเครื่องมือทางการศึกษาหรือการใช้งานทั่วไป\",\n      \"text_en\": \"Distinguish AI systems from non-AI systems in educational tools or everyday applications.\",\n      \"source_items\": [\"SAIL26-007\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จำแนกประเภทของ AI ออกเป็น AI เฉพาะทาง AI ทั่วไป หรือ AI ขั้นสูงตามขีดความสามารถ\",\n      \"text_en\": \"Classify AI systems into narrow, general, or super AI based on their capabilities.\",\n      \"source_items\": [\"TPQIAI-002\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เปรียบเทียบจุดแข็งและข้อจำกัดของ AI แต่ละประเภทเพื่อเลือกใช้งานให้เหมาะสม\",\n      \"text_en\": \"Compare the strengths and limitations of different AI types to select suitable uses.\",\n      \"source_items\": [\"SAIL26-007\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รอบคอบในการตรวจสอบว่าระบบใดเป็น AI หรือไม่ใช่ AI ก่อนเชื่อถือหรือนำไปใช้งาน\",\n      \"text_en\": \"Be careful to verify whether a system is AI or non-AI before relying on it.\",\n      \"source_items\": [\"SAIL26-007\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจเรียนรู้ประเภทต่าง ๆ ของ AI รวมถึงขีดความสามารถและข้อจำกัดตามความเป็นจริง\",\n      \"text_en\": \"Be open to understanding different types of AI and their realistic capabilities and limits.\",\n      \"source_items\": [\"SAIL26-007\", \"TPQIAI-002\"],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายความแตกต่างระหว่างระบบ AI กับระบบที่ไม่ใช่ AI",
+      "text_en": "Explain the difference between AI systems and non-AI systems.",
+      "source_items": [
+       "SAIL26-007"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายประเภทหลักของ AI ได้แก่ AI เฉพาะทาง AI ทั่วไป และ AI ขั้นสูง",
+      "text_en": "Describe the main types of AI, including narrow, general, and super AI.",
+      "source_items": [
+       "SAIL26-007",
+       "TPQIAI-002"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุจุดแข็ง ข้อจำกัด และการใช้งานที่เหมาะสมของ AI แต่ละประเภท",
+      "text_en": "Identify the strengths, limitations, and suitable uses of different types of AI.",
+      "source_items": [
+       "SAIL26-007"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "แยกแยะระบบ AI ออกจากระบบที่ไม่ใช่ AI ในเครื่องมือทางการศึกษาหรือการใช้งานทั่วไป",
+      "text_en": "Distinguish AI systems from non-AI systems in educational tools or everyday applications.",
+      "source_items": [
+       "SAIL26-007"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จำแนกประเภทของ AI ออกเป็น AI เฉพาะทาง AI ทั่วไป หรือ AI ขั้นสูงตามขีดความสามารถ",
+      "text_en": "Classify AI systems into narrow, general, or super AI based on their capabilities.",
+      "source_items": [
+       "TPQIAI-002"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เปรียบเทียบจุดแข็งและข้อจำกัดของ AI แต่ละประเภทเพื่อเลือกใช้งานให้เหมาะสม",
+      "text_en": "Compare the strengths and limitations of different AI types to select suitable uses.",
+      "source_items": [
+       "SAIL26-007"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รอบคอบในการตรวจสอบว่าระบบใดเป็น AI หรือไม่ใช่ AI ก่อนเชื่อถือหรือนำไปใช้งาน",
+      "text_en": "Be careful to verify whether a system is AI or non-AI before relying on it.",
+      "source_items": [
+       "SAIL26-007"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจเรียนรู้ประเภทต่าง ๆ ของ AI รวมถึงขีดความสามารถและข้อจำกัดตามความเป็นจริง",
+      "text_en": "Be open to understanding different types of AI and their realistic capabilities and limits.",
+      "source_items": [
+       "SAIL26-007",
+       "TPQIAI-002"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

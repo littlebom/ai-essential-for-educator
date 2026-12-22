@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C037",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "42286acb26214969685319c3901fd981b2d40745cb7be7b52d646008c112b94e",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:04+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 874,
+    "candidatesTokenCount": 157,
+    "totalTokenCount": 1706,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 874
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 157
+     }
+    ],
+    "thoughtsTokenCount": 675,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การอธิบายการทำงานของ AI เพื่อแก้ไขความเข้าใจผิด\",\n  \"name_en\": \"Accurate Explanation of AI Functioning\",\n  \"definition_th\": \"ผู้ที่มีทักษะนี้สามารถอธิบายการทำงานของระบบ AI โดยใช้ภาษาที่ถูกต้องและไม่เปรียบเทียบให้ AI มีลักษณะเหมือนมนุษย์ เพื่อชี้แจงและแก้ไขความเข้าใจผิดที่พบบ่อยเกี่ยวกับ AI\",\n  \"definition_en\": \"A person with this skill can describe how AI systems perform tasks using accurate, non-humanising language that addresses and clarifies common misconceptions about AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การอธิบายการทำงานของ AI เพื่อแก้ไขความเข้าใจผิด",
+    "name_en": "Accurate Explanation of AI Functioning",
+    "definition_th": "ผู้ที่มีทักษะนี้สามารถอธิบายการทำงานของระบบ AI โดยใช้ภาษาที่ถูกต้องและไม่เปรียบเทียบให้ AI มีลักษณะเหมือนมนุษย์ เพื่อชี้แจงและแก้ไขความเข้าใจผิดที่พบบ่อยเกี่ยวกับ AI",
+    "definition_en": "A person with this skill can describe how AI systems perform tasks using accurate, non-humanising language that addresses and clarifies common misconceptions about AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

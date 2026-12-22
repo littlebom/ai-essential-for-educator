@@ -1,0 +1,12 @@
+CLUSTER C103 (1 item)
+
+- id: SAIL26-009 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Understanding AI in Use
+  paraphrase: Describes the features of AI applications and how AI changes tasks, work and systems, including its uneven effects on workers.
+
+NEARBY CLUSTERS (names of their items only)
+- C141 (1 item): Understanding Educational Application of AI–Digital Technologies
+- C020 (3 items): AI and Society; Identify social impacts of AI; Understanding Social Impacts of AI–Digital Technologies
+- C021 (2 items): Engage with AI 1: Recognise AI’s role and influence in different contexts.; Engagement with AI
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C110 (1 item): Explain how artificial intelligence works

@@ -1,0 +1,25 @@
+SKILL C004b
+name (Thai): การออกแบบ ปรับแต่ง และพัฒนาเครื่องมือ AI
+definition (Thai): ปรับแต่งเครื่องมือ AI ที่มีอยู่ หรือออกแบบและสร้างเครื่องมือหรือระบบ AI อย่างง่ายสำหรับงานเฉพาะ โดยคำนึงถึงข้อมูล อัลกอริทึม และหลักจริยธรรม
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (6)
+- id: AILIT26-018 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Shape AI 3: Design AI systems with attention to how data sources, selection and information flow influence behaviour and outputs.
+  paraphrase: Designs AI systems while considering how the choice, collection and properties of data affect model behaviour, performance and impact.
+- id: SAIL26-016 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Using and Creating AI Tools
+  paraphrase: Uses, adapts and combines AI tools to complete tasks and build basic applications, reflecting on output and following the steps of model development.
+- id: UNESCO-S-008 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Architecture design
+  paraphrase: Configures a scalable, maintainable and reusable AI system architecture across data, algorithm, model and application-interface layers and builds a prototype AI system using datasets, programming tools and computing resources while applying human-centred values and ethical principles.
+- id: UNESCO-S-011 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Creating AI tools
+  paraphrase: Customises existing AI toolkits to create task-based AI tools using knowledge of data and algorithms, applies human-centred and ethical considerations when assessing AI resources and testing own tools, and uses adaptivity, communication and teamwork skills in co-creation.
+- id: UNESCO-T-013 | source: UNESCO-T | audience: educators, including school teachers
+  name: Creating with AI
+  paraphrase: Customises or modifies AI tools, using stronger conceptual knowledge and operational skills, to create inclusive AI-assisted learning environments and address broader educational challenges.
+- id: ZOU25-003 | source: ZOU25 | audience: educators, including school teachers
+  name: Modifying AI-generated digital resources
+  paraphrase: Adapts selected AI-generated resources so that they are accurate, ethical and fit lesson plans, intended learning outcomes and the needs and interests of students.

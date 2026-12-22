@@ -1,0 +1,12 @@
+CLUSTER C139 (1 item)
+
+- id: UNESCO-S-010 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Ethics by design
+  paraphrase: Adopts an ethics-by-design approach across the AI life cycle, assessing whether AI tools comply with ethical regulations and reviewing AI regulations with a multi-stakeholder ethical matrix to inform their adaptation.
+
+NEARBY CLUSTERS (names of their items only)
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C119 (1 item): Comply with international laws and standards related to AI
+- C054 (1 item): involve diverse stakeholders in selection, design, and refinement

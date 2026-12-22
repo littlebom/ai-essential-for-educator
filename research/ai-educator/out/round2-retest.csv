@@ -1,0 +1,9 @@
+retest_id,pair_no,unit_a,unit_b,size_a_when_first_asked,size_b_when_first_asked,shown_first,shown_second,first_answer,retest_answer,answered
+M01,3,C002a,C010b,9,4,C002a,C010b,merge,separate,2026-12-16 dialog 1
+M02,1,C001,C006,17,11,C006,C001,merge,merge,2026-12-16 dialog 1
+M03,6,C001+C006,C007b,28,5,C001+C006,C007b,merge,separate,2026-12-16 dialog 1
+M04,7,C008a,C015,7,5,C015,C008a,merge,merge,2026-12-16 dialog 1
+M05,5,C003a+C004a,C004b,21,3,C003a+C004a,C004b,merge,separate,2026-12-16 dialog 2
+M06,8,C013a,C017,4,4,C017,C013a,merge,merge,2026-12-16 dialog 2
+M07,4,C005,C027,12,2,C005,C027,merge,merge,2026-12-16 dialog 2
+M08,2,C003a,C004a,12,9,C004a,C003a,merge,separate,2026-12-16 dialog 2

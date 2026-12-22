@@ -1,0 +1,301 @@
+cluster_id,size,item_id,framework_id,occupation,name,mean_score_in_cluster,links_at_threshold
+C001,17,DEMATTHEWS26-002,DEMATTHEWS26,4,protect student data and privacy,0.8545,4
+C001,17,DP24-003,DP24,unassigned,Data Privacy & Security,0.8753,7
+C001,17,EDUCAUSE24-010,EDUCAUSE24,core,Responsible Use of AI,0.8800,9
+C001,17,EDUCAUSE24-022,EDUCAUSE24,5,Responsible Use of AI,0.8800,9
+C001,17,EDUCAUSE24-034,EDUCAUSE24,1,Responsible Use of AI,0.8565,6
+C001,17,GAICSTR25-002,GAICSTR25,5,GenAI Ethics (AIE),0.8751,9
+C001,17,IJEM26-002,IJEM26,4,Ethical and responsible leadership,0.8589,6
+C001,17,INSAARD26-005,INSAARD26,6,Safe and Responsible Use,0.8803,9
+C001,17,SAIL26-028,SAIL26,core,Safe and Responsible Use of AI,0.8732,8
+C001,17,TAICS24-004,TAICS24,2,AI ethics (AIE),0.8813,9
+C001,17,TGAIC25-005,TGAIC25,6;2,Risk and ethical awareness of GenAI in education (REA),0.8518,5
+C001,17,UNESCO-CS22-013,UNESCO-CS22,1,Privacy and security,0.8167,1
+C001,17,UNESCO-S-006,UNESCO-S,core,Safe and responsible use,0.8963,12
+C001,17,UNESCO-T-007,UNESCO-T,2,Safe and responsible use,0.8925,13
+C001,17,UZHETH25-008,UZHETH25,5,C-2: Data Protection and Security in the Use of AI,0.8553,3
+C001,17,YOON26-016,YOON26,2,AI–Digital Privacy Protection Competency,0.8560,4
+C001,17,ZOU25-004,ZOU25,2,Managing AI-generated digital resources,0.8628,6
+C002,15,AILIT26-003,AILIT26,core,"Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.",0.8578,6
+C002,15,AILLF26-008,AILLF26,4,critical evaluation competence,0.8600,4
+C002,15,DP24-005,DP24,unassigned,Ethics & Impact,0.8645,3
+C002,15,EDUCAUSE24-004,EDUCAUSE24,core,Critical Evaluation of AI Tools,0.8609,6
+C002,15,EDUCAUSE24-016,EDUCAUSE24,5,Critical Evaluation of AI Tools,0.8567,6
+C002,15,GAILPT26-002,GAILPT26,6,Reflective Verification and Responsibility,0.8741,8
+C002,15,INSAARD26-002,INSAARD26,6,Human Accountability,0.8538,4
+C002,15,MAILSPT26-005,MAILSPT26,6,Critical Evaluation (Evaluate),0.8590,6
+C002,15,SAIL26-021,SAIL26,core,Ethical Issues in AI,0.8485,4
+C002,15,TAICS24-005,TAICS24,2,Human-centred education (HCE),0.8393,1
+C002,15,TEDU-AIL26-003,TEDU-AIL26,5,Evaluation & AI ethics,0.8860,9
+C002,15,TPQIAI-011,TPQIAI,core,Evaluate the results of using AI,0.8697,7
+C002,15,UNESCO-S-005,UNESCO-S,core,Human accountability,0.8435,2
+C002,15,UNESCO-T-006,UNESCO-T,2,Human accountability,0.8546,3
+C002,15,YOON26-004,YOON26,2,Understanding Ethical Practice of AI–Digital Technologies,0.8096,1
+C003,13,AILIT26-010,AILIT26,core,"Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.",0.8359,1
+C003,13,EDUCAUSE24-002,EDUCAUSE24,core,Application of AI Tools,0.8818,7
+C003,13,EDUCAUSE24-014,EDUCAUSE24,5,Application of AI Tools,0.8872,8
+C003,13,GAILPT26-001,GAILPT26,6,Instructional Application and Engagement,0.8780,8
+C003,13,INSAARD26-008,INSAARD26,6,Application Skills,0.8913,8
+C003,13,SAIL26-014,SAIL26,core,Selecting and Applying AI,0.8675,6
+C003,13,TEDU-AIL26-002,TEDU-AIL26,5,AI Application or AI-enhanced teaching,0.8899,8
+C003,13,TPQIAI-016,TPQIAI,core,Apply AI tools to specialised tasks,0.8623,6
+C003,13,UNESCO-S-007,UNESCO-S,core,Application skills,0.8532,4
+C003,13,UNESCO-T-008,UNESCO-T,2,Application skills,0.8779,7
+C003,13,UZHETH25-003,UZHETH25,5,B-1: Using AI to Support Instructional Planning and Preparation,0.8551,3
+C003,13,YOON26-015,YOON26,2,Competency for Conducting Field-Based Research Using AI–Digital Tools,0.8419,1
+C003,13,ZOU25-001,ZOU25,2,Creating AI-generated digital resources,0.8720,5
+C004,12,AILIT26-008,AILIT26,core,Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.,0.8465,4
+C004,12,EDUCAUSE24-026,EDUCAUSE24,1,AI Platforms and Tools,0.8586,3
+C004,12,GAICSTR25-001,GAICSTR25,5,GenAI Knowledge (AIK),0.8672,4
+C004,12,GHAMRAWI25-006,GHAMRAWI25,4,Technological proficiency,0.8535,3
+C004,12,INSAARD26-009,INSAARD26,6,Creating with AI,0.8660,4
+C004,12,SAIL26-016,SAIL26,core,Using and Creating AI Tools,0.8772,6
+C004,12,TAICS24-001,TAICS24,2,AI knowledge (AIK),0.8650,4
+C004,12,TGAIC25-001,TGAIC25,6;2,Technological proficiency of GenAI (TP),0.8524,2
+C004,12,TPQIAI-017,TPQIAI,core,Configure the use of AI tools,0.8371,1
+C004,12,UNESCO-S-011,UNESCO-S,core,Creating AI tools,0.8741,5
+C004,12,UNESCO-T-013,UNESCO-T,2,Creating with AI,0.8715,5
+C004,12,ZOU25-009,ZOU25,2,Accessibility and inclusion,0.8173,1
+C005,12,AILLF26-001,AILLF26,4,Technical Understanding,0.8862,9
+C005,12,EDUCAUSE24-001,EDUCAUSE24,core,Fundamentals of AI,0.8865,8
+C005,12,EDUCAUSE24-013,EDUCAUSE24,5,Fundamentals of AI,0.8867,8
+C005,12,INSAARD26-007,INSAARD26,6,Basic AI Techniques and Applications,0.8946,9
+C005,12,SAIL26-018,SAIL26,core,AI Technologies,0.8775,7
+C005,12,TEDU-AIL26-001,TEDU-AIL26,5,Foundational knowledge of AI,0.8982,10
+C005,12,TPQIAI-001,TPQIAI,core,Identify basic concepts of artificial intelligence,0.8688,3
+C005,12,UNESCO-CS22-015,UNESCO-CS22,1,AI fundamentals,0.8649,2
+C005,12,UNESCO-S-003,UNESCO-S,core,AI foundations,0.8904,9
+C005,12,UNESCO-T-003,UNESCO-T,2,Basic AI techniques and applications,0.8948,9
+C005,12,UZHETH25-001,UZHETH25,5,A-1: Fundamentals of Artificial Intelligence,0.8905,9
+C005,12,YOON26-001,YOON26,2,Understanding Basic Knowledge of AI–Digital Technologies,0.8944,9
+C006,11,AILIT26-011,AILIT26,core,Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.,0.8401,1
+C006,11,EDUCAUSE24-012,EDUCAUSE24,core,Vigilance in AI Application,0.8593,3
+C006,11,EDUCAUSE24-024,EDUCAUSE24,5,Vigilance in AI Application,0.8593,3
+C006,11,INSAARD26-004,INSAARD26,6,Ethical Principles,0.8893,7
+C006,11,MAILSPT26-001,MAILSPT26,6,Ethical Use,0.8571,4
+C006,11,PINGMUANG26-004,PINGMUANG26,6;2,AI Ethical Use,0.8858,7
+C006,11,TPQIAI-010,TPQIAI,core,Comply with ethics and laws related to AI,0.8496,1
+C006,11,UNESCO-S-002,UNESCO-S,core,Embodied ethics,0.8582,3
+C006,11,UNESCO-T-002,UNESCO-T,2,Ethical principles,0.8588,3
+C006,11,UZHETH25-007,UZHETH25,5,C-1: Fundamental Ethical Principles in the Use of AI,0.8637,4
+C006,11,YOON26-017,YOON26,2,AI–Digital Copyright Protection Competency,0.8385,2
+C007,10,AILIT26-013,AILIT26,core,Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.,0.8031,1
+C007,10,AILLF26-003,AILLF26,4,Ethical Sensitivity,0.8496,4
+C007,10,DEMATTHEWS26-014,DEMATTHEWS26,4,"evaluate AI tools for pedagogy, relevance, bias, and data privacy",0.8547,4
+C007,10,EDUCAUSE24-006,EDUCAUSE24,core,Ethical Evaluation,0.8396,2
+C007,10,EDUCAUSE24-018,EDUCAUSE24,5,Ethical Evaluation,0.8396,2
+C007,10,EDUCAUSE24-030,EDUCAUSE24,1,Ethical Evaluation,0.8249,1
+C007,10,SAIL26-026,SAIL26,core,Risks of AI Systems,0.8154,1
+C007,10,TPQIAI-020,TPQIAI,core,Select AI technologies,0.8269,2
+C007,10,YOON26-008,YOON26,2,"AI–Digital Technology Evaluation, Selection, and Development Competency",0.8366,3
+C007,10,ZOU25-002,ZOU25,2,Selecting AI-generated digital resources,0.8425,2
+C008,10,DEMATTHEWS26-016,DEMATTHEWS26,4,promote student-centered learning leveraging adaptive and generative AI,0.8554,2
+C008,10,EDUCAUSE24-036,EDUCAUSE24,1,Promoting Positive AI Use,0.8251,1
+C008,10,GHAMRAWI25-011,GHAMRAWI25,4,Championing GAI benefits,0.8420,2
+C008,10,INSAARD26-011,INSAARD26,6,AI–Pedagogy Integration,0.8724,4
+C008,10,PINGMUANG26-003,PINGMUANG26,6;2,AI Pedagogy,0.8665,4
+C008,10,TAICS24-002,TAICS24,2,AI pedagogy (AIP),0.8666,4
+C008,10,TGAIC25-002,TGAIC25,6;2,Pedagogical compatibility of GenAI in teaching (PC),0.8488,3
+C008,10,UNESCO-T-009,UNESCO-T,2,AI–pedagogy integration,0.8696,5
+C008,10,UZHETH25-005,UZHETH25,5,B-3: Promoting Engagement and Active Learning with AI,0.8533,2
+C008,10,ZOU25-011,ZOU25,2,Actively engaging learners,0.8546,1
+C009,7,AILIT26-019,AILIT26,core,Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.,0.8309,1
+C009,7,DEMATTHEWS26-001,DEMATTHEWS26,4,Audit tools for bias and fairness,0.8244,1
+C009,7,INSAARD26-003,INSAARD26,6,Social Responsibility,0.8651,3
+C009,7,SAIL26-025,SAIL26,core,AI and Equity,0.8602,2
+C009,7,TPQIAI-022,TPQIAI,core,Evaluate fairness and bias of AI models,0.8397,2
+C009,7,UNESCO-S-009,UNESCO-S,core,AI society citizenship,0.8498,2
+C009,7,UNESCO-T-011,UNESCO-T,2,Social responsibility,0.8728,3
+C010,7,EDUCAUSE24-005,EDUCAUSE24,core,Assessment of AI Impact,0.8419,1
+C010,7,EDUCAUSE24-017,EDUCAUSE24,5,Assessment of AI Impact,0.8426,1
+C010,7,INSAARD26-001,INSAARD26,6,Human Agency,0.8658,3
+C010,7,PINGMUANG26-001,PINGMUANG26,6;2,AI Recognition,0.8680,4
+C010,7,SAIL26-011,SAIL26,core,AI Transparency,0.8404,1
+C010,7,UNESCO-S-001,UNESCO-S,core,Human agency,0.8582,2
+C010,7,UNESCO-T-001,UNESCO-T,2,Human agency,0.8638,2
+C011,7,GAICSTR25-005,GAICSTR25,5,GenAI for Assessment (GAS),0.8515,1
+C011,7,INSAARD26-012,INSAARD26,6,AI-Enhanced Pedagogical Transformation,0.8494,1
+C011,7,TAICS24-003,TAICS24,2,AI assessment (AIA),0.8746,3
+C011,7,UNESCO-T-014,UNESCO-T,2,AI-enhanced pedagogical innovation,0.8727,3
+C011,7,UZHETH25-006,UZHETH25,5,B-4: Applying AI in Assessment,0.8825,4
+C011,7,YOON26-007,YOON26,2,AI–Digital-Based Designing Evaluation Competency,0.8726,2
+C011,7,ZOU25-007,ZOU25,2,Designing and implementing AI-enhanced assessment,0.8804,4
+C012,5,DEMATTHEWS26-007,DEMATTHEWS26,4,establish clear policies on academic and professional integrity,0.8430,1
+C012,5,EDUCAUSE24-023,EDUCAUSE24,5,Development of Course AI Policies,0.8668,2
+C012,5,INSAARD26-006,INSAARD26,6,Co-creating Ethical Rules,0.8954,3
+C012,5,TPQIAI-025,TPQIAI,core,"Advise on compliance with AI ethics, laws and standards within the organisation",0.8484,1
+C012,5,UNESCO-T-012,UNESCO-T,2,Co-creating ethical rules,0.8828,1
+C013,5,DEMATTHEWS26-020,DEMATTHEWS26,4,leverage AI-powered coaching/PD to personalize capacity building,0.8421,1
+C013,5,EDUCAUSE24-021,EDUCAUSE24,5,Course Design and Development,0.8485,1
+C013,5,INSAARD26-015,INSAARD26,6,AI to Support Professional Transformation,0.8607,1
+C013,5,TAICS24-006,TAICS24,2,Professional engagement (PEN),0.8527,1
+C013,5,UNESCO-T-015,UNESCO-T,2,AI to support professional development,0.8847,4
+C014,5,EDUCAUSE24-007,EDUCAUSE24,core,Integration into Learning,0.8509,1
+C014,5,GHAMRAWI25-017,GHAMRAWI25,4,Differentiating professional development,0.8540,1
+C014,5,UZHETH25-004,UZHETH25,5,B-2: Personalization and Differentiation through AI,0.8818,2
+C014,5,YOON26-006,YOON26,2,AI–Digital-Based Personalized Learning Design Competency,0.8669,2
+C014,5,ZOU25-010,ZOU25,2,Differentiation and personalisation,0.8930,4
+C015,5,EDUCAUSE24-019,EDUCAUSE24,5,Integration into Teaching,0.8893,3
+C015,5,INSAARD26-010,INSAARD26,6,AI-Assisted Teaching,0.8941,4
+C015,5,UNESCO-T-004,UNESCO-T,2,AI-assisted teaching,0.8925,4
+C015,5,YOON26-009,YOON26,2,Competency in Utilizing AI–Digital-Based Teaching and Learning Media,0.8782,3
+C015,5,ZOU25-005,ZOU25,2,Teaching with AI tools,0.8988,4
+C016,4,DP24-002,DP24,unassigned,Data Analysis & Inference,0.8683,1
+C016,4,IJEM26-001,IJEM26,4,AI literacy and data competence,0.8986,3
+C016,4,UNESCO-CS22-010,UNESCO-CS22,1,Digital literacy,0.8748,1
+C016,4,YOON26-011,YOON26,2,AI–Digital Communication and Data Utilization Competency,0.8693,1
+C017,4,GAICSTR25-008,GAICSTR25,5,GenAI and Professional Development (GPD),0.9048,3
+C017,4,INSAARD26-013,INSAARD26,6,AI Enabling Lifelong Professional Learning,0.9000,2
+C017,4,TGAIC25-004,TGAIC25,6;2,GenAI-related professional development and communication (GPD),0.8882,1
+C017,4,UNESCO-T-005,UNESCO-T,2,Enabling lifelong professional learning,0.8932,2
+C018,3,DEMATTHEWS26-019,DEMATTHEWS26,4,foster collaborative learning that encourages experimentation and reflection,0.8600,1
+C018,3,EDUCAUSE24-032,EDUCAUSE24,1,Support for Academic AI Initiatives,0.8532,1
+C018,3,GHAMRAWI25-016,GHAMRAWI25,4,Cultivating experimentation and exploration,0.8872,2
+C019,3,EDUCAUSE24-008,EDUCAUSE24,core,Research Enhancement,0.8964,1
+C019,3,EDUCAUSE24-020,EDUCAUSE24,5,Research Enhancement,0.9183,1
+C019,3,SAIL26-013,SAIL26,core,AI in Research,0.9074,2
+C020,3,SAIL26-020,SAIL26,core,AI and Society,0.8773,1
+C020,3,TPQIAI-009,TPQIAI,core,Identify social impacts of AI,0.8906,2
+C020,3,YOON26-002,YOON26,2,Understanding Social Impacts of AI–Digital Technologies,0.8874,1
+C021,2,AILIT26-001,AILIT26,core,Engage with AI 1: Recognise AI’s role and influence in different contexts.,0.9016,1
+C021,2,SAIL26-002,SAIL26,core,Engagement with AI,0.9016,1
+C022,2,AILIT26-006,AILIT26,core,Engage with AI 6: Explain how AI could be used to amplify societal biases.,0.8750,1
+C022,2,SAIL26-023,SAIL26,core,AI Bias,0.8750,1
+C023,2,AILIT26-012,AILIT26,core,Manage AI 1: Decide whether to use AI systems based on the nature of the task.,0.8966,1
+C023,2,SAIL26-010,SAIL26,core,Critical Application of AI,0.8966,1
+C024,2,DEMATTHEWS26-010,DEMATTHEWS26,4,"continuously engage stakeholders in co-design, evaluation, and policy refinement",0.8778,1
+C024,2,GHAMRAWI25-020,GHAMRAWI25,4,Stakeholder engagement and feedback mechanisms,0.8778,1
+C025,2,DEMATTHEWS26-011,DEMATTHEWS26,4,"foster a culture of innovation, experimentation, and continuous improvement",0.9219,1
+C025,2,GHAMRAWI25-003,GHAMRAWI25,4,Fostering a culture of innovation,0.9219,1
+C026,2,DEMATTHEWS26-021,DEMATTHEWS26,4,identify and leverage external partners to support PD,0.8894,1
+C026,2,GHAMRAWI25-022,GHAMRAWI25,4,Facilitating partnerships,0.8894,1
+C027,2,EDUCAUSE24-025,EDUCAUSE24,1,Fundamentals of Generative AI,0.9021,1
+C027,2,PINGMUANG26-002,PINGMUANG26,6;2,AI Fundamental Comprehension,0.9021,1
+C028,2,GAICSTR25-009,GAICSTR25,5,GenAI and its knowledge (GKG),0.8959,1
+C028,2,GHAMRAWI25-024,GHAMRAWI25,4,Participation in virtual communities of practice,0.8959,1
+C029,2,INSAARD26-014,INSAARD26,6,AI to Enhance Organizational Learning,0.9449,1
+C029,2,UNESCO-T-010,UNESCO-T,2,AI to enhance organizational learning,0.9449,1
+C030,2,SAIL26-007,SAIL26,core,Types of AI,0.8858,1
+C030,2,TPQIAI-002,TPQIAI,core,Classify types of artificial intelligence,0.8858,1
+C031,2,SAIL26-008,SAIL26,core,AI and Data,0.9127,1
+C031,2,TPQIAI-005,TPQIAI,core,Explain the importance of data for AI processing,0.9127,1
+C032,2,SAIL26-015,SAIL26,core,Goal-based AI Application and Development,0.8956,1
+C032,2,UZHETH25-002,UZHETH25,5,A-2: Application Domains of AI,0.8956,1
+C033,2,SAIL26-024,SAIL26,core,AI Policy,0.8796,1
+C033,2,TPQIAI-024,TPQIAI,core,Identify AI-related policies for organisational use,0.8796,1
+C034,2,SAIL26-027,SAIL26,core,Mitigating the Risks of AI,0.8779,1
+C034,2,TPQIAI-018,TPQIAI,core,Comply with the AI governance framework for risk management,0.8779,1
+C035,2,UNESCO-CS22-007,UNESCO-CS22,1,Problem identification and solutions,0.8826,1
+C035,2,YOON26-010,YOON26,2,AI–Digital Technical Problem Diagnosis Competency,0.8826,1
+C036,2,YOON26-013,YOON26,2,Competency in Providing Feedback Using Data,0.9077,1
+C036,2,ZOU25-008,ZOU25,2,Analysing evidence and providing feedback with AI assistance,0.9077,1
+C037,1,AILIT26-002,AILIT26,core,Engage with AI 2: Describe how AI systems perform tasks using language that addresses and clarifies common misconceptions.,,0
+C038,1,AILIT26-004,AILIT26,core,Engage with AI 4: Examine how predictive AI systems provide recommendations that can inform or limit perspectives.,,0
+C039,1,AILIT26-005,AILIT26,core,Engage with AI 5: Compare how AI systems consume energy and natural resources.,,0
+C040,1,AILIT26-007,AILIT26,core,Engage with AI 7: Analyse how well the use of an AI system aligns with ethical principles and human values.,,0
+C041,1,AILIT26-009,AILIT26,core,"Create with AI 2: Visualise, prototype and combine ideas using different types of AI systems.",,0
+C042,1,AILIT26-014,AILIT26,core,Manage AI 3: Decompose a problem to determine when and how AI systems should be used to automate or augment tasks.,,0
+C043,1,AILIT26-015,AILIT26,core,Manage AI 4: Monitor and evaluate AI use throughout a problem-solving process.,,0
+C044,1,AILIT26-016,AILIT26,core,"Shape AI 1: Investigate how an AI system is intended to work, whom it is designed for and what its limitations are.",,0
+C045,1,AILIT26-017,AILIT26,core,"Shape AI 2: Evaluate AI systems using defined criteria, expected outcomes, test cases and user feedback.",,0
+C046,1,AILIT26-018,AILIT26,core,"Shape AI 3: Design AI systems with attention to how data sources, selection and information flow influence behaviour and outputs.",,0
+C047,1,AILLF26-002,AILLF26,4,Strategic Awareness,,0
+C048,1,AILLF26-004,AILLF26,4,Applied Competence,,0
+C049,1,AILLF26-007,AILLF26,4,interpretation competence,,0
+C050,1,AILLF26-009,AILLF26,4,integration competence,,0
+C051,1,AILLF26-010,AILLF26,4,communication competence,,0
+C052,1,DEMATTHEWS26-003,DEMATTHEWS26,4,Confer with district IT about acceptable use policies,,0
+C053,1,DEMATTHEWS26-004,DEMATTHEWS26,4,ensure transparency in AI decision-making models,,0
+C054,1,DEMATTHEWS26-005,DEMATTHEWS26,4,"involve diverse stakeholders in selection, design, and refinement",,0
+C055,1,DEMATTHEWS26-006,DEMATTHEWS26,4,promote inclusive practices for historically marginalized groups,,0
+C056,1,DEMATTHEWS26-008,DEMATTHEWS26,4,"Co-develop a shared AI vision aligned with school, district, and community values",,0
+C057,1,DEMATTHEWS26-009,DEMATTHEWS26,4,create strategic plans that align AI tools with improvement strategies,,0
+C058,1,DEMATTHEWS26-012,DEMATTHEWS26,4,"monitor and adapt AI usage based on feedback, evolving needs, and new innovations",,0
+C059,1,DEMATTHEWS26-013,DEMATTHEWS26,4,"Align AI-supported platforms/practices to state, district, and school goals",,0
+C060,1,DEMATTHEWS26-015,DEMATTHEWS26,4,provide PD and coaching on ethical and instructionally effective AI use,,0
+C061,1,DEMATTHEWS26-017,DEMATTHEWS26,4,"Model ongoing learning about AI tools, practices, and ethics",,0
+C062,1,DEMATTHEWS26-018,DEMATTHEWS26,4,"provide targeted training in ethical AI, data literacy, and instructional applications",,0
+C063,1,DEMATTHEWS26-022,DEMATTHEWS26,4,Use AI to monitor KPIs in strategic plans and data systems,,0
+C064,1,DEMATTHEWS26-023,DEMATTHEWS26,4,apply human judgment to AI-generated analyses and insights,,0
+C065,1,DEMATTHEWS26-024,DEMATTHEWS26,4,"align data use with state, district, school, and community values",,0
+C066,1,DEMATTHEWS26-025,DEMATTHEWS26,4,invite stakeholders into data-informed decision processes,,0
+C067,1,DEMATTHEWS26-026,DEMATTHEWS26,4,"Automate routine tasks (scheduling, attendance, basic communications)",,0
+C068,1,DEMATTHEWS26-027,DEMATTHEWS26,4,"use AI for compliance tracking, budgeting, and resource allocation",,0
+C069,1,DEMATTHEWS26-028,DEMATTHEWS26,4,monitor AI tools for accuracy and fairness,,0
+C070,1,DEMATTHEWS26-029,DEMATTHEWS26,4,align operational tools with school improvement goals and district priorities,,0
+C071,1,DP24-001,DP24,unassigned,"Algorithmic Thinking, Abstraction & Decomposition",,0
+C072,1,DP24-004,DP24,unassigned,Digital Communication & Expression,,0
+C073,1,DP24-006,DP24,unassigned,Information & Mis/Disinformation,,0
+C074,1,EDUCAUSE24-011,EDUCAUSE24,core,Development of Personal AI Policies,,0
+C075,1,EDUCAUSE24-028,EDUCAUSE24,1,Critical Assessment of AI Tools,,0
+C076,1,EDUCAUSE24-029,EDUCAUSE24,1,Impact Analysis,,0
+C077,1,EDUCAUSE24-031,EDUCAUSE24,1,Integration into Administrative Processes,,0
+C078,1,EDUCAUSE24-033,EDUCAUSE24,1,Policy and Guideline Development,,0
+C079,1,EDUCAUSE24-035,EDUCAUSE24,1,Addressing AI Challenges,,0
+C080,1,GAICSTR25-003,GAICSTR25,5,GenAI for Student Interaction (GSI),,0
+C081,1,GAICSTR25-004,GAICSTR25,5,GenAI for Learning Design (GLD),,0
+C082,1,GAICSTR25-006,GAICSTR25,5,GenAI for Research Design (GRD),,0
+C083,1,GAICSTR25-007,GAICSTR25,5,GenAI for Data Analysis (GDA),,0
+C084,1,GHAMRAWI25-001,GHAMRAWI25,4,Visionary thinking,,0
+C085,1,GHAMRAWI25-002,GHAMRAWI25,4,Adaptability and flexibility,,0
+C086,1,GHAMRAWI25-004,GHAMRAWI25,4,Starting small and scaling up,,0
+C087,1,GHAMRAWI25-008,GHAMRAWI25,4,Focus on core educational values,,0
+C088,1,GHAMRAWI25-009,GHAMRAWI25,4,Pilot-testing and small-scale trials,,0
+C089,1,GHAMRAWI25-014,GHAMRAWI25,4,Communicating success and celebrating it,,0
+C090,1,GHAMRAWI25-015,GHAMRAWI25,4,Engaging stakeholders early,,0
+C091,1,GHAMRAWI25-019,GHAMRAWI25,4,Participation in virtual communities of practice,,0
+C092,1,GHAMRAWI25-021,GHAMRAWI25,4,Collaboration and communication,,0
+C093,1,GHAMRAWI25-025,GHAMRAWI25,4,Engaging stakeholders early,,0
+C094,1,IJEM26-003,IJEM26,4,Human-AI leadership symbiosis,,0
+C095,1,MAILSPT26-002,MAILSPT26,6,Metacognitive Monitoring (Monitor),,0
+C096,1,MAILSPT26-003,MAILSPT26,6,Motivational Regulation (Motivate),,0
+C097,1,MAILSPT26-004,MAILSPT26,6,Behavioral Regulation (Regulate),,0
+C098,1,SAIL26-001,SAIL26,core,"People, Organisations, and AI",,0
+C099,1,SAIL26-003,SAIL26,core,AI as a Technology,,0
+C100,1,SAIL26-004,SAIL26,core,AI in Context,,0
+C101,1,SAIL26-005,SAIL26,core,Indigenous Perspectives on AI,,0
+C102,1,SAIL26-006,SAIL26,core,AI Terms and Features,,0
+C103,1,SAIL26-009,SAIL26,core,Understanding AI in Use,,0
+C104,1,SAIL26-012,SAIL26,core,Associated Literacies and Learning,,0
+C105,1,SAIL26-017,SAIL26,core,AI in Projects,,0
+C106,1,SAIL26-019,SAIL26,core,Data in AI Applications,,0
+C107,1,SAIL26-022,SAIL26,core,AI and Culture,,0
+C108,1,SAIL26-029,SAIL26,core,AI and Cultural Diversity,,0
+C109,1,TGAIC25-003,TGAIC25,6;2,Preparing students with effective practices of GenAI (PS),,0
+C110,1,TPQIAI-003,TPQIAI,core,Explain how artificial intelligence works,,0
+C111,1,TPQIAI-004,TPQIAI,core,Explain the AI technology landscape,,0
+C112,1,TPQIAI-006,TPQIAI,core,Prompt generative AI,,0
+C113,1,TPQIAI-007,TPQIAI,core,Identify limitations of AI,,0
+C114,1,TPQIAI-008,TPQIAI,core,Identify situations where AI may malfunction,,0
+C115,1,TPQIAI-012,TPQIAI,core,Use AI to support word processing work,,0
+C116,1,TPQIAI-013,TPQIAI,core,Use AI to support spreadsheet work,,0
+C117,1,TPQIAI-014,TPQIAI,core,Use AI to support presentation work,,0
+C118,1,TPQIAI-015,TPQIAI,core,Use AI to support information search,,0
+C119,1,TPQIAI-019,TPQIAI,core,Comply with international laws and standards related to AI,,0
+C120,1,TPQIAI-021,TPQIAI,core,Explain how machine learning works,,0
+C121,1,TPQIAI-023,TPQIAI,core,Evaluate the cost-effectiveness of adopting AI in an organisation,,0
+C122,1,UNESCO-CS22-001,UNESCO-CS22,1,Trust,,0
+C123,1,UNESCO-CS22-002,UNESCO-CS22,1,Creativity,,0
+C124,1,UNESCO-CS22-003,UNESCO-CS22,1,Adaptability,,0
+C125,1,UNESCO-CS22-004,UNESCO-CS22,1,Curiosity,,0
+C126,1,UNESCO-CS22-005,UNESCO-CS22,1,Experimentation,,0
+C127,1,UNESCO-CS22-006,UNESCO-CS22,1,Systems thinking,,0
+C128,1,UNESCO-CS22-008,UNESCO-CS22,1,Strategic foresight,,0
+C129,1,UNESCO-CS22-009,UNESCO-CS22,1,Agile strategy,,0
+C130,1,UNESCO-CS22-011,UNESCO-CS22,1,Data-driven decision-making,,0
+C131,1,UNESCO-CS22-012,UNESCO-CS22,1,Open data and open government,,0
+C132,1,UNESCO-CS22-014,UNESCO-CS22,1,"Legal, regulatory and ethical frameworks",,0
+C133,1,UNESCO-CS22-016,UNESCO-CS22,1,People-centricity,,0
+C134,1,UNESCO-CS22-017,UNESCO-CS22,1,Iteration,,0
+C135,1,UNESCO-CS22-018,UNESCO-CS22,1,Agile execution,,0
+C136,1,UNESCO-CS22-019,UNESCO-CS22,1,Digital leadership,,0
+C137,1,UNESCO-S-004,UNESCO-S,core,Problem scoping,,0
+C138,1,UNESCO-S-008,UNESCO-S,core,Architecture design,,0
+C139,1,UNESCO-S-010,UNESCO-S,core,Ethics by design,,0
+C140,1,UNESCO-S-012,UNESCO-S,core,Iteration and feedback,,0
+C141,1,YOON26-003,YOON26,2,Understanding Educational Application of AI–Digital Technologies,,0
+C142,1,YOON26-005,YOON26,2,Curriculum Reconstruction Using AI–Digital Teaching Practices,,0
+C143,1,YOON26-012,YOON26,2,Competency in the Analysis and Use of Evaluation Data,,0
+C144,1,YOON26-014,YOON26,2,AI–Digital-Based Instructional Reflection Competency,,0
+C145,1,ZOU25-003,ZOU25,2,Modifying AI-generated digital resources,,0
+C146,1,ZOU25-006,ZOU25,2,Mentoring with an AI facilitator,,0

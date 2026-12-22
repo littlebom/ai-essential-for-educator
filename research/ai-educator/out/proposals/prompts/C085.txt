@@ -1,0 +1,12 @@
+CLUSTER C085 (1 item)
+
+- id: GHAMRAWI25-002 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Adaptability and flexibility
+  paraphrase: Adjusts strategies to changing circumstances so that generative AI initiatives fit into the school's existing frameworks.
+
+NEARBY CLUSTERS (names of their items only)
+- C124 (1 item): Adaptability
+- C129 (1 item): Agile strategy
+- C145 (1 item): Modifying AI-generated digital resources
+- C058 (1 item): monitor and adapt AI usage based on feedback, evolving needs, and new innovations
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)

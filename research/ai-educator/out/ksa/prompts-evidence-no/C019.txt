@@ -1,0 +1,22 @@
+SKILL C019
+name (Thai): การใช้ AI เพื่อการวิจัย
+definition (Thai): ใช้เครื่องมือ AI สนับสนุนงานวิจัย ตั้งแต่การกำหนดหัวข้อและออกแบบการวิจัย การทบทวนวรรณกรรม จนถึงการวิเคราะห์ข้อมูลและตีความผล
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (5)
+- id: EDUCAUSE24-008 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Research Enhancement
+  paraphrase: Uses AI tools to strengthen research work such as data analysis, literature review and generating insights.
+- id: EDUCAUSE24-020 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Research Enhancement
+  paraphrase: Uses AI tools in own research for data analysis, literature review and generating insights.
+- id: GAICSTR25-006 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Research Design (GRD)
+  paraphrase: Uses generative AI to formulate research topics, plan research, choose appropriate research methods, and adjust the research design in response to its feedback.
+- id: GAICSTR25-007 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Data Analysis (GDA)
+  paraphrase: Uses generative AI tools to analyse qualitative and quantitative research data, interpret results, and optimise the data analysis process.
+- id: SAIL26-013 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI in Research
+  paraphrase: Uses AI to support research tasks, discusses AI research findings, and keeps learning new AI concepts and tools independently.

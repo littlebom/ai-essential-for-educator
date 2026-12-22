@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C104",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "0111845b660b26bbc145a533fb4048b669a57906c6712d8e71f282915ecc971f",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:41+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 957,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 1728,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 957
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 138
+     }
+    ],
+    "thoughtsTokenCount": 633,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การเชื่อมโยงความรอบรู้ด้าน AI กับทักษะดิจิทัล\", \"name_en\": \"Integrated AI and Digital Literacies\", \"definition_th\": \"สามารถเชื่อมโยงความรอบรู้ด้าน AI เข้ากับความรอบรู้ด้านดิจิทัล การคิดเชิงคำนวณ และข้อมูล โดยคำนึงถึงความไม่เท่าเทียมในการเข้าถึงเทคโนโลยีและการเรียนรู้\", \"definition_en\": \"Connects AI literacy with digital, computational, and data literacies while recognizing and addressing unequal access to technology and learning.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การเชื่อมโยงความรอบรู้ด้าน AI กับทักษะดิจิทัล",
+    "name_en": "Integrated AI and Digital Literacies",
+    "definition_th": "สามารถเชื่อมโยงความรอบรู้ด้าน AI เข้ากับความรอบรู้ด้านดิจิทัล การคิดเชิงคำนวณ และข้อมูล โดยคำนึงถึงความไม่เท่าเทียมในการเข้าถึงเทคโนโลยีและการเรียนรู้",
+    "definition_en": "Connects AI literacy with digital, computational, and data literacies while recognizing and addressing unequal access to technology and learning.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+CLUSTER C128 (1 item)
+
+- id: UNESCO-CS22-008 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Strategic foresight
+  paraphrase: Spots patterns and trends and thinks in the big picture to anticipate change, including future developments in AI, and uses foresight tools to inform strategy and decisions.
+
+NEARBY CLUSTERS (names of their items only)
+- C084 (1 item): Visionary thinking
+- C047 (1 item): Strategic Awareness
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)

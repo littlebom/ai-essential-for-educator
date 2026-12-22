@@ -1,0 +1,12 @@
+CLUSTER C044 (1 item)
+
+- id: AILIT26-016 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Shape AI 1: Investigate how an AI system is intended to work, whom it is designed for and what its limitations are.
+  paraphrase: Examines an AI system's purpose, intended users, constraints and likely impacts to assess its strengths and limitations.
+
+NEARBY CLUSTERS (names of their items only)
+- C105 (1 item): AI in Projects
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C030 (2 items): Types of AI; Classify types of artificial intelligence
+- C137 (1 item): Problem scoping

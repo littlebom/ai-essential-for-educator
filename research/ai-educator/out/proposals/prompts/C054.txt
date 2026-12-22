@@ -1,0 +1,12 @@
+CLUSTER C054 (1 item)
+
+- id: DEMATTHEWS26-005 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: involve diverse stakeholders in selection, design, and refinement
+  paraphrase: Involves diverse stakeholders in selecting, designing and refining AI tools.
+
+NEARBY CLUSTERS (names of their items only)
+- C090 (1 item): Engaging stakeholders early
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C093 (1 item): Engaging stakeholders early
+- C139 (1 item): Ethics by design
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)

@@ -1,0 +1,4 @@
+framework_id,level,stated,stated_where,extracted,explanation
+INSAARD26,dimensions,5,"p. 2 Introduction (""5 ด้าน 15 องค์ประกอบ 45 ตัวบ่งชี้""); p. 4 research instrument; pp. 5-7 Table 1",5,"The 5 dimensions are carried in parent_path, not as item rows."
+INSAARD26,items,15,"p. 2 Introduction, p. 3 and p. 4 (""15 องค์ประกอบ""); pp. 5-7 Table 1 (3 component headings per dimension)",15,Rules L1 and L2 give the same result here: items = the 15 components (lowest named level; the source calls them องค์ประกอบ); the 5 dimensions are parent_path.
+INSAARD26,evidence,45,"p. 2 Introduction, p. 3 and p. 4 (""45 ตัวบ่งชี้ รวม 45 ข้อ""); pp. 5-7 Table 1 (indicators 1.1-5.9)",45,"Evidence = the 45 indicators (the 45 statements of the rating-scale questionnaire), 3 per component, 9 per dimension."

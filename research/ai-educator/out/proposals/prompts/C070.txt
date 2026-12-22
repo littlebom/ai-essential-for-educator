@@ -1,0 +1,12 @@
+CLUSTER C070 (1 item)
+
+- id: DEMATTHEWS26-029 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: align operational tools with school improvement goals and district priorities
+  paraphrase: Aligns operational AI tools with school improvement goals, district priorities and data privacy standards.
+
+NEARBY CLUSTERS (names of their items only)
+- C087 (1 item): Focus on core educational values
+- C093 (1 item): Engaging stakeholders early
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)

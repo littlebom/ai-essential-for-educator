@@ -1,0 +1,12 @@
+CLUSTER C121 (1 item)
+
+- id: TPQIAI-023 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Evaluate the cost-effectiveness of adopting AI in an organisation [original name: 70082 ประเมินความคุ้มค่าของการนำปัญญาประดิษฐ์มาใช้ในองค์กร]
+  paraphrase: Assesses whether adopting AI is worthwhile for an organisation in terms of technology, people and finance, and summarises the result.
+
+NEARBY CLUSTERS (names of their items only)
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C047 (1 item): Strategic Awareness
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C076 (1 item): Impact Analysis
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)

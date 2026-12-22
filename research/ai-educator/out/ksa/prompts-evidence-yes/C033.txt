@@ -1,0 +1,13 @@
+SKILL C033
+name (Thai): ความเข้าใจนโยบายและธรรมาภิบาลด้าน AI
+definition (Thai): เข้าใจว่า AI ต้องมีการกำกับดูแล และระบุนโยบายและข้อกำหนดด้าน AI ที่เกี่ยวข้องกับองค์กรของตน เช่น การใช้ที่ยอมรับได้ ความปลอดภัย และความรับผิดชอบ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: SAIL26-024 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Policy
+  paraphrase: Understands that AI needs governance and oversight, describes existing AI policies and regulations, and discusses the effect of AI on governance using a principles-based approach.
+- id: TPQIAI-024 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify AI-related policies for organisational use [original name: 70091 ระบุนโยบายที่เกี่ยวข้องกับปัญญาประดิษฐ์สำหรับการใช้งานในองค์กร]
+  paraphrase: Identifies organisational AI policies covering acceptable use, security and safety, and accountability.

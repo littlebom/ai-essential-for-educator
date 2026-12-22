@@ -1,0 +1,75 @@
+{
+ "cluster_id": "C002",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "b4e5b941890a84ae2d6062cf4e3c1a066b4300ad1fcd8b75bcf230be0189ce15",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:17:44+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 2055,
+    "candidatesTokenCount": 510,
+    "totalTokenCount": 4895,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2055
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 510
+     }
+    ],
+    "thoughtsTokenCount": 2330,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประเมินผลลัพธ์จาก AI อย่างมีวิจารณญาณและความรับผิดชอบของมนุษย์\",\n  \"name_en\": \"Critical Evaluation and Human Accountability\",\n  \"definition_th\": \"ประเมินเครื่องมือและผลลัพธ์จาก AI อย่างมีวิจารณญาณทั้งด้านความถูกต้อง ความน่าเชื่อถือ อคติ และข้อจำกัดก่อนนำไปใช้ พร้อมทั้งยึดมั่นในความรับผิดชอบของมนุษย์และพิจารณาผลกระทบทางจริยธรรม กฎหมาย และสังคม\",\n  \"definition_en\": \"Critically evaluates AI tools and outputs for accuracy, reliability, bias, and limitations before use, while upholding human accountability and assessing ethical, legal, and societal impacts.\",\n  \"coherent\": false,\n  \"split\": [\n    {\n      \"item_ids\": [\n        \"AILIT26-003\",\n        \"AILLF26-008\",\n        \"EDUCAUSE24-004\",\n        \"EDUCAUSE24-016\",\n        \"GAILPT26-002\",\n        \"INSAARD26-002\",\n        \"MAILSPT26-005\",\n        \"TEDU-AIL26-003\",\n        \"TPQIAI-011\"\n      ],\n      \"reason_th\": \"มุ่งเน้นการตรวจสอบและประเมินความถูกต้อง ความน่าเชื่อถือ แหล่งที่มา ข้อจำกัด และอคติของผลลัพธ์หรือเครื่องมือ AI ก่อนนำไปใช้\"\n    },\n    {\n      \"item_ids\": [\n        \"DP24-005\",\n        \"SAIL26-021\",\n        \"TAICS24-005\",\n        \"UNESCO-S-005\",\n        \"UNESCO-T-006\",\n        \"YOON26-004\"\n      ],\n      \"reason_th\": \"มุ่งเน้นความรับผิดชอบของมนุษย์ต่อการใช้และการตัดสินใจด้วย AI รวมถึงการประเมินและจัดการประเด็นทางจริยธรรม ความเป็นธรรม ความโปร่งใส และผลกระทบต่อสังคม\"\n    }\n  ],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การประเมินผลลัพธ์จาก AI อย่างมีวิจารณญาณและความรับผิดชอบของมนุษย์",
+    "name_en": "Critical Evaluation and Human Accountability",
+    "definition_th": "ประเมินเครื่องมือและผลลัพธ์จาก AI อย่างมีวิจารณญาณทั้งด้านความถูกต้อง ความน่าเชื่อถือ อคติ และข้อจำกัดก่อนนำไปใช้ พร้อมทั้งยึดมั่นในความรับผิดชอบของมนุษย์และพิจารณาผลกระทบทางจริยธรรม กฎหมาย และสังคม",
+    "definition_en": "Critically evaluates AI tools and outputs for accuracy, reliability, bias, and limitations before use, while upholding human accountability and assessing ethical, legal, and societal impacts.",
+    "coherent": false,
+    "split": [
+     {
+      "item_ids": [
+       "AILIT26-003",
+       "AILLF26-008",
+       "EDUCAUSE24-004",
+       "EDUCAUSE24-016",
+       "GAILPT26-002",
+       "INSAARD26-002",
+       "MAILSPT26-005",
+       "TEDU-AIL26-003",
+       "TPQIAI-011"
+      ],
+      "reason_th": "มุ่งเน้นการตรวจสอบและประเมินความถูกต้อง ความน่าเชื่อถือ แหล่งที่มา ข้อจำกัด และอคติของผลลัพธ์หรือเครื่องมือ AI ก่อนนำไปใช้"
+     },
+     {
+      "item_ids": [
+       "DP24-005",
+       "SAIL26-021",
+       "TAICS24-005",
+       "UNESCO-S-005",
+       "UNESCO-T-006",
+       "YOON26-004"
+      ],
+      "reason_th": "มุ่งเน้นความรับผิดชอบของมนุษย์ต่อการใช้และการตัดสินใจด้วย AI รวมถึงการประเมินและจัดการประเด็นทางจริยธรรม ความเป็นธรรม ความโปร่งใส และผลกระทบต่อสังคม"
+     }
+    ],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

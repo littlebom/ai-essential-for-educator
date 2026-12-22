@@ -1,0 +1,8 @@
+framework_id,level,stated,stated_where,extracted,explanation
+SAIL26,domains,3,"Section 5.2, p. 14",3,In parent_path.
+SAIL26,categories,6,"Section 5.2, p. 14",6,In parent_path.
+SAIL26,levels,4,"pp. 13-14 (""four (three plus one)"")",0,"Levels are not stored as rows: rule L4, the level statements are not kept."
+SAIL26,key ideas,,"Figure 3, p. 16 (numbered 1-29; no total printed)",29,
+SAIL26,items,,,29,"Rule L4: item = key idea, the lowest named unit. A first extraction took the 116 level statements as items (rule L1); it was withdrawn on 2026-12-15 when the PDF metadata was found to carry CC BY-NC-ND 4.0 against the repository record CC BY-NC 4.0."
+SAIL26,evidence,,,0,Rule L4: no evidence rows.
+SAIL26,competency statements,,"Appendix A, pp. 27-35 (no total printed)",0,"116 counted (29 key ideas x 4 levels: 87 within AI literacy, 29 at AI++); not stored (rule L4)."

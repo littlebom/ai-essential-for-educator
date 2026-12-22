@@ -1,0 +1,137 @@
+{
+ "unit": "C020",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "3d2f5c9e43e91eb6d27a602da89883865822d7412e4bdfdc7ea75095df8965d5",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:59:12+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1564,
+    "candidatesTokenCount": 971,
+    "totalTokenCount": 4178,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1564
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 971
+     }
+    ],
+    "thoughtsTokenCount": 1643,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายผลกระทบของ AI ต่อสังคม วัฒนธรรม และระบบการทำงานทั้งด้านบวกและด้านลบ\",\n      \"text_en\": \"Explain how AI affects society, culture, and work systems in both positive and negative ways.\",\n      \"source_items\": [\"YOON26-002\", \"TPQIAI-009\"],\n      \"evidence\": [\"YOON26-002-e01\", \"YOON26-002-e02\", \"YOON26-002-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุผลกระทบทางสังคมของ AI ในด้านต่างๆ เช่น การศึกษา สุขภาพ ความเท่าเทียม ความเป็นส่วนตัว และความปลอดภัยของข้อมูล\",\n      \"text_en\": \"Identify societal impacts of AI across areas such as education, health, equality, privacy, and data security.\",\n      \"source_items\": [\"TPQIAI-009\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความสัมพันธ์ระหว่าง AI กับคุณค่าทางวัฒนธรรม รวมถึงผลกระทบต่อความหลากหลายทางวัฒนธรรมและวัฒนธรรมกลุ่มน้อย\",\n      \"text_en\": \"Describe how AI relates to cultural values and affects cultural diversity and minority cultures.\",\n      \"source_items\": [\"SAIL26-022\", \"SAIL26-029\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ชั่งน้ำหนักประโยชน์และความท้าทายของ AI ต่อสังคม การทำงาน ความคิดสร้างสรรค์ และการมีส่วนร่วมทางสังคม\",\n      \"text_en\": \"Weigh the benefits and challenges of AI for society, work, creativity, and civic participation.\",\n      \"source_items\": [\"SAIL26-020\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์ว่าการออกแบบ AI สามารถตอกย้ำหรือลดความไม่เท่าเทียมที่ส่งผลต่อกลุ่มผู้ด้อยโอกาสและกลุ่มชาติพันธุ์ได้อย่างไร\",\n      \"text_en\": \"Analyse how AI design can reinforce or reduce inequities affecting disadvantaged and minority groups.\",\n      \"source_items\": [\"SAIL26-022\", \"SAIL26-029\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินแนวทางในการลดความเสี่ยงทางสังคมและอคติทางวัฒนธรรมที่เกิดจากการใช้งาน AI\",\n      \"text_en\": \"Evaluate ways to reduce societal risks and cultural biases associated with AI use.\",\n      \"source_items\": [\"SAIL26-020\", \"SAIL26-029\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของ AI ที่ครอบคลุม เคารพความหลากหลายทางวัฒนธรรม และหลีกเลี่ยงการเลือกปฏิบัติต่อกลุ่มน้อย\",\n      \"text_en\": \"Value inclusive AI that respects cultural diversity and avoids discrimination against minority groups.\",\n      \"source_items\": [\"SAIL26-029\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ตระหนักและคำนึงถึงผลกระทบทางสังคมของ AI ทั้งด้านบวกและด้านลบอย่างรอบคอบเมื่อใช้งานหรือสื่อสารเกี่ยวกับ AI\",\n      \"text_en\": \"Be careful to consider both positive and negative societal impacts when using or discussing AI.\",\n      \"source_items\": [\"SAIL26-020\", \"YOON26-002\"],\n      \"evidence\": [\"YOON26-002-e03\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายผลกระทบของ AI ต่อสังคม วัฒนธรรม และระบบการทำงานทั้งด้านบวกและด้านลบ",
+      "text_en": "Explain how AI affects society, culture, and work systems in both positive and negative ways.",
+      "source_items": [
+       "YOON26-002",
+       "TPQIAI-009"
+      ],
+      "evidence": [
+       "YOON26-002-e01",
+       "YOON26-002-e02",
+       "YOON26-002-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุผลกระทบทางสังคมของ AI ในด้านต่างๆ เช่น การศึกษา สุขภาพ ความเท่าเทียม ความเป็นส่วนตัว และความปลอดภัยของข้อมูล",
+      "text_en": "Identify societal impacts of AI across areas such as education, health, equality, privacy, and data security.",
+      "source_items": [
+       "TPQIAI-009"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความสัมพันธ์ระหว่าง AI กับคุณค่าทางวัฒนธรรม รวมถึงผลกระทบต่อความหลากหลายทางวัฒนธรรมและวัฒนธรรมกลุ่มน้อย",
+      "text_en": "Describe how AI relates to cultural values and affects cultural diversity and minority cultures.",
+      "source_items": [
+       "SAIL26-022",
+       "SAIL26-029"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ชั่งน้ำหนักประโยชน์และความท้าทายของ AI ต่อสังคม การทำงาน ความคิดสร้างสรรค์ และการมีส่วนร่วมทางสังคม",
+      "text_en": "Weigh the benefits and challenges of AI for society, work, creativity, and civic participation.",
+      "source_items": [
+       "SAIL26-020"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์ว่าการออกแบบ AI สามารถตอกย้ำหรือลดความไม่เท่าเทียมที่ส่งผลต่อกลุ่มผู้ด้อยโอกาสและกลุ่มชาติพันธุ์ได้อย่างไร",
+      "text_en": "Analyse how AI design can reinforce or reduce inequities affecting disadvantaged and minority groups.",
+      "source_items": [
+       "SAIL26-022",
+       "SAIL26-029"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินแนวทางในการลดความเสี่ยงทางสังคมและอคติทางวัฒนธรรมที่เกิดจากการใช้งาน AI",
+      "text_en": "Evaluate ways to reduce societal risks and cultural biases associated with AI use.",
+      "source_items": [
+       "SAIL26-020",
+       "SAIL26-029"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของ AI ที่ครอบคลุม เคารพความหลากหลายทางวัฒนธรรม และหลีกเลี่ยงการเลือกปฏิบัติต่อกลุ่มน้อย",
+      "text_en": "Value inclusive AI that respects cultural diversity and avoids discrimination against minority groups.",
+      "source_items": [
+       "SAIL26-029"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ตระหนักและคำนึงถึงผลกระทบทางสังคมของ AI ทั้งด้านบวกและด้านลบอย่างรอบคอบเมื่อใช้งานหรือสื่อสารเกี่ยวกับ AI",
+      "text_en": "Be careful to consider both positive and negative societal impacts when using or discussing AI.",
+      "source_items": [
+       "SAIL26-020",
+       "YOON26-002"
+      ],
+      "evidence": [
+       "YOON26-002-e03"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

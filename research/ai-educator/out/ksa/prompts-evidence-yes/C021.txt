@@ -1,0 +1,21 @@
+SKILL C021
+name (Thai): การตระหนักรู้บทบาทและอิทธิพลของ AI ในชีวิตประจำวัน
+definition (Thai): สังเกตว่า AI ทำงานอยู่ที่ใดในชีวิตประจำวันและในภาคส่วนต่าง ๆ และวิเคราะห์ว่า AI มีอิทธิพลต่อการเลือก ความเชื่อ และพฤติกรรมของคนอย่างไร
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: AILIT26-001 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 1: Recognise AI’s role and influence in different contexts.
+  paraphrase: Notices where AI operates in daily life and analyses how it shapes people's choices, beliefs and behaviour.
+  statements quoted from the source:
+    [AILIT26-001-e01] (K) 1.4: There are many types of AI systems, which operate differently depending on their purpose, programming and training data (Burrell, 2016; Russell & Norvig, 2022). Depending on the type of tool, users may know they are interacting with AI; at other times, AI systems may operate in the background or as part of a tool and its influence is not evident (Bender et al., 2021).
+    [AILIT26-001-e02] (S) Self and Social Awareness: Recognise how AI influences personal choices, relationships and communities and reflect on its broader societal and environmental impacts.
+    [AILIT26-001-e03] (A) Learners are eager to explore what AI can and cannot do today and how it might evolve in the future. They want to understand how AI affects their personal lives and future careers. They consider learning an ongoing process and embrace experimenting, believing meaningful discoveries arise from exploration.
+    [AILIT26-001-e04] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-001-e05] Learners can identify where different types of AI are present in their everyday lives.
+    [AILIT26-001-e06] Learners share examples of how AI systems have influenced their own choices and experiences at home, in school or online.
+    [AILIT26-001-e07] Learners can analyse how AI systems may shape individuals’ beliefs and behaviours as consumers, learners, workers and citizens.
+- id: SAIL26-002 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Engagement with AI
+  paraphrase: Describes how people use AI in everyday life and across sectors, and weighs the opportunities, risks and unequal access that come with adopting it.

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C080",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "67a785da405eeab6b07eb8b2244c5b3653c2e4bbb4dafa513244c69900f05672",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:01+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 935,
+    "candidatesTokenCount": 164,
+    "totalTokenCount": 1611,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 935
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 164
+     }
+    ],
+    "thoughtsTokenCount": 512,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ Generative AI เพื่อส่งเสริมปฏิสัมพันธ์ในการเรียนรู้\",\n  \"name_en\": \"Generative AI for Student Interaction\",\n  \"definition_th\": \"ใช้ Generative AI เพื่อทำให้การอภิปรายและการสอนในชั้นเรียนมีปฏิสัมพันธ์มากขึ้น อำนวยความสะดวกให้ผู้เรียนได้มีปฏิสัมพันธ์กับ Generative AI และออกแบบกิจกรรมการเรียนรู้เชิงโต้ตอบเพื่อเพิ่มการมีส่วนร่วมและความสนใจของผู้เรียน\",\n  \"definition_en\": \"Uses generative AI to make classroom discussions and teaching more interactive, facilitates students' interaction with generative AI, and designs interactive learning activities that increase participation and interest.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ Generative AI เพื่อส่งเสริมปฏิสัมพันธ์ในการเรียนรู้",
+    "name_en": "Generative AI for Student Interaction",
+    "definition_th": "ใช้ Generative AI เพื่อทำให้การอภิปรายและการสอนในชั้นเรียนมีปฏิสัมพันธ์มากขึ้น อำนวยความสะดวกให้ผู้เรียนได้มีปฏิสัมพันธ์กับ Generative AI และออกแบบกิจกรรมการเรียนรู้เชิงโต้ตอบเพื่อเพิ่มการมีส่วนร่วมและความสนใจของผู้เรียน",
+    "definition_en": "Uses generative AI to make classroom discussions and teaching more interactive, facilitates students' interaction with generative AI, and designs interactive learning activities that increase participation and interest.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

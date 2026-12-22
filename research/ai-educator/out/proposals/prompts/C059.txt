@@ -1,0 +1,12 @@
+CLUSTER C059 (1 item)
+
+- id: DEMATTHEWS26-013 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Align AI-supported platforms/practices to state, district, and school goals
+  paraphrase: Aligns AI-supported instructional platforms and practices with state, district and school goals.
+
+NEARBY CLUSTERS (names of their items only)
+- C087 (1 item): Focus on core educational values
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C032 (2 items): Goal-based AI Application and Development; A-2: Application Domains of AI

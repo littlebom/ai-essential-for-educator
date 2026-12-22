@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C039",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "50c7efd9def6f1ce19805b1a28c0321313e6a1ab7b51ff255033d16c0fb0afb7",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:13+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 957,
+    "candidatesTokenCount": 124,
+    "totalTokenCount": 1676,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 957
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 124
+     }
+    ],
+    "thoughtsTokenCount": 595,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การประเมินการใช้พลังงานและทรัพยากรของ AI\", \"name_en\": \"Evaluating AI Resource Consumption\", \"definition_th\": \"อธิบายความต้องการด้านพลังงาน น้ำ และทรัพยากรของระบบ AI รวมถึงวิเคราะห์ว่าทางเลือกส่วนบุคคล การออกแบบ และทางธุรกิจส่งผลต่อการใช้ทรัพยากรเหล่านั้นอย่างไร\", \"definition_en\": \"Describe the energy, water, and material demands of AI systems and analyse how personal, design, and business choices affect that footprint.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การประเมินการใช้พลังงานและทรัพยากรของ AI",
+    "name_en": "Evaluating AI Resource Consumption",
+    "definition_th": "อธิบายความต้องการด้านพลังงาน น้ำ และทรัพยากรของระบบ AI รวมถึงวิเคราะห์ว่าทางเลือกส่วนบุคคล การออกแบบ และทางธุรกิจส่งผลต่อการใช้ทรัพยากรเหล่านั้นอย่างไร",
+    "definition_en": "Describe the energy, water, and material demands of AI systems and analyse how personal, design, and business choices affect that footprint.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

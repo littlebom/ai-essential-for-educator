@@ -1,0 +1,48 @@
+CLUSTER C003 (13 items)
+
+- id: AILIT26-010 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.
+  paraphrase: Prompts generative AI for feedback, revises work through repeated exchanges, and reflects on how that feedback influences own ideas and creative process.
+- id: EDUCAUSE24-002 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Application of AI Tools
+  paraphrase: Uses AI tools competently for study, including prompt writing and AI-based study aids, tutors and research assistants.
+- id: EDUCAUSE24-014 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Application of AI Tools
+  paraphrase: Uses AI tools competently in own academic and administrative work, including prompt writing and AI-based teaching aids, tutors and research assistants.
+- id: GAILPT26-001 | source: GAILPT26 | audience: education students and graduates (pre-service teachers)
+  name: Instructional Application and Engagement
+  paraphrase: Uses generative AI tools to prepare lessons, write clear prompts, find teaching materials and save time, and stays interested in exploring and improving AI skills.
+- id: INSAARD26-008 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Application Skills [original name: ทักษะการประยุกต์ใช้ปัญญาประดิษฐ์]
+  paraphrase: Selects AI tools that fit an educational task, writes prompts that produce the intended output, and applies AI to support own learning.
+- id: SAIL26-014 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Selecting and Applying AI
+  paraphrase: Chooses AI tools and methods that fit a given task or context and applies them, including in creative ways.
+- id: TEDU-AIL26-002 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: AI Application or AI-enhanced teaching
+  paraphrase: Integrates AI tools and generative AI platforms into subject-specific teaching to generate content, support the teacher's work and support students, and writes effective prompts.
+- id: TPQIAI-016 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Apply AI tools to specialised tasks [original name: 70051 ประยุกต์ใช้เครื่องมือปัญญาประดิษฐ์สำหรับงานเฉพาะด้าน]
+  paraphrase: Refines generative AI prompts and integrates AI tools into job-specific tasks.
+- id: UNESCO-S-007 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Application skills
+  paraphrase: Builds age-appropriate knowledge of data, AI algorithms and programming with transferable application skills, and critically evaluates and uses free or open-source AI tools, programming libraries and datasets.
+- id: UNESCO-T-008 | source: UNESCO-T | audience: educators, including school teachers
+  name: Application skills
+  paraphrase: Operates AI tools adopted in educational settings proficiently and deepens knowledge of AI technology categories and practical data and algorithm skills suited to the teaching role, applying ethical principles in practice.
+- id: UZHETH25-003 | source: UZHETH25 | audience: university lecturers in education
+  name: B-1: Using AI to Support Instructional Planning and Preparation
+  paraphrase: Uses AI tools to plan and prepare teaching and to create and adapt materials, integrating them systematically into planning and developing new AI-supported planning approaches while reflecting on instructional quality.
+- id: YOON26-015 | source: YOON26 | audience: educators, including school teachers
+  name: Competency for Conducting Field-Based Research Using AI–Digital Tools
+  paraphrase: Recognises areas for improvement in the educational use of AI-digital technologies, defines the problems and designs research on them, and carries out collaborative research with fellow teachers and education experts.
+- id: ZOU25-001 | source: ZOU25 | audience: educators, including school teachers
+  name: Creating AI-generated digital resources
+  paraphrase: Creates or co-creates accurate and ethical digital teaching resources with generative AI by designing and iteratively refining prompts so that the output fits curriculum requirements, learning objectives and student levels.
+
+NEARBY CLUSTERS (names of their items only)
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C032 (2 items): Goal-based AI Application and Development; A-2: Application Domains of AI
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)

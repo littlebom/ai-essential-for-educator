@@ -1,0 +1,12 @@
+CLUSTER C142 (1 item)
+
+- id: YOON26-005 | source: YOON26 | audience: educators, including school teachers
+  name: Curriculum Reconstruction Using AI–Digital Teaching Practices
+  paraphrase: Identifies the instructional goals and achievement standards that AI-digital teaching practices can serve and reconstructs curriculum goals, content and methods, including personalised learning based on student learning data.
+
+NEARBY CLUSTERS (names of their items only)
+- C145 (1 item): Modifying AI-generated digital resources
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)

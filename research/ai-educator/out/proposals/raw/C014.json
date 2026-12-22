@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C014",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "1ab156740c048afee345fe40c4ad873000e8621970bbcad88c0c82f7ec617da8",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:13+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1243,
+    "candidatesTokenCount": 137,
+    "totalTokenCount": 2198,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1243
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 137
+     }
+    ],
+    "thoughtsTokenCount": 818,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การปรับการเรียนรู้เฉพาะบุคคลด้วย AI\", \"name_en\": \"Personalization and Differentiation with AI\", \"definition_th\": \"ใช้เครื่องมือ AI เพื่อปรับการเรียนรู้หรือการพัฒนาวิชาชีพให้เหมาะสมกับความต้องการ ลักษณะ และเป้าหมายที่หลากหลายของแต่ละบุคคล รวมถึงออกแบบกิจกรรม เส้นทาง และสภาพแวดล้อมการเรียนรู้ที่สอดคล้องกับผู้เรียน\", \"definition_en\": \"Uses AI tools to personalise and differentiate learning or professional development, tailoring pathways, activities, and resources to individual needs, characteristics, and goals.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การปรับการเรียนรู้เฉพาะบุคคลด้วย AI",
+    "name_en": "Personalization and Differentiation with AI",
+    "definition_th": "ใช้เครื่องมือ AI เพื่อปรับการเรียนรู้หรือการพัฒนาวิชาชีพให้เหมาะสมกับความต้องการ ลักษณะ และเป้าหมายที่หลากหลายของแต่ละบุคคล รวมถึงออกแบบกิจกรรม เส้นทาง และสภาพแวดล้อมการเรียนรู้ที่สอดคล้องกับผู้เรียน",
+    "definition_en": "Uses AI tools to personalise and differentiate learning or professional development, tailoring pathways, activities, and resources to individual needs, characteristics, and goals.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

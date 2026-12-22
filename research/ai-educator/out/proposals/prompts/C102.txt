@@ -1,0 +1,12 @@
+CLUSTER C102 (1 item)
+
+- id: SAIL26-006 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Terms and Features
+  paraphrase: Uses common AI vocabulary correctly to explain how models are trained and how model architectures limit what they can do.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C037 (1 item): Engage with AI 2: Describe how AI systems perform tasks using language that addresses and clarifies common misconceptions.
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)

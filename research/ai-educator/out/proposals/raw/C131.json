@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C131",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "f5373c05977cdd6b9a95ab1ba460ddd7655cd53faff78a8e1c595e521e893629",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:28+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 920,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 1565,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 920
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 138
+     }
+    ],
+    "thoughtsTokenCount": 507,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การจัดการข้อมูลเปิดและความโปร่งใส\",\n  \"name_en\": \"Open Data and Transparency\",\n  \"definition_th\": \"เข้าใจความสำคัญของความเป็นเจ้าของข้อมูลและความโปร่งใส รวมถึงสร้างกลไก กรอบการทำงาน และมาตรฐานข้อมูลเปิดที่เคารพสิทธิมนุษยชนและความเป็นส่วนตัว\",\n  \"definition_en\": \"Understand the importance of data ownership and transparency, and create open mechanisms, frameworks, and standards for data that respect human rights and privacy.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การจัดการข้อมูลเปิดและความโปร่งใส",
+    "name_en": "Open Data and Transparency",
+    "definition_th": "เข้าใจความสำคัญของความเป็นเจ้าของข้อมูลและความโปร่งใส รวมถึงสร้างกลไก กรอบการทำงาน และมาตรฐานข้อมูลเปิดที่เคารพสิทธิมนุษยชนและความเป็นส่วนตัว",
+    "definition_en": "Understand the importance of data ownership and transparency, and create open mechanisms, frameworks, and standards for data that respect human rights and privacy.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

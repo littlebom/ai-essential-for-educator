@@ -1,0 +1,12 @@
+CLUSTER C052 (1 item)
+
+- id: DEMATTHEWS26-003 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Confer with district IT about acceptable use policies
+  paraphrase: Consults the district IT office about acceptable-use policies for AI tools.
+
+NEARBY CLUSTERS (names of their items only)
+- C033 (2 items): AI Policy; Identify AI-related policies for organisational use
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C074 (1 item): Development of Personal AI Policies

@@ -1,0 +1,37 @@
+SKILL C095
+name (Thai): การใช้ AI กำกับการเรียนรู้ของตนเอง
+definition (Thai): ใช้เครื่องมือ AI ตรวจความเข้าใจของตนเอง รักษาแรงจูงใจ และวางแผนและจัดระเบียบการเรียน
+placed under: education graduates
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: MAILSPT26-002 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Metacognitive Monitoring (Monitor)
+  paraphrase: Uses AI tools to check their own understanding of a topic, notice gaps and confusion, and review progress while working on a learning task.
+  statements quoted from the source:
+    [MAILSPT26-002-e01] I use AI tools to track whether my answers show enough understanding.
+    [MAILSPT26-002-e02] I use AI tools to check whether I understand the main ideas of a topic.
+    [MAILSPT26-002-e03] I use AI tools to identify gaps in my understanding.
+    [MAILSPT26-002-e04] I use AI tools to compare my current understanding with what I am expected to know.
+    [MAILSPT26-002-e05] I use AI tools to notice when I am confused about a concept.
+    [MAILSPT26-002-e06] I use AI tools to review my progress while working on a learning task.
+- id: MAILSPT26-003 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Motivational Regulation (Motivate)
+  paraphrase: Uses AI tools to keep up their own motivation, effort and confidence when study tasks feel difficult or unappealing.
+  statements quoted from the source:
+    [MAILSPT26-003-e01] I use AI tools to encourage myself when I feel unmotivated to study.
+    [MAILSPT26-003-e02] I use AI tools to remind myself why completing a learning task is important.
+    [MAILSPT26-003-e03] I use AI tools to maintain my effort when an assignment feels difficult.
+    [MAILSPT26-003-e04] I use AI tools to connect learning tasks with my personal goals.
+    [MAILSPT26-003-e05] I use AI tools to help myself stay confident during challenging learning activities.
+    [MAILSPT26-003-e06] I use AI tools to reduce my frustration when I struggle with academic work.
+- id: MAILSPT26-004 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Behavioral Regulation (Regulate)
+  paraphrase: Uses AI tools to plan and organise their own study by identifying resources, dividing assignments into steps, setting priorities and scheduling time.
+  statements quoted from the source:
+    [MAILSPT26-004-e01] I use AI tools to identify the resources I need before starting an assignment.
+    [MAILSPT26-004-e02] I use AI tools to organize my study tasks before I begin learning.
+    [MAILSPT26-004-e03] I use AI tools to divide large assignments into smaller, manageable steps.
+    [MAILSPT26-004-e04] I use AI tools to decide which parts of a task I should complete first.
+    [MAILSPT26-004-e05] I use AI tools to plan how much time I should spend on different learning activities.
+    [MAILSPT26-004-e06] I use AI tools to create a learning schedule for completing academic tasks.

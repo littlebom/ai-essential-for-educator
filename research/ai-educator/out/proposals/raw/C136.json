@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C136",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "ac39ee786eac46b266fb173591e283bd4e3ebc685fc023b1052c1ea27df0f080",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:47+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 868,
+    "candidatesTokenCount": 166,
+    "totalTokenCount": 1571,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 868
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 166
+     }
+    ],
+    "thoughtsTokenCount": 537,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ภาวะผู้นำดิจิทัล\",\n  \"name_en\": \"Digital Leadership\",\n  \"definition_th\": \"เสริมพลังให้ทีมกล้าคิดริเริ่ม ทดลอง และลงมือปฏิบัติภายใต้วิสัยทัศน์ร่วมกัน รวมถึงสร้างวิสัยทัศน์การให้บริการที่มุ่งเน้นผู้ใช้เป็นศูนย์กลาง และเข้าใจการนำเทคโนโลยีมาใช้เพื่อตอบสนองความต้องการของผู้ใช้\",\n  \"definition_en\": \"Empower teams to take initiative, test, and experiment within a shared vision, while creating a user-driven service vision and understanding how technology can serve user needs.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ภาวะผู้นำดิจิทัล",
+    "name_en": "Digital Leadership",
+    "definition_th": "เสริมพลังให้ทีมกล้าคิดริเริ่ม ทดลอง และลงมือปฏิบัติภายใต้วิสัยทัศน์ร่วมกัน รวมถึงสร้างวิสัยทัศน์การให้บริการที่มุ่งเน้นผู้ใช้เป็นศูนย์กลาง และเข้าใจการนำเทคโนโลยีมาใช้เพื่อตอบสนองความต้องการของผู้ใช้",
+    "definition_en": "Empower teams to take initiative, test, and experiment within a shared vision, while creating a user-driven service vision and understanding how technology can serve user needs.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

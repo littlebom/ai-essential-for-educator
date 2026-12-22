@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C032",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "3e9c232e679efaeee2481141e24254cd669343bb19f52da115eac73219bebbfa",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:20:41+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 994,
+    "candidatesTokenCount": 150,
+    "totalTokenCount": 1808,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 994
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 150
+     }
+    ],
+    "thoughtsTokenCount": 664,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประยุกต์ใช้และพัฒนา AI ตามเป้าหมาย\",\n  \"name_en\": \"Goal-Based AI Application and Development\",\n  \"definition_th\": \"สามารถเลือก ประยุกต์ใช้ และตรวจสอบเครื่องมือ AI ข้ามสาขาวิชาเพื่อบรรลุเป้าหมายที่กำหนด รวมถึงปรับใช้หรือพัฒนาแอปพลิเคชัน AI อย่างง่ายเพื่อแก้ปัญหาเฉพาะทางได้\",\n  \"definition_en\": \"Applies and validates AI tools across disciplines to achieve specific goals, and adapts or develops simple AI applications to solve particular problems.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การประยุกต์ใช้และพัฒนา AI ตามเป้าหมาย",
+    "name_en": "Goal-Based AI Application and Development",
+    "definition_th": "สามารถเลือก ประยุกต์ใช้ และตรวจสอบเครื่องมือ AI ข้ามสาขาวิชาเพื่อบรรลุเป้าหมายที่กำหนด รวมถึงปรับใช้หรือพัฒนาแอปพลิเคชัน AI อย่างง่ายเพื่อแก้ปัญหาเฉพาะทางได้",
+    "definition_en": "Applies and validates AI tools across disciplines to achieve specific goals, and adapts or develops simple AI applications to solve particular problems.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

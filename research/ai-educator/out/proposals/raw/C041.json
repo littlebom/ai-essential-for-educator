@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C041",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "e4411c22b84e39af4f5bc89194d603b5999c1719511cdf0b70d00a706ab45226",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:21+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 918,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 1703,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 918
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 138
+     }
+    ],
+    "thoughtsTokenCount": 647,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสร้างภาพและต้นแบบด้วย AI\",\n  \"name_en\": \"Visualising and Prototyping with AI\",\n  \"definition_th\": \"สามารถสร้างภาพ เรื่องราว แบบจำลอง หรือต้นแบบโดยใช้เครื่องมือ AI หลากหลายประเภท และนำผลลัพธ์ที่ได้มาผสมผสานเป็นผลงานที่สมบูรณ์\",\n  \"definition_en\": \"Produces images, stories, models, or prototypes using different types of AI tools and combines their outputs into a finished product.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การสร้างภาพและต้นแบบด้วย AI",
+    "name_en": "Visualising and Prototyping with AI",
+    "definition_th": "สามารถสร้างภาพ เรื่องราว แบบจำลอง หรือต้นแบบโดยใช้เครื่องมือ AI หลากหลายประเภท และนำผลลัพธ์ที่ได้มาผสมผสานเป็นผลงานที่สมบูรณ์",
+    "definition_en": "Produces images, stories, models, or prototypes using different types of AI tools and combines their outputs into a finished product.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

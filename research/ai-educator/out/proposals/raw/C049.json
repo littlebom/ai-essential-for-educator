@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C049",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "4ba0339359532f3949cbe40933c69fecf69639f00874e2bf5210703b7faf7a86",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:54+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 864,
+    "candidatesTokenCount": 124,
+    "totalTokenCount": 1605,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 864
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 124
+     }
+    ],
+    "thoughtsTokenCount": 617,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การตีความผลลัพธ์จาก AI เพื่อการตัดสินใจ\",\n  \"name_en\": \"Interpreting Algorithmic Outputs\",\n  \"definition_th\": \"สามารถตีความผลลัพธ์จากอัลกอริทึมของระบบ AI เพื่อนำไปใช้ประกอบการตัดสินใจได้อย่างเหมาะสม\",\n  \"definition_en\": \"Can interpret algorithmic outputs from AI systems to inform decision-making.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การตีความผลลัพธ์จาก AI เพื่อการตัดสินใจ",
+    "name_en": "Interpreting Algorithmic Outputs",
+    "definition_th": "สามารถตีความผลลัพธ์จากอัลกอริทึมของระบบ AI เพื่อนำไปใช้ประกอบการตัดสินใจได้อย่างเหมาะสม",
+    "definition_en": "Can interpret algorithmic outputs from AI systems to inform decision-making.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

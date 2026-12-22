@@ -1,0 +1,15 @@
+SKILL C026
+name (Thai): การสร้างความร่วมมือกับภาคีภายนอกด้าน AI
+definition (Thai): แสวงหาและทำงานร่วมกับภาคีภายนอก เพื่อสนับสนุนการพัฒนาบุคลากรและการดำเนินโครงการด้าน AI ของสถานศึกษา
+placed under: education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: DEMATTHEWS26-021 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: identify and leverage external partners to support PD
+  paraphrase: Identifies external partners and works with them to support professional development on AI.
+  statements quoted from the source:
+    [DEMATTHEWS26-021-e01] Identify and leverage external partners to support professional development.
+- id: GHAMRAWI25-022 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Facilitating partnerships
+  paraphrase: Seeks out and develops partnerships that support the implementation of generative AI initiatives in the school.

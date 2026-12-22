@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C130",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "298522d4f644695ada42fb737b8372bed04a43f7e2f6746b3b7ca994e793c7b4",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:25+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 825,
+    "candidatesTokenCount": 139,
+    "totalTokenCount": 1399,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 825
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 139
+     }
+    ],
+    "thoughtsTokenCount": 435,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การตัดสินใจโดยใช้ข้อมูลเป็นฐาน\", \"name_en\": \"Data-Driven Decision-Making\", \"definition_th\": \"สามารถเข้าใจ วิเคราะห์ จัดระเบียบ ใช้ และแบ่งปันข้อมูลเพื่อการตัดสินใจอย่างมีข้อมูลรองรับและกำหนดนโยบายที่อิงหลักฐานเชิงประจักษ์ รวมถึงส่งเสริมวัฒนธรรมการใช้ข้อมูลในองค์กร\", \"definition_en\": \"Understands, analyses, organises, uses, and shares data to make informed decisions and evidence-led policy, while fostering a data culture within the organisation.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การตัดสินใจโดยใช้ข้อมูลเป็นฐาน",
+    "name_en": "Data-Driven Decision-Making",
+    "definition_th": "สามารถเข้าใจ วิเคราะห์ จัดระเบียบ ใช้ และแบ่งปันข้อมูลเพื่อการตัดสินใจอย่างมีข้อมูลรองรับและกำหนดนโยบายที่อิงหลักฐานเชิงประจักษ์ รวมถึงส่งเสริมวัฒนธรรมการใช้ข้อมูลในองค์กร",
+    "definition_en": "Understands, analyses, organises, uses, and shares data to make informed decisions and evidence-led policy, while fostering a data culture within the organisation.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+SKILL C047
+name (Thai): การประเมินผลและความคุ้มค่าของการนำ AI มาใช้ในองค์กร
+definition (Thai): ประเมินว่าการนำ AI มาใช้ส่งผลต่อองค์กรอย่างไร ทั้งประโยชน์ ความท้าทาย และความคุ้มค่าด้านเทคโนโลยี บุคลากร และงบประมาณ
+placed under: education officers; education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: AILLF26-002 | source: AILLF26 | audience: education administrators and leaders
+  name: Strategic Awareness
+  paraphrase: Assesses what AI adoption means for the institution, including organisational transformation, competitive positioning, curriculum adaptation, resource allocation and long-term governance.
+  statements quoted from the source:
+    [AILLF26-002-e01] Strategic Awareness refers to understanding the strategic implications of AI
+- id: EDUCAUSE24-029 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Impact Analysis
+  paraphrase: Assesses the benefits and challenges that generative AI brings to institutional operations and student services.
+- id: TPQIAI-023 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Evaluate the cost-effectiveness of adopting AI in an organisation [original name: 70082 ประเมินความคุ้มค่าของการนำปัญญาประดิษฐ์มาใช้ในองค์กร]
+  paraphrase: Assesses whether adopting AI is worthwhile for an organisation in terms of technology, people and finance, and summarises the result.

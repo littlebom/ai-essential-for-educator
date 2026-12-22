@@ -1,0 +1,34 @@
+SKILL C032
+name (Thai): การประยุกต์ใช้ AI ตามเป้าหมายและบริบท
+definition (Thai): รู้ว่า AI ถูกใช้ในสาขาและบริบทใดบ้าง และนำ AI ไปใช้หรือพัฒนาเป็นงานอย่างง่ายเพื่อบรรลุเป้าหมายของตนในการเรียน การสอน หรือการทำงาน
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: SAIL26-004 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI in Context
+  paraphrase: Shows understanding of the part AI plays in particular situations, sectors and fields of study.
+- id: SAIL26-015 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Goal-based AI Application and Development
+  paraphrase: Applies AI tools to reach personal, study or work goals across disciplines and builds simple AI applications or projects.
+- id: UZHETH25-002 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: A-2: Application Domains of AI
+  paraphrase: Knows where AI is applied across disciplines and education, selects, applies and validates AI tools relevant to one's own teaching and research, and adapts or develops applications for specific problems.
+  statements quoted from the source:
+    [UZHETH25-002-e01] (K) Typical application areas of AI.
+    [UZHETH25-002-e02] (K) The potential of AI in various work processes (fundamentals).
+    [UZHETH25-002-e03] (K) Overview of the use of AI across different application domains and educational contexts.
+    [UZHETH25-002-e04] (K) Future transformative applications of AI in higher education and research.
+    [UZHETH25-002-e05] (S) Identifying AI tools that are pertinent to the respective academic discipline and teaching practice.
+    [UZHETH25-002-e06] (S) Describing the basic functions of various AI applications.
+    [UZHETH25-002-e07] (S) Applying AI tools in selected instructional and research contexts.
+    [UZHETH25-002-e08] (S) Evaluating the relevance and added value of specific AI applications in relation to disciplinary needs.
+    [UZHETH25-002-e09] (S) Validating AI-generated outputs across diverse domains of application.
+    [UZHETH25-002-e10] (S) Identifying innovation potential through the combination of various AI technologies.
+    [UZHETH25-002-e11] (S) Developing and adapting AI applications to address specific problems.
+    [UZHETH25-002-e12] (A) Interest in exploring various AI applications.
+    [UZHETH25-002-e13] (A) Openness to integrating AI into one’s own professional practice.
+    [UZHETH25-002-e14] (A) Reflection on the meaningful use of AI to enhance teaching and research.
+    [UZHETH25-002-e15] (A) Awareness of the importance of contextualizing AI applications.
+    [UZHETH25-002-e16] (A) Willingness to experiment with new AI tools and integrations.
+    [UZHETH25-002-e17] (A) Critical reflection on one’s role within the evolving field of AI applications.

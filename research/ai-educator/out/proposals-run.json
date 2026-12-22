@@ -1,0 +1,18 @@
+{
+  "clusters": 146,
+  "proposals_written": 146,
+  "clusters_without_a_valid_answer": [],
+  "clusters_answered_for_an_older_prompt": [],
+  "usage_totals_reported_by_the_api": {
+    "candidatesTokenCount": 24076,
+    "promptTokenCount": 152104,
+    "requests": 149,
+    "thoughtsTokenCount": 104620,
+    "totalTokenCount": 280800
+  },
+  "cost_usd_from_reported_usage": 1.1934,
+  "price_usd_per_1m_input_output": [
+    1.5,
+    7.5
+  ]
+}

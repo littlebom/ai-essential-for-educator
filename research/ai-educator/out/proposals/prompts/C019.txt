@@ -1,0 +1,18 @@
+CLUSTER C019 (3 items)
+
+- id: EDUCAUSE24-008 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Research Enhancement
+  paraphrase: Uses AI tools to strengthen research work such as data analysis, literature review and generating insights.
+- id: EDUCAUSE24-020 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Research Enhancement
+  paraphrase: Uses AI tools in own research for data analysis, literature review and generating insights.
+- id: SAIL26-013 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI in Research
+  paraphrase: Uses AI to support research tasks, discusses AI research findings, and keeps learning new AI concepts and tools independently.
+
+NEARBY CLUSTERS (names of their items only)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C061 (1 item): Model ongoing learning about AI tools, practices, and ethics
+- C118 (1 item): Use AI to support information search
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning

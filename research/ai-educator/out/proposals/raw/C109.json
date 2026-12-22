@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C109",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "87f5653038909d0221150ef7c4f8a359ed56ae0fd6253c3acd65f8861976c27c",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:03+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 948,
+    "candidatesTokenCount": 164,
+    "totalTokenCount": 1675,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 948
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 164
+     }
+    ],
+    "thoughtsTokenCount": 563,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเตรียมความพร้อมผู้เรียนด้าน Generative AI\",\n  \"name_en\": \"Preparing Learners for Generative AI\",\n  \"definition_th\": \"เตรียมความพร้อมผู้เรียนให้มีความรู้ ทักษะ เจตคติ และความฉลาดทางดิจิทัลที่จำเป็นต่อการใช้งาน Generative AI อย่างมีประสิทธิภาพ เพื่อการเรียนรู้และการทำงานในอนาคตท่ามกลางสภาพแวดล้อมที่ขับเคลื่อนด้วย AI\",\n  \"definition_en\": \"Equips learners with the knowledge, skills, attitudes, and digital literacy needed to use generative AI effectively for learning and future work in AI-driven environments.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเตรียมความพร้อมผู้เรียนด้าน Generative AI",
+    "name_en": "Preparing Learners for Generative AI",
+    "definition_th": "เตรียมความพร้อมผู้เรียนให้มีความรู้ ทักษะ เจตคติ และความฉลาดทางดิจิทัลที่จำเป็นต่อการใช้งาน Generative AI อย่างมีประสิทธิภาพ เพื่อการเรียนรู้และการทำงานในอนาคตท่ามกลางสภาพแวดล้อมที่ขับเคลื่อนด้วย AI",
+    "definition_en": "Equips learners with the knowledge, skills, attitudes, and digital literacy needed to use generative AI effectively for learning and future work in AI-driven environments.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

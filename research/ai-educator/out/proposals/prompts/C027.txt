@@ -1,0 +1,15 @@
+CLUSTER C027 (2 items)
+
+- id: EDUCAUSE24-025 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Fundamentals of Generative AI
+  paraphrase: Understands what generative AI is, roughly how it works, and how it may affect and be used in higher education institutions.
+- id: PINGMUANG26-002 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Fundamental Comprehension
+  paraphrase: Explains how AI and generative AI work, classifies AI types and capabilities, tells AI-generated content from human-made content, and justifies the choice of AI tools for learning design.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C109 (1 item): Preparing students with effective practices of GenAI (PS)
+- C105 (1 item): AI in Projects
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)

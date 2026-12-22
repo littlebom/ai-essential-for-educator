@@ -1,0 +1,13 @@
+SKILL C021
+name (Thai): การตระหนักรู้บทบาทและอิทธิพลของ AI ในชีวิตประจำวัน
+definition (Thai): สังเกตว่า AI ทำงานอยู่ที่ใดในชีวิตประจำวันและในภาคส่วนต่าง ๆ และวิเคราะห์ว่า AI มีอิทธิพลต่อการเลือก ความเชื่อ และพฤติกรรมของคนอย่างไร
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: AILIT26-001 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 1: Recognise AI’s role and influence in different contexts.
+  paraphrase: Notices where AI operates in daily life and analyses how it shapes people's choices, beliefs and behaviour.
+- id: SAIL26-002 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Engagement with AI
+  paraphrase: Describes how people use AI in everyday life and across sectors, and weighs the opportunities, risks and unequal access that come with adopting it.

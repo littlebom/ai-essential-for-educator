@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C016",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "47c7b99b41d0f2fa7d81875644579fad2786c657579cbd05495a0131f944be08",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:23+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1090,
+    "candidatesTokenCount": 184,
+    "totalTokenCount": 2205,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1090
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 184
+     }
+    ],
+    "thoughtsTokenCount": 931,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวิเคราะห์และตีความข้อมูลอย่างมีวิจารณญาณ\",\n  \"name_en\": \"Critical Data Analysis and Interpretation\",\n  \"definition_th\": \"ตรวจสอบ วิเคราะห์ และตีความข้อมูล รวมถึงข้อมูลที่สร้างหรือประมวลผลด้วย AI อย่างมีวิจารณญาณเพื่อประเมินคุณภาพและบริบทของข้อมูล และนำข้อค้นพบเชิงประจักษ์ไปใช้ในการแก้ปัญหา การตัดสินใจ และสนับสนุนการดำเนินงานทางการศึกษา\",\n  \"definition_en\": \"Critically examines, analyses, and interprets data—including data generated or processed by AI—to evaluate its quality and context, and uses evidence-based insights to solve problems, make decisions, and support educational activities.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวิเคราะห์และตีความข้อมูลอย่างมีวิจารณญาณ",
+    "name_en": "Critical Data Analysis and Interpretation",
+    "definition_th": "ตรวจสอบ วิเคราะห์ และตีความข้อมูล รวมถึงข้อมูลที่สร้างหรือประมวลผลด้วย AI อย่างมีวิจารณญาณเพื่อประเมินคุณภาพและบริบทของข้อมูล และนำข้อค้นพบเชิงประจักษ์ไปใช้ในการแก้ปัญหา การตัดสินใจ และสนับสนุนการดำเนินงานทางการศึกษา",
+    "definition_en": "Critically examines, analyses, and interprets data—including data generated or processed by AI—to evaluate its quality and context, and uses evidence-based insights to solve problems, make decisions, and support educational activities.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

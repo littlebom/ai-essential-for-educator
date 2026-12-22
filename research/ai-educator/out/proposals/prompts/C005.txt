@@ -1,0 +1,45 @@
+CLUSTER C005 (12 items)
+
+- id: AILLF26-001 | source: AILLF26 | audience: education administrators and leaders
+  name: Technical Understanding
+  paraphrase: Understands foundational AI concepts such as machine learning, generative AI, natural language processing, data analytics and algorithmic limitations well enough to evaluate what AI systems can and cannot do in educational settings.
+- id: EDUCAUSE24-001 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Fundamentals of AI
+  paraphrase: Understands the basic ideas behind AI, such as machine learning, language processing and neural networks, well enough to see how AI works and where it applies in academic fields.
+- id: EDUCAUSE24-013 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Fundamentals of AI
+  paraphrase: Understands the basic ideas behind AI, such as machine learning, language processing and neural networks, and how they bear on academic disciplines.
+- id: INSAARD26-007 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Basic AI Techniques and Applications [original name: เทคนิคพื้นฐานและการประยุกต์ใช้ปัญญาประดิษฐ์]
+  paraphrase: Knows the basic concepts and working principles of AI, its role in education, and the AI tools that can be used for learning and teaching.
+- id: SAIL26-018 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Technologies
+  paraphrase: Recognises the main AI technologies such as machine learning, language and vision systems, and explains how algorithms and data underpin them.
+- id: TEDU-AIL26-001 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: Foundational knowledge of AI
+  paraphrase: Understands basic AI concepts, including definitions and types of AI, its history and subfields, data and machine learning techniques, and the applications of AI in education.
+- id: TPQIAI-001 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify basic concepts of artificial intelligence [original name: 70011 ระบุแนวคิดพื้นฐานของปัญญาประดิษฐ์]
+  paraphrase: States what AI means and recognises its role in everyday technology such as smartphones and social media.
+- id: UNESCO-CS22-015 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: AI fundamentals
+  paraphrase: Knows the opportunities, risks and limitations of AI technologies, such as algorithmic bias and poor explainability, and reviews, evaluates and develops AI systems alone or with external partners.
+- id: UNESCO-S-003 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: AI foundations
+  paraphrase: Explains basic AI concepts, particularly data and algorithms, and connects this knowledge with everyday life, a human-centred mindset and ethical principles through understanding how AI works and interacts with humans.
+- id: UNESCO-T-003 | source: UNESCO-T | audience: educators, including school teachers
+  name: Basic AI techniques and applications
+  paraphrase: Explains what AI is, how AI models are trained on data and algorithms and what the main categories of AI technology are, and checks whether specific AI tools suit education before operating validated ones.
+- id: UZHETH25-001 | source: UZHETH25 | audience: university lecturers in education
+  name: A-1: Fundamentals of Artificial Intelligence
+  paraphrase: Understands what AI is and how AI models work and are trained, recognises and compares AI technologies, and critically analyses their potentials, limitations and risks for higher education.
+- id: YOON26-001 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Basic Knowledge of AI–Digital Technologies
+  paraphrase: Explains the basic concepts and principles of AI and digital technologies, how AI-digital systems operate and how they are used in education.
+
+NEARBY CLUSTERS (names of their items only)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)

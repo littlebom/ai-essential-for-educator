@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C143",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "cf3c01eb56d6262b05767fb4e166a8bcc3a884a5a46b93d670b8f93068896dfe",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:28:17+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 935,
+    "candidatesTokenCount": 163,
+    "totalTokenCount": 1710,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 935
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 163
+     }
+    ],
+    "thoughtsTokenCount": 612,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวิเคราะห์และใช้ข้อมูลการเรียนรู้ด้วย AI\",\n  \"name_en\": \"Analyzing Learning Data with AI\",\n  \"definition_th\": \"สามารถวิเคราะห์ข้อมูลการเรียนรู้จากเครื่องมือดิจิทัลและ AI เช่น แดชบอร์ด เพื่อระบุผลสัมฤทธิ์ทางการเรียน ประเมินสถานะการเรียนรู้ และปรับกลยุทธ์การจัดการเรียนการสอนให้เหมาะสมกับผลที่ได้\",\n  \"definition_en\": \"Analyses learning data from AI-digital tools, such as dashboards, to identify student achievement, evaluate learning status, and adjust teaching and learning strategies accordingly.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวิเคราะห์และใช้ข้อมูลการเรียนรู้ด้วย AI",
+    "name_en": "Analyzing Learning Data with AI",
+    "definition_th": "สามารถวิเคราะห์ข้อมูลการเรียนรู้จากเครื่องมือดิจิทัลและ AI เช่น แดชบอร์ด เพื่อระบุผลสัมฤทธิ์ทางการเรียน ประเมินสถานะการเรียนรู้ และปรับกลยุทธ์การจัดการเรียนการสอนให้เหมาะสมกับผลที่ได้",
+    "definition_en": "Analyses learning data from AI-digital tools, such as dashboards, to identify student achievement, evaluate learning status, and adjust teaching and learning strategies accordingly.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

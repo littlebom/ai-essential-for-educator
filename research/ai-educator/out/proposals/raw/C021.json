@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C021",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "aece0a5d1e0d3c9a7fbcb4c52af54f7c0c03b30b89fa96403941d7c42ab87755",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:49+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 932,
+    "candidatesTokenCount": 181,
+    "totalTokenCount": 1814,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 932
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 181
+     }
+    ],
+    "thoughtsTokenCount": 701,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การตระหนักรู้บทบาทและผลกระทบของ AI\",\n  \"name_en\": \"Recognizing AI's Role and Influence\",\n  \"definition_th\": \"สังเกตและอธิบายการใช้ AI ในชีวิตประจำวันและบริบทต่าง ๆ รวมถึงวิเคราะห์ผลกระทบต่อการตัดสินใจ ความเชื่อ และพฤติกรรมของบุคคล ตลอดจนชั่งน้ำหนักโอกาส ความเสี่ยง และความเหลื่อมล้ำในการเข้าถึง AI\",\n  \"definition_en\": \"Recognize where AI is used in everyday life and different contexts, and analyze how it influences people's choices, beliefs, and behavior as well as the opportunities, risks, and unequal access associated with its adoption.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การตระหนักรู้บทบาทและผลกระทบของ AI",
+    "name_en": "Recognizing AI's Role and Influence",
+    "definition_th": "สังเกตและอธิบายการใช้ AI ในชีวิตประจำวันและบริบทต่าง ๆ รวมถึงวิเคราะห์ผลกระทบต่อการตัดสินใจ ความเชื่อ และพฤติกรรมของบุคคล ตลอดจนชั่งน้ำหนักโอกาส ความเสี่ยง และความเหลื่อมล้ำในการเข้าถึง AI",
+    "definition_en": "Recognize where AI is used in everyday life and different contexts, and analyze how it influences people's choices, beliefs, and behavior as well as the opportunities, risks, and unequal access associated with its adoption.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

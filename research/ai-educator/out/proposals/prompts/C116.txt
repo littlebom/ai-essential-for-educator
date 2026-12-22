@@ -1,0 +1,12 @@
+CLUSTER C116 (1 item)
+
+- id: TPQIAI-013 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support spreadsheet work [original name: 70043 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านตารางคำนวณ (Spreadsheet)]
+  paraphrase: Uses AI to analyse spreadsheet data and to suggest formulas.
+
+NEARBY CLUSTERS (names of their items only)
+- C019 (3 items): Research Enhancement; Research Enhancement; AI in Research
+- C068 (1 item): use AI for compliance tracking, budgeting, and resource allocation
+- C036 (2 items): Competency in Providing Feedback Using Data; Analysing evidence and providing feedback with AI assistance
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C083 (1 item): GenAI for Data Analysis (GDA)

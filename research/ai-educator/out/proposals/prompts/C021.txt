@@ -1,0 +1,15 @@
+CLUSTER C021 (2 items)
+
+- id: AILIT26-001 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Engage with AI 1: Recognise AI’s role and influence in different contexts.
+  paraphrase: Notices where AI operates in daily life and analyses how it shapes people's choices, beliefs and behaviour.
+- id: SAIL26-002 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Engagement with AI
+  paraphrase: Describes how people use AI in everyday life and across sectors, and weighs the opportunities, risks and unequal access that come with adopting it.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C100 (1 item): AI in Context
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C098 (1 item): People, Organisations, and AI
+- C105 (1 item): AI in Projects

@@ -1,0 +1,12 @@
+CLUSTER C082 (1 item)
+
+- id: GAICSTR25-006 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Research Design (GRD)
+  paraphrase: Uses generative AI to formulate research topics, plan research, choose appropriate research methods, and adjust the research design in response to its feedback.
+
+NEARBY CLUSTERS (names of their items only)
+- C019 (3 items): Research Enhancement; Research Enhancement; AI in Research
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)

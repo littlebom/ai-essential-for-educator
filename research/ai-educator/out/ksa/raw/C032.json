@@ -1,0 +1,163 @@
+{
+ "unit": "C032",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "670f4c4e9a987e67e64881f32b1b55d2c7ce4116f553522d37f8f82006b7803f",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:00:17+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1842,
+    "candidatesTokenCount": 1140,
+    "totalTokenCount": 5136,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1842
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1140
+     }
+    ],
+    "thoughtsTokenCount": 2154,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุขอบเขตและบริบททั่วไปที่มีการนำ AI ไปประยุกต์ใช้ในสาขาวิชาและงานด้านการศึกษาต่างๆ\",\n      \"text_en\": \"Identify typical application areas of AI across different disciplines and educational contexts.\",\n      \"source_items\": [\"SAIL26-004\", \"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e01\", \"UZHETH25-002-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายศักยภาพของ AI ในการสนับสนุนกระบวนการทำงานและการบรรลุเป้าหมายในบริบทต่างๆ\",\n      \"text_en\": \"Explain the potential of AI to support various work processes and goals.\",\n      \"source_items\": [\"SAIL26-004\", \"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ยกตัวอย่างแนวทางการประยุกต์ใช้ AI ที่อาจสร้างการเปลี่ยนแปลงในงานด้านการศึกษาในอนาคต\",\n      \"text_en\": \"Give examples of future transformative applications of AI in education.\",\n      \"source_items\": [\"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประยุกต์ใช้เครื่องมือ AI ที่สอดคล้องกับบริบทเพื่อบรรลุเป้าหมายในการเรียน การสอน หรือการทำงาน\",\n      \"text_en\": \"Apply context-appropriate AI tools to achieve goals in learning, teaching, or work.\",\n      \"source_items\": [\"SAIL26-015\", \"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e05\", \"UZHETH25-002-e07\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินความเหมาะสมและความถูกต้องของผลลัพธ์จากเครื่องมือ AI ให้สอดคล้องกับความต้องการของงาน\",\n      \"text_en\": \"Evaluate the relevance and outputs of AI applications against specific work needs.\",\n      \"source_items\": [\"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e08\", \"UZHETH25-002-e09\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"พัฒนาหรือปรับใช้แอปพลิเคชัน AI อย่างง่ายเพื่อแก้ปัญหาเฉพาะด้านในการเรียนหรือการทำงาน\",\n      \"text_en\": \"Develop or adapt simple AI applications to address specific problems.\",\n      \"source_items\": [\"SAIL26-015\", \"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e11\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดกว้างในการนำ AI มาบูรณาการเข้ากับการปฏิบัติงานด้านการศึกษาของตนเอง\",\n      \"text_en\": \"Be open to integrating AI into one's own professional practice.\",\n      \"source_items\": [\"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e13\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ตระหนักถึงความสำคัญของการปรับใช้ AI ให้เหมาะสมกับบริบทและเป้าหมายที่แท้จริง\",\n      \"text_en\": \"Value the importance of contextualizing AI applications for meaningful use.\",\n      \"source_items\": [\"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e14\", \"UZHETH25-002-e15\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เต็มใจที่จะสำรวจและทดลองใช้เครื่องมือ AI ใหม่ๆ ในการทำงานอย่างต่อเนื่อง\",\n      \"text_en\": \"Be willing to explore and experiment with new AI tools.\",\n      \"source_items\": [\"UZHETH25-002\"],\n      \"evidence\": [\"UZHETH25-002-e12\", \"UZHETH25-002-e16\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "ระบุขอบเขตและบริบททั่วไปที่มีการนำ AI ไปประยุกต์ใช้ในสาขาวิชาและงานด้านการศึกษาต่างๆ",
+      "text_en": "Identify typical application areas of AI across different disciplines and educational contexts.",
+      "source_items": [
+       "SAIL26-004",
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e01",
+       "UZHETH25-002-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายศักยภาพของ AI ในการสนับสนุนกระบวนการทำงานและการบรรลุเป้าหมายในบริบทต่างๆ",
+      "text_en": "Explain the potential of AI to support various work processes and goals.",
+      "source_items": [
+       "SAIL26-004",
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ยกตัวอย่างแนวทางการประยุกต์ใช้ AI ที่อาจสร้างการเปลี่ยนแปลงในงานด้านการศึกษาในอนาคต",
+      "text_en": "Give examples of future transformative applications of AI in education.",
+      "source_items": [
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประยุกต์ใช้เครื่องมือ AI ที่สอดคล้องกับบริบทเพื่อบรรลุเป้าหมายในการเรียน การสอน หรือการทำงาน",
+      "text_en": "Apply context-appropriate AI tools to achieve goals in learning, teaching, or work.",
+      "source_items": [
+       "SAIL26-015",
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e05",
+       "UZHETH25-002-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินความเหมาะสมและความถูกต้องของผลลัพธ์จากเครื่องมือ AI ให้สอดคล้องกับความต้องการของงาน",
+      "text_en": "Evaluate the relevance and outputs of AI applications against specific work needs.",
+      "source_items": [
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e08",
+       "UZHETH25-002-e09"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "พัฒนาหรือปรับใช้แอปพลิเคชัน AI อย่างง่ายเพื่อแก้ปัญหาเฉพาะด้านในการเรียนหรือการทำงาน",
+      "text_en": "Develop or adapt simple AI applications to address specific problems.",
+      "source_items": [
+       "SAIL26-015",
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e11"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดกว้างในการนำ AI มาบูรณาการเข้ากับการปฏิบัติงานด้านการศึกษาของตนเอง",
+      "text_en": "Be open to integrating AI into one's own professional practice.",
+      "source_items": [
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e13"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ตระหนักถึงความสำคัญของการปรับใช้ AI ให้เหมาะสมกับบริบทและเป้าหมายที่แท้จริง",
+      "text_en": "Value the importance of contextualizing AI applications for meaningful use.",
+      "source_items": [
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e14",
+       "UZHETH25-002-e15"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เต็มใจที่จะสำรวจและทดลองใช้เครื่องมือ AI ใหม่ๆ ในการทำงานอย่างต่อเนื่อง",
+      "text_en": "Be willing to explore and experiment with new AI tools.",
+      "source_items": [
+       "UZHETH25-002"
+      ],
+      "evidence": [
+       "UZHETH25-002-e12",
+       "UZHETH25-002-e16"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "unit": "C003b",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "1847c4b6cb1763041d59dde18b4164cc329c209460b9f2d9e89e36b2636d629d",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:02:57+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1265,
+    "candidatesTokenCount": 884,
+    "totalTokenCount": 3504,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1265
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 884
+     }
+    ],
+    "thoughtsTokenCount": 1355,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุปัญหาและจุดที่ควรปรับปรุงที่พบบ่อยในการใช้ AI ในบริบททางการศึกษา\",\n      \"text_en\": \"Identify common problems and areas for improvement when using AI in educational settings.\",\n      \"source_items\": [\n        \"YOON26-015\"\n      ],\n      \"evidence\": [\n        \"YOON26-015-e01\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีการออกแบบวัตถุประสงค์และวิธีวิจัยอย่างเป็นระบบสำหรับการศึกษาเรื่องการใช้ AI ในการศึกษา\",\n      \"text_en\": \"Explain how to design systematic research objectives and methods for studying AI use in education.\",\n      \"source_items\": [\n        \"YOON26-015\"\n      ],\n      \"evidence\": [\n        \"YOON26-015-e02\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์หาจุดที่ควรปรับปรุงหรือโอกาสในการพัฒนาจากการใช้ AI ในการจัดการศึกษา\",\n      \"text_en\": \"Diagnose areas for improvement or potential development in the educational use of AI.\",\n      \"source_items\": [\n        \"YOON26-015\"\n      ],\n      \"evidence\": [\n        \"YOON26-015-e01\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ออกแบบวัตถุประสงค์และวิธีวิจัยอย่างเป็นระบบจากปัญหาที่พบในการใช้ AI ทางการศึกษา\",\n      \"text_en\": \"Design systematic research objectives and methods based on problems in educational AI use.\",\n      \"source_items\": [\n        \"YOON26-015\"\n      ],\n      \"evidence\": [\n        \"YOON26-015-e02\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ดำเนินการวิจัยภาคสนามร่วมกับเพื่อนครูและผู้เชี่ยวชาญทางการศึกษาเพื่อแก้ปัญหาการใช้ AI ในชั้นเรียน\",\n      \"text_en\": \"Conduct collaborative field research with fellow teachers and education experts to address classroom AI challenges.\",\n      \"source_items\": [\n        \"YOON26-015\"\n      ],\n      \"evidence\": [\n        \"YOON26-015-e03\"\n      ],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของการทำวิจัยร่วมกับเพื่อนครูและผู้เชี่ยวชาญเพื่อพัฒนาการใช้ AI ในชั้นเรียน\",\n      \"text_en\": \"Value collaborative inquiry with fellow teachers and experts to improve classroom AI practices.\",\n      \"source_items\": [\n        \"YOON26-015\"\n      ],\n      \"evidence\": [\n        \"YOON26-015-e03\"\n      ],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจตรวจสอบการใช้ AI ของตนเองอย่างมีวิจารณญาณเพื่อค้นหาจุดที่ควรปรับปรุง\",\n      \"text_en\": \"Be willing to examine one's own AI practices critically to find areas for improvement.\",\n      \"source_items\": [\n        \"YOON26-015\"\n      ],\n      \"evidence\": [\n        \"YOON26-015-e01\"\n      ],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "ระบุปัญหาและจุดที่ควรปรับปรุงที่พบบ่อยในการใช้ AI ในบริบททางการศึกษา",
+      "text_en": "Identify common problems and areas for improvement when using AI in educational settings.",
+      "source_items": [
+       "YOON26-015"
+      ],
+      "evidence": [
+       "YOON26-015-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีการออกแบบวัตถุประสงค์และวิธีวิจัยอย่างเป็นระบบสำหรับการศึกษาเรื่องการใช้ AI ในการศึกษา",
+      "text_en": "Explain how to design systematic research objectives and methods for studying AI use in education.",
+      "source_items": [
+       "YOON26-015"
+      ],
+      "evidence": [
+       "YOON26-015-e02"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์หาจุดที่ควรปรับปรุงหรือโอกาสในการพัฒนาจากการใช้ AI ในการจัดการศึกษา",
+      "text_en": "Diagnose areas for improvement or potential development in the educational use of AI.",
+      "source_items": [
+       "YOON26-015"
+      ],
+      "evidence": [
+       "YOON26-015-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ออกแบบวัตถุประสงค์และวิธีวิจัยอย่างเป็นระบบจากปัญหาที่พบในการใช้ AI ทางการศึกษา",
+      "text_en": "Design systematic research objectives and methods based on problems in educational AI use.",
+      "source_items": [
+       "YOON26-015"
+      ],
+      "evidence": [
+       "YOON26-015-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ดำเนินการวิจัยภาคสนามร่วมกับเพื่อนครูและผู้เชี่ยวชาญทางการศึกษาเพื่อแก้ปัญหาการใช้ AI ในชั้นเรียน",
+      "text_en": "Conduct collaborative field research with fellow teachers and education experts to address classroom AI challenges.",
+      "source_items": [
+       "YOON26-015"
+      ],
+      "evidence": [
+       "YOON26-015-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของการทำวิจัยร่วมกับเพื่อนครูและผู้เชี่ยวชาญเพื่อพัฒนาการใช้ AI ในชั้นเรียน",
+      "text_en": "Value collaborative inquiry with fellow teachers and experts to improve classroom AI practices.",
+      "source_items": [
+       "YOON26-015"
+      ],
+      "evidence": [
+       "YOON26-015-e03"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจตรวจสอบการใช้ AI ของตนเองอย่างมีวิจารณญาณเพื่อค้นหาจุดที่ควรปรับปรุง",
+      "text_en": "Be willing to examine one's own AI practices critically to find areas for improvement.",
+      "source_items": [
+       "YOON26-015"
+      ],
+      "evidence": [
+       "YOON26-015-e01"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

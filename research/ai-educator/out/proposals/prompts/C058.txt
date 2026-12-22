@@ -1,0 +1,12 @@
+CLUSTER C058 (1 item)
+
+- id: DEMATTHEWS26-012 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: monitor and adapt AI usage based on feedback, evolving needs, and new innovations
+  paraphrase: Monitors AI use and adapts it in response to feedback, changing needs and new innovations.
+
+NEARBY CLUSTERS (names of their items only)
+- C043 (1 item): Manage AI 4: Monitor and evaluate AI use throughout a problem-solving process.
+- C140 (1 item): Iteration and feedback
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C085 (1 item): Adaptability and flexibility
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development

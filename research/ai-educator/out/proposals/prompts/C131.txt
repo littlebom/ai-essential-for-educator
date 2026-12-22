@@ -1,0 +1,12 @@
+CLUSTER C131 (1 item)
+
+- id: UNESCO-CS22-012 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Open data and open government
+  paraphrase: Understands why data ownership and transparency matter and creates open mechanisms, frameworks and standards for data that respect human rights and privacy.
+
+NEARBY CLUSTERS (names of their items only)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C053 (1 item): ensure transparency in AI decision-making models
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)

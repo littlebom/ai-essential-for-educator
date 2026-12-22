@@ -1,0 +1,30 @@
+CLUSTER C009 (7 items)
+
+- id: AILIT26-019 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.
+  paraphrase: Proposes and justifies changes to AI systems that better serve human well-being and society within technical, ethical and user constraints.
+- id: DEMATTHEWS26-001 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Audit tools for bias and fairness
+  paraphrase: Audits the AI tools used in the school to detect bias and check that they treat students and staff fairly.
+- id: INSAARD26-003 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Social Responsibility [original name: ความรับผิดชอบต่อสังคมในการใช้ปัญญาประดิษฐ์]
+  paraphrase: Considers the impact of AI on learners and society, promotes responsible use of AI for the common good, and attends to learners' equal access to AI technology.
+- id: SAIL26-025 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Equity
+  paraphrase: Recognises that AI affects groups unequally and evaluates AI systems for equity, fairness and accessibility.
+- id: TPQIAI-022 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Evaluate fairness and bias of AI models [original name: 70081 ประเมินความเป็นธรรม (Fairness) และความลำเอียง (Bias) ของโมเดลปัญญาประดิษฐ์]
+  paraphrase: Examines AI model outputs for bias and fairness and proposes ways to reduce bias and increase fairness.
+- id: UNESCO-S-009 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: AI society citizenship
+  paraphrase: Forms critical views on AI's impact on human societies, promotes the design and use of AI for inclusive and sustainable development, and acts on civic values, social responsibility and lifelong curiosity as a citizen of an AI society.
+- id: UNESCO-T-011 | source: UNESCO-T | audience: educators, including school teachers
+  name: Social responsibility
+  paraphrase: Participates in and contributes to building inclusive AI societies, promoting the design and use of AI for human welfare, inclusion and social justice on the basis of a critical understanding of AI's implications for societal norms.
+
+NEARBY CLUSTERS (names of their items only)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C020 (3 items): AI and Society; Identify social impacts of AI; Understanding Social Impacts of AI–Digital Technologies
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)

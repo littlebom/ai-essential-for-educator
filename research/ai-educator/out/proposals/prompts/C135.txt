@@ -1,0 +1,12 @@
+CLUSTER C135 (1 item)
+
+- id: UNESCO-CS22-018 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Agile execution
+  paraphrase: Applies agile management techniques, communicates and collaborates effectively with other departments and external partners, and finds ways around bureaucracy to focus on outcomes.
+
+NEARBY CLUSTERS (names of their items only)
+- C085 (1 item): Adaptability and flexibility
+- C026 (2 items): identify and leverage external partners to support PD; Facilitating partnerships
+- C048 (1 item): Applied Competence
+- C094 (1 item): Human-AI leadership symbiosis
+- C092 (1 item): Collaboration and communication

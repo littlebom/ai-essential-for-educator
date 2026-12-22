@@ -1,0 +1,12 @@
+CLUSTER C126 (1 item)
+
+- id: UNESCO-CS22-005 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Experimentation
+  paraphrase: Takes moderated, calculated risks when designing and developing digital transformation projects and stays open to failing and accepting mistakes.
+
+NEARBY CLUSTERS (names of their items only)
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C025 (2 items): foster a culture of innovation, experimentation, and continuous improvement; Fostering a culture of innovation
+- C086 (1 item): Starting small and scaling up
+- C085 (1 item): Adaptability and flexibility
+- C088 (1 item): Pilot-testing and small-scale trials

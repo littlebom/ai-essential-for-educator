@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C060",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "d135735afe73946d5d3807995e0ee63d4babe2ac068d055611d9a19521f62cfa",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:39+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 955,
+    "candidatesTokenCount": 130,
+    "totalTokenCount": 1654,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 955
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 130
+     }
+    ],
+    "thoughtsTokenCount": 569,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การจัดพัฒนาวิชาชีพและการโค้ชชิ่งด้านการใช้ AI\",\n  \"name_en\": \"AI Professional Development and Coaching\",\n  \"definition_th\": \"จัดอบรมพัฒนาวิชาชีพและให้คำปรึกษาแนะนำเพื่อส่งเสริมการใช้ AI อย่างมีจริยธรรมและมีประสิทธิภาพในการจัดการเรียนรู้\",\n  \"definition_en\": \"Provide professional development and coaching to support the ethical and instructionally effective use of AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การจัดพัฒนาวิชาชีพและการโค้ชชิ่งด้านการใช้ AI",
+    "name_en": "AI Professional Development and Coaching",
+    "definition_th": "จัดอบรมพัฒนาวิชาชีพและให้คำปรึกษาแนะนำเพื่อส่งเสริมการใช้ AI อย่างมีจริยธรรมและมีประสิทธิภาพในการจัดการเรียนรู้",
+    "definition_en": "Provide professional development and coaching to support the ethical and instructionally effective use of AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

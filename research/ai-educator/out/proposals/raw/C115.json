@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C115",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "5c69b13f8dc5ff6627005b720b550d9efaf6b00d748474900a8da85a70cd811f",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:28+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 952,
+    "candidatesTokenCount": 128,
+    "totalTokenCount": 1594,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 952
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 128
+     }
+    ],
+    "thoughtsTokenCount": 514,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI เพื่อสนับสนุนงานประมวลผลคำ\",\n  \"name_en\": \"AI-Assisted Word Processing\",\n  \"definition_th\": \"สามารถใช้เครื่องมือ AI เพื่อสนับสนุนการทำงานด้านการประมวลผลคำ เช่น การสรุปความ การแปลภาษา และการตรวจสอบไวยากรณ์\",\n  \"definition_en\": \"Uses AI tools to support word processing and text tasks such as summarizing, translating, and checking grammar.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI เพื่อสนับสนุนงานประมวลผลคำ",
+    "name_en": "AI-Assisted Word Processing",
+    "definition_th": "สามารถใช้เครื่องมือ AI เพื่อสนับสนุนการทำงานด้านการประมวลผลคำ เช่น การสรุปความ การแปลภาษา และการตรวจสอบไวยากรณ์",
+    "definition_en": "Uses AI tools to support word processing and text tasks such as summarizing, translating, and checking grammar.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

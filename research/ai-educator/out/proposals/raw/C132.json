@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C132",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "20800c5c144fe3af95f5e00f2011422762a5151451664ebf84d8f3c4edc2c124",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:32+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 964,
+    "candidatesTokenCount": 171,
+    "totalTokenCount": 1480,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 964
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 171
+     }
+    ],
+    "thoughtsTokenCount": 345,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"กรอบกฎหมาย กฎระเบียบ และจริยธรรม\",\n  \"name_en\": \"Legal, Regulatory, and Ethical Frameworks\",\n  \"definition_th\": \"ประเมินความสอดคล้องของโครงการเปลี่ยนผ่านสู่ดิจิทัลกับมาตรฐานสิทธิมนุษยชนและกฎหมายที่มีอยู่ หรือพิจารณาความจำเป็นในการออกกฎหมายใหม่ รวมถึงร่างและนำกรอบกฎหมายและจริยธรรมสำหรับเทคโนโลยีดิจิทัลไปปฏิบัติ\",\n  \"definition_en\": \"Assesses whether digital transformation initiatives conform to human-rights standards and existing laws or require new legislation, and drafts and implements legal and ethical frameworks for digital technologies.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "กรอบกฎหมาย กฎระเบียบ และจริยธรรม",
+    "name_en": "Legal, Regulatory, and Ethical Frameworks",
+    "definition_th": "ประเมินความสอดคล้องของโครงการเปลี่ยนผ่านสู่ดิจิทัลกับมาตรฐานสิทธิมนุษยชนและกฎหมายที่มีอยู่ หรือพิจารณาความจำเป็นในการออกกฎหมายใหม่ รวมถึงร่างและนำกรอบกฎหมายและจริยธรรมสำหรับเทคโนโลยีดิจิทัลไปปฏิบัติ",
+    "definition_en": "Assesses whether digital transformation initiatives conform to human-rights standards and existing laws or require new legislation, and drafts and implements legal and ethical frameworks for digital technologies.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

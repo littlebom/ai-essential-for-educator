@@ -1,0 +1,15 @@
+CLUSTER C035 (2 items)
+
+- id: UNESCO-CS22-007 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Problem identification and solutions
+  paraphrase: Analyses a problem in depth to find its root cause from the users' perspective, applies critical thinking, and decides on and implements solutions, including judging where digital or AI technology fits.
+- id: YOON26-010 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Technical Problem Diagnosis Competency
+  paraphrase: Identifies the causes of technical problems with AI-digital tools and solves them during teaching and learning, alone or with IT experts and colleagues.
+
+NEARBY CLUSTERS (names of their items only)
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)

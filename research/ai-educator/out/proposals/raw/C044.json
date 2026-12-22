@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C044",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "bd8b510447abef54f1e868db6598dc682c12d70e5a6ae36266555e978e317852",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:34+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 872,
+    "candidatesTokenCount": 139,
+    "totalTokenCount": 1536,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 872
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 139
+     }
+    ],
+    "thoughtsTokenCount": 525,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวิเคราะห์วัตถุประสงค์และข้อจำกัดของระบบ AI\",\n  \"name_en\": \"AI System Purpose and Limitation Analysis\",\n  \"definition_th\": \"ตรวจสอบวัตถุประสงค์ กลุ่มผู้ใช้เป้าหมาย ข้อจำกัด และผลกระทบที่อาจเกิดขึ้นของระบบ AI เพื่อประเมินจุดแข็งและข้อจำกัดของระบบนั้น\",\n  \"definition_en\": \"Examine an AI system's purpose, intended users, constraints, and likely impacts to assess its strengths and limitations.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวิเคราะห์วัตถุประสงค์และข้อจำกัดของระบบ AI",
+    "name_en": "AI System Purpose and Limitation Analysis",
+    "definition_th": "ตรวจสอบวัตถุประสงค์ กลุ่มผู้ใช้เป้าหมาย ข้อจำกัด และผลกระทบที่อาจเกิดขึ้นของระบบ AI เพื่อประเมินจุดแข็งและข้อจำกัดของระบบนั้น",
+    "definition_en": "Examine an AI system's purpose, intended users, constraints, and likely impacts to assess its strengths and limitations.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

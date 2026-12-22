@@ -1,0 +1,67 @@
+{
+ "cluster_id": "C010",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "4ad34ca9c526fd775a80ccbef5bab598e9854eee15f0f4af96ae7962a80af389",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:18:45+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1477,
+    "candidatesTokenCount": 423,
+    "totalTokenCount": 3129,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1477
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 423
+     }
+    ],
+    "thoughtsTokenCount": 1229,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การมีอำนาจควบคุมและประเมินผลกระทบของ AI\",\n  \"name_en\": \"Human Agency and AI Impact Assessment\",\n  \"definition_th\": \"ตระหนักว่า AI อยู่ภายใต้การควบคุมของมนุษย์และปกป้องอำนาจในการตัดสินใจของมนุษย์ในการใช้ AI พร้อมทั้งประเมินประโยชน์ ข้อจำกัด อคติ และความถูกต้องของผลลัพธ์จาก AI ก่อนนำไปใช้\",\n  \"definition_en\": \"Recognises that AI is human-led and protects human agency when using AI, while evaluating AI's benefits, limitations, biases, and output accuracy before applying it.\",\n  \"coherent\": false,\n  \"split\": [\n    {\n      \"item_ids\": [\n        \"INSAARD26-001\",\n        \"UNESCO-S-001\",\n        \"UNESCO-T-001\"\n      ],\n      \"reason_th\": \"มุ่งเน้นเรื่องอำนาจในการตัดสินใจและการกำกับควบคุม AI ของมนุษย์ รวมถึงการตระหนักว่า AI เป็นเพียงเครื่องมือสนับสนุนและต้องปกป้องสิทธิและความเป็นอิสระของมนุษย์\"\n    },\n    {\n      \"item_ids\": [\n        \"EDUCAUSE24-005\",\n        \"EDUCAUSE24-017\",\n        \"PINGMUANG26-001\",\n        \"SAIL26-011\"\n      ],\n      \"reason_th\": \"มุ่งเน้นการประเมินผลกระทบ ประโยชน์ ข้อจำกัด อคติ และความโปร่งใสของ AI รวมถึงการตรวจสอบความถูกต้องของผลลัพธ์จาก AI ก่อนนำไปใช้งาน\"\n    }\n  ],\n  \"merge\": [],\n  \"note_th\": \"กลุ่มย่อยที่ 2 มีความใกล้เคียงกับ C002 ในด้านการประเมินและตรวจสอบผลลัพธ์จาก AI\"\n}",
+   "parsed": {
+    "name_th": "การมีอำนาจควบคุมและประเมินผลกระทบของ AI",
+    "name_en": "Human Agency and AI Impact Assessment",
+    "definition_th": "ตระหนักว่า AI อยู่ภายใต้การควบคุมของมนุษย์และปกป้องอำนาจในการตัดสินใจของมนุษย์ในการใช้ AI พร้อมทั้งประเมินประโยชน์ ข้อจำกัด อคติ และความถูกต้องของผลลัพธ์จาก AI ก่อนนำไปใช้",
+    "definition_en": "Recognises that AI is human-led and protects human agency when using AI, while evaluating AI's benefits, limitations, biases, and output accuracy before applying it.",
+    "coherent": false,
+    "split": [
+     {
+      "item_ids": [
+       "INSAARD26-001",
+       "UNESCO-S-001",
+       "UNESCO-T-001"
+      ],
+      "reason_th": "มุ่งเน้นเรื่องอำนาจในการตัดสินใจและการกำกับควบคุม AI ของมนุษย์ รวมถึงการตระหนักว่า AI เป็นเพียงเครื่องมือสนับสนุนและต้องปกป้องสิทธิและความเป็นอิสระของมนุษย์"
+     },
+     {
+      "item_ids": [
+       "EDUCAUSE24-005",
+       "EDUCAUSE24-017",
+       "PINGMUANG26-001",
+       "SAIL26-011"
+      ],
+      "reason_th": "มุ่งเน้นการประเมินผลกระทบ ประโยชน์ ข้อจำกัด อคติ และความโปร่งใสของ AI รวมถึงการตรวจสอบความถูกต้องของผลลัพธ์จาก AI ก่อนนำไปใช้งาน"
+     }
+    ],
+    "merge": [],
+    "note_th": "กลุ่มย่อยที่ 2 มีความใกล้เคียงกับ C002 ในด้านการประเมินและตรวจสอบผลลัพธ์จาก AI"
+   },
+   "error": ""
+  }
+ ]
+}

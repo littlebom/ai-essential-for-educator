@@ -1,0 +1,24 @@
+SKILL C022
+name (Thai): ความเข้าใจเรื่องอคติของ AI
+definition (Thai): อธิบายว่าอคติในระบบ AI เกิดจากข้อมูลและการออกแบบอย่างไร ส่งผลต่อกลุ่มคนอย่างไร และเสนอวิธีลดอคติ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: AILIT26-006 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 6: Explain how AI could be used to amplify societal biases.
+  paraphrase: Explains how biased data, design choices and vested interests can lead AI systems to reinforce unfair treatment of groups in society.
+  statements quoted from the source:
+    [AILIT26-006-e01] (K) 2.1: Building and maintaining AI systems relies on humans to design algorithms, collect, manage, evaluate and label data and moderate harmful content. These systems reflect human choices, assumptions and labour practices, and are shaped by unequal global conditions (Ma et al., 2025; Mittelstadt et al., 2016; Rani & Dhir, 2024).
+    [AILIT26-006-e02] (K) 2.5: Bias inherently exists in AI systems, which can also reflect societal biases embedded in training data or algorithm design. Humans can increase or mitigate those biases in AI systems – accidentally or deliberately – during design, development, testing or use of AI. This can have far-reaching consequences for individual users and entire societies (Buolamwini, 2024; Buolamwini & Gebru, 2018; Mittelstadt et al., 2016; Noble, 2018).
+    [AILIT26-006-e03] (K) 4.1: AI systems can influence decisions in many areas of daily life. They are increasingly used for tasks that have positive and negative impacts, including information filtering, recommendations, classifications and pattern recognition (Abendroth-Dias et al., 2025; Buolamwini & Gebru, 2018). Across all AI uses, humans must exercise agency and preserve the capacity to make intentional and autonomous decisions (Schlosser, 2019).
+    [AILIT26-006-e04] (S) Critical Thinking: Evaluate AI use and AI-generated content for accuracy, fairness and bias to make informed and ethical decisions.
+    [AILIT26-006-e05] (S) Self and Social Awareness: Recognise how AI influences personal choices, relationships and communities and reflect on its broader societal and environmental impacts.
+    [AILIT26-006-e06] (A) Learners thoughtfully examine how AI impacts individuals, communities and the environment. They weigh the potential opportunities and risks of using AI through the lens of its possible impacts, understanding that it can introduce unintended outcomes that vary for different groups of people. They also judge the effect AI tools can have on their own mental health, as well as others’ well-being. When considering whether or how to use AI, they adopt others’ perspectives and think about the ethical implications of their choices in the short- and long-term.
+    [AILIT26-006-e07] (A) Learners think carefully about how they use AI and recognise that they are accountable for their choices. They consider both the intended and the unintended effects of their actions and are committed to preventing harm to others and the environment. Learners see the importance of transparency and informed decision making about AI use, including the choice to not use AI.
+    [AILIT26-006-e08] Learners understand that biases can exist in the data used to train AI and can be perpetuated when humans design, develop and use AI systems.
+    [AILIT26-006-e09] Learners explain how biased data or design choices (e.g. stereotyped content, misclassification, unequal recommendations) can lead AI systems to generate unfair or skewed outcomes for certain groups.
+    [AILIT26-006-e10] Learners analyse how individuals, companies or institutions may build and deploy AI systems to serve particular interests and how these systems might shape opportunities, representations or public perceptions.
+- id: SAIL26-023 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Bias
+  paraphrase: Explains how bias arises in AI systems from data, analyses its effects, and proposes ways to make datasets more diverse.

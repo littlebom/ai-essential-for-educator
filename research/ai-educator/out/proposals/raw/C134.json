@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C134",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "871ed25da42c70c4eb89bbd7f49a8e68389b151b9d9ea6d95fb68a062f461787",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:38+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 843,
+    "candidatesTokenCount": 149,
+    "totalTokenCount": 1727,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 843
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 149
+     }
+    ],
+    "thoughtsTokenCount": 735,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การพัฒนาและปรับปรุงอย่างเป็นรอบ\",\n  \"name_en\": \"Iterative Development and Improvement\",\n  \"definition_th\": \"ปรับปรุงงานหรือโครงการที่มีอยู่ผ่านการพัฒนาอย่างรวดเร็วและค่อยเป็นค่อยไป โดยใช้ต้นแบบ การทดสอบ และการทดลอง พร้อมทั้งยอมรับและเรียนรู้จากความผิดพลาดตลอดวงจรของโครงการ\",\n  \"definition_en\": \"Improves existing work or projects through incremental, rapid development using prototypes, testing, and experimentation, while accepting and learning from mistakes throughout the project cycle.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การพัฒนาและปรับปรุงอย่างเป็นรอบ",
+    "name_en": "Iterative Development and Improvement",
+    "definition_th": "ปรับปรุงงานหรือโครงการที่มีอยู่ผ่านการพัฒนาอย่างรวดเร็วและค่อยเป็นค่อยไป โดยใช้ต้นแบบ การทดสอบ และการทดลอง พร้อมทั้งยอมรับและเรียนรู้จากความผิดพลาดตลอดวงจรของโครงการ",
+    "definition_en": "Improves existing work or projects through incremental, rapid development using prototypes, testing, and experimentation, while accepting and learning from mistakes throughout the project cycle.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

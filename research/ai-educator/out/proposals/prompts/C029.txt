@@ -1,0 +1,15 @@
+CLUSTER C029 (2 items)
+
+- id: INSAARD26-014 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI to Enhance Organizational Learning [original name: การใช้ปัญญาประดิษฐ์เพื่อส่งเสริมการเรียนรู้ระดับองค์กร]
+  paraphrase: Uses AI to exchange learning with classmates or fellow professionals, support collaboration in a learning community, and share professional knowledge or experience.
+- id: UNESCO-T-010 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI to enhance organizational learning
+  paraphrase: Uses AI tools to take part in collaborative professional learning communities, sharing resources, learning with peers and contributing to dynamic adaptation.
+
+NEARBY CLUSTERS (names of their items only)
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning
+- C091 (1 item): Participation in virtual communities of practice
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration

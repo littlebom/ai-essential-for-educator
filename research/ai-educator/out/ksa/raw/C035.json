@@ -1,0 +1,150 @@
+{
+ "unit": "C035",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "9563caa58c8843a92b6e873514d8fdac34f1255205ac08a21f9a746f95c16120",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:02:42+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1721,
+    "candidatesTokenCount": 1105,
+    "totalTokenCount": 4532,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1721
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1105
+     }
+    ],
+    "thoughtsTokenCount": 1706,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีการแยกย่อยปัญหาออกเป็นปัญหาย่อยเพื่อหาจุดเริ่มต้นในการแก้ไขที่หลากหลาย\",\n      \"text_en\": \"Explain how problems can be broken down into sub-problems to identify different entry points for solutions.\",\n      \"source_items\": [\"UNESCO-CS22-007\"],\n      \"evidence\": [\"UNESCO-CS22-007-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีที่เทคโนโลยีดิจิทัลและ AI สามารถใช้แก้ไขปัญหาเฉพาะที่ผู้ใช้งานเผชิญอยู่\",\n      \"text_en\": \"Describe how digital and AI technologies can address specific problems faced by users.\",\n      \"source_items\": [\"UNESCO-CS22-007\"],\n      \"evidence\": [\"UNESCO-CS22-007-e01\", \"UNESCO-CS22-007-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุข้อจำกัดและความเสี่ยงของการใช้เทคโนโลยี AI รวมถึงความเหมาะสมของชุดข้อมูลที่นำมาใช้\",\n      \"text_en\": \"Identify the limitations and risks of using AI technologies, including the appropriateness of underlying datasets.\",\n      \"source_items\": [\"UNESCO-CS22-007\"],\n      \"evidence\": [\"UNESCO-CS22-007-e11\", \"UNESCO-CS22-007-e12\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์ปัญหาด้วยเทคนิคการวินิจฉัยเพื่อหาสาเหตุที่แท้จริง รวมถึงปัญหาทางเทคนิคของเครื่องมือ AI และดิจิทัล\",\n      \"text_en\": \"Analyse problems using diagnostic techniques to identify their root causes, including technical issues with AI and digital tools.\",\n      \"source_items\": [\"UNESCO-CS22-007\", \"YOON26-010\"],\n      \"evidence\": [\"UNESCO-CS22-007-e03\", \"UNESCO-CS22-007-e06\", \"YOON26-010-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"พิจารณาตัดสินใจว่าเทคโนโลยี AI หรือดิจิทัลเหมาะสมที่จะนำมาใช้แก้ไขปัญหาเฉพาะด้านหรือไม่\",\n      \"text_en\": \"Determine whether AI or digital technologies are appropriate solutions for specific problems.\",\n      \"source_items\": [\"UNESCO-CS22-007\"],\n      \"evidence\": [\"UNESCO-CS22-007-e08\", \"UNESCO-CS22-007-e10\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แก้ไขปัญหาทางเทคนิคในการใช้เครื่องมือ AI และดิจิทัลด้วยตนเองหรือร่วมกับผู้เชี่ยวชาญด้านไอทีและเพื่อนร่วมงาน\",\n      \"text_en\": \"Solve technical problems with AI and digital tools independently or in collaboration with IT experts and colleagues.\",\n      \"source_items\": [\"YOON26-010\"],\n      \"evidence\": [\"YOON26-010-e02\", \"YOON26-010-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เต็มใจร่วมมือกับผู้เชี่ยวชาญด้านไอทีและเพื่อนร่วมงานในการแก้ไขปัญหาทางเทคนิคของเครื่องมือ AI และดิจิทัล\",\n      \"text_en\": \"Be willing to collaborate with IT experts and colleagues to resolve technical issues with AI and digital tools.\",\n      \"source_items\": [\"YOON26-010\"],\n      \"evidence\": [\"YOON26-010-e02\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ระมัดระวังในการคำนึงถึงความต้องการของผู้ใช้งานและความเสี่ยงที่อาจเกิดขึ้นเมื่อตัดสินใจเลือกใช้โซลูชัน AI หรือดิจิทัล\",\n      \"text_en\": \"Be careful to consider user needs and potential risks when deciding on AI or digital solutions.\",\n      \"source_items\": [\"UNESCO-CS22-007\"],\n      \"evidence\": [\"UNESCO-CS22-007-e01\", \"UNESCO-CS22-007-e12\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีการแยกย่อยปัญหาออกเป็นปัญหาย่อยเพื่อหาจุดเริ่มต้นในการแก้ไขที่หลากหลาย",
+      "text_en": "Explain how problems can be broken down into sub-problems to identify different entry points for solutions.",
+      "source_items": [
+       "UNESCO-CS22-007"
+      ],
+      "evidence": [
+       "UNESCO-CS22-007-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีที่เทคโนโลยีดิจิทัลและ AI สามารถใช้แก้ไขปัญหาเฉพาะที่ผู้ใช้งานเผชิญอยู่",
+      "text_en": "Describe how digital and AI technologies can address specific problems faced by users.",
+      "source_items": [
+       "UNESCO-CS22-007"
+      ],
+      "evidence": [
+       "UNESCO-CS22-007-e01",
+       "UNESCO-CS22-007-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุข้อจำกัดและความเสี่ยงของการใช้เทคโนโลยี AI รวมถึงความเหมาะสมของชุดข้อมูลที่นำมาใช้",
+      "text_en": "Identify the limitations and risks of using AI technologies, including the appropriateness of underlying datasets.",
+      "source_items": [
+       "UNESCO-CS22-007"
+      ],
+      "evidence": [
+       "UNESCO-CS22-007-e11",
+       "UNESCO-CS22-007-e12"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์ปัญหาด้วยเทคนิคการวินิจฉัยเพื่อหาสาเหตุที่แท้จริง รวมถึงปัญหาทางเทคนิคของเครื่องมือ AI และดิจิทัล",
+      "text_en": "Analyse problems using diagnostic techniques to identify their root causes, including technical issues with AI and digital tools.",
+      "source_items": [
+       "UNESCO-CS22-007",
+       "YOON26-010"
+      ],
+      "evidence": [
+       "UNESCO-CS22-007-e03",
+       "UNESCO-CS22-007-e06",
+       "YOON26-010-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "พิจารณาตัดสินใจว่าเทคโนโลยี AI หรือดิจิทัลเหมาะสมที่จะนำมาใช้แก้ไขปัญหาเฉพาะด้านหรือไม่",
+      "text_en": "Determine whether AI or digital technologies are appropriate solutions for specific problems.",
+      "source_items": [
+       "UNESCO-CS22-007"
+      ],
+      "evidence": [
+       "UNESCO-CS22-007-e08",
+       "UNESCO-CS22-007-e10"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "แก้ไขปัญหาทางเทคนิคในการใช้เครื่องมือ AI และดิจิทัลด้วยตนเองหรือร่วมกับผู้เชี่ยวชาญด้านไอทีและเพื่อนร่วมงาน",
+      "text_en": "Solve technical problems with AI and digital tools independently or in collaboration with IT experts and colleagues.",
+      "source_items": [
+       "YOON26-010"
+      ],
+      "evidence": [
+       "YOON26-010-e02",
+       "YOON26-010-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เต็มใจร่วมมือกับผู้เชี่ยวชาญด้านไอทีและเพื่อนร่วมงานในการแก้ไขปัญหาทางเทคนิคของเครื่องมือ AI และดิจิทัล",
+      "text_en": "Be willing to collaborate with IT experts and colleagues to resolve technical issues with AI and digital tools.",
+      "source_items": [
+       "YOON26-010"
+      ],
+      "evidence": [
+       "YOON26-010-e02"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "ระมัดระวังในการคำนึงถึงความต้องการของผู้ใช้งานและความเสี่ยงที่อาจเกิดขึ้นเมื่อตัดสินใจเลือกใช้โซลูชัน AI หรือดิจิทัล",
+      "text_en": "Be careful to consider user needs and potential risks when deciding on AI or digital solutions.",
+      "source_items": [
+       "UNESCO-CS22-007"
+      ],
+      "evidence": [
+       "UNESCO-CS22-007-e01",
+       "UNESCO-CS22-007-e12"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

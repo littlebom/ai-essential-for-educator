@@ -1,0 +1,12 @@
+CLUSTER C094 (1 item)
+
+- id: IJEM26-003 | source: IJEM26 | audience: education administrators and leaders
+  name: Human-AI leadership symbiosis
+  paraphrase: Works effectively with AI as a complement to leadership while keeping human judgment and responsibility for final decisions.
+
+NEARBY CLUSTERS (names of their items only)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C050 (1 item): integration competence
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C064 (1 item): apply human judgment to AI-generated analyses and insights

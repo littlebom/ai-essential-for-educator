@@ -1,0 +1,22 @@
+SKILL C016
+name (Thai): การวิเคราะห์ ตีความ และใช้ข้อมูลประกอบการตัดสินใจ
+definition (Thai): ประเมินคุณภาพของข้อมูล วิเคราะห์และตีความข้อมูลอย่างมีวิจารณญาณ รวมถึงข้อมูลที่ได้จากเครื่องมือ AI และดิจิทัล และใช้เป็นหลักฐานประกอบการตัดสินใจ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (5)
+- id: DP24-002 | source: DP24 | audience: general or learner audience (used here as the shared core)
+  name: Data Analysis & Inference
+  paraphrase: Examines datasets critically, judging their quality and context, and analyses, organises and draws conclusions from data, including with AI methods.
+- id: IJEM26-001 | source: IJEM26 | audience: education administrators and leaders
+  name: AI literacy and data competence
+  paraphrase: Understands AI systems and data and engages with them critically, including interpreting data and using evidence in decisions.
+- id: UNESCO-CS22-010 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Digital literacy
+  paraphrase: Uses ICTs and digital tools confidently and critically to meet public needs and addresses problems by using, analysing and interpreting data, including understanding how AI systems work and where they fall short.
+- id: UNESCO-CS22-011 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Data-driven decision-making
+  paraphrase: Understands, analyses, organises, uses and shares data to make informed decisions and evidence-led policy, and builds a data culture in the organisation.
+- id: YOON26-011 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Communication and Data Utilization Competency
+  paraphrase: Exchanges opinions with students through AI-digital tools and data, explains how to interpret and use data generated in AI-digital activities, and organises student-generated data for use in instruction.

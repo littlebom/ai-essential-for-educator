@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C105",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "1a81dc716bbda1cfdee54c822a949795e08b62bc74f6ba3dcd609ad4714fb9c2",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:45+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 934,
+    "candidatesTokenCount": 150,
+    "totalTokenCount": 1594,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 934
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 150
+     }
+    ],
+    "thoughtsTokenCount": 510,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การมีส่วนร่วมในโครงการ AI โดยยึดมนุษย์เป็นศูนย์กลาง\",\n  \"name_en\": \"Human-Centred AI Project Participation\",\n  \"definition_th\": \"ตระหนักถึงวัตถุประสงค์ของโครงการ AI มีส่วนร่วมในโครงการ AI อย่างง่าย และประเมินว่าการออกแบบที่ยึดมนุษย์เป็นศูนย์กลางส่งผลต่อโครงการเหล่านั้นอย่างไร\",\n  \"definition_en\": \"Recognises the purpose of AI projects, contributes to simple AI projects, and assesses how human-centred design shapes them.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การมีส่วนร่วมในโครงการ AI โดยยึดมนุษย์เป็นศูนย์กลาง",
+    "name_en": "Human-Centred AI Project Participation",
+    "definition_th": "ตระหนักถึงวัตถุประสงค์ของโครงการ AI มีส่วนร่วมในโครงการ AI อย่างง่าย และประเมินว่าการออกแบบที่ยึดมนุษย์เป็นศูนย์กลางส่งผลต่อโครงการเหล่านั้นอย่างไร",
+    "definition_en": "Recognises the purpose of AI projects, contributes to simple AI projects, and assesses how human-centred design shapes them.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+SKILL C008b
+name (Thai): การส่งเสริมการใช้ AI อย่างสร้างสรรค์ในสถานศึกษา
+definition (Thai): อธิบายและสนับสนุนการใช้ AI ที่เป็นประโยชน์และมีความรับผิดชอบทั่วทั้งสถานศึกษา รวมถึงการเรียนรู้ที่ยึดผู้เรียนเป็นศูนย์กลาง
+placed under: education officers; education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: DEMATTHEWS26-016 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: promote student-centered learning leveraging adaptive and generative AI
+  paraphrase: Promotes student-centred learning that makes good use of adaptive and generative AI tools.
+- id: EDUCAUSE24-036 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Promoting Positive AI Use
+  paraphrase: Explains and promotes responsible, beneficial uses of generative AI across the institution to foster ethical adoption.
+- id: GHAMRAWI25-011 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Championing GAI benefits
+  paraphrase: Advocates for generative AI in education by promoting its benefits for teaching, learning and students' futures.

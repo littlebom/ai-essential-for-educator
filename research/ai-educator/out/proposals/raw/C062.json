@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C062",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "afa587b1522588f3e5aa7611327fd812c30f5edd5d8d421dea0f46fb280ee347",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:48+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 951,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 1639,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 951
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 138
+     }
+    ],
+    "thoughtsTokenCount": 550,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การจัดอบรม AI เฉพาะทางสำหรับบุคลากร\",\n  \"name_en\": \"Targeted AI Training Provision\",\n  \"definition_th\": \"จัดอบรมเฉพาะทางให้แก่บุคลากรเกี่ยวกับการใช้ AI อย่างมีจริยธรรม ความรู้เท่าทันข้อมูล และการประยุกต์ใช้ AI ในการจัดการเรียนการสอน\",\n  \"definition_en\": \"Provides targeted training for staff on ethical AI use, data literacy, and instructional applications of AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การจัดอบรม AI เฉพาะทางสำหรับบุคลากร",
+    "name_en": "Targeted AI Training Provision",
+    "definition_th": "จัดอบรมเฉพาะทางให้แก่บุคลากรเกี่ยวกับการใช้ AI อย่างมีจริยธรรม ความรู้เท่าทันข้อมูล และการประยุกต์ใช้ AI ในการจัดการเรียนการสอน",
+    "definition_en": "Provides targeted training for staff on ethical AI use, data literacy, and instructional applications of AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

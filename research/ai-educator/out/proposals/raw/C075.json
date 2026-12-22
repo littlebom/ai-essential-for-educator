@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C075",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "9ff9ad37d6e2dcb20fab1e022ed844ba117695c5dfd512a1e1aa73d43c92f70e",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:42+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1013,
+    "candidatesTokenCount": 152,
+    "totalTokenCount": 1753,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1013
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 152
+     }
+    ],
+    "thoughtsTokenCount": 588,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประเมินเครื่องมือ AI อย่างมีวิจารณญาณ\",\n  \"name_en\": \"Critical Assessment of AI Tools\",\n  \"definition_th\": \"สร้างเกณฑ์การประเมินและเครื่องมือประเมินอื่น ๆ ที่เหมาะสมกับภาระงานเฉพาะ เพื่อใช้ตัดสินความมีประสิทธิภาพและความน่าเชื่อถือของเครื่องมือ Generative AI สำหรับงานบริหารจัดการและงานสนับสนุน\",\n  \"definition_en\": \"Creates rubrics and other task-specific assessment instruments to evaluate the effectiveness and reliability of generative AI tools for administrative and support work.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การประเมินเครื่องมือ AI อย่างมีวิจารณญาณ",
+    "name_en": "Critical Assessment of AI Tools",
+    "definition_th": "สร้างเกณฑ์การประเมินและเครื่องมือประเมินอื่น ๆ ที่เหมาะสมกับภาระงานเฉพาะ เพื่อใช้ตัดสินความมีประสิทธิภาพและความน่าเชื่อถือของเครื่องมือ Generative AI สำหรับงานบริหารจัดการและงานสนับสนุน",
+    "definition_en": "Creates rubrics and other task-specific assessment instruments to evaluate the effectiveness and reliability of generative AI tools for administrative and support work.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

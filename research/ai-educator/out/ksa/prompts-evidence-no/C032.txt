@@ -1,0 +1,16 @@
+SKILL C032
+name (Thai): การประยุกต์ใช้ AI ตามเป้าหมายและบริบท
+definition (Thai): รู้ว่า AI ถูกใช้ในสาขาและบริบทใดบ้าง และนำ AI ไปใช้หรือพัฒนาเป็นงานอย่างง่ายเพื่อบรรลุเป้าหมายของตนในการเรียน การสอน หรือการทำงาน
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: SAIL26-004 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI in Context
+  paraphrase: Shows understanding of the part AI plays in particular situations, sectors and fields of study.
+- id: SAIL26-015 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Goal-based AI Application and Development
+  paraphrase: Applies AI tools to reach personal, study or work goals across disciplines and builds simple AI applications or projects.
+- id: UZHETH25-002 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: A-2: Application Domains of AI
+  paraphrase: Knows where AI is applied across disciplines and education, selects, applies and validates AI tools relevant to one's own teaching and research, and adapts or develops applications for specific problems.

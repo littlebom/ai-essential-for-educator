@@ -1,0 +1,24 @@
+CLUSTER C013 (5 items)
+
+- id: DEMATTHEWS26-020 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: leverage AI-powered coaching/PD to personalize capacity building
+  paraphrase: Uses AI-powered coaching and professional development platforms to personalise capacity building.
+- id: EDUCAUSE24-021 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Course Design and Development
+  paraphrase: Applies AI tools to create and improve course content and to develop new teaching strategies.
+- id: INSAARD26-015 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI to Support Professional Transformation [original name: การใช้ AI เพื่อสนับสนุนการเปลี่ยนแปลงทางวิชาชีพ]
+  paraphrase: Adapts to changes in education brought about by AI, uses AI to solve problems in professional practice, and is ready to use AI to create future educational innovations.
+- id: TAICS24-006 | source: TAICS24 | audience: educators, including school teachers
+  name: Professional engagement (PEN)
+  paraphrase: Searches for and selects AI tools, seeks continuing professional development outside the organisation, shares AI teaching experience with colleagues and helps them design learning activities with AI.
+- id: UNESCO-T-015 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI to support professional development
+  paraphrase: Customises and modifies AI tools for own professional development and continuously tests and validates strategies for using AI to meet own and the community's professional development needs.
+
+NEARBY CLUSTERS (names of their items only)
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools

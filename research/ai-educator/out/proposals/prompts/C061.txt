@@ -1,0 +1,12 @@
+CLUSTER C061 (1 item)
+
+- id: DEMATTHEWS26-017 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Model ongoing learning about AI tools, practices, and ethics
+  paraphrase: Models curiosity and ongoing learning about AI tools, practices and ethics.
+
+NEARBY CLUSTERS (names of their items only)
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning
+- C019 (3 items): Research Enhancement; Research Enhancement; AI in Research
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development

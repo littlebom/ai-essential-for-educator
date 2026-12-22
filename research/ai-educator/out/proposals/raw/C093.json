@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C093",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "6843bea67a0ddf484517c55d930bcd81c669eab66460bcc74dc21e380586ca00",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:54+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 865,
+    "candidatesTokenCount": 151,
+    "totalTokenCount": 1758,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 865
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 151
+     }
+    ],
+    "thoughtsTokenCount": 742,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสร้างการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในระยะเริ่มต้นด้าน AI\",\n  \"name_en\": \"Early Stakeholder Engagement for AI\",\n  \"definition_th\": \"สร้างการมีส่วนร่วมกับผู้มีส่วนได้ส่วนเสียในระยะเริ่มต้นและเชิงรุก เพื่อสร้างความไว้วางใจและประสานความร่วมมือให้สอดคล้องกับเป้าหมายด้าน AI ขององค์กร\",\n  \"definition_en\": \"Engages stakeholders early and proactively to build trust and align efforts around organizational goals for generative AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การสร้างการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสียในระยะเริ่มต้นด้าน AI",
+    "name_en": "Early Stakeholder Engagement for AI",
+    "definition_th": "สร้างการมีส่วนร่วมกับผู้มีส่วนได้ส่วนเสียในระยะเริ่มต้นและเชิงรุก เพื่อสร้างความไว้วางใจและประสานความร่วมมือให้สอดคล้องกับเป้าหมายด้าน AI ขององค์กร",
+    "definition_en": "Engages stakeholders early and proactively to build trust and align efforts around organizational goals for generative AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

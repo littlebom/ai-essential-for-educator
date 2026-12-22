@@ -1,0 +1,12 @@
+CLUSTER C083 (1 item)
+
+- id: GAICSTR25-007 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Data Analysis (GDA)
+  paraphrase: Uses generative AI tools to analyse qualitative and quantitative research data, interpret results, and optimise the data analysis process.
+
+NEARBY CLUSTERS (names of their items only)
+- C019 (3 items): Research Enhancement; Research Enhancement; AI in Research
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency
+- C076 (1 item): Impact Analysis
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)

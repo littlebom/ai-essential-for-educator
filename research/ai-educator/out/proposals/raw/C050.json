@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C050",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "f6cb99acdd761ee613628250b74a5242662ef989316d0118ed449c5ef14aec14",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:58+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 901,
+    "candidatesTokenCount": 126,
+    "totalTokenCount": 1677,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 901
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 126
+     }
+    ],
+    "thoughtsTokenCount": 650,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การบูรณาการข้อมูลจาก AI เพื่อการตัดสินใจ\",\n  \"name_en\": \"Integrating AI Insights into Decision-Making\",\n  \"definition_th\": \"สามารถบูรณาการข้อมูลเชิงลึกที่ได้จาก AI ร่วมกับข้อมูลเชิงบริบทและข้อมูลเชิงคุณภาพ เพื่อประกอบการตัดสินใจได้อย่างเหมาะสม\",\n  \"definition_en\": \"Combines AI-generated insights with contextual and qualitative information when making decisions.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การบูรณาการข้อมูลจาก AI เพื่อการตัดสินใจ",
+    "name_en": "Integrating AI Insights into Decision-Making",
+    "definition_th": "สามารถบูรณาการข้อมูลเชิงลึกที่ได้จาก AI ร่วมกับข้อมูลเชิงบริบทและข้อมูลเชิงคุณภาพ เพื่อประกอบการตัดสินใจได้อย่างเหมาะสม",
+    "definition_en": "Combines AI-generated insights with contextual and qualitative information when making decisions.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

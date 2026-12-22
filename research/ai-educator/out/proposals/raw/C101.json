@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C101",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "1da5524e29ecdd33320259f0626f242126633072f7c2f904d81abff2a1715e96",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:29+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 969,
+    "candidatesTokenCount": 161,
+    "totalTokenCount": 1637,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 969
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 161
+     }
+    ],
+    "thoughtsTokenCount": 507,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"มุมมองชนเผ่าพื้นเมืองต่อ AI\",\n  \"name_en\": \"Indigenous Perspectives on AI\",\n  \"definition_th\": \"ตระหนักถึงองค์ความรู้และคุณค่าของชนเผ่าพื้นเมืองที่เกี่ยวข้องกับเทคโนโลยี และประเมินได้ว่า AI จะสามารถตอบสนองความมุ่งหวังของชนเผ่าพื้นเมืองโดยเคารพอธิปไตยทางข้อมูลของชนเผ่าพื้นเมืองได้อย่างไร\",\n  \"definition_en\": \"Recognises Indigenous knowledge and values in relation to technology, and assesses how AI can serve Indigenous aspirations while respecting Indigenous data sovereignty.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "มุมมองชนเผ่าพื้นเมืองต่อ AI",
+    "name_en": "Indigenous Perspectives on AI",
+    "definition_th": "ตระหนักถึงองค์ความรู้และคุณค่าของชนเผ่าพื้นเมืองที่เกี่ยวข้องกับเทคโนโลยี และประเมินได้ว่า AI จะสามารถตอบสนองความมุ่งหวังของชนเผ่าพื้นเมืองโดยเคารพอธิปไตยทางข้อมูลของชนเผ่าพื้นเมืองได้อย่างไร",
+    "definition_en": "Recognises Indigenous knowledge and values in relation to technology, and assesses how AI can serve Indigenous aspirations while respecting Indigenous data sovereignty.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C117",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "ad52d4c18bc7d39c513b2943ffb0099312f3bbe1ef2d99a8e486155141f9342c",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:35+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 968,
+    "candidatesTokenCount": 110,
+    "totalTokenCount": 1576,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 968
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 110
+     }
+    ],
+    "thoughtsTokenCount": 498,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI สนับสนุนงานนำเสนอ\",\n  \"name_en\": \"AI-Assisted Presentation Creation\",\n  \"definition_th\": \"สามารถใช้ AI เพื่อสร้างเนื้อหาและช่วยออกแบบสื่อสำหรับงานนำเสนอได้\",\n  \"definition_en\": \"Can use AI to produce content for presentations and assist in designing presentation materials.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI สนับสนุนงานนำเสนอ",
+    "name_en": "AI-Assisted Presentation Creation",
+    "definition_th": "สามารถใช้ AI เพื่อสร้างเนื้อหาและช่วยออกแบบสื่อสำหรับงานนำเสนอได้",
+    "definition_en": "Can use AI to produce content for presentations and assist in designing presentation materials.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

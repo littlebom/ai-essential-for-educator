@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C094",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "9465935100360d9e756abc08670ce8f916214fc8f56b909ac3cd20d852705d19",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:59+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 875,
+    "candidatesTokenCount": 141,
+    "totalTokenCount": 1433,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 875
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 141
+     }
+    ],
+    "thoughtsTokenCount": 417,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ภาวะผู้นำร่วมกับ AI โดยคงวิจารณญาณของมนุษย์\",\n  \"name_en\": \"Human-AI Collaborative Leadership\",\n  \"definition_th\": \"ทำงานร่วมกับ AI เพื่อเสริมภาวะผู้นำได้อย่างมีประสิทธิภาพ โดยยังคงใช้วิจารณญาณและความรับผิดชอบของมนุษย์ในการตัดสินใจขั้นสุดท้าย\",\n  \"definition_en\": \"Works effectively with AI as a complement to leadership while maintaining human judgment and responsibility for final decisions.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ภาวะผู้นำร่วมกับ AI โดยคงวิจารณญาณของมนุษย์",
+    "name_en": "Human-AI Collaborative Leadership",
+    "definition_th": "ทำงานร่วมกับ AI เพื่อเสริมภาวะผู้นำได้อย่างมีประสิทธิภาพ โดยยังคงใช้วิจารณญาณและความรับผิดชอบของมนุษย์ในการตัดสินใจขั้นสุดท้าย",
+    "definition_en": "Works effectively with AI as a complement to leadership while maintaining human judgment and responsibility for final decisions.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

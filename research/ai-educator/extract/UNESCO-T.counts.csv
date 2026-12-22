@@ -1,0 +1,8 @@
+framework_id,level,stated,stated_where,extracted,explanation
+UNESCO-T,aspects,5,"p.21 section 3.1 (""five aspects of competency""); Table 1 p.22",5,
+UNESCO-T,progression levels,3,"p.21 section 3.1 (""three progression levels""); Table 1 p.22",3,
+UNESCO-T,items,15,"p.21 (""forming fifteen blocks""); p.22 (""fifteen competency blocks""); p.28",15,
+UNESCO-T,evidence,,,117,"57 curricular goals + 60 learning objectives, one row each (Tables 2-4, pp.28-42); the source prints no totals"
+UNESCO-T,curricular goals,,,57,"3 or 4 per block (3 in blocks 2.2, 1.3, 2.3); source prints no total"
+UNESCO-T,learning objectives,,,60,"3 to 6 per block (3 in 4.2, 1.3, 2.3; 5 in 3.1; 6 in 4.3); code LO3.2.3 printed twice on p.35; source prints no total"
+UNESCO-T,contextual activities (not extracted),,,0,53 contextual activities are printed in the fourth column of Tables 2-4 (counted by bold run-in titles); not extracted by instruction

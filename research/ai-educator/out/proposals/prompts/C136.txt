@@ -1,0 +1,12 @@
+CLUSTER C136 (1 item)
+
+- id: UNESCO-CS22-019 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Digital leadership
+  paraphrase: Empowers teams to take initiative, test and experiment within a common vision, creates a user-driven service vision, and understands how technology can serve user needs.
+
+NEARBY CLUSTERS (names of their items only)
+- C094 (1 item): Human-AI leadership symbiosis
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C084 (1 item): Visionary thinking
+- C025 (2 items): foster a culture of innovation, experimentation, and continuous improvement; Fostering a culture of innovation
+- C016 (4 items): Data Analysis & Inference; AI literacy and data competence; Digital literacy; AI–Digital Communication and Data Utilization Competency

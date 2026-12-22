@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C089",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "0a6cdcd099ffa4a0ef88dce1cc179821574c75d29f06b144e91c79d54c067dad",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:37+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 836,
+    "candidatesTokenCount": 133,
+    "totalTokenCount": 1398,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 836
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 133
+     }
+    ],
+    "thoughtsTokenCount": 429,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสื่อสารและยกย่องความสำเร็จด้าน AI\",\n  \"name_en\": \"Communicating and Celebrating AI Success\",\n  \"definition_th\": \"สื่อสารเรื่องราวความสำเร็จและยกย่องผลสำเร็จจากการใช้ AI เชิงสร้างสรรค์ เพื่อรักษาแรงจูงใจของผู้มีส่วนได้ส่วนเสีย\",\n  \"definition_en\": \"Communicates success stories and celebrates achievements in using generative AI to sustain motivation among stakeholders.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การสื่อสารและยกย่องความสำเร็จด้าน AI",
+    "name_en": "Communicating and Celebrating AI Success",
+    "definition_th": "สื่อสารเรื่องราวความสำเร็จและยกย่องผลสำเร็จจากการใช้ AI เชิงสร้างสรรค์ เพื่อรักษาแรงจูงใจของผู้มีส่วนได้ส่วนเสีย",
+    "definition_en": "Communicates success stories and celebrates achievements in using generative AI to sustain motivation among stakeholders.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

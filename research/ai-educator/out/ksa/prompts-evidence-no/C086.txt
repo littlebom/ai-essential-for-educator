@@ -1,0 +1,16 @@
+SKILL C086
+name (Thai): การนำร่องขนาดเล็กก่อนขยายผล
+definition (Thai): เริ่มนำ AI มาใช้ด้วยโครงการนำร่องขนาดเล็ก ทดสอบในสถานการณ์จริง เรียนรู้จากผล แล้วจึงปรับปรุงและขยายสิ่งที่ได้ผล
+placed under: education officers; education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: GHAMRAWI25-004 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Starting small and scaling up
+  paraphrase: Starts generative AI adoption with small pilot projects and scales up the successful ones to manage risk.
+- id: GHAMRAWI25-009 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Pilot-testing and small-scale trials
+  paraphrase: Evaluates generative AI applications through pilot tests and small-scale trials in real settings before wider use.
+- id: UNESCO-CS22-017 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Iteration
+  paraphrase: Improves what exists through incremental, rapid development with prototypes, tests and experiments, and accepts and learns from mistakes during the project cycle.

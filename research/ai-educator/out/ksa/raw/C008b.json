@@ -1,0 +1,132 @@
+{
+ "unit": "C008b",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "3de1ca5498fe721924c0bcd1ad96bfa4a3e2d35957057913ac04f657bcfeb5b3",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:59:53+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1304,
+    "candidatesTokenCount": 885,
+    "totalTokenCount": 3969,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1304
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 885
+     }
+    ],
+    "thoughtsTokenCount": 1780,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายประโยชน์ของ AI เชิงสร้างสรรค์ต่อการสอน การเรียนรู้ และอนาคตของผู้เรียน\",\n      \"text_en\": \"Explain the benefits of generative AI for teaching, learning, and students' futures.\",\n      \"source_items\": [\"GHAMRAWI25-011\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายการใช้ AI เชิงสร้างสรรค์อย่างมีความรับผิดชอบและเป็นประโยชน์ทั่วทั้งสถานศึกษา\",\n      \"text_en\": \"Explain responsible and beneficial uses of generative AI across an educational institution.\",\n      \"source_items\": [\"EDUCAUSE24-036\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายแนวปฏิบัติที่ดีในการใช้เครื่องมือ AI แบบปรับตัวและเชิงสร้างสรรค์เพื่อการเรียนรู้ที่ยึดผู้เรียนเป็นศูนย์กลาง\",\n      \"text_en\": \"Describe best practices for using adaptive and generative AI tools in student-centered learning.\",\n      \"source_items\": [\"DEMATTHEWS26-016\"],\n      \"evidence\": [\"DEMATTHEWS26-016-e01\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ส่งเสริมการเรียนรู้ที่ยึดผู้เรียนเป็นศูนย์กลางโดยประยุกต์ใช้แนวปฏิบัติที่ดีของเครื่องมือ AI แบบปรับตัวและเชิงสร้างสรรค์\",\n      \"text_en\": \"Promote student-centered learning that applies best practices in adaptive and generative AI tools.\",\n      \"source_items\": [\"DEMATTHEWS26-016\"],\n      \"evidence\": [\"DEMATTHEWS26-016-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ส่งเสริมการใช้ AI เชิงสร้างสรรค์อย่างมีความรับผิดชอบและเป็นประโยชน์ทั่วทั้งสถานศึกษา\",\n      \"text_en\": \"Promote responsible and beneficial uses of generative AI across the institution.\",\n      \"source_items\": [\"EDUCAUSE24-036\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"สนับสนุนการนำ AI เชิงสร้างสรรค์มาใช้โดยชี้ให้เห็นประโยชน์ต่อการสอนและการเรียนรู้\",\n      \"text_en\": \"Advocate for generative AI adoption by highlighting its benefits for teaching and learning.\",\n      \"source_items\": [\"GHAMRAWI25-011\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับการนำ AI เชิงสร้างสรรค์มาใช้อย่างมีจริยธรรมและมีความรับผิดชอบทั่วทั้งสถานศึกษา\",\n      \"text_en\": \"Value ethical and responsible adoption of generative AI across the institution.\",\n      \"source_items\": [\"EDUCAUSE24-036\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นสนับสนุนการเรียนรู้ที่ยึดผู้เรียนเป็นศูนย์กลางผ่านการใช้เครื่องมือ AI อย่างมีประสิทธิภาพ\",\n      \"text_en\": \"Be committed to supporting student-centered learning through effective use of AI tools.\",\n      \"source_items\": [\"DEMATTHEWS26-016\"],\n      \"evidence\": [\"DEMATTHEWS26-016-e01\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายประโยชน์ของ AI เชิงสร้างสรรค์ต่อการสอน การเรียนรู้ และอนาคตของผู้เรียน",
+      "text_en": "Explain the benefits of generative AI for teaching, learning, and students' futures.",
+      "source_items": [
+       "GHAMRAWI25-011"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายการใช้ AI เชิงสร้างสรรค์อย่างมีความรับผิดชอบและเป็นประโยชน์ทั่วทั้งสถานศึกษา",
+      "text_en": "Explain responsible and beneficial uses of generative AI across an educational institution.",
+      "source_items": [
+       "EDUCAUSE24-036"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายแนวปฏิบัติที่ดีในการใช้เครื่องมือ AI แบบปรับตัวและเชิงสร้างสรรค์เพื่อการเรียนรู้ที่ยึดผู้เรียนเป็นศูนย์กลาง",
+      "text_en": "Describe best practices for using adaptive and generative AI tools in student-centered learning.",
+      "source_items": [
+       "DEMATTHEWS26-016"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-016-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "ส่งเสริมการเรียนรู้ที่ยึดผู้เรียนเป็นศูนย์กลางโดยประยุกต์ใช้แนวปฏิบัติที่ดีของเครื่องมือ AI แบบปรับตัวและเชิงสร้างสรรค์",
+      "text_en": "Promote student-centered learning that applies best practices in adaptive and generative AI tools.",
+      "source_items": [
+       "DEMATTHEWS26-016"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-016-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ส่งเสริมการใช้ AI เชิงสร้างสรรค์อย่างมีความรับผิดชอบและเป็นประโยชน์ทั่วทั้งสถานศึกษา",
+      "text_en": "Promote responsible and beneficial uses of generative AI across the institution.",
+      "source_items": [
+       "EDUCAUSE24-036"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "สนับสนุนการนำ AI เชิงสร้างสรรค์มาใช้โดยชี้ให้เห็นประโยชน์ต่อการสอนและการเรียนรู้",
+      "text_en": "Advocate for generative AI adoption by highlighting its benefits for teaching and learning.",
+      "source_items": [
+       "GHAMRAWI25-011"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับการนำ AI เชิงสร้างสรรค์มาใช้อย่างมีจริยธรรมและมีความรับผิดชอบทั่วทั้งสถานศึกษา",
+      "text_en": "Value ethical and responsible adoption of generative AI across the institution.",
+      "source_items": [
+       "EDUCAUSE24-036"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นสนับสนุนการเรียนรู้ที่ยึดผู้เรียนเป็นศูนย์กลางผ่านการใช้เครื่องมือ AI อย่างมีประสิทธิภาพ",
+      "text_en": "Be committed to supporting student-centered learning through effective use of AI tools.",
+      "source_items": [
+       "DEMATTHEWS26-016"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-016-e01"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "unit": "C023",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "a3a4e108e5e6dbf6d6bf2951e22d317c611863a945ba629569edf42c914146f4",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:59:22+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 2988,
+    "candidatesTokenCount": 1317,
+    "totalTokenCount": 6694,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2988
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1317
+     }
+    ],
+    "thoughtsTokenCount": 2389,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"จำแนกงานที่เหมาะกับ AI ออกจากงานที่ต้องใช้วิจารณญาณ อารมณ์ หรือเหตุผลทางจริยธรรมของมนุษย์\",\n      \"text_en\": \"Distinguish tasks suited for AI from those requiring human judgement, emotion, or ethical reasoning.\",\n      \"source_items\": [\"AILIT26-012\", \"AILIT26-014\"],\n      \"evidence\": [\"AILIT26-012-e01\", \"AILIT26-014-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายเกณฑ์ทางจริยธรรม กฎหมาย และสิ่งแวดล้อมที่ใช้ประกอบการตัดสินใจว่าควรใช้ AI แก้ปัญหาหรือไม่\",\n      \"text_en\": \"Explain ethical, legal, and environmental criteria for deciding whether to use AI for a problem.\",\n      \"source_items\": [\"AILIT26-012\", \"UNESCO-S-004\"],\n      \"evidence\": [\"AILIT26-012-e02\", \"UNESCO-S-004-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุแนวทางแบ่งขั้นตอนของปัญหาที่ซับซ้อนระหว่างจุดแข็งของมนุษย์กับความสามารถของ AI\",\n      \"text_en\": \"Identify how a multi-step problem can be divided between human strengths and AI capabilities.\",\n      \"source_items\": [\"AILIT26-014\"],\n      \"evidence\": [\"AILIT26-014-e09\", \"AILIT26-014-e10\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินความเหมาะสมของการใช้ AI กับงาน โดยชั่งน้ำหนักความซับซ้อน ความจำเป็นของวิจารณญาณมนุษย์ และความเสี่ยงทางจริยธรรม\",\n      \"text_en\": \"Evaluate whether AI is appropriate for a task by weighing its complexity, human judgement needs, and ethical risks.\",\n      \"source_items\": [\"AILIT26-012\", \"SAIL26-010\", \"UNESCO-S-004\"],\n      \"evidence\": [\"AILIT26-012-e04\", \"AILIT26-012-e09\", \"UNESCO-S-004-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แยกย่อยปัญหาเป็นขั้นตอนและมอบหมายแต่ละขั้นตอนให้คนหรือ AI ตามจุดแข็งที่เหมาะสม\",\n      \"text_en\": \"Decompose a problem into steps and assign each step to people or AI based on their respective strengths.\",\n      \"source_items\": [\"AILIT26-012\", \"AILIT26-014\"],\n      \"evidence\": [\"AILIT26-012-e03\", \"AILIT26-014-e04\", \"AILIT26-014-e10\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"กำหนดขอบเขต เป้าหมาย และความต้องการทรัพยากรของปัญหาก่อนตัดสินใจนำ AI มาใช้\",\n      \"text_en\": \"Define the boundaries, goals, and resource requirements of a problem before deciding to use AI.\",\n      \"source_items\": [\"UNESCO-S-004\"],\n      \"evidence\": [\"UNESCO-S-004-e02\", \"UNESCO-S-004-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รอบคอบในการชั่งน้ำหนักผลกระทบทั้งที่ตั้งใจและไม่ตั้งใจก่อนใช้ AI รวมถึงกล้าตัดสินใจไม่ใช้เมื่อไม่เหมาะสม\",\n      \"text_en\": \"Be careful to weigh intended and unintended harms before choosing to use AI, including choosing not to use it.\",\n      \"source_items\": [\"AILIT26-012\", \"UNESCO-S-004\"],\n      \"evidence\": [\"AILIT26-012-e06\", \"UNESCO-S-004-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบต่อการตัดสินใจเลือกใช้และวิธีการใช้ AI ในงานของตน\",\n      \"text_en\": \"Take responsibility for decisions about when and how AI is used in one's work.\",\n      \"source_items\": [\"AILIT26-012\"],\n      \"evidence\": [\"AILIT26-012-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดใจทดลองใช้ AI เพื่อแก้ปัญหาจริงอย่างยืดหยุ่นเมื่อผลลัพธ์ไม่เป็นไปตามคาด\",\n      \"text_en\": \"Be open to experimenting with AI to address real-world challenges while remaining flexible when outputs are unpredictable.\",\n      \"source_items\": [\"AILIT26-012\", \"AILIT26-014\"],\n      \"evidence\": [\"AILIT26-012-e05\", \"AILIT26-014-e06\", \"AILIT26-014-e07\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "จำแนกงานที่เหมาะกับ AI ออกจากงานที่ต้องใช้วิจารณญาณ อารมณ์ หรือเหตุผลทางจริยธรรมของมนุษย์",
+      "text_en": "Distinguish tasks suited for AI from those requiring human judgement, emotion, or ethical reasoning.",
+      "source_items": [
+       "AILIT26-012",
+       "AILIT26-014"
+      ],
+      "evidence": [
+       "AILIT26-012-e01",
+       "AILIT26-014-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายเกณฑ์ทางจริยธรรม กฎหมาย และสิ่งแวดล้อมที่ใช้ประกอบการตัดสินใจว่าควรใช้ AI แก้ปัญหาหรือไม่",
+      "text_en": "Explain ethical, legal, and environmental criteria for deciding whether to use AI for a problem.",
+      "source_items": [
+       "AILIT26-012",
+       "UNESCO-S-004"
+      ],
+      "evidence": [
+       "AILIT26-012-e02",
+       "UNESCO-S-004-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุแนวทางแบ่งขั้นตอนของปัญหาที่ซับซ้อนระหว่างจุดแข็งของมนุษย์กับความสามารถของ AI",
+      "text_en": "Identify how a multi-step problem can be divided between human strengths and AI capabilities.",
+      "source_items": [
+       "AILIT26-014"
+      ],
+      "evidence": [
+       "AILIT26-014-e09",
+       "AILIT26-014-e10"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินความเหมาะสมของการใช้ AI กับงาน โดยชั่งน้ำหนักความซับซ้อน ความจำเป็นของวิจารณญาณมนุษย์ และความเสี่ยงทางจริยธรรม",
+      "text_en": "Evaluate whether AI is appropriate for a task by weighing its complexity, human judgement needs, and ethical risks.",
+      "source_items": [
+       "AILIT26-012",
+       "SAIL26-010",
+       "UNESCO-S-004"
+      ],
+      "evidence": [
+       "AILIT26-012-e04",
+       "AILIT26-012-e09",
+       "UNESCO-S-004-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "แยกย่อยปัญหาเป็นขั้นตอนและมอบหมายแต่ละขั้นตอนให้คนหรือ AI ตามจุดแข็งที่เหมาะสม",
+      "text_en": "Decompose a problem into steps and assign each step to people or AI based on their respective strengths.",
+      "source_items": [
+       "AILIT26-012",
+       "AILIT26-014"
+      ],
+      "evidence": [
+       "AILIT26-012-e03",
+       "AILIT26-014-e04",
+       "AILIT26-014-e10"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "กำหนดขอบเขต เป้าหมาย และความต้องการทรัพยากรของปัญหาก่อนตัดสินใจนำ AI มาใช้",
+      "text_en": "Define the boundaries, goals, and resource requirements of a problem before deciding to use AI.",
+      "source_items": [
+       "UNESCO-S-004"
+      ],
+      "evidence": [
+       "UNESCO-S-004-e02",
+       "UNESCO-S-004-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รอบคอบในการชั่งน้ำหนักผลกระทบทั้งที่ตั้งใจและไม่ตั้งใจก่อนใช้ AI รวมถึงกล้าตัดสินใจไม่ใช้เมื่อไม่เหมาะสม",
+      "text_en": "Be careful to weigh intended and unintended harms before choosing to use AI, including choosing not to use it.",
+      "source_items": [
+       "AILIT26-012",
+       "UNESCO-S-004"
+      ],
+      "evidence": [
+       "AILIT26-012-e06",
+       "UNESCO-S-004-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบต่อการตัดสินใจเลือกใช้และวิธีการใช้ AI ในงานของตน",
+      "text_en": "Take responsibility for decisions about when and how AI is used in one's work.",
+      "source_items": [
+       "AILIT26-012"
+      ],
+      "evidence": [
+       "AILIT26-012-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดใจทดลองใช้ AI เพื่อแก้ปัญหาจริงอย่างยืดหยุ่นเมื่อผลลัพธ์ไม่เป็นไปตามคาด",
+      "text_en": "Be open to experimenting with AI to address real-world challenges while remaining flexible when outputs are unpredictable.",
+      "source_items": [
+       "AILIT26-012",
+       "AILIT26-014"
+      ],
+      "evidence": [
+       "AILIT26-012-e05",
+       "AILIT26-014-e06",
+       "AILIT26-014-e07"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

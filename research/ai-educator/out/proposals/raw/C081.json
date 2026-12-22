@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C081",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "6e0859eff967a4e5d69bc2e450ee0bf7641839050170ba1ac7f75960d7f93318",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:04+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 944,
+    "candidatesTokenCount": 150,
+    "totalTokenCount": 1648,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 944
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 150
+     }
+    ],
+    "thoughtsTokenCount": 554,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การออกแบบการเรียนรู้และสื่อการสอนด้วย Generative AI\",\n  \"name_en\": \"Generative AI for Learning Design\",\n  \"definition_th\": \"สามารถใช้ Generative AI ในการสร้างและพัฒนาสื่อการสอนและทรัพยากรการเรียนรู้ รวมถึงสื่อมัลติมีเดีย เพื่อตอบสนองความต้องการของผู้เรียนและรองรับสภาพแวดล้อมการเรียนรู้ที่หลากหลาย\",\n  \"definition_en\": \"Uses generative AI to create and improve courseware and learning resources, including multimedia, to meet learner needs and support diverse learning environments.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การออกแบบการเรียนรู้และสื่อการสอนด้วย Generative AI",
+    "name_en": "Generative AI for Learning Design",
+    "definition_th": "สามารถใช้ Generative AI ในการสร้างและพัฒนาสื่อการสอนและทรัพยากรการเรียนรู้ รวมถึงสื่อมัลติมีเดีย เพื่อตอบสนองความต้องการของผู้เรียนและรองรับสภาพแวดล้อมการเรียนรู้ที่หลากหลาย",
+    "definition_en": "Uses generative AI to create and improve courseware and learning resources, including multimedia, to meet learner needs and support diverse learning environments.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

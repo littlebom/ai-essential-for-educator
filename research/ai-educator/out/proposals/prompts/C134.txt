@@ -1,0 +1,12 @@
+CLUSTER C134 (1 item)
+
+- id: UNESCO-CS22-017 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Iteration
+  paraphrase: Improves what exists through incremental, rapid development with prototypes, tests and experiments, and accepts and learns from mistakes during the project cycle.
+
+NEARBY CLUSTERS (names of their items only)
+- C025 (2 items): foster a culture of innovation, experimentation, and continuous improvement; Fostering a culture of innovation
+- C140 (1 item): Iteration and feedback
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C061 (1 item): Model ongoing learning about AI tools, practices, and ethics

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C111",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "fadc89ef9211d4c7337d8ad337aae8a19ed0ec076be297905498bfd366c815b6",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:12+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 865,
+    "candidatesTokenCount": 153,
+    "totalTokenCount": 1476,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 865
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 153
+     }
+    ],
+    "thoughtsTokenCount": 458,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความเข้าใจขอบเขตเทคโนโลยี AI\",\n  \"name_en\": \"AI Technology Landscape\",\n  \"definition_th\": \"สามารถอธิบายและจำแนกขอบเขตหลักของเทคโนโลยี AI ได้ ตั้งแต่การเรียนรู้ของเครื่อง การเรียนรู้เชิงลึก การประมวลผลภาษาธรรมชาติ คอมพิวเตอร์วิทัศน์ ไปจนถึง Generative AI และ Agentic AI\",\n  \"definition_en\": \"Can outline and explain the main areas of AI technology, including machine learning, deep learning, natural language processing, computer vision, generative AI, and agentic AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความเข้าใจขอบเขตเทคโนโลยี AI",
+    "name_en": "AI Technology Landscape",
+    "definition_th": "สามารถอธิบายและจำแนกขอบเขตหลักของเทคโนโลยี AI ได้ ตั้งแต่การเรียนรู้ของเครื่อง การเรียนรู้เชิงลึก การประมวลผลภาษาธรรมชาติ คอมพิวเตอร์วิทัศน์ ไปจนถึง Generative AI และ Agentic AI",
+    "definition_en": "Can outline and explain the main areas of AI technology, including machine learning, deep learning, natural language processing, computer vision, generative AI, and agentic AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

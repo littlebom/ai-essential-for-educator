@@ -1,0 +1,12 @@
+CLUSTER C092 (1 item)
+
+- id: GHAMRAWI25-021 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Collaboration and communication
+  paraphrase: Facilitates open communication among educators, administrators, industry experts and researchers to build a shared vision for generative AI.
+
+NEARBY CLUSTERS (names of their items only)
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C056 (1 item): Co-develop a shared AI vision aligned with school, district, and community values
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C051 (1 item): communication competence

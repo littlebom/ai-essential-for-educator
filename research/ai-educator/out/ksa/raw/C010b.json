@@ -1,0 +1,127 @@
+{
+ "unit": "C010b",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "8ecb13b9cf457b4a6a88bc3d150d694a23d99c3c89bbacfb7720dc71733d676f",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:58:03+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1857,
+    "candidatesTokenCount": 805,
+    "totalTokenCount": 4605,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1857
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 805
+     }
+    ],
+    "thoughtsTokenCount": 1943,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุข้อจำกัดของ AI ในด้านต่าง ๆ เช่น อคติ ความเป็นส่วนตัว ความโปร่งใส และความคิดสร้างสรรค์\",\n      \"text_en\": \"Identify the limitations of AI in areas such as bias, privacy, transparency, and creativity.\",\n      \"source_items\": [\"TPQIAI-007\", \"PINGMUANG26-001\"],\n      \"evidence\": [\"PINGMUANG26-001-e07\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายสถานการณ์ที่ AI อาจทำงานผิดพลาดหรือสร้างผลลัพธ์ที่ไม่ถูกต้อง\",\n      \"text_en\": \"Describe situations where AI may malfunction or produce inaccurate results.\",\n      \"source_items\": [\"TPQIAI-008\", \"SAIL26-011\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความสำคัญของความโปร่งใส ความสามารถในการอธิบายได้ และความรับผิดชอบในการใช้ AI\",\n      \"text_en\": \"Explain why transparency, explainability, and accountability matter in AI use.\",\n      \"source_items\": [\"SAIL26-011\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ตรวจสอบความถูกต้องของผลลัพธ์ที่สร้างโดย AI ก่อนนำไปใช้หรือเผยแพร่\",\n      \"text_en\": \"Verify AI-generated results for accuracy before using or sharing them.\",\n      \"source_items\": [\"PINGMUANG26-001\", \"SAIL26-011\"],\n      \"evidence\": [\"PINGMUANG26-001-e08\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินผลกระทบของ AI ต่อการเรียนรู้และงานของตน โดยพิจารณาทั้งประโยชน์และข้อจำกัด\",\n      \"text_en\": \"Evaluate how AI affects own learning and work outcomes, considering both benefits and limitations.\",\n      \"source_items\": [\"EDUCAUSE24-005\", \"EDUCAUSE24-017\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รอบคอบในการตั้งคำถามและตรวจสอบผลลัพธ์จาก AI แทนการยอมรับโดยไม่ไตร่ตรอง\",\n      \"text_en\": \"Be careful to question and check AI outputs rather than accepting them uncritically.\",\n      \"source_items\": [\"SAIL26-011\", \"PINGMUANG26-001\"],\n      \"evidence\": [\"PINGMUANG26-001-e08\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของความโปร่งใสและความรับผิดชอบในการใช้ AI เพื่อการเรียนรู้และการทำงาน\",\n      \"text_en\": \"Value transparency and accountability when using AI in learning and work.\",\n      \"source_items\": [\"SAIL26-011\"],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "ระบุข้อจำกัดของ AI ในด้านต่าง ๆ เช่น อคติ ความเป็นส่วนตัว ความโปร่งใส และความคิดสร้างสรรค์",
+      "text_en": "Identify the limitations of AI in areas such as bias, privacy, transparency, and creativity.",
+      "source_items": [
+       "TPQIAI-007",
+       "PINGMUANG26-001"
+      ],
+      "evidence": [
+       "PINGMUANG26-001-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายสถานการณ์ที่ AI อาจทำงานผิดพลาดหรือสร้างผลลัพธ์ที่ไม่ถูกต้อง",
+      "text_en": "Describe situations where AI may malfunction or produce inaccurate results.",
+      "source_items": [
+       "TPQIAI-008",
+       "SAIL26-011"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความสำคัญของความโปร่งใส ความสามารถในการอธิบายได้ และความรับผิดชอบในการใช้ AI",
+      "text_en": "Explain why transparency, explainability, and accountability matter in AI use.",
+      "source_items": [
+       "SAIL26-011"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ตรวจสอบความถูกต้องของผลลัพธ์ที่สร้างโดย AI ก่อนนำไปใช้หรือเผยแพร่",
+      "text_en": "Verify AI-generated results for accuracy before using or sharing them.",
+      "source_items": [
+       "PINGMUANG26-001",
+       "SAIL26-011"
+      ],
+      "evidence": [
+       "PINGMUANG26-001-e08"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินผลกระทบของ AI ต่อการเรียนรู้และงานของตน โดยพิจารณาทั้งประโยชน์และข้อจำกัด",
+      "text_en": "Evaluate how AI affects own learning and work outcomes, considering both benefits and limitations.",
+      "source_items": [
+       "EDUCAUSE24-005",
+       "EDUCAUSE24-017"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รอบคอบในการตั้งคำถามและตรวจสอบผลลัพธ์จาก AI แทนการยอมรับโดยไม่ไตร่ตรอง",
+      "text_en": "Be careful to question and check AI outputs rather than accepting them uncritically.",
+      "source_items": [
+       "SAIL26-011",
+       "PINGMUANG26-001"
+      ],
+      "evidence": [
+       "PINGMUANG26-001-e08"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของความโปร่งใสและความรับผิดชอบในการใช้ AI เพื่อการเรียนรู้และการทำงาน",
+      "text_en": "Value transparency and accountability when using AI in learning and work.",
+      "source_items": [
+       "SAIL26-011"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+CLUSTER C080 (1 item)
+
+- id: GAICSTR25-003 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Student Interaction (GSI)
+  paraphrase: Uses generative AI to make classroom discussion and teaching more interactive, facilitates students' interaction with it, and designs interactive learning activities that raise participation and interest.
+
+NEARBY CLUSTERS (names of their items only)
+- C109 (1 item): Preparing students with effective practices of GenAI (PS)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C018 (3 items): foster collaborative learning that encourages experimentation and reflection; Support for Academic AI Initiatives; Cultivating experimentation and exploration
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning

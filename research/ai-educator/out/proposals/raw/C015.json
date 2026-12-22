@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C015",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "df24395e9dc2747a7f9f66591b7207b1093e310f3dbc1bdf753eb5403d120230",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:18+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1312,
+    "candidatesTokenCount": 151,
+    "totalTokenCount": 2216,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1312
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 151
+     }
+    ],
+    "thoughtsTokenCount": 753,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การจัดการเรียนการสอนโดยใช้ AI\",\n  \"name_en\": \"AI-Assisted Teaching\",\n  \"definition_th\": \"บูรณาการเครื่องมือ AI เข้ากับการวางแผนการสอน การจัดกิจกรรมการเรียนรู้ การพัฒนาสื่อ และการประเมินผล เพื่อส่งเสริมการเรียนรู้ที่เหมาะกับผู้เรียนแต่ละบุคคลและลดความเสี่ยงที่อาจเกิดขึ้น\",\n  \"definition_en\": \"Integrates AI tools into lesson planning, instructional delivery, learning media development, and assessment to personalise learning, support diverse learners, and mitigate associated risks.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การจัดการเรียนการสอนโดยใช้ AI",
+    "name_en": "AI-Assisted Teaching",
+    "definition_th": "บูรณาการเครื่องมือ AI เข้ากับการวางแผนการสอน การจัดกิจกรรมการเรียนรู้ การพัฒนาสื่อ และการประเมินผล เพื่อส่งเสริมการเรียนรู้ที่เหมาะกับผู้เรียนแต่ละบุคคลและลดความเสี่ยงที่อาจเกิดขึ้น",
+    "definition_en": "Integrates AI tools into lesson planning, instructional delivery, learning media development, and assessment to personalise learning, support diverse learners, and mitigate associated risks.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

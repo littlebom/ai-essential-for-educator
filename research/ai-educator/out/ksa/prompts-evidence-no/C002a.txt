@@ -1,0 +1,40 @@
+SKILL C002a
+name (Thai): การตรวจสอบและประเมินผลลัพธ์จาก AI
+definition (Thai): ตรวจความถูกต้อง ความน่าเชื่อถือ และความเหมาะสมของผลลัพธ์และเครื่องมือ AI เทียบกับแหล่งที่เชื่อถือได้และเกณฑ์ของงาน แล้วตัดสินว่าจะใช้ แก้ไข หรือไม่ใช้ โดยรับผิดชอบต่อผลที่นำไปใช้
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (11)
+- id: AILIT26-003 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.
+  paraphrase: Checks AI outputs against trusted sources and task requirements and justifies whether to keep, change or discard them.
+- id: AILIT26-015 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Manage AI 4: Monitor and evaluate AI use throughout a problem-solving process.
+  paraphrase: Tracks AI use during problem solving against success criteria and adjusts human and AI roles or corrects outputs when results fall short.
+- id: AILLF26-008 | source: AILLF26 | audience: education administrators and leaders
+  name: critical evaluation competence
+  paraphrase: Identifies the potential biases and limitations of AI outputs used in decision-making.
+- id: EDUCAUSE24-004 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Critical Evaluation of AI Tools
+  paraphrase: Judges how effective and reliable different AI tools are by fact-checking them, verifying source credibility and checking the quality of what they generate.
+- id: EDUCAUSE24-016 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Critical Evaluation of AI Tools
+  paraphrase: Judges how effective and reliable different AI tools are by fact-checking them and verifying source credibility to appraise generated content.
+- id: EDUCAUSE24-028 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Critical Assessment of AI Tools
+  paraphrase: Creates rubrics and other assessment instruments fitted to particular tasks and uses them to judge how effective and reliable generative AI tools are for administrative and support work.
+- id: GAILPT26-002 | source: GAILPT26 | audience: education students and graduates (pre-service teachers)
+  name: Reflective Verification and Responsibility
+  paraphrase: Checks AI answers and explanations for correctness before accepting them, knows AI can be wrong, and considers responsible data use and the effects of AI on people and society.
+- id: INSAARD26-002 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Human Accountability [original name: ความรับผิดชอบของมนุษย์ต่อการใช้ปัญญาประดิษฐ์]
+  paraphrase: Takes responsibility for the effects of using AI by checking the accuracy of AI output before using it and correcting errors that arise from its use.
+- id: MAILSPT26-005 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Critical Evaluation (Evaluate)
+  paraphrase: Checks AI-generated information for accuracy, relevance and agreement with reliable academic sources before accepting or using it.
+- id: TEDU-AIL26-003 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: Evaluation & AI ethics
+  paraphrase: Judges AI critically by verifying AI-generated content against its known limitations and by recognising the ethical and societal implications of AI such as bias, transparency, privacy and misuse.
+- id: TPQIAI-011 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Evaluate the results of using AI [original name: 70041 ประเมินผลลัพธ์ของการใช้ปัญญาประดิษฐ์]
+  paraphrase: Checks AI outputs for accuracy, source reliability, consistency and explainability.

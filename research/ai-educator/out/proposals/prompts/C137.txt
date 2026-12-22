@@ -1,0 +1,12 @@
+CLUSTER C137 (1 item)
+
+- id: UNESCO-S-004 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Problem scoping
+  paraphrase: Judges whether AI should be used for a problem from legal, ethical and logical perspectives, defines the problem's boundaries, goals and constraints before training a model, and plans an AI system by assessing suitable techniques, data needs and test and feedback metrics.
+
+NEARBY CLUSTERS (names of their items only)
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C044 (1 item): Shape AI 1: Investigate how an AI system is intended to work, whom it is designed for and what its limitations are.
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C035 (2 items): Problem identification and solutions; AI–Digital Technical Problem Diagnosis Competency

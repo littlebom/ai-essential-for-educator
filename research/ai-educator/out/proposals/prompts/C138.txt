@@ -1,0 +1,12 @@
+CLUSTER C138 (1 item)
+
+- id: UNESCO-S-008 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Architecture design
+  paraphrase: Configures a scalable, maintainable and reusable AI system architecture across data, algorithm, model and application-interface layers and builds a prototype AI system using datasets, programming tools and computing resources while applying human-centred values and ethical principles.
+
+NEARBY CLUSTERS (names of their items only)
+- C046 (1 item): Shape AI 3: Design AI systems with attention to how data sources, selection and information flow influence behaviour and outputs.
+- C032 (2 items): Goal-based AI Application and Development; A-2: Application Domains of AI
+- C105 (1 item): AI in Projects
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C041 (1 item): Create with AI 2: Visualise, prototype and combine ideas using different types of AI systems.

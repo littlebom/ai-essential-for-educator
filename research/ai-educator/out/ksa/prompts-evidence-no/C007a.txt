@@ -1,0 +1,22 @@
+SKILL C007a
+name (Thai): การประเมินและคัดเลือกเทคโนโลยี AI ให้เหมาะกับงาน
+definition (Thai): เปรียบเทียบและประเมินเทคโนโลยี เครื่องมือ และทรัพยากร AI ตามความเหมาะสมกับเป้าหมาย ความถูกต้องทางการสอน อคติ และความเป็นส่วนตัวของข้อมูล แล้วเลือกสิ่งที่เหมาะกับงาน
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (5)
+- id: AILIT26-013 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.
+  paraphrase: Selects a suitable AI approach, such as rule-based or machine learning, by comparing how different systems work and what each does well.
+- id: DEMATTHEWS26-014 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: evaluate AI tools for pedagogy, relevance, bias, and data privacy
+  paraphrase: Evaluates AI tools regularly for pedagogical soundness, instructional relevance, algorithmic bias and data privacy.
+- id: TPQIAI-020 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Select AI technologies [original name: 70071 เลือกใช้เทคโนโลยีปัญญาประดิษฐ์]
+  paraphrase: Analyses, compares and evaluates AI technologies in order to choose among them.
+- id: YOON26-008 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Technology Evaluation, Selection, and Development Competency
+  paraphrase: Explores and assesses AI-digital technologies, data, services and content for educational suitability, selects those that fit the learning goals and learners, and revises them to align with instructional goals.
+- id: ZOU25-002 | source: ZOU25 | audience: educators, including school teachers
+  name: Selecting AI-generated digital resources
+  paraphrase: Evaluates and selects AI-generated resources that are accurate, free from bias, aligned with the curriculum and suited to students' needs and preferences.

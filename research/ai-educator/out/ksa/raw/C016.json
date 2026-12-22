@@ -1,0 +1,173 @@
+{
+ "unit": "C016",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "bf7966e46ab8a4e270e618d5e935966de8caf5b7cf15bf3c16e9349359c4dbac",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:58:36+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 2923,
+    "candidatesTokenCount": 1314,
+    "totalTokenCount": 7039,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2923
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1314
+     }
+    ],
+    "thoughtsTokenCount": 2802,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายผลกระทบของความถูกต้อง ความครบถ้วน ความเป็นตัวแทน และอคติของข้อมูลต่อคุณภาพข้อมูลและผลลัพธ์จาก AI\",\n      \"text_en\": \"Explain how data integrity, completeness, representativeness, and potential biases affect data quality and AI outputs.\",\n      \"source_items\": [\"DP24-002\", \"UNESCO-CS22-011\"],\n      \"evidence\": [\"UNESCO-CS22-011-e14\", \"UNESCO-CS22-011-e15\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายหลักการทำงานของระบบ AI ในการประมวลผลข้อมูลและสาเหตุที่อาจให้ผลลัพธ์ไม่ถูกต้องหรือไม่น่าเชื่อถือ\",\n      \"text_en\": \"Describe how AI systems process data and why they may produce incorrect or unreliable results.\",\n      \"source_items\": [\"UNESCO-CS22-010\", \"IJEM26-001\"],\n      \"evidence\": [\"UNESCO-CS22-010-e12\", \"UNESCO-CS22-010-e14\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายบทบาทของหลักฐานเชิงประจักษ์จากข้อมูลในการประกอบการตัดสินใจด้านการศึกษา\",\n      \"text_en\": \"Explain how data-driven evidence informs decision-making in educational contexts.\",\n      \"source_items\": [\"UNESCO-CS22-011\", \"IJEM26-001\"],\n      \"evidence\": [\"UNESCO-CS22-011-e01\", \"IJEM26-001-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินคุณภาพ ความเกี่ยวข้อง และบริบทของชุดข้อมูลก่อนนำไปใช้วิเคราะห์\",\n      \"text_en\": \"Evaluate the quality, relevance, and context of datasets before using them for analysis.\",\n      \"source_items\": [\"DP24-002\", \"IJEM26-001\"],\n      \"evidence\": [\"IJEM26-001-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์ข้อมูลโดยใช้เครื่องมือดิจิทัลและ AI เพื่อสรุปผลอย่างมีหลักฐานเชิงประจักษ์\",\n      \"text_en\": \"Analyse data using digital and AI tools to draw evidence-based conclusions.\",\n      \"source_items\": [\"DP24-002\", \"YOON26-011\", \"UNESCO-CS22-010\"],\n      \"evidence\": [\"YOON26-011-e03\", \"UNESCO-CS22-010-e11\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ตีความข้อมูลและผลลัพธ์จาก AI อย่างมีวิจารณญาณเพื่อใช้ประกอบการตัดสินใจ\",\n      \"text_en\": \"Interpret data and AI-generated outputs critically to support informed decisions.\",\n      \"source_items\": [\"UNESCO-CS22-010\", \"IJEM26-001\", \"YOON26-011\"],\n      \"evidence\": [\"UNESCO-CS22-010-e08\", \"IJEM26-001-e02\", \"YOON26-011-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ตระหนักและใช้วิจารณญาณต่อผลลัพธ์จาก AI โดยอาศัยการตัดสินใจของมนุษย์เพื่อชดเชยข้อจำกัดของระบบ\",\n      \"text_en\": \"Maintain a critical stance toward AI outputs, relying on human judgment to address their limitations.\",\n      \"source_items\": [\"UNESCO-CS22-010\", \"IJEM26-001\"],\n      \"evidence\": [\"UNESCO-CS22-010-e15\", \"IJEM26-001-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ยึดมั่นในการใช้ข้อมูลและ AI อย่างรับผิดชอบเพื่อการตัดสินใจที่มีจริยธรรมและไม่ก่อให้เกิดผลเสีย\",\n      \"text_en\": \"Commit to using data and AI responsibly to make ethical, harm-free decisions.\",\n      \"source_items\": [\"UNESCO-CS22-011\", \"IJEM26-001\"],\n      \"evidence\": [\"UNESCO-CS22-011-e08\", \"UNESCO-CS22-011-e16\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ใส่ใจต่อความเป็นส่วนตัว มาตรฐานการคุ้มครองข้อมูล และอคติที่อาจเกิดขึ้นในการใช้ข้อมูล\",\n      \"text_en\": \"Be vigilant about data privacy, protection standards, and potential biases when working with data.\",\n      \"source_items\": [\"UNESCO-CS22-011\"],\n      \"evidence\": [\"UNESCO-CS22-011-e03\", \"UNESCO-CS22-011-e15\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายผลกระทบของความถูกต้อง ความครบถ้วน ความเป็นตัวแทน และอคติของข้อมูลต่อคุณภาพข้อมูลและผลลัพธ์จาก AI",
+      "text_en": "Explain how data integrity, completeness, representativeness, and potential biases affect data quality and AI outputs.",
+      "source_items": [
+       "DP24-002",
+       "UNESCO-CS22-011"
+      ],
+      "evidence": [
+       "UNESCO-CS22-011-e14",
+       "UNESCO-CS22-011-e15"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายหลักการทำงานของระบบ AI ในการประมวลผลข้อมูลและสาเหตุที่อาจให้ผลลัพธ์ไม่ถูกต้องหรือไม่น่าเชื่อถือ",
+      "text_en": "Describe how AI systems process data and why they may produce incorrect or unreliable results.",
+      "source_items": [
+       "UNESCO-CS22-010",
+       "IJEM26-001"
+      ],
+      "evidence": [
+       "UNESCO-CS22-010-e12",
+       "UNESCO-CS22-010-e14"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายบทบาทของหลักฐานเชิงประจักษ์จากข้อมูลในการประกอบการตัดสินใจด้านการศึกษา",
+      "text_en": "Explain how data-driven evidence informs decision-making in educational contexts.",
+      "source_items": [
+       "UNESCO-CS22-011",
+       "IJEM26-001"
+      ],
+      "evidence": [
+       "UNESCO-CS22-011-e01",
+       "IJEM26-001-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินคุณภาพ ความเกี่ยวข้อง และบริบทของชุดข้อมูลก่อนนำไปใช้วิเคราะห์",
+      "text_en": "Evaluate the quality, relevance, and context of datasets before using them for analysis.",
+      "source_items": [
+       "DP24-002",
+       "IJEM26-001"
+      ],
+      "evidence": [
+       "IJEM26-001-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์ข้อมูลโดยใช้เครื่องมือดิจิทัลและ AI เพื่อสรุปผลอย่างมีหลักฐานเชิงประจักษ์",
+      "text_en": "Analyse data using digital and AI tools to draw evidence-based conclusions.",
+      "source_items": [
+       "DP24-002",
+       "YOON26-011",
+       "UNESCO-CS22-010"
+      ],
+      "evidence": [
+       "YOON26-011-e03",
+       "UNESCO-CS22-010-e11"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ตีความข้อมูลและผลลัพธ์จาก AI อย่างมีวิจารณญาณเพื่อใช้ประกอบการตัดสินใจ",
+      "text_en": "Interpret data and AI-generated outputs critically to support informed decisions.",
+      "source_items": [
+       "UNESCO-CS22-010",
+       "IJEM26-001",
+       "YOON26-011"
+      ],
+      "evidence": [
+       "UNESCO-CS22-010-e08",
+       "IJEM26-001-e02",
+       "YOON26-011-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ตระหนักและใช้วิจารณญาณต่อผลลัพธ์จาก AI โดยอาศัยการตัดสินใจของมนุษย์เพื่อชดเชยข้อจำกัดของระบบ",
+      "text_en": "Maintain a critical stance toward AI outputs, relying on human judgment to address their limitations.",
+      "source_items": [
+       "UNESCO-CS22-010",
+       "IJEM26-001"
+      ],
+      "evidence": [
+       "UNESCO-CS22-010-e15",
+       "IJEM26-001-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ยึดมั่นในการใช้ข้อมูลและ AI อย่างรับผิดชอบเพื่อการตัดสินใจที่มีจริยธรรมและไม่ก่อให้เกิดผลเสีย",
+      "text_en": "Commit to using data and AI responsibly to make ethical, harm-free decisions.",
+      "source_items": [
+       "UNESCO-CS22-011",
+       "IJEM26-001"
+      ],
+      "evidence": [
+       "UNESCO-CS22-011-e08",
+       "UNESCO-CS22-011-e16"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ใส่ใจต่อความเป็นส่วนตัว มาตรฐานการคุ้มครองข้อมูล และอคติที่อาจเกิดขึ้นในการใช้ข้อมูล",
+      "text_en": "Be vigilant about data privacy, protection standards, and potential biases when working with data.",
+      "source_items": [
+       "UNESCO-CS22-011"
+      ],
+      "evidence": [
+       "UNESCO-CS22-011-e03",
+       "UNESCO-CS22-011-e15"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

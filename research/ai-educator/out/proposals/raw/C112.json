@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C112",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "2f8393d987370bf0c5093555005181e57337300adec26f852180d91c348e64dd",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:16+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 964,
+    "candidatesTokenCount": 116,
+    "totalTokenCount": 1558,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 964
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "thoughtsTokenCount": 478,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเขียนคำสั่งสำหรับ Generative AI\",\n  \"name_en\": \"Generative AI Prompting\",\n  \"definition_th\": \"สามารถเขียนคำสั่ง (prompt) สำหรับ Generative AI โดยใช้เทคนิคแบบ zero-shot และ few-shot ได้\",\n  \"definition_en\": \"Write prompts for generative AI using zero-shot and few-shot techniques.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเขียนคำสั่งสำหรับ Generative AI",
+    "name_en": "Generative AI Prompting",
+    "definition_th": "สามารถเขียนคำสั่ง (prompt) สำหรับ Generative AI โดยใช้เทคนิคแบบ zero-shot และ few-shot ได้",
+    "definition_en": "Write prompts for generative AI using zero-shot and few-shot techniques.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C005",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "d096be9d1967580537f1cf69a16dab88cdfae29dde23f7d238fa3b8126bd9d48",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:18:12+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1839,
+    "candidatesTokenCount": 168,
+    "totalTokenCount": 2855,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1839
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 168
+     }
+    ],
+    "thoughtsTokenCount": 848,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความเข้าใจพื้นฐานเกี่ยวกับ AI\",\n  \"name_en\": \"Foundational AI Understanding\",\n  \"definition_th\": \"เข้าใจแนวคิด หลักการ และเทคโนโลยีพื้นฐานของ AI รวมถึงการทำงานของระบบ AI ที่อาศัยข้อมูลและอัลกอริทึม ตลอดจนศักยภาพ ข้อจำกัด และการประยุกต์ใช้ในบริบททางการศึกษาและชีวิตประจำวัน\",\n  \"definition_en\": \"Understands the foundational concepts, principles, and technologies of AI, including how AI systems work with data and algorithms, as well as their capabilities, limitations, and applications in education and everyday life.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความเข้าใจพื้นฐานเกี่ยวกับ AI",
+    "name_en": "Foundational AI Understanding",
+    "definition_th": "เข้าใจแนวคิด หลักการ และเทคโนโลยีพื้นฐานของ AI รวมถึงการทำงานของระบบ AI ที่อาศัยข้อมูลและอัลกอริทึม ตลอดจนศักยภาพ ข้อจำกัด และการประยุกต์ใช้ในบริบททางการศึกษาและชีวิตประจำวัน",
+    "definition_en": "Understands the foundational concepts, principles, and technologies of AI, including how AI systems work with data and algorithms, as well as their capabilities, limitations, and applications in education and everyday life.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

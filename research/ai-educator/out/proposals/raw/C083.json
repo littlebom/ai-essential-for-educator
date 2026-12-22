@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C083",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "5762f39e22515dde90bf6760784dcc594e4274d60b67906b467efc143f29c07d",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:24:12+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 886,
+    "candidatesTokenCount": 131,
+    "totalTokenCount": 1587,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 886
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 131
+     }
+    ],
+    "thoughtsTokenCount": 570,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ Generative AI เพื่อการวิเคราะห์ข้อมูลวิจัย\",\n  \"name_en\": \"Generative AI for Data Analysis\",\n  \"definition_th\": \"ใช้เครื่องมือ Generative AI ในการวิเคราะห์ข้อมูลวิจัยเชิงคุณภาพและเชิงปริมาณ ตีความผลลัพธ์ และเพิ่มประสิทธิภาพของกระบวนการวิเคราะห์ข้อมูล\",\n  \"definition_en\": \"Uses generative AI tools to analyse qualitative and quantitative research data, interpret results, and optimise the data analysis process.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ Generative AI เพื่อการวิเคราะห์ข้อมูลวิจัย",
+    "name_en": "Generative AI for Data Analysis",
+    "definition_th": "ใช้เครื่องมือ Generative AI ในการวิเคราะห์ข้อมูลวิจัยเชิงคุณภาพและเชิงปริมาณ ตีความผลลัพธ์ และเพิ่มประสิทธิภาพของกระบวนการวิเคราะห์ข้อมูล",
+    "definition_en": "Uses generative AI tools to analyse qualitative and quantitative research data, interpret results, and optimise the data analysis process.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "unit": "C056",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "bc2844a76f06a6b87de7a1d2338720183caf7f3f5f6e8da6e1efae024b9d0889",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:01:10+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1656,
+    "candidatesTokenCount": 1149,
+    "totalTokenCount": 4159,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1656
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1149
+     }
+    ],
+    "thoughtsTokenCount": 1354,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายได้ว่า AI สามารถเป็นตัวเร่งให้เกิดการเปลี่ยนแปลงทางการศึกษาได้อย่างไร แทนที่จะเป็นเพียงเครื่องมือทางเทคโนโลยี\",\n      \"text_en\": \"Explain how AI can serve as a catalyst for transformative educational change rather than merely a technological tool.\",\n      \"source_items\": [\"GHAMRAWI25-001\"],\n      \"evidence\": [\"GHAMRAWI25-001-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุแนวทางการเชื่อมโยงเป้าหมายการใช้ AI ให้สอดคล้องกับวิสัยทัศน์ของสถานศึกษา เขตพื้นที่ และชุมชน\",\n      \"text_en\": \"Identify ways to align AI integration goals with school, district, and community values.\",\n      \"source_items\": [\"DEMATTHEWS26-008\"],\n      \"evidence\": [\"DEMATTHEWS26-008-e01\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายบทบาทของการสื่อสารและการสร้างความร่วมมือในการสร้างความเป็นเจ้าของร่วมกันต่อโครงการด้าน AI\",\n      \"text_en\": \"Describe the role of open communication and partnerships in building collective ownership of AI initiatives.\",\n      \"source_items\": [\"GHAMRAWI25-021\"],\n      \"evidence\": [\"GHAMRAWI25-021-e02\", \"GHAMRAWI25-021-e03\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ร่วมกับผู้เกี่ยวข้องกำหนดวิสัยทัศน์ด้าน AI ที่สอดคล้องกับเป้าหมายของสถานศึกษาและค่านิยมของชุมชน\",\n      \"text_en\": \"Develop a shared AI vision with stakeholders that aligns with institutional goals and community values.\",\n      \"source_items\": [\"DEMATTHEWS26-008\"],\n      \"evidence\": [\"DEMATTHEWS26-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"กำหนดเป้าหมายการใช้ AI ที่ท้าทายแต่ปฏิบัติได้จริงเพื่อสนับสนุนการเรียนรู้ที่เน้นผู้เรียนเป็นสำคัญ\",\n      \"text_en\": \"Set ambitious yet practical goals for adopting AI to support student-centered learning.\",\n      \"source_items\": [\"GHAMRAWI25-001\"],\n      \"evidence\": [\"GHAMRAWI25-001-e02\", \"GHAMRAWI25-001-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"อำนวยความสะดวกในการสื่อสารอย่างเปิดกว้างระหว่างครูและภาคีภายนอกเพื่อสร้างวิสัยทัศน์ร่วมด้าน AI\",\n      \"text_en\": \"Facilitate open communication among educators and external partners to build a shared AI vision.\",\n      \"source_items\": [\"GHAMRAWI25-021\"],\n      \"evidence\": [\"GHAMRAWI25-021-e01\", \"GHAMRAWI25-021-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของการมีวิสัยทัศน์ที่มอง AI เป็นพลังขับเคลื่อนนวัตกรรมทางการศึกษา\",\n      \"text_en\": \"Value visionary thinking that treats AI as a driver of educational innovation.\",\n      \"source_items\": [\"GHAMRAWI25-001\"],\n      \"evidence\": [\"GHAMRAWI25-001-e01\", \"GHAMRAWI25-001-e03\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดรับการตัดสินใจร่วมกับผู้เกี่ยวข้องในการกำหนดทิศทางการนำ AI มาใช้\",\n      \"text_en\": \"Be open to shared decision-making with stakeholders when setting AI direction.\",\n      \"source_items\": [\"GHAMRAWI25-021\"],\n      \"evidence\": [\"GHAMRAWI25-021-e03\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มุ่งมั่นสร้างวัฒนธรรมแห่งความไว้วางใจและความร่วมมือในการนำ AI มาใช้ในสถานศึกษา\",\n      \"text_en\": \"Commit to fostering a culture of trust and collaboration around AI adoption.\",\n      \"source_items\": [\"GHAMRAWI25-021\"],\n      \"evidence\": [\"GHAMRAWI25-021-e04\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายได้ว่า AI สามารถเป็นตัวเร่งให้เกิดการเปลี่ยนแปลงทางการศึกษาได้อย่างไร แทนที่จะเป็นเพียงเครื่องมือทางเทคโนโลยี",
+      "text_en": "Explain how AI can serve as a catalyst for transformative educational change rather than merely a technological tool.",
+      "source_items": [
+       "GHAMRAWI25-001"
+      ],
+      "evidence": [
+       "GHAMRAWI25-001-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุแนวทางการเชื่อมโยงเป้าหมายการใช้ AI ให้สอดคล้องกับวิสัยทัศน์ของสถานศึกษา เขตพื้นที่ และชุมชน",
+      "text_en": "Identify ways to align AI integration goals with school, district, and community values.",
+      "source_items": [
+       "DEMATTHEWS26-008"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-008-e01"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายบทบาทของการสื่อสารและการสร้างความร่วมมือในการสร้างความเป็นเจ้าของร่วมกันต่อโครงการด้าน AI",
+      "text_en": "Describe the role of open communication and partnerships in building collective ownership of AI initiatives.",
+      "source_items": [
+       "GHAMRAWI25-021"
+      ],
+      "evidence": [
+       "GHAMRAWI25-021-e02",
+       "GHAMRAWI25-021-e03"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "ร่วมกับผู้เกี่ยวข้องกำหนดวิสัยทัศน์ด้าน AI ที่สอดคล้องกับเป้าหมายของสถานศึกษาและค่านิยมของชุมชน",
+      "text_en": "Develop a shared AI vision with stakeholders that aligns with institutional goals and community values.",
+      "source_items": [
+       "DEMATTHEWS26-008"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "กำหนดเป้าหมายการใช้ AI ที่ท้าทายแต่ปฏิบัติได้จริงเพื่อสนับสนุนการเรียนรู้ที่เน้นผู้เรียนเป็นสำคัญ",
+      "text_en": "Set ambitious yet practical goals for adopting AI to support student-centered learning.",
+      "source_items": [
+       "GHAMRAWI25-001"
+      ],
+      "evidence": [
+       "GHAMRAWI25-001-e02",
+       "GHAMRAWI25-001-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "อำนวยความสะดวกในการสื่อสารอย่างเปิดกว้างระหว่างครูและภาคีภายนอกเพื่อสร้างวิสัยทัศน์ร่วมด้าน AI",
+      "text_en": "Facilitate open communication among educators and external partners to build a shared AI vision.",
+      "source_items": [
+       "GHAMRAWI25-021"
+      ],
+      "evidence": [
+       "GHAMRAWI25-021-e01",
+       "GHAMRAWI25-021-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของการมีวิสัยทัศน์ที่มอง AI เป็นพลังขับเคลื่อนนวัตกรรมทางการศึกษา",
+      "text_en": "Value visionary thinking that treats AI as a driver of educational innovation.",
+      "source_items": [
+       "GHAMRAWI25-001"
+      ],
+      "evidence": [
+       "GHAMRAWI25-001-e01",
+       "GHAMRAWI25-001-e03"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดรับการตัดสินใจร่วมกับผู้เกี่ยวข้องในการกำหนดทิศทางการนำ AI มาใช้",
+      "text_en": "Be open to shared decision-making with stakeholders when setting AI direction.",
+      "source_items": [
+       "GHAMRAWI25-021"
+      ],
+      "evidence": [
+       "GHAMRAWI25-021-e03"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "มุ่งมั่นสร้างวัฒนธรรมแห่งความไว้วางใจและความร่วมมือในการนำ AI มาใช้ในสถานศึกษา",
+      "text_en": "Commit to fostering a culture of trust and collaboration around AI adoption.",
+      "source_items": [
+       "GHAMRAWI25-021"
+      ],
+      "evidence": [
+       "GHAMRAWI25-021-e04"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

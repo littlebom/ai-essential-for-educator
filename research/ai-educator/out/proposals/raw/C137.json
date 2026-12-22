@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C137",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "0bb49797ac1a2b96734f647db7cfab74c84a32483a7eedd940c710270288491e",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:51+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 940,
+    "candidatesTokenCount": 205,
+    "totalTokenCount": 1800,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 940
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 205
+     }
+    ],
+    "thoughtsTokenCount": 655,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การกำหนดขอบเขตและวางแผนแก้ปัญหาด้วย AI\",\n  \"name_en\": \"AI Problem Scoping and Planning\",\n  \"definition_th\": \"ประเมินความเหมาะสมในการนำ AI มาใช้แก้ปัญหาจากมุมมองทางกฎหมาย จริยธรรม และตรรกะ พร้อมทั้งกำหนดขอบเขต เป้าหมาย และข้อจำกัดของปัญหาก่อนการฝึกโมเดล รวมถึงวางแผนระบบ AI โดยพิจารณาเทคนิคที่เหมาะสม ความต้องการข้อมูล และเกณฑ์การทดสอบและผลป้อนกลับ\",\n  \"definition_en\": \"Judge whether AI should be used to address a problem from legal, ethical, and logical perspectives, and define the problem's boundaries, goals, and constraints before model training. Plan an AI system by assessing suitable techniques, data requirements, and testing and feedback metrics.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การกำหนดขอบเขตและวางแผนแก้ปัญหาด้วย AI",
+    "name_en": "AI Problem Scoping and Planning",
+    "definition_th": "ประเมินความเหมาะสมในการนำ AI มาใช้แก้ปัญหาจากมุมมองทางกฎหมาย จริยธรรม และตรรกะ พร้อมทั้งกำหนดขอบเขต เป้าหมาย และข้อจำกัดของปัญหาก่อนการฝึกโมเดล รวมถึงวางแผนระบบ AI โดยพิจารณาเทคนิคที่เหมาะสม ความต้องการข้อมูล และเกณฑ์การทดสอบและผลป้อนกลับ",
+    "definition_en": "Judge whether AI should be used to address a problem from legal, ethical, and logical perspectives, and define the problem's boundaries, goals, and constraints before model training. Plan an AI system by assessing suitable techniques, data requirements, and testing and feedback metrics.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

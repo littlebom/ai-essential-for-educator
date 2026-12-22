@@ -1,0 +1,12 @@
+CLUSTER C118 (1 item)
+
+- id: TPQIAI-015 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Use AI to support information search [original name: 70045 ใช้ปัญญาประดิษฐ์เพื่อสนับสนุนการทำงานด้านการค้นหาข้อมูล (Information Search)]
+  paraphrase: Uses AI to search for information, check references and explain what was found.
+
+NEARBY CLUSTERS (names of their items only)
+- C019 (3 items): Research Enhancement; Research Enhancement; AI in Research
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)

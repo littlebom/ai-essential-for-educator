@@ -1,0 +1,19 @@
+SKILL C023
+name (Thai): การพิจารณาว่าควรใช้ AI กับงานใดและอย่างไร
+definition (Thai): ตัดสินว่างานหรือปัญหาใดเหมาะจะใช้ AI โดยพิจารณาลักษณะของงาน ความจำเป็นของวิจารณญาณมนุษย์ และแง่มุมทางจริยธรรม และแบ่งขั้นตอนของงานระหว่างคนกับ AI
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (4)
+- id: AILIT26-012 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Manage AI 1: Decide whether to use AI systems based on the nature of the task.
+  paraphrase: Decides whether AI is the right tool for a task by weighing the task's complexity, the need for human judgement and the ethical implications.
+- id: AILIT26-014 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Manage AI 3: Decompose a problem to determine when and how AI systems should be used to automate or augment tasks.
+  paraphrase: Breaks a problem into steps and assigns each step to people or to AI according to human strengths and AI capabilities.
+- id: SAIL26-010 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Critical Application of AI
+  paraphrase: Judges when AI is or is not appropriate for a task and how well it supports decision-making and problem-solving.
+- id: UNESCO-S-004 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Problem scoping
+  paraphrase: Judges whether AI should be used for a problem from legal, ethical and logical perspectives, defines the problem's boundaries, goals and constraints before training a model, and plans an AI system by assessing suitable techniques, data needs and test and feedback metrics.

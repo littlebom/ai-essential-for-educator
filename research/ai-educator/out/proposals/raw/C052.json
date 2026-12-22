@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C052",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "8eebee304cf2f0066406220d14002ee8237331746bbba305a9a2515ef4c271a8",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:07+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 898,
+    "candidatesTokenCount": 127,
+    "totalTokenCount": 1531,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 898
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 127
+     }
+    ],
+    "thoughtsTokenCount": 506,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การหารือฝ่ายไอทีเรื่องนโยบายการใช้ AI อย่างเหมาะสม\",\n  \"name_en\": \"AI Acceptable-Use Policy Consultation\",\n  \"definition_th\": \"ปรึกษาหารือกับฝ่ายไอทีหรือหน่วยงานด้านเทคโนโลยีสารสนเทศเกี่ยวกับนโยบายการใช้งานเครื่องมือ AI อย่างเหมาะสม\",\n  \"definition_en\": \"Consults with the IT office regarding acceptable-use policies for AI tools.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การหารือฝ่ายไอทีเรื่องนโยบายการใช้ AI อย่างเหมาะสม",
+    "name_en": "AI Acceptable-Use Policy Consultation",
+    "definition_th": "ปรึกษาหารือกับฝ่ายไอทีหรือหน่วยงานด้านเทคโนโลยีสารสนเทศเกี่ยวกับนโยบายการใช้งานเครื่องมือ AI อย่างเหมาะสม",
+    "definition_en": "Consults with the IT office regarding acceptable-use policies for AI tools.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

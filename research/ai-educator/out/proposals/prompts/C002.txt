@@ -1,0 +1,54 @@
+CLUSTER C002 (15 items)
+
+- id: AILIT26-003 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.
+  paraphrase: Checks AI outputs against trusted sources and task requirements and justifies whether to keep, change or discard them.
+- id: AILLF26-008 | source: AILLF26 | audience: education administrators and leaders
+  name: critical evaluation competence
+  paraphrase: Identifies the potential biases and limitations of AI outputs used in decision-making.
+- id: DP24-005 | source: DP24 | audience: audience not yet assigned
+  name: Ethics & Impact
+  paraphrase: Questions the biases and values embedded in AI outputs and weighs what AI gains and costs people, society and the environment before deciding to use it.
+- id: EDUCAUSE24-004 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Critical Evaluation of AI Tools
+  paraphrase: Judges how effective and reliable different AI tools are by fact-checking them, verifying source credibility and checking the quality of what they generate.
+- id: EDUCAUSE24-016 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Critical Evaluation of AI Tools
+  paraphrase: Judges how effective and reliable different AI tools are by fact-checking them and verifying source credibility to appraise generated content.
+- id: GAILPT26-002 | source: GAILPT26 | audience: education students and graduates (pre-service teachers)
+  name: Reflective Verification and Responsibility
+  paraphrase: Checks AI answers and explanations for correctness before accepting them, knows AI can be wrong, and considers responsible data use and the effects of AI on people and society.
+- id: INSAARD26-002 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Human Accountability [original name: ความรับผิดชอบของมนุษย์ต่อการใช้ปัญญาประดิษฐ์]
+  paraphrase: Takes responsibility for the effects of using AI by checking the accuracy of AI output before using it and correcting errors that arise from its use.
+- id: MAILSPT26-005 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Critical Evaluation (Evaluate)
+  paraphrase: Checks AI-generated information for accuracy, relevance and agreement with reliable academic sources before accepting or using it.
+- id: SAIL26-021 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Ethical Issues in AI
+  paraphrase: Identifies ethical concerns in AI such as bias, fairness and transparency, and evaluates them in the design and use of AI.
+- id: TAICS24-005 | source: TAICS24 | audience: educators, including school teachers
+  name: Human-centred education (HCE)
+  paraphrase: Assess the benefits and risks of an AI tool, recognise that humans are responsible for AI bias and explain how AI affects society.
+- id: TEDU-AIL26-003 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: Evaluation & AI ethics
+  paraphrase: Judges AI critically by verifying AI-generated content against its known limitations and by recognising the ethical and societal implications of AI such as bias, transparency, privacy and misuse.
+- id: TPQIAI-011 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Evaluate the results of using AI [original name: 70041 ประเมินผลลัพธ์ของการใช้ปัญญาประดิษฐ์]
+  paraphrase: Checks AI outputs for accuracy, source reliability, consistency and explainability.
+- id: UNESCO-S-005 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: Human accountability
+  paraphrase: Recognises human accountability as a legal obligation of AI creators and providers and as own legal and social responsibility when designing or using AI, refuses to cede high-stakes decisions to AI, and resists inflated claims that AI can replace human thinking and decision-making.
+- id: UNESCO-T-006 | source: UNESCO-T | audience: educators, including school teachers
+  name: Human accountability
+  paraphrase: Upholds human accountability and human determination in deploying and using AI, and critically assesses AI's role in human–AI decision loops and overhyped claims that AI can replace humans in high-stakes educational decisions.
+- id: YOON26-004 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Ethical Practice of AI–Digital Technologies
+  paraphrase: Explains the ethical issues of using AI and digital technologies, discusses problems such as discrimination, bias, algorithm transparency and privacy from several perspectives, and proposes practical solutions.
+
+NEARBY CLUSTERS (names of their items only)
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)

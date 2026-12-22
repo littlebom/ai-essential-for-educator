@@ -1,0 +1,22 @@
+SKILL C020
+name (Thai): ความเข้าใจผลกระทบของ AI ต่อสังคมและวัฒนธรรม
+definition (Thai): อธิบายและชั่งน้ำหนักผลของ AI ต่อสังคม การทำงาน วัฒนธรรม และความหลากหลายทางวัฒนธรรม ทั้งด้านบวกและด้านลบ
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (5)
+- id: SAIL26-020 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Society
+  paraphrase: Weighs the benefits and challenges of AI for society, work, creativity and participation, and analyses ways to reduce societal risks.
+- id: SAIL26-022 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Culture
+  paraphrase: Explains how AI relates to culture and values and analyses how AI design can reinforce or reduce inequities affecting Indigenous and disadvantaged groups.
+- id: SAIL26-029 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI and Cultural Diversity
+  paraphrase: Discusses how AI affects cultural diversity and minority cultures, and advocates for inclusive AI that avoids cultural bias and discrimination.
+- id: TPQIAI-009 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify social impacts of AI [original name: 70033 ระบุผลกระทบของปัญญาประดิษฐ์ด้านสังคม (Social Impact)]
+  paraphrase: Identifies how AI affects society, including jobs, health, education, equality, privacy and data security.
+- id: YOON26-002 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Social Impacts of AI–Digital Technologies
+  paraphrase: Explains how AI and digital technologies change society, culture and jobs, and their positive and negative effects on individuals, communities and society.

@@ -1,0 +1,7 @@
+framework_id,level,stated,stated_where,extracted,explanation
+YOON26,items,17,"Abstract p. 1; Section 3.1 p. 7; Section 4.1 p. 8 (""seventeen competencies"")",17,
+YOON26,evidence,51,Abstract p. 1; Section 3.1 p. 7; Table 2 pp. 9-11 (item nos. 1-51); Table_1.docx Appendix 1,51,"Counts agree (17 x 3). Only 48 of the 51 wordings are distinct: the 3 indicators of 3.A.1 repeat those of 3.B.1 word for word in Table_1.docx. 11 of the 51 indicators have a Round-2 CVR below 0.75 in Table 2, although the abstract says all reached 0.75 or more."
+YOON26,dimensions,3,Abstract p. 1; Section 3.2.2 p. 7,3,"Held in parent_path (first part), not as item rows."
+YOON26,categories,8,Abstract p. 1; Section 4 p. 8,8,"Held in parent_path (second part), not as item rows."
+YOON26,career_stages,4,Abstract p. 1; Section 1.2 pp. 3-4; Table 1 p. 8,0,"Career stages (Induction, Development, Mastery, Leadership) are not a level of the competency list: all 51 indicators are the same for every stage, and the stages enter only as importance ratings per competency (Table 1, Fig. 2) and post-hoc comparisons (Table 3)."
+YOON26,delphi_round1_statements,47,"Section 3.2 p. 8 (""Round 1, which initially included 47 items, 3 items were deleted, and 7 new items were added, resulting in 51"")",0,"Development history; the 3 deleted statements are not printed. The source is inconsistent here: Table 2 shows 43 kept statements with Round-1 values plus 3 deleted = 46 in Round 1, and 8 rows marked ""Added"" (not 7); Section 3.2.1 (p. 7) speaks of ""51 initial competency statements""."

@@ -1,0 +1,29 @@
+seq,recorded_at,group,kind,destination,option_order,answer,excluded_units,units_merged,decision_rows,note
+1,2026-12-16T12:16:37+0700,T01,new_unit,,reject|accept|skip,accept,,C049;C050;C064;C094,58;59;60,
+2,2026-12-16T12:16:38+0700,T02,new_unit,,accept|reject|skip,accept,,C051;C053,61,
+3,2026-12-16T12:16:39+0700,T03,new_unit,,reject|accept|skip,accept,,C057;C059;C070;C087,62;63;64,
+4,2026-12-16T12:16:40+0700,T04,new_unit,,accept|reject|skip,accept_without,C063,C067;C068;C077,65;66,option order for T04: accept | accept without C063 | reject | skip
+5,2026-12-16T12:17:50+0700,T05,new_unit,,accept|reject|skip,accept,,C086;C088;C134,67;68,option order for T05: accept | accept without C134 | reject | skip
+6,2026-12-16T12:17:50+0700,T06,new_unit,,accept|reject|skip,accept,,C047;C076;C121,69;70,
+7,2026-12-16T12:17:51+0700,J01,join_unit,C024,reject|accept|skip,accept,,C093;C066,71;72,option order for J01: reject | accept both | accept C093 only | skip
+8,2026-12-16T12:17:51+0700,J02,join_unit,C056,accept|reject|skip,accept,,C084,73,
+9,2026-12-16T12:33:45+0700,J03,join_unit,C009,reject|accept|skip,accept,,C069;C055,74;75,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+10,2026-12-16T12:33:45+0700,J04,join_unit,C028,reject|accept|skip,accept,,C061,76,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+11,2026-12-16T12:33:45+0700,J05,join_unit,C001,reject|accept|skip,accept,,C062,77,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+12,2026-12-16T12:33:45+0700,J06,join_unit,C001,reject|accept|skip,accept,,C078;C052;C119,78;79;80,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+13,2026-12-16T12:33:45+0700,J07,join_unit,C034,reject|accept|skip,accept,,C079,81,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+14,2026-12-16T12:33:46+0700,J08,join_unit,C016,reject|accept|skip,accept,,C130,82,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+15,2026-12-16T12:33:46+0700,J09,join_unit,C085,reject|accept|skip,accept,,C129,83,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+16,2026-12-16T12:33:46+0700,J10,join_unit,C019,reject|accept|skip,accept,,C082;C083,84;85,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+17,2026-12-16T12:33:46+0700,J11,join_unit,C008a,reject|accept|skip,accept,,C080;C081,86;87,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+18,2026-12-16T12:33:46+0700,J12,join_unit,C008a,accept|reject|skip,accept,,C142;C146,88;89,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+19,2026-12-16T12:33:47+0700,T10,new_unit,,reject|accept|skip,accept,,C095;C096;C097,90;91,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+20,2026-12-16T12:33:47+0700,J13,join_unit,C005,reject|accept|skip,accept,,C120;C102;C099;C037,92;93;94;95,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+21,2026-12-16T12:33:47+0700,J14,join_unit,C010b,reject|accept|skip,accept,,C113;C114,96;97,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+22,2026-12-16T12:33:47+0700,J15,join_unit,C023,reject|accept|skip,accept,,C137;C042,98;99,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+23,2026-12-16T12:33:48+0700,J16,join_unit,C003a,accept|reject|skip,accept,,C115;C116;C117;C118,100;101;102;103,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+24,2026-12-16T12:33:48+0700,J17,join_unit,C004b,reject|accept|skip,accept,,C138;C046,104;105,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+25,2026-12-16T12:33:48+0700,T08,new_unit,,reject|accept|skip,accept,,C045;C140;C044,106;107,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+26,2026-12-16T12:33:48+0700,J18,join_unit,C002a,accept|reject|skip,accept,,C043;C075,108;109,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+27,2026-12-16T12:33:48+0700,J19,join_unit,C002b,reject|accept|skip,accept,,C139,110,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude
+28,2026-12-16T12:33:48+0700,T09,new_unit,,accept|reject|skip,accept_without,C101,C107;C108,111,owner's reply to the sheet: ให้ตัดสินใจตามที่คุณแนะนำ; decided by Claude; C101 left out: Claude less sure

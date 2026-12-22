@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C070",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "75eaed0f2ad1a5df4ab0ab0971c8636768126a2ae06e3d73b59560b32a70bdc4",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:22+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 870,
+    "candidatesTokenCount": 145,
+    "totalTokenCount": 1585,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 870
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 145
+     }
+    ],
+    "thoughtsTokenCount": 570,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเชื่อมโยงเครื่องมือ AI ด้านการดำเนินงานกับเป้าหมายสถานศึกษา\",\n  \"name_en\": \"Strategic Alignment of Operational AI Tools\",\n  \"definition_th\": \"สามารถจัดวางและเชื่อมโยงการใช้งานเครื่องมือ AI ด้านการดำเนินงานให้สอดคล้องกับเป้าหมายการพัฒนาสถานศึกษา ลำดับความสำคัญของหน่วยงาน และมาตรฐานความเป็นส่วนตัวของข้อมูล\",\n  \"definition_en\": \"Aligns operational AI tools with institutional improvement goals, broader organizational priorities, and data privacy standards.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเชื่อมโยงเครื่องมือ AI ด้านการดำเนินงานกับเป้าหมายสถานศึกษา",
+    "name_en": "Strategic Alignment of Operational AI Tools",
+    "definition_th": "สามารถจัดวางและเชื่อมโยงการใช้งานเครื่องมือ AI ด้านการดำเนินงานให้สอดคล้องกับเป้าหมายการพัฒนาสถานศึกษา ลำดับความสำคัญของหน่วยงาน และมาตรฐานความเป็นส่วนตัวของข้อมูล",
+    "definition_en": "Aligns operational AI tools with institutional improvement goals, broader organizational priorities, and data privacy standards.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

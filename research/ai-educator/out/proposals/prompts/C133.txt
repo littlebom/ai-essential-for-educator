@@ -1,0 +1,12 @@
+CLUSTER C133 (1 item)
+
+- id: UNESCO-CS22-016 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: People-centricity
+  paraphrase: Develops services and policies from an understanding of people's needs, considering access, responsiveness, quality and the experience of users, through user research and testing.
+
+NEARBY CLUSTERS (names of their items only)
+- C105 (1 item): AI in Projects
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C024 (2 items): continuously engage stakeholders in co-design, evaluation, and policy refinement; Stakeholder engagement and feedback mechanisms
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)

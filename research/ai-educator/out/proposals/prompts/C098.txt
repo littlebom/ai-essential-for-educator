@@ -1,0 +1,12 @@
+CLUSTER C098 (1 item)
+
+- id: SAIL26-001 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: People, Organisations, and AI
+  paraphrase: Explains how people and organisations relate to AI, from spotting problems such as bias, false output and uncritical use to describing who shapes how AI is built and deployed.
+
+NEARBY CLUSTERS (names of their items only)
+- C021 (2 items): Engage with AI 1: Recognise AI’s role and influence in different contexts.; Engagement with AI
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C020 (3 items): AI and Society; Identify social impacts of AI; Understanding Social Impacts of AI–Digital Technologies
+- C022 (2 items): Engage with AI 6: Explain how AI could be used to amplify societal biases.; AI Bias

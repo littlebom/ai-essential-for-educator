@@ -1,0 +1,216 @@
+{
+ "unit": "C002a",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "d8545fa33b308e33f6106fcedd0fa3a3ffa6d93ef8166ffe6ad99dd25727340d",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T12:56:48+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 3833,
+    "candidatesTokenCount": 1983,
+    "totalTokenCount": 9036,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3833
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1983
+     }
+    ],
+    "thoughtsTokenCount": 3220,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายสาเหตุที่ผลลัพธ์จาก AI อาจคลาดเคลื่อน มีอคติ หรือไม่เป็นความจริง เช่น การสร้างข้อมูลเท็จ ความไม่เข้าใจบริบท และข้อจำกัดของข้อมูลฝึกสอน\",\n      \"text_en\": \"Explain why AI outputs can be inaccurate, biased, or fabricated, including hallucinations, context insensitivity, and training data limitations.\",\n      \"source_items\": [\"AILIT26-003\", \"GAILPT26-002\", \"TEDU-AIL26-003\"],\n      \"evidence\": [\"AILIT26-003-e01\", \"AILIT26-003-e02\", \"GAILPT26-002-e05\", \"TEDU-AIL26-003-e02\", \"TEDU-AIL26-003-e03\", \"TEDU-AIL26-003-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุเกณฑ์และวิธีการตรวจสอบผลลัพธ์จาก AI เทียบกับแหล่งข้อมูลที่เชื่อถือได้ ความสอดคล้อง ความสามารถในการอธิบายได้ และเกณฑ์ของงาน\",\n      \"text_en\": \"Identify criteria and methods for verifying AI outputs against trusted sources, consistency, explainability, and task requirements.\",\n      \"source_items\": [\"AILIT26-003\", \"EDUCAUSE24-004\", \"TPQIAI-011\"],\n      \"evidence\": [\"AILIT26-003-e05\", \"AILIT26-003-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความเสี่ยงทางจริยธรรมและสังคมจากการใช้ AI โดยไม่ตรวจสอบ เช่น อคติของอัลกอริทึม การละเมิดความเป็นส่วนตัว และการลดทอนบทบาทการตัดสินใจของมนุษย์\",\n      \"text_en\": \"Describe ethical and societal risks of unverified AI use, including algorithmic bias, privacy breaches, and loss of human agency.\",\n      \"source_items\": [\"AILIT26-015\", \"TEDU-AIL26-003\"],\n      \"evidence\": [\"AILIT26-015-e01\", \"TEDU-AIL26-003-e06\", \"TEDU-AIL26-003-e07\", \"TEDU-AIL26-003-e09\", \"TEDU-AIL26-003-e11\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ตรวจสอบความถูกต้อง อคติ และความสอดคล้องของผลลัพธ์จาก AI โดยเทียบกับแหล่งข้อมูลที่เชื่อถือได้และเกณฑ์ของงาน\",\n      \"text_en\": \"Verify AI-generated outputs for accuracy, bias, and relevance by cross-referencing trusted sources and task requirements.\",\n      \"source_items\": [\"AILIT26-003\", \"GAILPT26-002\", \"INSAARD26-002\", \"MAILSPT26-005\", \"TEDU-AIL26-003\"],\n      \"evidence\": [\"AILIT26-003-e03\", \"AILIT26-003-e06\", \"GAILPT26-002-e01\", \"GAILPT26-002-e06\", \"INSAARD26-002-e02\", \"MAILSPT26-005-e01\", \"MAILSPT26-005-e02\", \"MAILSPT26-005-e03\", \"MAILSPT26-005-e04\", \"TEDU-AIL26-003-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินความน่าเชื่อถือและความเหมาะสมของเครื่องมือ AI สำหรับงานทางการศึกษาโดยใช้เกณฑ์ที่กำหนด\",\n      \"text_en\": \"Evaluate the reliability and suitability of AI tools for educational tasks using defined criteria.\",\n      \"source_items\": [\"AILLF26-008\", \"EDUCAUSE24-004\", \"EDUCAUSE24-016\", \"EDUCAUSE24-028\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ตัดสินใจเลือกใช้ ปรับแก้ หรือไม่ใช้ผลลัพธ์จาก AI ตามผลการตรวจสอบและเกณฑ์ของงาน\",\n      \"text_en\": \"Decide whether to accept, revise, or reject AI outputs based on verification results and task criteria.\",\n      \"source_items\": [\"AILIT26-003\", \"INSAARD26-002\", \"MAILSPT26-005\"],\n      \"evidence\": [\"AILIT26-003-e07\", \"INSAARD26-002-e03\", \"MAILSPT26-005-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ติดตามผลการดำเนินงานของ AI เทียบกับเกณฑ์ความสำเร็จตลอดกระบวนการทำงาน พร้อมปรับบทบาทของมนุษย์และ AI เมื่อผลลัพธ์ไม่เป็นไปตามเป้าหมาย\",\n      \"text_en\": \"Monitor AI performance against task criteria throughout a workflow, adjusting human and AI roles when results fall short.\",\n      \"source_items\": [\"AILIT26-015\"],\n      \"evidence\": [\"AILIT26-015-e02\", \"AILIT26-015-e03\", \"AILIT26-015-e08\", \"AILIT26-015-e09\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ตั้งข้อสงสัยและพิจารณาผลลัพธ์จาก AI อย่างรอบคอบ แทนการยอมรับโดยไม่ตรวจสอบ\",\n      \"text_en\": \"Maintain a questioning stance toward AI outputs rather than accepting them at face value.\",\n      \"source_items\": [\"AILIT26-015\", \"GAILPT26-002\", \"MAILSPT26-005\", \"TEDU-AIL26-003\"],\n      \"evidence\": [\"AILIT26-015-e05\", \"GAILPT26-002-e02\", \"MAILSPT26-005-e05\", \"TEDU-AIL26-003-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบต่อผลลัพธ์ที่เกิดจากการนำ AI ไปใช้ โดยคำนึงถึงผลกระทบต่อผู้คนและสังคม\",\n      \"text_en\": \"Take responsibility for outcomes when using AI, considering potential impacts on people and society.\",\n      \"source_items\": [\"AILIT26-003\", \"AILIT26-015\", \"GAILPT26-002\", \"INSAARD26-002\"],\n      \"evidence\": [\"AILIT26-003-e04\", \"AILIT26-015-e06\", \"AILIT26-015-e07\", \"GAILPT26-002-e03\", \"GAILPT26-002-e04\", \"INSAARD26-002-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"มีความอดทนและยืดหยุ่นในการตรวจสอบและปรับปรุงผลลัพธ์จาก AI อย่างต่อเนื่องเมื่อผลลัพธ์เบื้องต้นยังมีอคติหรือไม่สมบูรณ์\",\n      \"text_en\": \"Be persistent and flexible in reviewing and refining AI outputs when initial results are biased or incomplete.\",\n      \"source_items\": [\"AILIT26-015\"],\n      \"evidence\": [\"AILIT26-015-e04\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายสาเหตุที่ผลลัพธ์จาก AI อาจคลาดเคลื่อน มีอคติ หรือไม่เป็นความจริง เช่น การสร้างข้อมูลเท็จ ความไม่เข้าใจบริบท และข้อจำกัดของข้อมูลฝึกสอน",
+      "text_en": "Explain why AI outputs can be inaccurate, biased, or fabricated, including hallucinations, context insensitivity, and training data limitations.",
+      "source_items": [
+       "AILIT26-003",
+       "GAILPT26-002",
+       "TEDU-AIL26-003"
+      ],
+      "evidence": [
+       "AILIT26-003-e01",
+       "AILIT26-003-e02",
+       "GAILPT26-002-e05",
+       "TEDU-AIL26-003-e02",
+       "TEDU-AIL26-003-e03",
+       "TEDU-AIL26-003-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุเกณฑ์และวิธีการตรวจสอบผลลัพธ์จาก AI เทียบกับแหล่งข้อมูลที่เชื่อถือได้ ความสอดคล้อง ความสามารถในการอธิบายได้ และเกณฑ์ของงาน",
+      "text_en": "Identify criteria and methods for verifying AI outputs against trusted sources, consistency, explainability, and task requirements.",
+      "source_items": [
+       "AILIT26-003",
+       "EDUCAUSE24-004",
+       "TPQIAI-011"
+      ],
+      "evidence": [
+       "AILIT26-003-e05",
+       "AILIT26-003-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความเสี่ยงทางจริยธรรมและสังคมจากการใช้ AI โดยไม่ตรวจสอบ เช่น อคติของอัลกอริทึม การละเมิดความเป็นส่วนตัว และการลดทอนบทบาทการตัดสินใจของมนุษย์",
+      "text_en": "Describe ethical and societal risks of unverified AI use, including algorithmic bias, privacy breaches, and loss of human agency.",
+      "source_items": [
+       "AILIT26-015",
+       "TEDU-AIL26-003"
+      ],
+      "evidence": [
+       "AILIT26-015-e01",
+       "TEDU-AIL26-003-e06",
+       "TEDU-AIL26-003-e07",
+       "TEDU-AIL26-003-e09",
+       "TEDU-AIL26-003-e11"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ตรวจสอบความถูกต้อง อคติ และความสอดคล้องของผลลัพธ์จาก AI โดยเทียบกับแหล่งข้อมูลที่เชื่อถือได้และเกณฑ์ของงาน",
+      "text_en": "Verify AI-generated outputs for accuracy, bias, and relevance by cross-referencing trusted sources and task requirements.",
+      "source_items": [
+       "AILIT26-003",
+       "GAILPT26-002",
+       "INSAARD26-002",
+       "MAILSPT26-005",
+       "TEDU-AIL26-003"
+      ],
+      "evidence": [
+       "AILIT26-003-e03",
+       "AILIT26-003-e06",
+       "GAILPT26-002-e01",
+       "GAILPT26-002-e06",
+       "INSAARD26-002-e02",
+       "MAILSPT26-005-e01",
+       "MAILSPT26-005-e02",
+       "MAILSPT26-005-e03",
+       "MAILSPT26-005-e04",
+       "TEDU-AIL26-003-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินความน่าเชื่อถือและความเหมาะสมของเครื่องมือ AI สำหรับงานทางการศึกษาโดยใช้เกณฑ์ที่กำหนด",
+      "text_en": "Evaluate the reliability and suitability of AI tools for educational tasks using defined criteria.",
+      "source_items": [
+       "AILLF26-008",
+       "EDUCAUSE24-004",
+       "EDUCAUSE24-016",
+       "EDUCAUSE24-028"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ตัดสินใจเลือกใช้ ปรับแก้ หรือไม่ใช้ผลลัพธ์จาก AI ตามผลการตรวจสอบและเกณฑ์ของงาน",
+      "text_en": "Decide whether to accept, revise, or reject AI outputs based on verification results and task criteria.",
+      "source_items": [
+       "AILIT26-003",
+       "INSAARD26-002",
+       "MAILSPT26-005"
+      ],
+      "evidence": [
+       "AILIT26-003-e07",
+       "INSAARD26-002-e03",
+       "MAILSPT26-005-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ติดตามผลการดำเนินงานของ AI เทียบกับเกณฑ์ความสำเร็จตลอดกระบวนการทำงาน พร้อมปรับบทบาทของมนุษย์และ AI เมื่อผลลัพธ์ไม่เป็นไปตามเป้าหมาย",
+      "text_en": "Monitor AI performance against task criteria throughout a workflow, adjusting human and AI roles when results fall short.",
+      "source_items": [
+       "AILIT26-015"
+      ],
+      "evidence": [
+       "AILIT26-015-e02",
+       "AILIT26-015-e03",
+       "AILIT26-015-e08",
+       "AILIT26-015-e09"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ตั้งข้อสงสัยและพิจารณาผลลัพธ์จาก AI อย่างรอบคอบ แทนการยอมรับโดยไม่ตรวจสอบ",
+      "text_en": "Maintain a questioning stance toward AI outputs rather than accepting them at face value.",
+      "source_items": [
+       "AILIT26-015",
+       "GAILPT26-002",
+       "MAILSPT26-005",
+       "TEDU-AIL26-003"
+      ],
+      "evidence": [
+       "AILIT26-015-e05",
+       "GAILPT26-002-e02",
+       "MAILSPT26-005-e05",
+       "TEDU-AIL26-003-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบต่อผลลัพธ์ที่เกิดจากการนำ AI ไปใช้ โดยคำนึงถึงผลกระทบต่อผู้คนและสังคม",
+      "text_en": "Take responsibility for outcomes when using AI, considering potential impacts on people and society.",
+      "source_items": [
+       "AILIT26-003",
+       "AILIT26-015",
+       "GAILPT26-002",
+       "INSAARD26-002"
+      ],
+      "evidence": [
+       "AILIT26-003-e04",
+       "AILIT26-015-e06",
+       "AILIT26-015-e07",
+       "GAILPT26-002-e03",
+       "GAILPT26-002-e04",
+       "INSAARD26-002-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "มีความอดทนและยืดหยุ่นในการตรวจสอบและปรับปรุงผลลัพธ์จาก AI อย่างต่อเนื่องเมื่อผลลัพธ์เบื้องต้นยังมีอคติหรือไม่สมบูรณ์",
+      "text_en": "Be persistent and flexible in reviewing and refining AI outputs when initial results are biased or incomplete.",
+      "source_items": [
+       "AILIT26-015"
+      ],
+      "evidence": [
+       "AILIT26-015-e04"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

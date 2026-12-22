@@ -1,0 +1,129 @@
+{
+ "unit": "C031",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "8fc7eb14b20524f7261ea5385737aad5f9aeff028768fdbe06ac93c4d30347ff",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:00:10+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1302,
+    "candidatesTokenCount": 775,
+    "totalTokenCount": 3170,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1302
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 775
+     }
+    ],
+    "thoughtsTokenCount": 1093,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายว่าระบบ AI เรียนรู้รูปแบบจากข้อมูลเพื่อการทำงานได้อย่างไร\",\n      \"text_en\": \"Explain how AI systems learn patterns from data to function.\",\n      \"source_items\": [\"SAIL26-008\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความสำคัญของชุดข้อมูลต่อการทำงานของแอปพลิเคชัน AI\",\n      \"text_en\": \"Describe how AI applications depend on datasets to operate.\",\n      \"source_items\": [\"SAIL26-019\", \"TPQIAI-005\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุปัจจัยที่ส่งผลต่อคุณภาพและอคติของข้อมูลในระบบ AI\",\n      \"text_en\": \"Identify factors that affect data quality and bias in AI systems.\",\n      \"source_items\": [\"SAIL26-008\", \"TPQIAI-005\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จำแนกความแตกต่างระหว่างข้อมูลที่มีคุณภาพดีกับข้อมูลที่มีคุณภาพต่ำสำหรับการประมวลผล AI\",\n      \"text_en\": \"Distinguish between good-quality and poor-quality data for AI processing.\",\n      \"source_items\": [\"TPQIAI-005\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"เตรียมชุดข้อมูลให้พร้อมสำหรับนำไปใช้ในแอปพลิเคชัน AI\",\n      \"text_en\": \"Prepare datasets for use in AI applications.\",\n      \"source_items\": [\"SAIL26-019\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"จัดการข้อมูลเพื่อสนับสนุนการทำงานของแอปพลิเคชัน AI\",\n      \"text_en\": \"Manage data to support the operation of AI applications.\",\n      \"source_items\": [\"SAIL26-019\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ใส่ใจตรวจสอบคุณภาพและอคติของข้อมูลก่อนนำไปใช้ในระบบ AI\",\n      \"text_en\": \"Be careful to check data quality and bias before using data in AI systems.\",\n      \"source_items\": [\"SAIL26-008\", \"TPQIAI-005\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของการเตรียมและจัดการข้อมูลที่ดีต่อประสิทธิภาพของแอปพลิเคชัน AI\",\n      \"text_en\": \"Value the role of well-prepared data in making AI applications work effectively.\",\n      \"source_items\": [\"SAIL26-019\"],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายว่าระบบ AI เรียนรู้รูปแบบจากข้อมูลเพื่อการทำงานได้อย่างไร",
+      "text_en": "Explain how AI systems learn patterns from data to function.",
+      "source_items": [
+       "SAIL26-008"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายความสำคัญของชุดข้อมูลต่อการทำงานของแอปพลิเคชัน AI",
+      "text_en": "Describe how AI applications depend on datasets to operate.",
+      "source_items": [
+       "SAIL26-019",
+       "TPQIAI-005"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุปัจจัยที่ส่งผลต่อคุณภาพและอคติของข้อมูลในระบบ AI",
+      "text_en": "Identify factors that affect data quality and bias in AI systems.",
+      "source_items": [
+       "SAIL26-008",
+       "TPQIAI-005"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จำแนกความแตกต่างระหว่างข้อมูลที่มีคุณภาพดีกับข้อมูลที่มีคุณภาพต่ำสำหรับการประมวลผล AI",
+      "text_en": "Distinguish between good-quality and poor-quality data for AI processing.",
+      "source_items": [
+       "TPQIAI-005"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "เตรียมชุดข้อมูลให้พร้อมสำหรับนำไปใช้ในแอปพลิเคชัน AI",
+      "text_en": "Prepare datasets for use in AI applications.",
+      "source_items": [
+       "SAIL26-019"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "จัดการข้อมูลเพื่อสนับสนุนการทำงานของแอปพลิเคชัน AI",
+      "text_en": "Manage data to support the operation of AI applications.",
+      "source_items": [
+       "SAIL26-019"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ใส่ใจตรวจสอบคุณภาพและอคติของข้อมูลก่อนนำไปใช้ในระบบ AI",
+      "text_en": "Be careful to check data quality and bias before using data in AI systems.",
+      "source_items": [
+       "SAIL26-008",
+       "TPQIAI-005"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของการเตรียมและจัดการข้อมูลที่ดีต่อประสิทธิภาพของแอปพลิเคชัน AI",
+      "text_en": "Value the role of well-prepared data in making AI applications work effectively.",
+      "source_items": [
+       "SAIL26-019"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

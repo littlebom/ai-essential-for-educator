@@ -1,0 +1,158 @@
+{
+ "unit": "C036",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "9b525692374036ac956e451192c8aa1b9ae990d612a070285e7946ea297f3ca7",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:00:39+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1720,
+    "candidatesTokenCount": 1190,
+    "totalTokenCount": 4489,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1720
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1190
+     }
+    ],
+    "thoughtsTokenCount": 1579,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายหลักการพื้นฐานของเครื่องมือวิเคราะห์การเรียนรู้และการทำนายผลการเรียนด้วย AI ในการวิเคราะห์ข้อมูลและสร้างข้อมูลป้อนกลับ\",\n      \"text_en\": \"Explain the basics of AI-based learning analytics and performance prediction tools for analysing student data and generating feedback.\",\n      \"source_items\": [\"ZOU25-008\"],\n      \"evidence\": [\"ZOU25-008-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายวิธีการใช้ข้อมูลการเรียนรู้จากแดชบอร์ดและเครื่องมือวิเคราะห์ด้วย AI เพื่อประเมินผลสัมฤทธิ์และสถานะการเรียนรู้ของผู้เรียน\",\n      \"text_en\": \"Describe how learning data from AI dashboards and analysis tools can be used to evaluate student achievement and learning status.\",\n      \"source_items\": [\"YOON26-012\"],\n      \"evidence\": [\"YOON26-012-e01\", \"YOON26-012-e02\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์ข้อมูลการเรียนรู้และแนวโน้มผลการเรียนของผู้เรียนด้วยเครื่องมือวิเคราะห์การเรียนรู้และ AI เพื่อประเมินสถานะการเรียนรู้\",\n      \"text_en\": \"Analyse student learning data and performance trends using AI learning analytics tools to evaluate learning status.\",\n      \"source_items\": [\"YOON26-012\", \"ZOU25-008\"],\n      \"evidence\": [\"YOON26-012-e01\", \"YOON26-012-e02\", \"ZOU25-008-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ให้ข้อมูลป้อนกลับเฉพาะบุคคลที่นำไปปฏิบัติได้จริงแก่ผู้เรียนตามข้อมูลผลการเรียนและผลสัมฤทธิ์ที่วิเคราะห์ด้วย AI\",\n      \"text_en\": \"Provide personalised, actionable feedback to learners based on performance and achievement data analysed by AI tools.\",\n      \"source_items\": [\"YOON26-013\", \"ZOU25-008\"],\n      \"evidence\": [\"YOON26-013-e01\", \"YOON26-013-e02\", \"ZOU25-008-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ปรับกลยุทธ์การจัดการเรียนรู้โดยอิงจากผลการวิเคราะห์และข้อมูลป้อนกลับจาก AI เพื่อพัฒนาการสอน\",\n      \"text_en\": \"Adjust teaching and learning strategies based on AI-generated analysis and feedback results to improve instruction.\",\n      \"source_items\": [\"YOON26-012\", \"YOON26-013\", \"ZOU25-008\"],\n      \"evidence\": [\"YOON26-012-e03\", \"YOON26-013-e03\", \"ZOU25-008-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"พัฒนากลยุทธ์การให้ข้อมูลป้อนกลับด้วย AI เพื่อส่งเสริมการเรียนรู้ด้วยตนเองของผู้เรียน\",\n      \"text_en\": \"Develop AI-driven feedback strategies to foster self-directed learning and improve learner responsiveness.\",\n      \"source_items\": [\"ZOU25-008\"],\n      \"evidence\": [\"ZOU25-008-e06\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับการสะท้อนคิดบนฐานข้อมูลหลักฐานจาก AI เพื่อปรับปรุงการจัดการเรียนรู้และพัฒนาการสอนอย่างต่อเนื่อง\",\n      \"text_en\": \"Value evidence-based reflection using AI analysis results to continuously improve teaching and learning practices.\",\n      \"source_items\": [\"YOON26-012\", \"YOON26-013\"],\n      \"evidence\": [\"YOON26-012-e03\", \"YOON26-013-e03\"],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดรับการนำแนวทางการให้ข้อมูลป้อนกลับด้วย AI มาใช้เพื่อสนับสนุนความก้าวหน้าเฉพาะบุคคลและการเรียนรู้ด้วยตนเองของผู้เรียน\",\n      \"text_en\": \"Be willing to adopt AI-assisted feedback practices that support personalised learner progress and self-directed learning.\",\n      \"source_items\": [\"YOON26-013\", \"ZOU25-008\"],\n      \"evidence\": [\"YOON26-013-e01\", \"ZOU25-008-e04\", \"ZOU25-008-e06\"],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายหลักการพื้นฐานของเครื่องมือวิเคราะห์การเรียนรู้และการทำนายผลการเรียนด้วย AI ในการวิเคราะห์ข้อมูลและสร้างข้อมูลป้อนกลับ",
+      "text_en": "Explain the basics of AI-based learning analytics and performance prediction tools for analysing student data and generating feedback.",
+      "source_items": [
+       "ZOU25-008"
+      ],
+      "evidence": [
+       "ZOU25-008-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายวิธีการใช้ข้อมูลการเรียนรู้จากแดชบอร์ดและเครื่องมือวิเคราะห์ด้วย AI เพื่อประเมินผลสัมฤทธิ์และสถานะการเรียนรู้ของผู้เรียน",
+      "text_en": "Describe how learning data from AI dashboards and analysis tools can be used to evaluate student achievement and learning status.",
+      "source_items": [
+       "YOON26-012"
+      ],
+      "evidence": [
+       "YOON26-012-e01",
+       "YOON26-012-e02"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์ข้อมูลการเรียนรู้และแนวโน้มผลการเรียนของผู้เรียนด้วยเครื่องมือวิเคราะห์การเรียนรู้และ AI เพื่อประเมินสถานะการเรียนรู้",
+      "text_en": "Analyse student learning data and performance trends using AI learning analytics tools to evaluate learning status.",
+      "source_items": [
+       "YOON26-012",
+       "ZOU25-008"
+      ],
+      "evidence": [
+       "YOON26-012-e01",
+       "YOON26-012-e02",
+       "ZOU25-008-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ให้ข้อมูลป้อนกลับเฉพาะบุคคลที่นำไปปฏิบัติได้จริงแก่ผู้เรียนตามข้อมูลผลการเรียนและผลสัมฤทธิ์ที่วิเคราะห์ด้วย AI",
+      "text_en": "Provide personalised, actionable feedback to learners based on performance and achievement data analysed by AI tools.",
+      "source_items": [
+       "YOON26-013",
+       "ZOU25-008"
+      ],
+      "evidence": [
+       "YOON26-013-e01",
+       "YOON26-013-e02",
+       "ZOU25-008-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ปรับกลยุทธ์การจัดการเรียนรู้โดยอิงจากผลการวิเคราะห์และข้อมูลป้อนกลับจาก AI เพื่อพัฒนาการสอน",
+      "text_en": "Adjust teaching and learning strategies based on AI-generated analysis and feedback results to improve instruction.",
+      "source_items": [
+       "YOON26-012",
+       "YOON26-013",
+       "ZOU25-008"
+      ],
+      "evidence": [
+       "YOON26-012-e03",
+       "YOON26-013-e03",
+       "ZOU25-008-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "พัฒนากลยุทธ์การให้ข้อมูลป้อนกลับด้วย AI เพื่อส่งเสริมการเรียนรู้ด้วยตนเองของผู้เรียน",
+      "text_en": "Develop AI-driven feedback strategies to foster self-directed learning and improve learner responsiveness.",
+      "source_items": [
+       "ZOU25-008"
+      ],
+      "evidence": [
+       "ZOU25-008-e06"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับการสะท้อนคิดบนฐานข้อมูลหลักฐานจาก AI เพื่อปรับปรุงการจัดการเรียนรู้และพัฒนาการสอนอย่างต่อเนื่อง",
+      "text_en": "Value evidence-based reflection using AI analysis results to continuously improve teaching and learning practices.",
+      "source_items": [
+       "YOON26-012",
+       "YOON26-013"
+      ],
+      "evidence": [
+       "YOON26-012-e03",
+       "YOON26-013-e03"
+      ],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดรับการนำแนวทางการให้ข้อมูลป้อนกลับด้วย AI มาใช้เพื่อสนับสนุนความก้าวหน้าเฉพาะบุคคลและการเรียนรู้ด้วยตนเองของผู้เรียน",
+      "text_en": "Be willing to adopt AI-assisted feedback practices that support personalised learner progress and self-directed learning.",
+      "source_items": [
+       "YOON26-013",
+       "ZOU25-008"
+      ],
+      "evidence": [
+       "YOON26-013-e01",
+       "ZOU25-008-e04",
+       "ZOU25-008-e06"
+      ],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

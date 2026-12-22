@@ -1,0 +1,12 @@
+CLUSTER C141 (1 item)
+
+- id: YOON26-003 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Educational Application of AI–Digital Technologies
+  paraphrase: Explains how AI and digital technologies affect education and its communities, positively and negatively, and how they can be used in education.
+
+NEARBY CLUSTERS (names of their items only)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C103 (1 item): Understanding AI in Use
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C032 (2 items): Goal-based AI Application and Development; A-2: Application Domains of AI
+- C027 (2 items): Fundamentals of Generative AI; AI Fundamental Comprehension

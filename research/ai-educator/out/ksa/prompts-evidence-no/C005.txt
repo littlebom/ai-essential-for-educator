@@ -1,0 +1,67 @@
+SKILL C005
+name (Thai): ความเข้าใจพื้นฐานเกี่ยวกับ AI
+definition (Thai): อธิบายแนวคิดพื้นฐาน ศัพท์ เทคโนโลยี และหลักการทำงานของ AI และ Generative AI รวมถึง machine learning ด้วยภาษาที่ถูกต้อง
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 3 to 6 of each kind (K, S and A)
+
+SOURCE ITEMS (20)
+- id: AILIT26-002 | source: AILIT26 | audience: general or learner audience (used here as the shared core) | kind given by the source: mixed
+  name: Engage with AI 2: Describe how AI systems perform tasks using language that addresses and clarifies common misconceptions.
+  paraphrase: Explains in accurate, non-humanising language how AI systems carry out tasks, so that common misunderstandings about AI are corrected.
+- id: AILLF26-001 | source: AILLF26 | audience: education administrators and leaders
+  name: Technical Understanding
+  paraphrase: Understands foundational AI concepts such as machine learning, generative AI, natural language processing, data analytics and algorithmic limitations well enough to evaluate what AI systems can and cannot do in educational settings.
+- id: EDUCAUSE24-001 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Fundamentals of AI
+  paraphrase: Understands the basic ideas behind AI, such as machine learning, language processing and neural networks, well enough to see how AI works and where it applies in academic fields.
+- id: EDUCAUSE24-013 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Fundamentals of AI
+  paraphrase: Understands the basic ideas behind AI, such as machine learning, language processing and neural networks, and how they bear on academic disciplines.
+- id: EDUCAUSE24-025 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Fundamentals of Generative AI
+  paraphrase: Understands what generative AI is, roughly how it works, and how it may affect and be used in higher education institutions.
+- id: INSAARD26-007 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: Basic AI Techniques and Applications [original name: เทคนิคพื้นฐานและการประยุกต์ใช้ปัญญาประดิษฐ์]
+  paraphrase: Knows the basic concepts and working principles of AI, its role in education, and the AI tools that can be used for learning and teaching.
+- id: PINGMUANG26-002 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Fundamental Comprehension
+  paraphrase: Explains how AI and generative AI work, classifies AI types and capabilities, tells AI-generated content from human-made content, and justifies the choice of AI tools for learning design.
+- id: SAIL26-003 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI as a Technology
+  paraphrase: Explains what sets AI apart from other technologies and how algorithms drive AI tools, and judges AI models for fairness.
+- id: SAIL26-006 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Terms and Features
+  paraphrase: Uses common AI vocabulary correctly to explain how models are trained and how model architectures limit what they can do.
+- id: SAIL26-018 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Technologies
+  paraphrase: Recognises the main AI technologies such as machine learning, language and vision systems, and explains how algorithms and data underpin them.
+- id: TEDU-AIL26-001 | source: TEDU-AIL26 | audience: university lecturers in education
+  name: Foundational knowledge of AI
+  paraphrase: Understands basic AI concepts, including definitions and types of AI, its history and subfields, data and machine learning techniques, and the applications of AI in education.
+- id: TPQIAI-001 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify basic concepts of artificial intelligence [original name: 70011 ระบุแนวคิดพื้นฐานของปัญญาประดิษฐ์]
+  paraphrase: States what AI means and recognises its role in everyday technology such as smartphones and social media.
+- id: TPQIAI-003 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain how artificial intelligence works [original name: 70021 อธิบายกระบวนการทำงานของปัญญาประดิษฐ์]
+  paraphrase: Describes the main processes by which AI operates, namely perception, representation and reasoning, learning and natural interaction, together with its societal impact.
+- id: TPQIAI-004 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain the AI technology landscape [original name: 70022 อธิบายขอบเขตของเทคโนโลยีปัญญาประดิษฐ์ (AI Technology Landscape)]
+  paraphrase: Outlines the main AI technology areas, from machine learning, deep learning, natural language processing and computer vision to generative and agentic AI.
+- id: TPQIAI-021 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Explain how machine learning works [original name: 70072 อธิบายหลักการทำงานของการเรียนรู้ของเครื่อง (Machine Learning)]
+  paraphrase: Explains the kinds of machine learning (supervised, unsupervised, reinforcement) and common algorithm families such as regression, classification, clustering and dimensionality reduction.
+- id: UNESCO-CS22-015 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: AI fundamentals
+  paraphrase: Knows the opportunities, risks and limitations of AI technologies, such as algorithmic bias and poor explainability, and reviews, evaluates and develops AI systems alone or with external partners.
+- id: UNESCO-S-003 | source: UNESCO-S | audience: general or learner audience (used here as the shared core)
+  name: AI foundations
+  paraphrase: Explains basic AI concepts, particularly data and algorithms, and connects this knowledge with everyday life, a human-centred mindset and ethical principles through understanding how AI works and interacts with humans.
+- id: UNESCO-T-003 | source: UNESCO-T | audience: educators, including school teachers
+  name: Basic AI techniques and applications
+  paraphrase: Explains what AI is, how AI models are trained on data and algorithms and what the main categories of AI technology are, and checks whether specific AI tools suit education before operating validated ones.
+- id: UZHETH25-001 | source: UZHETH25 | audience: university lecturers in education | kind given by the source: mixed
+  name: A-1: Fundamentals of Artificial Intelligence
+  paraphrase: Understands what AI is and how AI models work and are trained, recognises and compares AI technologies, and critically analyses their potentials, limitations and risks for higher education.
+- id: YOON26-001 | source: YOON26 | audience: educators, including school teachers
+  name: Understanding Basic Knowledge of AI–Digital Technologies
+  paraphrase: Explains the basic concepts and principles of AI and digital technologies, how AI-digital systems operate and how they are used in education.

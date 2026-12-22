@@ -1,0 +1,12 @@
+SKILL C109
+name (Thai): การเตรียมผู้เรียนให้ใช้ Generative AI เป็น
+definition (Thai): พัฒนาความรู้ ทักษะ และทัศนคติด้าน Generative AI ของผู้เรียน เพื่อการเรียนรู้และการทำงานในอนาคต
+placed under: educators including teachers; education graduates
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (1)
+- id: TGAIC25-003 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Preparing students with effective practices of GenAI (PS)
+  paraphrase: Prepares students with the GenAI knowledge, skills and attitudes they need for GenAI-supported learning and future work, including digital literacy for AI-driven environments.
+  statements quoted from the source:
+    [TGAIC25-003-e01] I competently use GenAI tools to teach digital literacy and help students develop skills for navigating AI-driven environments

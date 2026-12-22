@@ -1,0 +1,12 @@
+CLUSTER C069 (1 item)
+
+- id: DEMATTHEWS26-028 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: monitor AI tools for accuracy and fairness
+  paraphrase: Monitors the AI tools used in school operations for accuracy and fairness.
+
+NEARBY CLUSTERS (names of their items only)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C095 (1 item): Metacognitive Monitoring (Monitor)
+- C043 (1 item): Manage AI 4: Monitor and evaluate AI use throughout a problem-solving process.
+- C075 (1 item): Critical Assessment of AI Tools

@@ -1,0 +1,12 @@
+CLUSTER C042 (1 item)
+
+- id: AILIT26-014 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Manage AI 3: Decompose a problem to determine when and how AI systems should be used to automate or augment tasks.
+  paraphrase: Breaks a problem into steps and assigns each step to people or to AI according to human strengths and AI capabilities.
+
+NEARBY CLUSTERS (names of their items only)
+- C071 (1 item): Algorithmic Thinking, Abstraction & Decomposition
+- C023 (2 items): Manage AI 1: Decide whether to use AI systems based on the nature of the task.; Critical Application of AI
+- C137 (1 item): Problem scoping
+- C097 (1 item): Behavioral Regulation (Regulate)
+- C035 (2 items): Problem identification and solutions; AI–Digital Technical Problem Diagnosis Competency

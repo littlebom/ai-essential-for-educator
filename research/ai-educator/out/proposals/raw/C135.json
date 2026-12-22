@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C135",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "7d6091a8da12fa513bcc35c3049084aa5282d0e6f5374b8f146ea33ad9e057ef",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:43+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 799,
+    "candidatesTokenCount": 154,
+    "totalTokenCount": 1504,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 799
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 154
+     }
+    ],
+    "thoughtsTokenCount": 551,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การดำเนินงานแบบคล่องตัว\",\n  \"name_en\": \"Agile Execution\",\n  \"definition_th\": \"ประยุกต์ใช้เทคนิคการบริหารจัดการแบบคล่องตัว สื่อสารและทำงานร่วมกับหน่วยงานอื่นและพันธมิตรภายนอกอย่างมีประสิทธิภาพ รวมถึงหาแนวทางก้าวข้ามข้อจำกัดเชิงระบบเพื่อมุ่งเน้นผลลัพธ์\",\n  \"definition_en\": \"Applies agile management techniques, communicates and collaborates effectively across departments and with external partners, and navigates organizational bureaucracy to focus on outcomes.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การดำเนินงานแบบคล่องตัว",
+    "name_en": "Agile Execution",
+    "definition_th": "ประยุกต์ใช้เทคนิคการบริหารจัดการแบบคล่องตัว สื่อสารและทำงานร่วมกับหน่วยงานอื่นและพันธมิตรภายนอกอย่างมีประสิทธิภาพ รวมถึงหาแนวทางก้าวข้ามข้อจำกัดเชิงระบบเพื่อมุ่งเน้นผลลัพธ์",
+    "definition_en": "Applies agile management techniques, communicates and collaborates effectively across departments and with external partners, and navigates organizational bureaucracy to focus on outcomes.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

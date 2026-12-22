@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C072",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "990d5e5c2ec4a02024de401419424d9d5b827887aecf291101371047f5f7a263",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:29+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 985,
+    "candidatesTokenCount": 149,
+    "totalTokenCount": 1699,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 985
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 149
+     }
+    ],
+    "thoughtsTokenCount": 565,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\"name_th\": \"การสื่อสารและการแสดงออกทางดิจิทัลด้วย AI อย่างรับผิดชอบ\", \"name_en\": \"AI-Assisted Digital Communication and Expression\", \"definition_th\": \"เข้าใจวิธีการสร้างเนื้อหาสังเคราะห์ด้วย AI สามารถประเมินเนื้อหาดังกล่าวด้านน้ำเสียง กลุ่มเป้าหมาย และความเหมาะสม รวมถึงบริโภค สร้างสรรค์ และเผยแพร่เนื้อหาอย่างรับผิดชอบพร้อมระบุแหล่งที่มาอย่างถูกต้อง\", \"definition_en\": \"Understands how AI generates synthetic content, evaluates such content for tone, audience, and suitability, and consumes, creates, and shares it responsibly with proper attribution.\", \"coherent\": true, \"split\": [], \"merge\": [], \"note_th\": \"\"}",
+   "parsed": {
+    "name_th": "การสื่อสารและการแสดงออกทางดิจิทัลด้วย AI อย่างรับผิดชอบ",
+    "name_en": "AI-Assisted Digital Communication and Expression",
+    "definition_th": "เข้าใจวิธีการสร้างเนื้อหาสังเคราะห์ด้วย AI สามารถประเมินเนื้อหาดังกล่าวด้านน้ำเสียง กลุ่มเป้าหมาย และความเหมาะสม รวมถึงบริโภค สร้างสรรค์ และเผยแพร่เนื้อหาอย่างรับผิดชอบพร้อมระบุแหล่งที่มาอย่างถูกต้อง",
+    "definition_en": "Understands how AI generates synthetic content, evaluates such content for tone, audience, and suitability, and consumes, creates, and shares it responsibly with proper attribution.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

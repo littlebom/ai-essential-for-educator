@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C097",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "04857dd38e0b86c31c6cdb657b72e216e741185554347f3623155ff323ee0ad0",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:11+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 951,
+    "candidatesTokenCount": 148,
+    "totalTokenCount": 1627,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 951
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 148
+     }
+    ],
+    "thoughtsTokenCount": 528,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การกำกับตนเองในการเรียนรู้ด้วย AI\",\n  \"name_en\": \"AI-Assisted Self-Regulated Learning\",\n  \"definition_th\": \"ใช้เครื่องมือ AI เพื่อวางแผนและจัดระบบการเรียนรู้ของตนเอง โดยการสืบค้นแหล่งเรียนรู้ แบ่งภาระงานเป็นขั้นตอน จัดลำดับความสำคัญ และจัดสรรเวลาได้อย่างเหมาะสม\",\n  \"definition_en\": \"Uses AI tools to plan and organise their own learning by identifying resources, breaking assignments into steps, setting priorities, and scheduling time.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การกำกับตนเองในการเรียนรู้ด้วย AI",
+    "name_en": "AI-Assisted Self-Regulated Learning",
+    "definition_th": "ใช้เครื่องมือ AI เพื่อวางแผนและจัดระบบการเรียนรู้ของตนเอง โดยการสืบค้นแหล่งเรียนรู้ แบ่งภาระงานเป็นขั้นตอน จัดลำดับความสำคัญ และจัดสรรเวลาได้อย่างเหมาะสม",
+    "definition_en": "Uses AI tools to plan and organise their own learning by identifying resources, breaking assignments into steps, setting priorities, and scheduling time.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

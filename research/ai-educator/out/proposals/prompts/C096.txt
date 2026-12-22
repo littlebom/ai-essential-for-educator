@@ -1,0 +1,12 @@
+CLUSTER C096 (1 item)
+
+- id: MAILSPT26-003 | source: MAILSPT26 | audience: education students and graduates (pre-service teachers)
+  name: Motivational Regulation (Motivate)
+  paraphrase: Uses AI tools to keep up their own motivation, effort and confidence when study tasks feel difficult or unappealing.
+
+NEARBY CLUSTERS (names of their items only)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C089 (1 item): Communicating success and celebrating it
+- C014 (5 items): Integration into Learning; Differentiating professional development; B-2: Personalization and Differentiation through AI; AI–Digital-Based Personalized Learning Design Competency; Differentiation and personalisation
+- C019 (3 items): Research Enhancement; Research Enhancement; AI in Research
+- C146 (1 item): Mentoring with an AI facilitator

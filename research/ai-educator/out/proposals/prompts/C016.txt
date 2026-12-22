@@ -1,0 +1,21 @@
+CLUSTER C016 (4 items)
+
+- id: DP24-002 | source: DP24 | audience: audience not yet assigned
+  name: Data Analysis & Inference
+  paraphrase: Examines datasets critically, judging their quality and context, and analyses, organises and draws conclusions from data, including with AI methods.
+- id: IJEM26-001 | source: IJEM26 | audience: education administrators and leaders
+  name: AI literacy and data competence
+  paraphrase: Understands AI systems and data and engages with them critically, including interpreting data and using evidence in decisions.
+- id: UNESCO-CS22-010 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Digital literacy
+  paraphrase: Uses ICTs and digital tools confidently and critically to meet public needs and addresses problems by using, analysing and interpreting data, including understanding how AI systems work and where they fall short.
+- id: YOON26-011 | source: YOON26 | audience: educators, including school teachers
+  name: AI–Digital Communication and Data Utilization Competency
+  paraphrase: Exchanges opinions with students through AI-digital tools and data, explains how to interpret and use data generated in AI-digital activities, and organises student-generated data for use in instruction.
+
+NEARBY CLUSTERS (names of their items only)
+- C143 (1 item): Competency in the Analysis and Use of Evaluation Data
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C130 (1 item): Data-driven decision-making
+- C049 (1 item): interpretation competence

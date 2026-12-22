@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C126",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "d286de1a7b0821c152058f0c004d758d5ecb29714c038eb2ac572530c20a2876",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:10+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 823,
+    "candidatesTokenCount": 158,
+    "totalTokenCount": 1491,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 823
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 158
+     }
+    ],
+    "thoughtsTokenCount": 510,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การทดลองทำและการรับความเสี่ยงอย่างมีวิจารณญาณ\",\n  \"name_en\": \"Calculated Risk-Taking and Experimentation\",\n  \"definition_th\": \"กล้ารับความเสี่ยงอย่างมีวิจารณญาณและรอบคอบในการออกแบบและพัฒนาโครงการเปลี่ยนผ่านสู่ดิจิทัล พร้อมทั้งเปิดใจยอมรับความล้มเหลวและเรียนรู้จากความผิดพลาดที่เกิดขึ้น\",\n  \"definition_en\": \"Takes moderated, calculated risks when designing and developing digital transformation projects, while remaining open to failure and accepting mistakes.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การทดลองทำและการรับความเสี่ยงอย่างมีวิจารณญาณ",
+    "name_en": "Calculated Risk-Taking and Experimentation",
+    "definition_th": "กล้ารับความเสี่ยงอย่างมีวิจารณญาณและรอบคอบในการออกแบบและพัฒนาโครงการเปลี่ยนผ่านสู่ดิจิทัล พร้อมทั้งเปิดใจยอมรับความล้มเหลวและเรียนรู้จากความผิดพลาดที่เกิดขึ้น",
+    "definition_en": "Takes moderated, calculated risks when designing and developing digital transformation projects, while remaining open to failure and accepting mistakes.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

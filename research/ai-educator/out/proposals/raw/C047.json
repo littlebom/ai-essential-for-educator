@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C047",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "f8d9b87f595699dc64b69cba0f8bb31553d595a825e51412055b379133b028bd",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:45+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 839,
+    "candidatesTokenCount": 160,
+    "totalTokenCount": 1556,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 839
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 160
+     }
+    ],
+    "thoughtsTokenCount": 557,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การตระหนักรู้เชิงกลยุทธ์ด้าน AI ขององค์กร\",\n  \"name_en\": \"Institutional AI Strategic Awareness\",\n  \"definition_th\": \"ประเมินความหมายและผลกระทบของการนำ AI มาใช้ในองค์กร ครอบคลุมการปรับเปลี่ยนองค์กร ความได้เปรียบในการแข่งขัน การปรับหลักสูตร การจัดสรรทรัพยากร และการกำกับดูแลในระยะยาว\",\n  \"definition_en\": \"Assesses the institutional implications of AI adoption, including organisational transformation, competitive positioning, curriculum adaptation, resource allocation, and long-term governance.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การตระหนักรู้เชิงกลยุทธ์ด้าน AI ขององค์กร",
+    "name_en": "Institutional AI Strategic Awareness",
+    "definition_th": "ประเมินความหมายและผลกระทบของการนำ AI มาใช้ในองค์กร ครอบคลุมการปรับเปลี่ยนองค์กร ความได้เปรียบในการแข่งขัน การปรับหลักสูตร การจัดสรรทรัพยากร และการกำกับดูแลในระยะยาว",
+    "definition_en": "Assesses the institutional implications of AI adoption, including organisational transformation, competitive positioning, curriculum adaptation, resource allocation, and long-term governance.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "unit": "C034",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "0a2e490266d57b9392e1dca69240d21fb6b8ecbf4ed0a94b711291c3b3b62a98",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:00:31+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1322,
+    "candidatesTokenCount": 886,
+    "totalTokenCount": 3556,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1322
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 886
+     }
+    ],
+    "thoughtsTokenCount": 1348,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายความท้าทายหลักจากการใช้ AI เช่น ความซื่อตรงทางวิชาการ ความเป็นส่วนตัวของข้อมูล และการเข้าถึงอย่างเป็นธรรม\",\n      \"text_en\": \"Describe key challenges raised by generative AI, including academic integrity, data privacy, and fair access.\",\n      \"source_items\": [\n        \"EDUCAUSE24-035\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายกลยุทธ์การใช้งาน AI อย่างปลอดภัย มั่นคง น่าเชื่อถือ และจัดการข้อมูลอย่างมีจริยธรรม\",\n      \"text_en\": \"Explain strategies for ensuring safe, secure, reliable AI use with ethical data handling.\",\n      \"source_items\": [\n        \"SAIL26-027\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุหลักการของกรอบธรรมาภิบาล AI สำหรับการจัดการความเสี่ยงในองค์กร\",\n      \"text_en\": \"Identify the principles of an AI governance framework for managing organisational AI risks.\",\n      \"source_items\": [\n        \"TPQIAI-018\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินความเสี่ยงจากการใช้ AI ให้สอดคล้องกับกรอบธรรมาภิบาล AI\",\n      \"text_en\": \"Assess risks associated with using AI in line with an AI governance framework.\",\n      \"source_items\": [\n        \"TPQIAI-018\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประยุกต์ใช้มาตรการคุ้มครองความเป็นส่วนตัวเพื่อลดความเสี่ยงจากการใช้ AI\",\n      \"text_en\": \"Apply privacy protections to reduce risks when using AI.\",\n      \"source_items\": [\n        \"SAIL26-027\",\n        \"EDUCAUSE24-035\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ดำเนินการแก้ไขปัญหาจากการใช้ AI ด้านความซื่อตรงทางวิชาการและการเข้าถึงอย่างเป็นธรรม\",\n      \"text_en\": \"Implement measures to address AI-related challenges in academic integrity and fair access.\",\n      \"source_items\": [\n        \"EDUCAUSE24-035\"\n      ],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบในการลดความเสี่ยงจากการใช้ AI ตามกรอบธรรมาภิบาลที่เกี่ยวข้อง\",\n      \"text_en\": \"Take responsibility for reducing AI risks in accordance with relevant governance frameworks.\",\n      \"source_items\": [\n        \"TPQIAI-018\"\n      ],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับความเป็นส่วนตัวของข้อมูล ความซื่อตรงทางวิชาการ และการเข้าถึงอย่างเป็นธรรมในการใช้ AI\",\n      \"text_en\": \"Value data privacy, academic integrity, and fair access when using AI.\",\n      \"source_items\": [\n        \"EDUCAUSE24-035\",\n        \"SAIL26-027\"\n      ],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายความท้าทายหลักจากการใช้ AI เช่น ความซื่อตรงทางวิชาการ ความเป็นส่วนตัวของข้อมูล และการเข้าถึงอย่างเป็นธรรม",
+      "text_en": "Describe key challenges raised by generative AI, including academic integrity, data privacy, and fair access.",
+      "source_items": [
+       "EDUCAUSE24-035"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายกลยุทธ์การใช้งาน AI อย่างปลอดภัย มั่นคง น่าเชื่อถือ และจัดการข้อมูลอย่างมีจริยธรรม",
+      "text_en": "Explain strategies for ensuring safe, secure, reliable AI use with ethical data handling.",
+      "source_items": [
+       "SAIL26-027"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุหลักการของกรอบธรรมาภิบาล AI สำหรับการจัดการความเสี่ยงในองค์กร",
+      "text_en": "Identify the principles of an AI governance framework for managing organisational AI risks.",
+      "source_items": [
+       "TPQIAI-018"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินความเสี่ยงจากการใช้ AI ให้สอดคล้องกับกรอบธรรมาภิบาล AI",
+      "text_en": "Assess risks associated with using AI in line with an AI governance framework.",
+      "source_items": [
+       "TPQIAI-018"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประยุกต์ใช้มาตรการคุ้มครองความเป็นส่วนตัวเพื่อลดความเสี่ยงจากการใช้ AI",
+      "text_en": "Apply privacy protections to reduce risks when using AI.",
+      "source_items": [
+       "SAIL26-027",
+       "EDUCAUSE24-035"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ดำเนินการแก้ไขปัญหาจากการใช้ AI ด้านความซื่อตรงทางวิชาการและการเข้าถึงอย่างเป็นธรรม",
+      "text_en": "Implement measures to address AI-related challenges in academic integrity and fair access.",
+      "source_items": [
+       "EDUCAUSE24-035"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบในการลดความเสี่ยงจากการใช้ AI ตามกรอบธรรมาภิบาลที่เกี่ยวข้อง",
+      "text_en": "Take responsibility for reducing AI risks in accordance with relevant governance frameworks.",
+      "source_items": [
+       "TPQIAI-018"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับความเป็นส่วนตัวของข้อมูล ความซื่อตรงทางวิชาการ และการเข้าถึงอย่างเป็นธรรมในการใช้ AI",
+      "text_en": "Value data privacy, academic integrity, and fair access when using AI.",
+      "source_items": [
+       "EDUCAUSE24-035",
+       "SAIL26-027"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

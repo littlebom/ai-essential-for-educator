@@ -1,0 +1,12 @@
+CLUSTER C041 (1 item)
+
+- id: AILIT26-009 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Create with AI 2: Visualise, prototype and combine ideas using different types of AI systems.
+  paraphrase: Produces images, stories, models or prototypes with several kinds of AI tools and combines their outputs into a finished product.
+
+NEARBY CLUSTERS (names of their items only)
+- C004 (12 items): Create with AI 1: Use AI systems to explore new perspectives and approaches that build upon original ideas.; AI Platforms and Tools; GenAI Knowledge (AIK); Technological proficiency; Creating with AI; Using and Creating AI Tools (and 6 more)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C032 (2 items): Goal-based AI Application and Development; A-2: Application Domains of AI
+- C138 (1 item): Architecture design
+- C117 (1 item): Use AI to support presentation work

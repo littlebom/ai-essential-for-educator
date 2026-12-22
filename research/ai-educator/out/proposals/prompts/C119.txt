@@ -1,0 +1,12 @@
+CLUSTER C119 (1 item)
+
+- id: TPQIAI-019 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Comply with international laws and standards related to AI [original name: 70062 ปฏิบัติตามกฎหมายสากลและมาตรฐานสากลที่เกี่ยวข้องกับปัญญาประดิษฐ์ (Law and Standard)]
+  paraphrase: Follows international AI standards and law, for example ISO/IEC 22989, IEEE 7000 and the GDPR, when using AI.
+
+NEARBY CLUSTERS (names of their items only)
+- C139 (1 item): Ethics by design
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C006 (11 items): Create with AI 4: Analyse how AI can safeguard or violate content authenticity and intellectual property.; Vigilance in AI Application; Vigilance in AI Application; Ethical Principles; Ethical Use; AI Ethical Use (and 5 more)
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C009 (7 items): Shape AI 4: Improve AI systems to address and promote human well-being and societal benefit.; Audit tools for bias and fairness; Social Responsibility; AI and Equity; Evaluate fairness and bias of AI models; AI society citizenship (and 1 more)

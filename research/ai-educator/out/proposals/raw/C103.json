@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C103",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "e1e1a61541ce5925d05edd1fbf99ada76069495ac904daf4f0de78846cb266d8",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:37+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 852,
+    "candidatesTokenCount": 152,
+    "totalTokenCount": 1493,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 852
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 152
+     }
+    ],
+    "thoughtsTokenCount": 489,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"ความเข้าใจการใช้งาน AI และผลกระทบต่องาน\",\n  \"name_en\": \"Understanding AI in Use\",\n  \"definition_th\": \"สามารถอธิบายคุณลักษณะของแอปพลิเคชัน AI และอธิบายได้ว่า AI เปลี่ยนแปลงภาระงาน การทำงาน และระบบต่าง ๆ อย่างไร รวมถึงผลกระทบที่ไม่เท่าเทียมกันต่อผู้ปฏิบัติงาน\",\n  \"definition_en\": \"The ability to describe the features of AI applications and explain how AI transforms tasks, work, and systems, including its uneven effects on workers.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "ความเข้าใจการใช้งาน AI และผลกระทบต่องาน",
+    "name_en": "Understanding AI in Use",
+    "definition_th": "สามารถอธิบายคุณลักษณะของแอปพลิเคชัน AI และอธิบายได้ว่า AI เปลี่ยนแปลงภาระงาน การทำงาน และระบบต่าง ๆ อย่างไร รวมถึงผลกระทบที่ไม่เท่าเทียมกันต่อผู้ปฏิบัติงาน",
+    "definition_en": "The ability to describe the features of AI applications and explain how AI transforms tasks, work, and systems, including its uneven effects on workers.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

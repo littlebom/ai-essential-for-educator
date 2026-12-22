@@ -1,0 +1,67 @@
+{
+ "cluster_id": "C011",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "dd00ff1fa105b08b71672fa5528fa795835061cddebd57d8471fe8ec806ebc58",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:18:54+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1475,
+    "candidatesTokenCount": 373,
+    "totalTokenCount": 2781,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1475
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 373
+     }
+    ],
+    "thoughtsTokenCount": 933,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การประเมินผลการเรียนรู้ด้วย AI\",\n  \"name_en\": \"AI-Enhanced Learning Assessment\",\n  \"definition_th\": \"ออกแบบ ดำเนินการ และปรับปรุงการประเมินผลการเรียนรู้โดยใช้เครื่องมือ AI รวมถึงคำนึงถึงผลกระทบของ AI ต่อรูปแบบการประเมินและการประเมินตนเองของผู้เรียน\",\n  \"definition_en\": \"Designs, conducts, and adapts learning assessments using AI tools, while accounting for the impact of AI on assessment formats and student self-assessment.\",\n  \"coherent\": false,\n  \"split\": [\n    {\n      \"item_ids\": [\n        \"GAICSTR25-005\",\n        \"TAICS24-003\",\n        \"UZHETH25-006\",\n        \"YOON26-007\",\n        \"ZOU25-007\"\n      ],\n      \"reason_th\": \"มุ่งเน้นการออกแบบ ดำเนินการ และปรับปรุงการวัดและประเมินผลการเรียนรู้ด้วย AI\"\n    },\n    {\n      \"item_ids\": [\n        \"INSAARD26-012\",\n        \"UNESCO-T-014\"\n      ],\n      \"reason_th\": \"มุ่งเน้นการพัฒนานวัตกรรมการจัดการเรียนรู้และการเปลี่ยนแปลงรูปแบบการสอนด้วย AI มากกว่าการประเมินผล\"\n    }\n  ],\n  \"merge\": [],\n  \"note_th\": \"รายการ INSAARD26-012 และ UNESCO-T-014 มีเนื้อหาเกี่ยวกับนวัตกรรมการจัดการเรียนรู้ ซึ่งอาจพิจารณาจัดรวมกับกลุ่มทักษะด้านการสอนด้วย AI (เช่น C008)\"\n}",
+   "parsed": {
+    "name_th": "การประเมินผลการเรียนรู้ด้วย AI",
+    "name_en": "AI-Enhanced Learning Assessment",
+    "definition_th": "ออกแบบ ดำเนินการ และปรับปรุงการประเมินผลการเรียนรู้โดยใช้เครื่องมือ AI รวมถึงคำนึงถึงผลกระทบของ AI ต่อรูปแบบการประเมินและการประเมินตนเองของผู้เรียน",
+    "definition_en": "Designs, conducts, and adapts learning assessments using AI tools, while accounting for the impact of AI on assessment formats and student self-assessment.",
+    "coherent": false,
+    "split": [
+     {
+      "item_ids": [
+       "GAICSTR25-005",
+       "TAICS24-003",
+       "UZHETH25-006",
+       "YOON26-007",
+       "ZOU25-007"
+      ],
+      "reason_th": "มุ่งเน้นการออกแบบ ดำเนินการ และปรับปรุงการวัดและประเมินผลการเรียนรู้ด้วย AI"
+     },
+     {
+      "item_ids": [
+       "INSAARD26-012",
+       "UNESCO-T-014"
+      ],
+      "reason_th": "มุ่งเน้นการพัฒนานวัตกรรมการจัดการเรียนรู้และการเปลี่ยนแปลงรูปแบบการสอนด้วย AI มากกว่าการประเมินผล"
+     }
+    ],
+    "merge": [],
+    "note_th": "รายการ INSAARD26-012 และ UNESCO-T-014 มีเนื้อหาเกี่ยวกับนวัตกรรมการจัดการเรียนรู้ ซึ่งอาจพิจารณาจัดรวมกับกลุ่มทักษะด้านการสอนด้วย AI (เช่น C008)"
+   },
+   "error": ""
+  }
+ ]
+}

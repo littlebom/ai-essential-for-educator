@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C056",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "0f8496c953a99368f57e13279ce68d06c6185838846b2f2b3c62435270674920",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:23+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 845,
+    "candidatesTokenCount": 147,
+    "totalTokenCount": 1606,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 845
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 147
+     }
+    ],
+    "thoughtsTokenCount": 614,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การร่วมพัฒนาวิสัยทัศน์ด้าน AI\",\n  \"name_en\": \"Co-developing a Shared AI Vision\",\n  \"definition_th\": \"ร่วมมือกับผู้เกี่ยวข้องในการพัฒนาวิสัยทัศน์ร่วมกันสำหรับการบูรณาการ AI ที่สอดคล้องกับวิสัยทัศน์ของสถานศึกษา เป้าหมายของหน่วยงาน และค่านิยมของชุมชน\",\n  \"definition_en\": \"Collaboratively develops a shared vision for AI integration that aligns with institutional vision, organizational goals, and community values.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การร่วมพัฒนาวิสัยทัศน์ด้าน AI",
+    "name_en": "Co-developing a Shared AI Vision",
+    "definition_th": "ร่วมมือกับผู้เกี่ยวข้องในการพัฒนาวิสัยทัศน์ร่วมกันสำหรับการบูรณาการ AI ที่สอดคล้องกับวิสัยทัศน์ของสถานศึกษา เป้าหมายของหน่วยงาน และค่านิยมของชุมชน",
+    "definition_en": "Collaboratively develops a shared vision for AI integration that aligns with institutional vision, organizational goals, and community values.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

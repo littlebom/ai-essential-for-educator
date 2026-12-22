@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C129",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "5944fd88d27658af45a0492169549a29cac7d2803f950c29962393e326a800d9",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:27:21+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 803,
+    "candidatesTokenCount": 140,
+    "totalTokenCount": 1597,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 803
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 140
+     }
+    ],
+    "thoughtsTokenCount": 654,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การวางแผนกลยุทธ์ที่ยืดหยุ่น\",\n  \"name_en\": \"Agile Strategic Planning\",\n  \"definition_th\": \"สามารถวางแผนวิสัยทัศน์ โครงการ และแผนงานระยะยาวที่มีความยืดหยุ่น และปรับเปลี่ยนแผนได้อย่างรวดเร็วระหว่างการดำเนินงานเมื่อสถานการณ์เปลี่ยนแปลง\",\n  \"definition_en\": \"Plans long-term visions, projects, and initiatives that remain flexible, and adapts them rapidly during implementation when circumstances change.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การวางแผนกลยุทธ์ที่ยืดหยุ่น",
+    "name_en": "Agile Strategic Planning",
+    "definition_th": "สามารถวางแผนวิสัยทัศน์ โครงการ และแผนงานระยะยาวที่มีความยืดหยุ่น และปรับเปลี่ยนแผนได้อย่างรวดเร็วระหว่างการดำเนินงานเมื่อสถานการณ์เปลี่ยนแปลง",
+    "definition_en": "Plans long-term visions, projects, and initiatives that remain flexible, and adapts them rapidly during implementation when circumstances change.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

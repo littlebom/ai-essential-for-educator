@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C067",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "ca42e7c300c00a55c38653919936b7285717e40fe2a8c661e8b1513d9b802929",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:23:10+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 922,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 1520,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 922
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 138
+     }
+    ],
+    "thoughtsTokenCount": 460,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้ AI ทำงานธุรการประจำอัตโนมัติ\",\n  \"name_en\": \"Automating Routine Administrative Tasks with AI\",\n  \"definition_th\": \"สามารถใช้ AI เพื่อทำให้งานธุรการประจำ เช่น การจัดตารางเวลา การรายงานการเข้าเรียน และการสื่อสารพื้นฐาน เป็นไปโดยอัตโนมัติ\",\n  \"definition_en\": \"Uses AI to automate routine administrative tasks such as scheduling, attendance reporting, and basic communications.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้ AI ทำงานธุรการประจำอัตโนมัติ",
+    "name_en": "Automating Routine Administrative Tasks with AI",
+    "definition_th": "สามารถใช้ AI เพื่อทำให้งานธุรการประจำ เช่น การจัดตารางเวลา การรายงานการเข้าเรียน และการสื่อสารพื้นฐาน เป็นไปโดยอัตโนมัติ",
+    "definition_en": "Uses AI to automate routine administrative tasks such as scheduling, attendance reporting, and basic communications.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

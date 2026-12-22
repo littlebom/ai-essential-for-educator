@@ -1,0 +1,121 @@
+{
+ "unit": "C026",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "0de6b2da5f2e47d402db41a8b45289487188d58b35cc0e65cc7c7047f1ce1c0a",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:02:20+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1221,
+    "candidatesTokenCount": 724,
+    "totalTokenCount": 2932,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1221
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 724
+     }
+    ],
+    "thoughtsTokenCount": 987,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุประเภทของภาคีภายนอกที่สามารถสนับสนุนการพัฒนาบุคลากรด้าน AI ได้\",\n      \"text_en\": \"Identify types of external partners that can support AI professional development.\",\n      \"source_items\": [\"DEMATTHEWS26-021\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายบทบาทของความร่วมมือกับภาคีภายนอกในการสนับสนุนการดำเนินโครงการด้าน AI ของสถานศึกษา\",\n      \"text_en\": \"Explain how external partnerships support the implementation of AI initiatives in schools.\",\n      \"source_items\": [\"GHAMRAWI25-022\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"แสวงหาภาคีภายนอกเพื่อสนับสนุนการพัฒนาบุคลากรด้าน AI\",\n      \"text_en\": \"Seek out external partners to support AI professional development for staff.\",\n      \"source_items\": [\"DEMATTHEWS26-021\"],\n      \"evidence\": [\"DEMATTHEWS26-021-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"พัฒนาความร่วมมือกับหน่วยงานภายนอกเพื่อสนับสนุนการดำเนินโครงการด้าน AI ของสถานศึกษา\",\n      \"text_en\": \"Develop partnerships with external organizations to support school AI initiatives.\",\n      \"source_items\": [\"GHAMRAWI25-022\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ทำงานร่วมกับภาคีภายนอกในการจัดกิจกรรมพัฒนาบุคลากรด้าน AI\",\n      \"text_en\": \"Collaborate with external partners to deliver AI professional development activities.\",\n      \"source_items\": [\"DEMATTHEWS26-021\"],\n      \"evidence\": [\"DEMATTHEWS26-021-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เห็นคุณค่าของความร่วมมือกับภาคีภายนอกในการเสริมสร้างศักยภาพด้าน AI ของสถานศึกษา\",\n      \"text_en\": \"Value external partnerships as a resource for strengthening AI capacity in the school.\",\n      \"source_items\": [\"DEMATTHEWS26-021\", \"GHAMRAWI25-022\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"เปิดรับการทำงานร่วมกับหน่วยงานภายนอกในการดำเนินโครงการด้าน AI\",\n      \"text_en\": \"Be open to collaborating with external organizations on AI initiatives.\",\n      \"source_items\": [\"GHAMRAWI25-022\"],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "ระบุประเภทของภาคีภายนอกที่สามารถสนับสนุนการพัฒนาบุคลากรด้าน AI ได้",
+      "text_en": "Identify types of external partners that can support AI professional development.",
+      "source_items": [
+       "DEMATTHEWS26-021"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายบทบาทของความร่วมมือกับภาคีภายนอกในการสนับสนุนการดำเนินโครงการด้าน AI ของสถานศึกษา",
+      "text_en": "Explain how external partnerships support the implementation of AI initiatives in schools.",
+      "source_items": [
+       "GHAMRAWI25-022"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "แสวงหาภาคีภายนอกเพื่อสนับสนุนการพัฒนาบุคลากรด้าน AI",
+      "text_en": "Seek out external partners to support AI professional development for staff.",
+      "source_items": [
+       "DEMATTHEWS26-021"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-021-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "พัฒนาความร่วมมือกับหน่วยงานภายนอกเพื่อสนับสนุนการดำเนินโครงการด้าน AI ของสถานศึกษา",
+      "text_en": "Develop partnerships with external organizations to support school AI initiatives.",
+      "source_items": [
+       "GHAMRAWI25-022"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ทำงานร่วมกับภาคีภายนอกในการจัดกิจกรรมพัฒนาบุคลากรด้าน AI",
+      "text_en": "Collaborate with external partners to deliver AI professional development activities.",
+      "source_items": [
+       "DEMATTHEWS26-021"
+      ],
+      "evidence": [
+       "DEMATTHEWS26-021-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "เห็นคุณค่าของความร่วมมือกับภาคีภายนอกในการเสริมสร้างศักยภาพด้าน AI ของสถานศึกษา",
+      "text_en": "Value external partnerships as a resource for strengthening AI capacity in the school.",
+      "source_items": [
+       "DEMATTHEWS26-021",
+       "GHAMRAWI25-022"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "เปิดรับการทำงานร่วมกับหน่วยงานภายนอกในการดำเนินโครงการด้าน AI",
+      "text_en": "Be open to collaborating with external organizations on AI initiatives.",
+      "source_items": [
+       "GHAMRAWI25-022"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

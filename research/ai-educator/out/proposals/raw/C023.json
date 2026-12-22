@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C023",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "e7f27018a740c197f6d141caa73ef85c1f55a2c07c6d469c6818a40462b27813",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:19:58+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1020,
+    "candidatesTokenCount": 183,
+    "totalTokenCount": 1980,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1020
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 183
+     }
+    ],
+    "thoughtsTokenCount": 777,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การพิจารณาความเหมาะสมในการใช้ AI\",\n  \"name_en\": \"Judging Appropriateness of AI Use\",\n  \"definition_th\": \"สามารถพิจารณาและตัดสินใจได้ว่าควรหรือไม่ควรนำ AI มาใช้กับงานใดงานหนึ่ง โดยคำนึงถึงความซับซ้อนของงาน ความจำเป็นในการใช้วิจารณญาณของมนุษย์ ผลกระทบทางจริยธรรม และประสิทธิภาพของ AI ในการสนับสนุนการตัดสินใจและการแก้ปัญหา\",\n  \"definition_en\": \"Decides whether and when AI is appropriate for a task by considering the task's complexity, the need for human judgement, ethical implications, and how well AI supports decision-making and problem-solving.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การพิจารณาความเหมาะสมในการใช้ AI",
+    "name_en": "Judging Appropriateness of AI Use",
+    "definition_th": "สามารถพิจารณาและตัดสินใจได้ว่าควรหรือไม่ควรนำ AI มาใช้กับงานใดงานหนึ่ง โดยคำนึงถึงความซับซ้อนของงาน ความจำเป็นในการใช้วิจารณญาณของมนุษย์ ผลกระทบทางจริยธรรม และประสิทธิภาพของ AI ในการสนับสนุนการตัดสินใจและการแก้ปัญหา",
+    "definition_en": "Decides whether and when AI is appropriate for a task by considering the task's complexity, the need for human judgement, ethical implications, and how well AI supports decision-making and problem-solving.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

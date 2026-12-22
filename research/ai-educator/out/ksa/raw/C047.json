@@ -1,0 +1,129 @@
+{
+ "unit": "C047",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "19f1ab0ff046fdd6ac1f4740dc7b91cbcb97a1442d2ccdbe5d4c9d06ef916d76",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:01:04+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1346,
+    "candidatesTokenCount": 880,
+    "totalTokenCount": 2983,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1346
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 880
+     }
+    ],
+    "thoughtsTokenCount": 757,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายนัยเชิงกลยุทธ์ของการนำ AI มาใช้ต่อการเปลี่ยนแปลงองค์กร การจัดสรรทรัพยากร และธรรมาภิบาลระยะยาว\",\n      \"text_en\": \"Explain the strategic implications of AI adoption for organisational transformation, resource allocation, and long-term governance.\",\n      \"source_items\": [\"AILLF26-002\"],\n      \"evidence\": [\"AILLF26-002-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุประโยชน์และความท้าทายของ Generative AI ต่อการดำเนินงานขององค์กรและบริการผู้เรียน\",\n      \"text_en\": \"Identify the benefits and challenges of generative AI for institutional operations and student services.\",\n      \"source_items\": [\"EDUCAUSE24-029\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายเกณฑ์การประเมินความคุ้มค่าของการนำ AI มาใช้ในด้านเทคโนโลยี บุคลากร และงบประมาณ\",\n      \"text_en\": \"Describe criteria for evaluating the cost-effectiveness of AI adoption across technology, people, and finance.\",\n      \"source_items\": [\"TPQIAI-023\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์ผลกระทบของ Generative AI ต่อการดำเนินงานขององค์กรและบริการผู้เรียน\",\n      \"text_en\": \"Analyse the impact of generative AI on institutional operations and student services.\",\n      \"source_items\": [\"EDUCAUSE24-029\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินความคุ้มค่าของการนำ AI มาใช้ในด้านเทคโนโลยี บุคลากร และงบประมาณพร้อมสรุปผล\",\n      \"text_en\": \"Evaluate the cost-effectiveness of adopting AI across technology, people, and finance, and summarise the result.\",\n      \"source_items\": [\"TPQIAI-023\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินนัยเชิงกลยุทธ์ของการนำ AI มาใช้ต่อการเปลี่ยนแปลงองค์กรและการจัดสรรทรัพยากร\",\n      \"text_en\": \"Assess the strategic implications of AI adoption for organisational transformation and resource allocation.\",\n      \"source_items\": [\"AILLF26-002\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับการประเมินประโยชน์ ความท้าทาย และความคุ้มค่าอย่างรอบด้านก่อนตัดสินใจนำ AI มาใช้\",\n      \"text_en\": \"Value comprehensive evaluation of benefits, challenges, and cost-effectiveness before deciding to adopt AI.\",\n      \"source_items\": [\"EDUCAUSE24-029\", \"TPQIAI-023\"],\n      \"evidence\": [],\n      \"inferred\": true\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"คำนึงถึงธรรมาภิบาลระยะยาวและผลกระทบต่อองค์กรในการตัดสินใจนำ AI มาใช้\",\n      \"text_en\": \"Be mindful of long-term governance and organisational impact when making decisions about AI adoption.\",\n      \"source_items\": [\"AILLF26-002\"],\n      \"evidence\": [],\n      \"inferred\": true\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายนัยเชิงกลยุทธ์ของการนำ AI มาใช้ต่อการเปลี่ยนแปลงองค์กร การจัดสรรทรัพยากร และธรรมาภิบาลระยะยาว",
+      "text_en": "Explain the strategic implications of AI adoption for organisational transformation, resource allocation, and long-term governance.",
+      "source_items": [
+       "AILLF26-002"
+      ],
+      "evidence": [
+       "AILLF26-002-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุประโยชน์และความท้าทายของ Generative AI ต่อการดำเนินงานขององค์กรและบริการผู้เรียน",
+      "text_en": "Identify the benefits and challenges of generative AI for institutional operations and student services.",
+      "source_items": [
+       "EDUCAUSE24-029"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายเกณฑ์การประเมินความคุ้มค่าของการนำ AI มาใช้ในด้านเทคโนโลยี บุคลากร และงบประมาณ",
+      "text_en": "Describe criteria for evaluating the cost-effectiveness of AI adoption across technology, people, and finance.",
+      "source_items": [
+       "TPQIAI-023"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์ผลกระทบของ Generative AI ต่อการดำเนินงานขององค์กรและบริการผู้เรียน",
+      "text_en": "Analyse the impact of generative AI on institutional operations and student services.",
+      "source_items": [
+       "EDUCAUSE24-029"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินความคุ้มค่าของการนำ AI มาใช้ในด้านเทคโนโลยี บุคลากร และงบประมาณพร้อมสรุปผล",
+      "text_en": "Evaluate the cost-effectiveness of adopting AI across technology, people, and finance, and summarise the result.",
+      "source_items": [
+       "TPQIAI-023"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินนัยเชิงกลยุทธ์ของการนำ AI มาใช้ต่อการเปลี่ยนแปลงองค์กรและการจัดสรรทรัพยากร",
+      "text_en": "Assess the strategic implications of AI adoption for organisational transformation and resource allocation.",
+      "source_items": [
+       "AILLF26-002"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับการประเมินประโยชน์ ความท้าทาย และความคุ้มค่าอย่างรอบด้านก่อนตัดสินใจนำ AI มาใช้",
+      "text_en": "Value comprehensive evaluation of benefits, challenges, and cost-effectiveness before deciding to adopt AI.",
+      "source_items": [
+       "EDUCAUSE24-029",
+       "TPQIAI-023"
+      ],
+      "evidence": [],
+      "inferred": true
+     },
+     {
+      "kind": "A",
+      "text_th": "คำนึงถึงธรรมาภิบาลระยะยาวและผลกระทบต่อองค์กรในการตัดสินใจนำ AI มาใช้",
+      "text_en": "Be mindful of long-term governance and organisational impact when making decisions about AI adoption.",
+      "source_items": [
+       "AILLF26-002"
+      ],
+      "evidence": [],
+      "inferred": true
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

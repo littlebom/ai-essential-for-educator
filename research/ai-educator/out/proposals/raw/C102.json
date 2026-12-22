@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C102",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "d7ebb6b7bc2ebf8909dca74bfb55e1ff89f10784dd546f3a8134793a6261f21a",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:25:33+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 911,
+    "candidatesTokenCount": 143,
+    "totalTokenCount": 1423,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 911
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 143
+     }
+    ],
+    "thoughtsTokenCount": 369,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การใช้คำศัพท์และแนวคิดพื้นฐานเกี่ยวกับโมเดล AI\",\n  \"name_en\": \"AI Terminology and Model Concepts\",\n  \"definition_th\": \"ใช้คำศัพท์พื้นฐานทาง AI ได้อย่างถูกต้องเพื่ออธิบายวิธีการฝึกโมเดล รวมถึงข้อจำกัดและขีดความสามารถที่เกิดจากสถาปัตยกรรมของโมเดล\",\n  \"definition_en\": \"Uses common AI vocabulary accurately to explain how AI models are trained and how model architectures affect their capabilities and limitations.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การใช้คำศัพท์และแนวคิดพื้นฐานเกี่ยวกับโมเดล AI",
+    "name_en": "AI Terminology and Model Concepts",
+    "definition_th": "ใช้คำศัพท์พื้นฐานทาง AI ได้อย่างถูกต้องเพื่ออธิบายวิธีการฝึกโมเดล รวมถึงข้อจำกัดและขีดความสามารถที่เกิดจากสถาปัตยกรรมของโมเดล",
+    "definition_en": "Uses common AI vocabulary accurately to explain how AI models are trained and how model architectures affect their capabilities and limitations.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

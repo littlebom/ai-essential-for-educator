@@ -1,0 +1,12 @@
+CLUSTER C122 (1 item)
+
+- id: UNESCO-CS22-001 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Trust
+  paraphrase: Shares data and information with colleagues, communicates honestly and respectfully, listens to others and admits mistakes.
+
+NEARBY CLUSTERS (names of their items only)
+- C051 (1 item): communication competence
+- C065 (1 item): align data use with state, district, school, and community values
+- C092 (1 item): Collaboration and communication
+- C093 (1 item): Engaging stakeholders early
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)

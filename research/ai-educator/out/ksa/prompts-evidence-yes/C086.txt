@@ -1,0 +1,38 @@
+SKILL C086
+name (Thai): การนำร่องขนาดเล็กก่อนขยายผล
+definition (Thai): เริ่มนำ AI มาใช้ด้วยโครงการนำร่องขนาดเล็ก ทดสอบในสถานการณ์จริง เรียนรู้จากผล แล้วจึงปรับปรุงและขยายสิ่งที่ได้ผล
+placed under: education officers; education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: GHAMRAWI25-004 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Starting small and scaling up
+  paraphrase: Starts generative AI adoption with small pilot projects and scales up the successful ones to manage risk.
+  statements quoted from the source:
+    [GHAMRAWI25-004-e01] Starting small and scaling up was recommended as a strategic approach to effectively integrate GAI technologies in school contexts.
+    [GHAMRAWI25-004-e02] This phased approach ensured sustainable growth and maximized the impact of GAI.
+- id: GHAMRAWI25-009 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Pilot-testing and small-scale trials
+  paraphrase: Evaluates generative AI applications through pilot tests and small-scale trials in real settings before wider use.
+  statements quoted from the source:
+    [GHAMRAWI25-009-e01] Pilot-testing and small-scale trials were foundational in the strategic implementation of GAI within schools.
+    [GHAMRAWI25-009-e02] Such trials fostered confidence and buy-in among stakeholders, ensuring the effective integration of GAI technologies across educational practices.
+- id: UNESCO-CS22-017 | source: UNESCO-CS22 | audience: education officers and staff of education organisations
+  name: Iteration
+  paraphrase: Improves what exists through incremental, rapid development with prototypes, tests and experiments, and accepts and learns from mistakes during the project cycle.
+  statements quoted from the source:
+    [UNESCO-CS22-017-e01] understanding the importance of iteration and rapid feedback loops – allowing new ideas to be tested on a small scale before reaching a wider level of implementation – and the importance of incremental development approaches, where each stage of a project builds on the preceding one
+    [UNESCO-CS22-017-e02] understanding how prototypes can be used to bring abstract ideas to life, and provide a tangible example of how something might work in practice
+    [UNESCO-CS22-017-e03] understanding how tests and experiments can examine what works and what does not.
+    [UNESCO-CS22-017-e04] developing simple prototypes that help the visualization of products and services and in the identification of potential difficulties
+    [UNESCO-CS22-017-e05] making use of simple agile techniques such as time-boxes, retrospectives, and product backlogs to manage workload
+    [UNESCO-CS22-017-e06] ensuring that projects include sufficient time and resources for testing and evaluation across different stages of the project cycle
+    [UNESCO-CS22-017-e07] using approaches such as sandboxes, prototyping or piloting to create small-scale experiments of new ideas
+    [UNESCO-CS22-017-e08] using formal iterative methodologies to deliver a digital project
+    [UNESCO-CS22-017-e09] developing prototypes that can be implemented with users to test feasibility
+    [UNESCO-CS22-017-e10] using randomized tests to evaluate approaches, such as A/B testing or randomized control trials to gain evidence about what works
+    [UNESCO-CS22-017-e11] using iterative project management methodologies to allow small-scale testing of several different approaches
+    [UNESCO-CS22-017-e12] using experimental evaluation methods to assess which approaches to take forward
+    [UNESCO-CS22-017-e13] regularly testing the performance of the AI system across time, especially post-adoption
+    [UNESCO-CS22-017-e14] developing proofs-of-concept and pilots to have a clearer understanding of the potential benefits of AI systems
+    [UNESCO-CS22-017-e15] acknowledge mistakes coming from the AI system throughout the project cycle and learn from them

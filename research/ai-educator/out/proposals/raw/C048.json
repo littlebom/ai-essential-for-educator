@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C048",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "ca56dffa21a631a325c771527b5144359e045c1e99a3f2dda465792478c9b101",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:21:50+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 969,
+    "candidatesTokenCount": 165,
+    "totalTokenCount": 1728,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 969
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 165
+     }
+    ],
+    "thoughtsTokenCount": 594,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การนำ AI ไปใช้และการกำกับดูแลในองค์กร\",\n  \"name_en\": \"Institutional AI Implementation and Governance\",\n  \"definition_th\": \"สามารถนำความเข้าใจเกี่ยวกับ AI มาสู่การปฏิบัติในระดับองค์กร ผ่านการตัดสินใจจัดซื้อจัดจ้าง การวางแผนการดำเนินงาน การกำหนดนโยบาย การจัดทำกลไกกำกับดูแล และการประเมินผลกระบวนการที่ใช้ AI สนับสนุน\",\n  \"definition_en\": \"Translates understanding of AI into institutional practice through procurement decisions, implementation planning, policy formation, oversight mechanisms, and evaluation of AI-supported processes.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การนำ AI ไปใช้และการกำกับดูแลในองค์กร",
+    "name_en": "Institutional AI Implementation and Governance",
+    "definition_th": "สามารถนำความเข้าใจเกี่ยวกับ AI มาสู่การปฏิบัติในระดับองค์กร ผ่านการตัดสินใจจัดซื้อจัดจ้าง การวางแผนการดำเนินงาน การกำหนดนโยบาย การจัดทำกลไกกำกับดูแล และการประเมินผลกระบวนการที่ใช้ AI สนับสนุน",
+    "definition_en": "Translates understanding of AI into institutional practice through procurement decisions, implementation planning, policy formation, oversight mechanisms, and evaluation of AI-supported processes.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

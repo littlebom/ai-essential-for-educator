@@ -1,0 +1,15 @@
+CLUSTER C033 (2 items)
+
+- id: SAIL26-024 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Policy
+  paraphrase: Understands that AI needs governance and oversight, describes existing AI policies and regulations, and discusses the effect of AI on governance using a principles-based approach.
+- id: TPQIAI-024 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify AI-related policies for organisational use [original name: 70091 ระบุนโยบายที่เกี่ยวข้องกับปัญญาประดิษฐ์สำหรับการใช้งานในองค์กร]
+  paraphrase: Identifies organisational AI policies covering acceptable use, security and safety, and accountability.
+
+NEARBY CLUSTERS (names of their items only)
+- C074 (1 item): Development of Personal AI Policies
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C048 (1 item): Applied Competence
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)

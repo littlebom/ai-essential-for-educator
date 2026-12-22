@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C051",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "c251489210a03b56b8cc8b26e03842fefd05cbff47aab7e7567fe816b31fa462",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:03+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 819,
+    "candidatesTokenCount": 118,
+    "totalTokenCount": 1594,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 819
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 118
+     }
+    ],
+    "thoughtsTokenCount": 657,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสื่อสารการตัดสินใจโดยใช้ AI อย่างโปร่งใส\",\n  \"name_en\": \"Transparent AI Decision Communication\",\n  \"definition_th\": \"สามารถสื่อสารการตัดสินใจที่อาศัยข้อมูลจาก AI ให้แก่ผู้มีส่วนได้ส่วนเสียได้อย่างโปร่งใส\",\n  \"definition_en\": \"Communicates decisions informed by AI transparently to relevant stakeholders.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การสื่อสารการตัดสินใจโดยใช้ AI อย่างโปร่งใส",
+    "name_en": "Transparent AI Decision Communication",
+    "definition_th": "สามารถสื่อสารการตัดสินใจที่อาศัยข้อมูลจาก AI ให้แก่ผู้มีส่วนได้ส่วนเสียได้อย่างโปร่งใส",
+    "definition_en": "Communicates decisions informed by AI transparently to relevant stakeholders.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

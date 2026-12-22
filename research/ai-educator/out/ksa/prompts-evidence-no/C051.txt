@@ -1,0 +1,13 @@
+SKILL C051
+name (Thai): ความโปร่งใสของการตัดสินใจที่ใช้ AI
+definition (Thai): ทำให้ผู้ที่เกี่ยวข้องและผู้ได้รับผลกระทบเข้าใจว่าเครื่องมือ AI ตัดสินใจอย่างไร และสื่อสารการตัดสินใจที่ใช้ AI ประกอบอย่างโปร่งใส
+placed under: education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (2)
+- id: AILLF26-010 | source: AILLF26 | audience: education administrators and leaders
+  name: communication competence
+  paraphrase: Communicates AI-informed decisions transparently to institutional stakeholders.
+- id: DEMATTHEWS26-004 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: ensure transparency in AI decision-making models
+  paraphrase: Ensures that the models by which AI tools reach decisions are transparent to those affected.

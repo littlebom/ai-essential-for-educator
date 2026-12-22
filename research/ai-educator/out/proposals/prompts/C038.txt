@@ -1,0 +1,12 @@
+CLUSTER C038 (1 item)
+
+- id: AILIT26-004 | source: AILIT26 | audience: general or learner audience (used here as the shared core)
+  name: Engage with AI 4: Examine how predictive AI systems provide recommendations that can inform or limit perspectives.
+  paraphrase: Examines how recommendation and prediction systems use personal data to steer what people see, and weighs how this can widen or narrow their views.
+
+NEARBY CLUSTERS (names of their items only)
+- C021 (2 items): Engage with AI 1: Recognise AI’s role and influence in different contexts.; Engagement with AI
+- C010 (7 items): Assessment of AI Impact; Assessment of AI Impact; Human Agency; AI Recognition; AI Transparency; Human agency (and 1 more)
+- C031 (2 items): AI and Data; Explain the importance of data for AI processing
+- C002 (15 items): Engage with AI 3: Evaluate whether AI outputs should be accepted, revised or rejected.; critical evaluation competence; Ethics & Impact; Critical Evaluation of AI Tools; Critical Evaluation of AI Tools; Reflective Verification and Responsibility (and 9 more)
+- C098 (1 item): People, Organisations, and AI

@@ -1,0 +1,39 @@
+CLUSTER C008 (10 items)
+
+- id: DEMATTHEWS26-016 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: promote student-centered learning leveraging adaptive and generative AI
+  paraphrase: Promotes student-centred learning that makes good use of adaptive and generative AI tools.
+- id: EDUCAUSE24-036 | source: EDUCAUSE24 | audience: education officers and staff of education organisations
+  name: Promoting Positive AI Use
+  paraphrase: Explains and promotes responsible, beneficial uses of generative AI across the institution to foster ethical adoption.
+- id: GHAMRAWI25-011 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Championing GAI benefits
+  paraphrase: Advocates for generative AI in education by promoting its benefits for teaching, learning and students' futures.
+- id: INSAARD26-011 | source: INSAARD26 | audience: education students and graduates (pre-service teachers)
+  name: AI–Pedagogy Integration [original name: การบูรณาการปัญญาประดิษฐ์กับศาสตร์การสอน]
+  paraphrase: Integrates AI into approaches to learning management, matches the choice of AI to learner characteristics, and designs activities that encourage learners to use AI creatively.
+- id: PINGMUANG26-003 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Pedagogy
+  paraphrase: Designs, organises, demonstrates and evaluates learning activities that use AI, and sets and explains boundaries for learners' AI use.
+- id: TAICS24-002 | source: TAICS24 | audience: educators, including school teachers
+  name: AI pedagogy (AIP)
+  paraphrase: Selects AI tools that strengthen subject content, teaching and student learning, teaches lessons that combine subject, AI tools and teaching approaches, and helps colleagues do the same.
+- id: TGAIC25-002 | source: TGAIC25 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: Pedagogical compatibility of GenAI in teaching (PC)
+  paraphrase: Aligns the pedagogical use of GenAI tools with teaching and learning objectives, pedagogical approaches and students' needs when designing learning activities.
+- id: UNESCO-T-009 | source: UNESCO-T | audience: educators, including school teachers
+  name: AI–pedagogy integration
+  paraphrase: Integrates AI into the design and facilitation of student-centred learning to foster engagement, differentiated learning and teacher–student interaction and to build students' empathy, critical thinking and problem-solving.
+- id: UZHETH25-005 | source: UZHETH25 | audience: university lecturers in education
+  name: B-3: Promoting Engagement and Active Learning with AI
+  paraphrase: Uses AI tools to increase interaction and activate students, integrating interactive AI elements into courses and designing AI-supported activities that promote active learning and critical thinking.
+- id: ZOU25-011 | source: ZOU25 | audience: educators, including school teachers
+  name: Actively engaging learners
+  paraphrase: Selects and uses AI tools such as chatbots, writing assistants and storytelling platforms to turn passive learning into active practice and guide students to evaluate AI feedback critically.
+
+NEARBY CLUSTERS (names of their items only)
+- C015 (5 items): Integration into Teaching; AI-Assisted Teaching; AI-assisted teaching; Competency in Utilizing AI–Digital-Based Teaching and Learning Media; Teaching with AI tools
+- C011 (7 items): GenAI for Assessment (GAS); AI-Enhanced Pedagogical Transformation; AI assessment (AIA); AI-enhanced pedagogical innovation; B-4: Applying AI in Assessment; AI–Digital-Based Designing Evaluation Competency (and 1 more)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C012 (5 items): establish clear policies on academic and professional integrity; Development of Course AI Policies; Co-creating Ethical Rules; Advise on compliance with AI ethics, laws and standards within the organisation; Co-creating ethical rules
+- C014 (5 items): Integration into Learning; Differentiating professional development; B-2: Personalization and Differentiation through AI; AI–Digital-Based Personalized Learning Design Competency; Differentiation and personalisation

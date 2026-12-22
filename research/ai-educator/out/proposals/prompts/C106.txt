@@ -1,0 +1,12 @@
+CLUSTER C106 (1 item)
+
+- id: SAIL26-019 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Data in AI Applications
+  paraphrase: Explains how AI applications depend on datasets and prepares and manages data for them.
+
+NEARBY CLUSTERS (names of their items only)
+- C031 (2 items): AI and Data; Explain the importance of data for AI processing
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C046 (1 item): Shape AI 3: Design AI systems with attention to how data sources, selection and information flow influence behaviour and outputs.
+- C032 (2 items): Goal-based AI Application and Development; A-2: Application Domains of AI

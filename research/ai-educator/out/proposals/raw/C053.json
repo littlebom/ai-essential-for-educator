@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C053",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "f83a53e4608bce6f703e623c34e1a72819f928788d3b65544e4dc2f191875ab2",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:22:11+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 936,
+    "candidatesTokenCount": 136,
+    "totalTokenCount": 1540,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 936
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 136
+     }
+    ],
+    "thoughtsTokenCount": 468,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การสร้างความโปร่งใสในการตัดสินใจของ AI\",\n  \"name_en\": \"AI Decision-Making Transparency\",\n  \"definition_th\": \"สามารถดำเนินการให้แบบจำลองและกระบวนการที่เครื่องมือ AI ใช้ในการตัดสินใจมีความโปร่งใสและสามารถอธิบายให้ผู้ที่ได้รับผลกระทบเข้าใจได้\",\n  \"definition_en\": \"Ensures that the models and processes by which AI tools reach decisions are transparent and understandable to those affected.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การสร้างความโปร่งใสในการตัดสินใจของ AI",
+    "name_en": "AI Decision-Making Transparency",
+    "definition_th": "สามารถดำเนินการให้แบบจำลองและกระบวนการที่เครื่องมือ AI ใช้ในการตัดสินใจมีความโปร่งใสและสามารถอธิบายให้ผู้ที่ได้รับผลกระทบเข้าใจได้",
+    "definition_en": "Ensures that the models and processes by which AI tools reach decisions are transparent and understandable to those affected.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

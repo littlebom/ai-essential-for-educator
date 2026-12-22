@@ -1,0 +1,15 @@
+CLUSTER C034 (2 items)
+
+- id: SAIL26-027 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: Mitigating the Risks of AI
+  paraphrase: Applies ways of reducing AI risks, from basic privacy protections to strategies for safe, secure and reliable AI with ethical data handling.
+- id: TPQIAI-018 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Comply with the AI governance framework for risk management [original name: 70061 ปฏิบัติตามกรอบธรรมาภิบาลการใช้ปัญญาประดิษฐ์ (AI Governance Framework)]
+  paraphrase: Identifies, assesses and reduces the risks of using AI in an organisation, in line with an AI governance framework.
+
+NEARBY CLUSTERS (names of their items only)
+- C001 (17 items): protect student data and privacy; Data Privacy & Security; Responsible Use of AI; Responsible Use of AI; Responsible Use of AI; GenAI Ethics (AIE) (and 11 more)
+- C007 (10 items): Manage AI 2: Choose an appropriate AI approach for a task by comparing how different AI systems operate and what they are best suited to do.; Ethical Sensitivity; evaluate AI tools for pedagogy, relevance, bias, and data privacy; Ethical Evaluation; Ethical Evaluation; Ethical Evaluation (and 4 more)
+- C005 (12 items): Technical Understanding; Fundamentals of AI; Fundamentals of AI; Basic AI Techniques and Applications; AI Technologies; Foundational knowledge of AI (and 6 more)
+- C033 (2 items): AI Policy; Identify AI-related policies for organisational use
+- C079 (1 item): Addressing AI Challenges

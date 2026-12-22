@@ -1,0 +1,153 @@
+{
+ "unit": "C021",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p7-v1",
+ "prompt_sha256": "4aed1df5474ed43cc6e996a0d7ab5691cc3cf50b82d1a0f267def0691ac8102f",
+ "evidence_sent": "yes",
+ "temperature": 0,
+ "max_output_tokens": 8192,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T13:01:59+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1680,
+    "candidatesTokenCount": 1026,
+    "totalTokenCount": 4262,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1680
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1026
+     }
+    ],
+    "thoughtsTokenCount": 1556,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"statements\": [\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายว่าระบบ AI ประเภทต่าง ๆ ทำงานต่างกันไปตามวัตถุประสงค์ ทั้งแบบที่สังเกตเห็นได้และแบบที่ทำงานอยู่เบื้องหลัง\",\n      \"text_en\": \"Explain that different AI systems operate visibly or in the background depending on their purpose.\",\n      \"source_items\": [\"AILIT26-001\"],\n      \"evidence\": [\"AILIT26-001-e01\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"อธิบายลักษณะการใช้งาน AI ในชีวิตประจำวันและในภาคส่วนต่าง ๆ ของสังคม\",\n      \"text_en\": \"Describe how people use AI in everyday life and across different sectors.\",\n      \"source_items\": [\"SAIL26-002\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"K\",\n      \"text_th\": \"ระบุโอกาส ความเสี่ยง และความเหลื่อมล้ำในการเข้าถึงที่เกิดจากการนำ AI มาใช้\",\n      \"text_en\": \"Identify opportunities, risks, and unequal access associated with adopting AI.\",\n      \"source_items\": [\"SAIL26-002\"],\n      \"evidence\": [],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"สังเกตและระบุตำแหน่งที่ระบบ AI ประเภทต่าง ๆ ทำงานอยู่ในชีวิตประจำวัน\",\n      \"text_en\": \"Identify where different types of AI operate in everyday life.\",\n      \"source_items\": [\"AILIT26-001\"],\n      \"evidence\": [\"AILIT26-001-e05\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"วิเคราะห์ว่าระบบ AI มีอิทธิพลต่อการเลือก ความเชื่อ และพฤติกรรมของบุคคลอย่างไร\",\n      \"text_en\": \"Analyse how AI systems influence personal choices, beliefs, and behaviours.\",\n      \"source_items\": [\"AILIT26-001\"],\n      \"evidence\": [\"AILIT26-001-e02\", \"AILIT26-001-e06\", \"AILIT26-001-e07\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"S\",\n      \"text_th\": \"ประเมินโอกาส ความเสี่ยง และผลกระทบต่อสังคมในวงกว้างจากการใช้ AI\",\n      \"text_en\": \"Evaluate the opportunities, risks, and broader societal impacts of AI use.\",\n      \"source_items\": [\"AILIT26-001\", \"SAIL26-002\"],\n      \"evidence\": [\"AILIT26-001-e02\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"กระตือรือร้นที่จะสำรวจพัฒนาการของ AI และผลกระทบต่อชีวิตส่วนตัวและการทำงาน\",\n      \"text_en\": \"Be eager to explore how AI evolves and affects personal and professional life.\",\n      \"source_items\": [\"AILIT26-001\"],\n      \"evidence\": [\"AILIT26-001-e03\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"รับผิดชอบต่อการใช้ AI ของตนเองโดยคำนึงถึงผลกระทบทั้งที่ตั้งใจและไม่ตั้งใจ\",\n      \"text_en\": \"Take responsibility for personal AI use by considering its intended and unintended effects.\",\n      \"source_items\": [\"AILIT26-001\"],\n      \"evidence\": [\"AILIT26-001-e04\"],\n      \"inferred\": false\n    },\n    {\n      \"kind\": \"A\",\n      \"text_th\": \"ให้ความสำคัญกับความโปร่งใสและการตัดสินใจอย่างมีข้อมูล รวมถึงทางเลือกที่จะไม่ใช้ AI\",\n      \"text_en\": \"Value transparency and informed decision-making, including the choice not to use AI.\",\n      \"source_items\": [\"AILIT26-001\"],\n      \"evidence\": [\"AILIT26-001-e04\"],\n      \"inferred\": false\n    }\n  ],\n  \"not_covered\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "statements": [
+     {
+      "kind": "K",
+      "text_th": "อธิบายว่าระบบ AI ประเภทต่าง ๆ ทำงานต่างกันไปตามวัตถุประสงค์ ทั้งแบบที่สังเกตเห็นได้และแบบที่ทำงานอยู่เบื้องหลัง",
+      "text_en": "Explain that different AI systems operate visibly or in the background depending on their purpose.",
+      "source_items": [
+       "AILIT26-001"
+      ],
+      "evidence": [
+       "AILIT26-001-e01"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "อธิบายลักษณะการใช้งาน AI ในชีวิตประจำวันและในภาคส่วนต่าง ๆ ของสังคม",
+      "text_en": "Describe how people use AI in everyday life and across different sectors.",
+      "source_items": [
+       "SAIL26-002"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "K",
+      "text_th": "ระบุโอกาส ความเสี่ยง และความเหลื่อมล้ำในการเข้าถึงที่เกิดจากการนำ AI มาใช้",
+      "text_en": "Identify opportunities, risks, and unequal access associated with adopting AI.",
+      "source_items": [
+       "SAIL26-002"
+      ],
+      "evidence": [],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "สังเกตและระบุตำแหน่งที่ระบบ AI ประเภทต่าง ๆ ทำงานอยู่ในชีวิตประจำวัน",
+      "text_en": "Identify where different types of AI operate in everyday life.",
+      "source_items": [
+       "AILIT26-001"
+      ],
+      "evidence": [
+       "AILIT26-001-e05"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "วิเคราะห์ว่าระบบ AI มีอิทธิพลต่อการเลือก ความเชื่อ และพฤติกรรมของบุคคลอย่างไร",
+      "text_en": "Analyse how AI systems influence personal choices, beliefs, and behaviours.",
+      "source_items": [
+       "AILIT26-001"
+      ],
+      "evidence": [
+       "AILIT26-001-e02",
+       "AILIT26-001-e06",
+       "AILIT26-001-e07"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "S",
+      "text_th": "ประเมินโอกาส ความเสี่ยง และผลกระทบต่อสังคมในวงกว้างจากการใช้ AI",
+      "text_en": "Evaluate the opportunities, risks, and broader societal impacts of AI use.",
+      "source_items": [
+       "AILIT26-001",
+       "SAIL26-002"
+      ],
+      "evidence": [
+       "AILIT26-001-e02"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "กระตือรือร้นที่จะสำรวจพัฒนาการของ AI และผลกระทบต่อชีวิตส่วนตัวและการทำงาน",
+      "text_en": "Be eager to explore how AI evolves and affects personal and professional life.",
+      "source_items": [
+       "AILIT26-001"
+      ],
+      "evidence": [
+       "AILIT26-001-e03"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "รับผิดชอบต่อการใช้ AI ของตนเองโดยคำนึงถึงผลกระทบทั้งที่ตั้งใจและไม่ตั้งใจ",
+      "text_en": "Take responsibility for personal AI use by considering its intended and unintended effects.",
+      "source_items": [
+       "AILIT26-001"
+      ],
+      "evidence": [
+       "AILIT26-001-e04"
+      ],
+      "inferred": false
+     },
+     {
+      "kind": "A",
+      "text_th": "ให้ความสำคัญกับความโปร่งใสและการตัดสินใจอย่างมีข้อมูล รวมถึงทางเลือกที่จะไม่ใช้ AI",
+      "text_en": "Value transparency and informed decision-making, including the choice not to use AI.",
+      "source_items": [
+       "AILIT26-001"
+      ],
+      "evidence": [
+       "AILIT26-001-e04"
+      ],
+      "inferred": false
+     }
+    ],
+    "not_covered": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

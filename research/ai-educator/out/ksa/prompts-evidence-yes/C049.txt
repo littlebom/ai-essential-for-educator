@@ -1,0 +1,30 @@
+SKILL C049
+name (Thai): การตัดสินใจเชิงบริหารโดยใช้ผลวิเคราะห์จาก AI ร่วมกับวิจารณญาณของมนุษย์
+definition (Thai): ตีความผลวิเคราะห์จาก AI ผสานกับข้อมูลเชิงบริบท และใช้ประกอบการตัดสินใจของสถานศึกษา โดยคงวิจารณญาณและความรับผิดชอบของมนุษย์ต่อการตัดสินใจสุดท้าย
+placed under: education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (4)
+- id: AILLF26-007 | source: AILLF26 | audience: education administrators and leaders
+  name: interpretation competence
+  paraphrase: Interprets algorithmic outputs when making AI-informed institutional decisions.
+- id: AILLF26-009 | source: AILLF26 | audience: education administrators and leaders
+  name: integration competence
+  paraphrase: Combines AI-generated insights with contextual and qualitative information when making decisions.
+- id: DEMATTHEWS26-023 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: apply human judgment to AI-generated analyses and insights
+  paraphrase: Applies human judgment to all AI-generated data analyses and insights.
+  statements quoted from the source:
+    [DEMATTHEWS26-023-e01] Apply human judgment to all AI-generated data analysis and insights
+- id: IJEM26-003 | source: IJEM26 | audience: education administrators and leaders
+  name: Human-AI leadership symbiosis
+  paraphrase: Works effectively with AI as a complement to leadership while keeping human judgment and responsibility for final decisions.
+  statements quoted from the source:
+    [IJEM26-003-e01] Relationship between human leadership and AI systems
+    [IJEM26-003-e02] Complementarity, human judgment, leadership transformation
+    [IJEM26-003-e03] Key dimensions of leadership, such as ethical judgment, empathy, relational understanding, and contextual awareness, cannot be replicated by AI systems (Fullan et al., 2024; Karakose, 2024).
+    [IJEM26-003-e04] As a result, AI is primarily positioned as a supportive tool, not a substitute for human decision-making and leadership practice.
+    [IJEM26-003-e05] Unlike the ethical and responsible leadership dimension, which focuses on issues of fairness, transparency, accountability, and data governance, human-AI leadership symbiosis centers on the complementary relationship between human leaders and AI systems.
+    [IJEM26-003-e06] The emphasis is not on whether AI is used responsibly, but on how leadership is reconfigured through the interaction between human judgment and technological capabilities.
+    [IJEM26-003-e07] Specifically, AI contributes analytical capacity and speed, while human leaders provide ethical reasoning and contextual decision-making (Assayed and Assayed, 2026; Osegbue et al., 2025).
+    [IJEM26-003-e08] School leaders must critically engage with AI systems while retaining responsibility for final decisions (Fullan et al., 2024; Karakose, 2024).

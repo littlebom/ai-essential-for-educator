@@ -1,0 +1,380 @@
+ksa_id,unit,kind,words_en,longest_shared_run,closest_source_text,source,text_en
+C018-K02,C018,K,14,10,DEMATTHEWS26-019-e01,DEMATTHEWS26,"Identify ways to support collaborative learning environments that encourage AI experimentation, evaluation, and reflection."
+C067-S02,C067,S,11,10,DEMATTHEWS26-027-e01,DEMATTHEWS26,"Utilize AI tools to support compliance tracking, budgeting, and resource allocation."
+C028-A01,C028,A,12,9,DEMATTHEWS26-017-e01,DEMATTHEWS26,"Show curiosity toward continuous learning about AI tools, practices, and ethical topics."
+C028-S04,C028,S,10,9,DEMATTHEWS26-017-e01,DEMATTHEWS26,"Model continuous learning about AI tools, practices, and ethical topics."
+C057-S03,C057,S,14,9,DEMATTHEWS26-029-e01,DEMATTHEWS26,"Align operational AI tools with school improvement goals, district priorities, and data privacy standards."
+C067-K01,C067,K,17,9,DEMATTHEWS26-026-e01,DEMATTHEWS26,"Identify routine administrative tasks, such as scheduling, attendance reporting, and basic communications, that AI tools can automate."
+C067-S01,C067,S,16,9,DEMATTHEWS26-026-e01,DEMATTHEWS26,"Use AI tools to automate routine administrative tasks such as scheduling, attendance reporting, and basic communications."
+C085-A03,C085,A,12,9,GHAMRAWI25-002-e04,GHAMRAWI25,Value continuous improvement and responsiveness to the dynamic nature of AI technologies.
+C085-S03,C085,S,13,9,UNESCO-CS22-009-e07,UNESCO-CS22,Apply agile development processes to ensure sufficient early testing of experimental AI initiatives.
+C086-S03,C086,S,12,9,UNESCO-CS22-017-e06,UNESCO-CS22,Allocate sufficient time and resources for testing and evaluation across project stages.
+C003b-S03,C003b,S,15,8,YOON26-015-e03,YOON26,Conduct collaborative field research with fellow teachers and education experts to address classroom AI challenges.
+C007a-K03,C007a,K,18,8,AILIT26-013-e02,AILIT26,"Explain how AI systems vary in autonomy, adaptiveness, and accuracy depending on their purpose, programming, and training data."
+C007a-S01,C007a,S,20,8,AILIT26-013-e09,AILIT26,"Compare different AI technologies, tools, and resources to determine when and how AI is an effective approach for a task."
+C008b-S01,C008b,S,14,8,DEMATTHEWS26-016-e01,DEMATTHEWS26,Promote student-centered learning that applies best practices in adaptive and generative AI tools.
+C036-S04,C036,S,14,8,ZOU25-008-e06,ZOU25,Develop AI-driven feedback strategies to foster self-directed learning and improve learner responsiveness.
+C039-K03,C039,K,17,8,AILIT26-005-e01,AILIT26,Explain that the long-term sustainability impact of AI depends on how it is implemented and used.
+C002b-K04,C002b,K,16,7,UNESCO-S-005-e02,UNESCO-S,Explain why human accountability is a legal and social obligation when using AI in decision-making.
+C004b-K03,C004b,K,17,7,UNESCO-T-013-e02,UNESCO-T,"Compare advantages, limitations, and risks of open-source, commercial, and low-code AI tools for specific tasks."
+C005-S01,C005,S,15,7,AILIT26-002 (item name),AILIT26,"Describe how AI systems perform tasks using accurate, non-anthropomorphic language that clarifies common misconceptions."
+C018-S01,C018,S,13,7,DEMATTHEWS26-011-e01,DEMATTHEWS26,"Foster an organizational culture of innovation, experimentation, and continuous improvement in AI use."
+C047-S02,C047,S,16,7,TPQIAI-023 (item name),TPQIAI,"Evaluate the cost-effectiveness of adopting AI across technology, people, and finance, and summarise the result."
+C057-S02,C057,S,13,7,DEMATTHEWS26-013-e01,DEMATTHEWS26,"Align AI-supported instructional platforms and practices with school, district, and national goals."
+C109-S02,C109,S,10,7,TGAIC25-003-e01,TGAIC25,Guide students to develop skills for navigating AI-driven environments.
+C002a-S01,C002a,S,17,6,AILIT26-003-e06,AILIT26,"Verify AI-generated outputs for accuracy, bias, and relevance by cross-referencing trusted sources and task requirements."
+C002b-K01,C002b,K,17,6,UNESCO-T-001-e06,UNESCO-T,Explain that AI is human-led and that human decisions shape its impact on rights and society.
+C003b-S01,C003b,S,13,6,YOON26-015-e01,YOON26,Diagnose areas for improvement or potential development in the educational use of AI.
+C007a-S02,C007a,S,17,6,DEMATTHEWS26-014-e01,DEMATTHEWS26,"Evaluate AI tools and generated resources for accuracy, relevance, algorithmic bias, and data privacy before using them."
+C009-A01,C009,A,20,6,AILIT26-019-e09,AILIT26,"Take responsibility for the intended and unintended effects of AI use, committing to prevent harm to others and the environment."
+C009-S02,C009,S,18,6,AILIT26-019 (item name),AILIT26,"Propose ways to reduce bias, increase fairness, and improve AI systems for human well-being and societal benefit."
+C021-S01,C021,S,10,6,AILIT26-001-e05,AILIT26,Identify where different types of AI operate in everyday life.
+C023-A03,C023,A,18,6,AILIT26-012-e05,AILIT26,Be open to experimenting with AI to address real-world challenges while remaining flexible when outputs are unpredictable.
+C024-S03,C024,S,13,6,DEMATTHEWS26-025-e01,DEMATTHEWS26,Invite stakeholders to participate in data-informed decision-making processes for AI implementation.
+C028-S03,C028,S,11,6,GAICSTR25-009-e04,GAICSTR25,Discuss the benefits and risks of generative AI in one's field.
+C032-A02,C032,A,10,6,UZHETH25-002-e15,UZHETH25,Value the importance of contextualizing AI applications for meaningful use.
+C032-K03,C032,K,10,6,UZHETH25-002-e04,UZHETH25,Give examples of future transformative applications of AI in education.
+C032-S03,C032,S,10,6,UZHETH25-002-e11,UZHETH25,Develop or adapt simple AI applications to address specific problems.
+C036-K01,C036,K,19,6,ZOU25-008-e03,ZOU25,Explain the basics of AI-based learning analytics and performance prediction tools for analysing student data and generating feedback.
+C036-S03,C036,S,16,6,YOON26-012-e03,YOON26,Adjust teaching and learning strategies based on AI-generated analysis and feedback results to improve instruction.
+C049-K03,C049,K,16,6,IJEM26-003-e04,IJEM26,Describe why AI functions as a supportive tool rather than a substitute for human decision-making.
+C056-K02,C056,K,13,6,DEMATTHEWS26-008 (item name),DEMATTHEWS26,"Identify ways to align AI integration goals with school, district, and community values."
+C057-S01,C057,S,13,6,DEMATTHEWS26-009-e01,DEMATTHEWS26,Create strategic plans that align AI integration with school improvement plans and strategies.
+C067-A02,C067,A,14,6,DEMATTHEWS26-027 (item name),DEMATTHEWS26,"Value the role of AI in supporting accurate compliance tracking, budgeting, and resource allocation."
+C067-K02,C067,K,14,6,DEMATTHEWS26-027-e01,DEMATTHEWS26,"Explain how AI tools support compliance tracking, budgeting, and resource allocation in educational administration."
+C086-K03,C086,K,14,6,UNESCO-CS22-017-e03,UNESCO-CS22,Identify how prototypes and experiments reveal what works and what does not in practice.
+C002a-S03,C002a,S,16,5,AILIT26-003-e07,AILIT26,"Decide whether to accept, revise, or reject AI outputs based on verification results and task criteria."
+C002b-S04,C002b,S,12,5,UNESCO-T-001-e04,UNESCO-T,Propose practical measures to mitigate ethical problems when using AI in education.
+C003a-A02,C003a,A,15,5,AILIT26-010-e05,AILIT26,Show perseverance and flexibility when refining prompts and approaches in response to unpredictable AI outputs.
+C004a-A02,C004a,A,13,5,AILIT26-008-e04,AILIT26,Show perseverance and flexibility when refining approaches in response to unpredictable AI outputs.
+C004a-K01,C004a,K,12,5,AILIT26-009 (item name),AILIT26,Explain how different types of AI systems and generative AI tools operate.
+C004a-K04,C004a,K,14,5,ZOU25-009-e03,ZOU25,Recognise the potential of AI to create adaptive resources that support diverse learner needs.
+C004a-S04,C004a,S,13,5,AILIT26-009-e08,AILIT26,Integrate outputs from multiple AI tools with own ideas to develop original work.
+C004a-S05,C004a,S,16,5,ZOU25-009-e03,ZOU25,Use AI tools to create adaptive materials for diverse needs while respecting ethics and data privacy.
+C004b-A01,C004b,A,19,5,AILIT26-018-e06,AILIT26,Be willing to experiment and create AI solutions to address real-world challenges rather than only consuming existing tools.
+C004b-K01,C004b,K,15,5,AILIT26-018 (item name),AILIT26,"Explain how data sources, selection, and dataset properties affect AI model behaviour, performance, and impact."
+C005-A02,C005,A,12,5,UZHETH25-001-e18,UZHETH25,"Commit to promoting a transparent, accurate, and well-informed understanding of AI."
+C007a-A02,C007a,A,15,5,AILIT26-013-e05,AILIT26,Show flexibility and perseverance when reframing approaches in response to biased or unpredictable AI outputs.
+C008a-A02,C008a,A,14,5,UZHETH25-005-e03,UZHETH25,Value diverse learner needs and commit to creating personalised learning environments supported by AI.
+C008b-K03,C008b,K,14,5,DEMATTHEWS26-016-e01,DEMATTHEWS26,Describe best practices for using adaptive and generative AI tools in student-centered learning.
+C009-A02,C009,A,19,5,UNESCO-S-009-e02,UNESCO-S,"Value social justice, human rights, and equity when considering the adoption and use of AI in education and society."
+C009-K02,C009,K,15,5,AILIT26-019-e03,AILIT26,"Describe the principles of responsible and ethical AI design, including fairness, transparency, accountability, and inclusivity."
+C010b-K02,C010b,K,10,5,TPQIAI-008 (item name),TPQIAI,Describe situations where AI may malfunction or produce inaccurate results.
+C021-A03,C021,A,13,5,AILIT26-001-e04,AILIT26,"Value transparency and informed decision-making, including the choice not to use AI."
+C023-K02,C023,K,15,5,AILIT26-012-e04,AILIT26,"Explain ethical, legal, and environmental criteria for deciding whether to use AI for a problem."
+C024-K02,C024,K,17,5,DEMATTHEWS26-010 (item name),DEMATTHEWS26,"Identify the stages of AI tool selection, design, evaluation, and policy refinement where diverse stakeholders should participate."
+C024-K03,C024,K,18,5,GHAMRAWI25-020-e02,GHAMRAWI25,Describe how feedback mechanisms help align AI initiatives with the needs of all members of the educational community.
+C028-S02,C028,S,16,5,GHAMRAWI25-024 (item name),GHAMRAWI25,Participate in virtual communities of practice to follow emerging trends and good practices in generative AI.
+C032-A03,C032,A,10,5,UZHETH25-002-e16,UZHETH25,Be willing to explore and experiment with new AI tools.
+C032-K01,C032,K,12,5,UZHETH25-002-e01,UZHETH25,Identify typical application areas of AI across different disciplines and educational contexts.
+C035-K02,C035,K,13,5,UNESCO-CS22-007-e01,UNESCO-CS22,Describe how digital and AI technologies can address specific problems faced by users.
+C035-K03,C035,K,15,5,UNESCO-CS22-007-e12,UNESCO-CS22,"Identify the limitations and risks of using AI technologies, including the appropriateness of underlying datasets."
+C036-S02,C036,S,16,5,YOON26-013-e01,YOON26,"Provide personalised, actionable feedback to learners based on performance and achievement data analysed by AI tools."
+C045-A02,C045,A,16,5,AILIT26-017-e05,AILIT26,Show perseverance and flexibility when iterating on AI systems in response to feedback or unexpected outputs.
+C045-K02,C045,K,12,5,AILIT26-016-e11,AILIT26,"Identify the intended purpose, target users, and limitations of an AI system."
+C045-S02,C045,S,15,5,AILIT26-017 (item name),AILIT26,"Test an AI system using defined criteria, test cases, and user feedback to compare performance."
+C045-S03,C045,S,14,5,UNESCO-S-012-e02,UNESCO-S,"Propose improvements, reconfigurations, or shutdown measures for an AI system based on evaluation findings."
+C047-K01,C047,K,16,5,AILLF26-002-e01,AILLF26,"Explain the strategic implications of AI adoption for organisational transformation, resource allocation, and long-term governance."
+C047-S03,C047,S,13,5,AILLF26-002-e01,AILLF26,Assess the strategic implications of AI adoption for organisational transformation and resource allocation.
+C056-A03,C056,A,12,5,GHAMRAWI25-021-e04,GHAMRAWI25,Commit to fostering a culture of trust and collaboration around AI adoption.
+C056-K01,C056,K,18,5,GHAMRAWI25-001-e03,GHAMRAWI25,Explain how AI can serve as a catalyst for transformative educational change rather than merely a technological tool.
+C056-S01,C056,S,15,5,DEMATTHEWS26-008 (item name),DEMATTHEWS26,Develop a shared AI vision with stakeholders that aligns with institutional goals and community values.
+C056-S02,C056,S,13,5,GHAMRAWI25-001-e02,GHAMRAWI25,Set ambitious yet practical goals for adopting AI to support student-centered learning.
+C095-S02,C095,S,13,5,MAILSPT26-003-e03,MAILSPT26,Use AI tools to maintain motivation and confidence when facing difficult learning tasks.
+C109-S01,C109,S,10,5,TGAIC25-003-e01,TGAIC25,Use Generative AI tools to teach digital literacy to students.
+C001-A03,C001,A,14,4,UNESCO-T-002-e08,UNESCO-T,"Be careful to protect personal data, privacy, and intellectual property when using AI tools."
+C001-K02,C001,K,17,4,UNESCO-CS22-013-e10,UNESCO-CS22,"Identify data privacy and security risks when using AI, including unauthorized data collection and sensitive information leaks."
+C001-S03,C001,S,19,4,UNESCO-S-006-e03,UNESCO-S,"Evaluate ethical, legal, and safety risks of AI tools and outputs before deciding whether and how to use them."
+C002a-A02,C002a,A,14,4,GAILPT26-002-e03,GAILPT26,"Take responsibility for outcomes when using AI, considering potential impacts on people and society."
+C002a-S04,C002a,S,18,4,AILIT26-015-e09,AILIT26,"Monitor AI performance against task criteria throughout a workflow, adjusting human and AI roles when results fall short."
+C002b-K02,C002b,K,13,4,AILIT26-007-e03,AILIT26,"Identify core principles of ethical AI, including fairness, transparency, explainability, accountability, and privacy."
+C002b-K03,C002b,K,13,4,SAIL26-026 (item name),SAIL26,"Describe key risks of AI systems, including algorithmic bias, privacy breaches, and overreliance."
+C002b-S01,C002b,S,13,4,AILIT26-007-e07,AILIT26,"Evaluate AI tools and outputs for accuracy, bias, and alignment with ethical principles."
+C002b-S02,C002b,S,16,4,AILIT26-007 (item name),AILIT26,"Assess the benefits, risks, and unintended impacts of an AI system before deciding to use it."
+C003a-A04,C003a,A,13,4,AILIT26-010-e06,AILIT26,Value the potential of AI to streamline tasks and address real-world challenges.
+C003a-K04,C003a,K,15,4,UNESCO-T-008-e01,UNESCO-T,"Distinguish common categories of AI techniques, such as predictive and generative AI, and their uses."
+C003a-S02,C003a,S,11,4,GAILPT26-001-e06,GAILPT26,Write clear prompts to obtain intended outputs from generative AI tools.
+C003a-S04,C003a,S,14,4,GAILPT26-001-e01,GAILPT26,"Use AI tools to support document processing, data analysis, presentation design, and information search."
+C003b-A01,C003b,A,13,4,YOON26-015-e03,YOON26,Value collaborative inquiry with fellow teachers and experts to improve classroom AI practices.
+C003b-K02,C003b,K,15,4,YOON26-015-e02,YOON26,Explain how to design systematic research objectives and methods for studying AI use in education.
+C003b-S02,C003b,S,13,4,YOON26-015-e02,YOON26,Design systematic research objectives and methods based on problems in educational AI use.
+C004b-S01,C004b,S,15,4,UNESCO-T-013-e06,UNESCO-T,Customise existing AI tools or toolkits using data and algorithm knowledge to address specific tasks.
+C004b-S02,C004b,S,16,4,UNESCO-T-013-e03,UNESCO-T,Design and build a simple AI prototype or application that applies human-centred and ethical principles.
+C004b-S03,C004b,S,16,4,UNESCO-S-011-e03,UNESCO-S,"Test and evaluate self-crafted or modified AI tools for robustness, usability, accuracy, and potential bias."
+C005-A01,C005,A,11,4,AILIT26-002-e04,AILIT26,Question assumptions and claims about AI critically using reasoning and evidence.
+C005-K02,C005,K,15,4,UNESCO-S-003-e02,UNESCO-S,"Describe how machine learning, neural networks, and natural language processing operate using data and algorithms."
+C007a-K01,C007a,K,21,4,AILIT26-013-e02,AILIT26,"Distinguish between different types of AI systems, such as rule-based and machine learning approaches, and their respective benefits and drawbacks."
+C007a-K02,C007a,K,16,4,DEMATTHEWS26-014-e01,DEMATTHEWS26,"Identify criteria for evaluating AI tools and resources, including goal alignment, accuracy, bias, and data privacy."
+C007a-S03,C007a,S,19,4,YOON26-008-e02,YOON26,Select and adapt AI technologies and resources that align with specific goals and user needs based on evaluation results.
+C008a-A01,C008a,A,17,4,UZHETH25-005-e11,UZHETH25,Be open to experimenting with new forms of AI-enhanced interaction and pedagogical innovation to engage learners.
+C008a-K03,C008a,K,15,4,PINGMUANG26-003-e03,PINGMUANG26,Identify opportunities and limitations of using AI to personalise instruction and analyse diverse learner needs.
+C008a-K04,C008a,K,16,4,UZHETH25-006-e07,UZHETH25,"Explain the possibilities, limitations, and implications of using AI in designing, conducting, and evaluating student assessments."
+C008a-S02,C008a,S,14,4,UZHETH25-005-e02,UZHETH25,"Facilitate AI-supported interactive learning activities that increase student participation, collaboration, and critical thinking."
+C008a-S05,C008a,S,16,4,UNESCO-T-014-e02,UNESCO-T,Establish and explain clear guidelines for learners' appropriate and responsible use of AI in learning activities.
+C009-K03,C009,K,19,4,AILIT26-019-e01,AILIT26,"Identify the positive and negative impacts of AI on individuals, communities, and society, including the need for human oversight."
+C009-S03,C009,S,15,4,DEMATTHEWS26-006-e01,DEMATTHEWS26,"Promote equal access to AI technology and inclusive practices, particularly for marginalized or disadvantaged groups."
+C013a-K02,C013a,K,13,4,UNESCO-T-015-e08,UNESCO-T,Identify evolving professional roles and competencies required in education in the AI era.
+C013a-K03,C013a,K,14,4,UNESCO-T-005-e04,UNESCO-T,Describe risks of algorithmic bias and privacy issues when using AI for professional learning.
+C013a-S01,C013a,S,11,4,UNESCO-T-005-e03,UNESCO-T,Use AI tools to identify competency gaps in own professional practice.
+C013a-S02,C013a,S,9,4,UNESCO-T-015-e08,UNESCO-T,Select appropriate AI tools to support ongoing professional learning.
+C013a-S05,C013a,S,10,4,UNESCO-T-010-e08,UNESCO-T,Evaluate ethical risks of AI platforms used for professional learning.
+C016-A03,C016,A,14,4,UNESCO-CS22-011-e03,UNESCO-CS22,"Be vigilant about data privacy, protection standards, and potential biases when working with data."
+C016-K01,C016,K,15,4,UNESCO-CS22-011-e14,UNESCO-CS22,"Explain how data integrity, completeness, representativeness, and potential biases affect data quality and AI outputs."
+C018-K01,C018,K,15,4,DEMATTHEWS26-011-e01,DEMATTHEWS26,Explain how a culture of innovation nurtures creativity and helps address educational challenges with AI.
+C021-K01,C021,K,15,4,AILIT26-001-e01,AILIT26,Explain that different AI systems operate visibly or in the background depending on their purpose.
+C021-S02,C021,S,10,4,AILIT26-001-e07,AILIT26,"Analyse how AI systems influence personal choices, beliefs, and behaviours."
+C022-S01,C022,S,14,4,AILIT26-006-e04,AILIT26,Evaluate AI-generated content for fairness and bias before using it in educational work.
+C023-A02,C023,A,14,4,AILIT26-014 (item name),AILIT26,Take responsibility for decisions about when and how AI is used in one's work.
+C023-S01,C023,S,18,4,AILIT26-012-e04,AILIT26,"Evaluate whether AI is appropriate for a task by weighing its complexity, human judgement needs, and ethical risks."
+C024-K01,C024,K,18,4,GHAMRAWI25-015-e01,GHAMRAWI25,"Explain why early stakeholder engagement builds transparency, shared decision-making, and a sense of ownership in AI adoption."
+C024-S01,C024,S,10,4,DEMATTHEWS26-005-e01,DEMATTHEWS26,"Involve diverse stakeholders in selecting, designing, and refining AI tools."
+C026-S01,C026,S,11,4,DEMATTHEWS26-021-e01,DEMATTHEWS26,Seek out external partners to support AI professional development for staff.
+C031-S01,C031,S,11,4,TPQIAI-005 (item name),TPQIAI,Distinguish between good-quality and poor-quality data for AI processing.
+C032-A01,C032,A,10,4,UZHETH25-002-e13,UZHETH25,Be open to integrating AI into one's own professional practice.
+C032-K02,C032,K,12,4,UZHETH25-002-e02,UZHETH25,Explain the potential of AI to support various work processes and goals.
+C034-K03,C034,K,13,4,TPQIAI-018 (item name),TPQIAI,Identify the principles of an AI governance framework for managing organisational AI risks.
+C035-A01,C035,A,18,4,YOON26-010-e02,YOON26,Be willing to collaborate with IT experts and colleagues to resolve technical issues with AI and digital tools.
+C035-K01,C035,K,17,4,UNESCO-CS22-007-e02,UNESCO-CS22,Explain how problems can be broken down into sub-problems to identify different entry points for solutions.
+C039-S01,C039,S,15,4,AILIT26-005-e06,AILIT26,"Analyse how individual, design, deployment, and business choices affect AI's overall energy and resource consumption."
+C045-A01,C045,A,15,4,AILIT26-017-e07,AILIT26,Be willing to question assumptions about AI systems and appraise outputs using reasoning and evidence.
+C047-K03,C047,K,15,4,TPQIAI-023 (item name),TPQIAI,"Describe criteria for evaluating the cost-effectiveness of AI adoption across technology, people, and finance."
+C049-S03,C049,S,14,4,DEMATTHEWS26-023-e01,DEMATTHEWS26,Apply human judgment to evaluate all AI-generated data analyses and insights before acting.
+C056-S03,C056,S,14,4,DEMATTHEWS26-008 (item name),DEMATTHEWS26,Facilitate open communication among educators and external partners to build a shared AI vision.
+C057-K02,C057,K,17,4,DEMATTHEWS26-029-e01,DEMATTHEWS26,"Identify how AI tools and practices relate to school improvement plans, institutional goals, and data privacy standards."
+C085-S02,C085,S,12,4,UNESCO-CS22-009-e04,UNESCO-CS22,Break down large AI projects into manageable tasks completed in short iterations.
+C086-A01,C086,A,14,4,UNESCO-CS22-017-e15,UNESCO-CS22,Be willing to acknowledge mistakes from AI systems during projects and learn from them.
+C086-K02,C086,K,16,4,UNESCO-CS22-017-e01,UNESCO-CS22,Describe how iterative development and rapid feedback loops allow testing AI ideas on a small scale.
+C095-S01,C095,S,14,4,MAILSPT26-002-e01,MAILSPT26,Use AI tools to assess one's own understanding and identify gaps in a topic.
+C095-S03,C095,S,15,4,MAILSPT26-002-e01,MAILSPT26,Use AI tools to break down assignments into manageable steps and create a study schedule.
+C001-A01,C001,A,13,3,UNESCO-S-006-e01,UNESCO-S,"Value ethical principles, human dignity, and fairness in all interactions with AI systems."
+C001-A02,C001,A,16,3,AILIT26-011-e05,AILIT26,Take responsibility for the intended and unintended impacts of own AI use on others and society.
+C001-A04,C001,A,15,3,TGAIC25-005-e01,TGAIC25,"Respect institutional rules, laws, and academic integrity even when using AI would be more convenient."
+C001-K01,C001,K,15,3,UNESCO-S-006-e01,UNESCO-S,"Explain core ethical principles for AI use, such as fairness, transparency, accountability, and avoiding harm."
+C001-K03,C001,K,15,3,TGAIC25-005-e01,TGAIC25,"Describe legal, regulatory, and academic integrity requirements related to AI, including copyright and proper attribution."
+C001-K04,C001,K,16,3,TAICS24-004-e03,TAICS24,"Explain how AI use can impact human rights, equity, inclusion, and well-being across different groups."
+C001-S01,C001,S,18,3,UNESCO-S-006-e02,UNESCO-S,"Protect personal and sensitive data by filtering inputs, obtaining informed consent, and applying security measures when using AI."
+C001-S02,C001,S,16,3,UNESCO-S-006-e01,UNESCO-S,"Apply copyright rules, academic integrity standards, and transparent disclosure when using or sharing AI-generated content."
+C001-S05,C001,S,17,3,UNESCO-T-007-e07,UNESCO-T,"Advise or guide others on using AI safely, ethically, and in compliance with relevant rules and standards."
+C002a-K03,C002a,K,19,3,AILIT26-003-e04,AILIT26,"Describe ethical and societal risks of unverified AI use, including algorithmic bias, privacy breaches, and loss of human agency."
+C002a-S02,C002a,S,14,3,EDUCAUSE24-004 (item name),EDUCAUSE24,Evaluate the reliability and suitability of AI tools for educational tasks using defined criteria.
+C002b-A01,C002b,A,14,3,UNESCO-S-005-e02,UNESCO-S,Uphold human agency by refusing to cede high-stakes decisions about people to AI.
+C002b-A02,C002b,A,11,3,AILIT26-007-e07,AILIT26,Take responsibility for the intended and unintended consequences of using AI.
+C002b-A04,C002b,A,14,3,UNESCO-S-005-e02,UNESCO-S,"Be careful to prevent harm to people, society, and the environment when using AI."
+C003a-A01,C003a,A,12,3,GAILPT26-001-e05,GAILPT26,Be open to exploring new AI tools and improving personal AI skills.
+C003a-K01,C003a,K,13,3,EDUCAUSE24-002 (item name),EDUCAUSE24,Describe the basic functions and potential of AI tools for supporting educational work.
+C003a-K03,C003a,K,17,3,AILIT26-010-e01,AILIT26,Explain how AI systems can generate different outputs from the same input based on design and parameters.
+C003a-S01,C003a,S,12,3,GAILPT26-001-e05,GAILPT26,Select AI tools that fit specific tasks and contexts in educational work.
+C003a-S05,C003a,S,12,3,UZHETH25-003-e07,UZHETH25,Integrate AI tools into work planning and content creation to improve efficiency.
+C003b-A02,C003b,A,14,3,YOON26-015-e01,YOON26,Be willing to examine one's own AI practices critically to find areas for improvement.
+C003b-K01,C003b,K,13,3,YOON26-015-e01,YOON26,Identify common problems and areas for improvement when using AI in educational settings.
+C004a-A01,C004a,A,15,3,AILIT26-008-e02,AILIT26,Be eager to experiment with different AI tools to explore new ideas and creative possibilities.
+C004a-A04,C004a,A,16,3,AILIT26-008-e04,AILIT26,"Be open to diverse perspectives and view working with AI as an ongoing, iterative learning process."
+C004a-K03,C004a,K,18,3,AILIT26-008-e01,AILIT26,"Describe tasks AI can perform, such as content creation, versus human qualities it lacks, such as critical thinking."
+C004a-S01,C004a,S,15,3,GAICSTR25-001-e04,GAICSTR25,Select an appropriate generative AI tool and model for a specific educational task or problem.
+C004a-S02,C004a,S,11,3,TAICS24-001-e04,TAICS24,Configure basic settings of AI tools to match the intended use.
+C004a-S03,C004a,S,18,3,TAICS24-001-e04,TAICS24,"Use AI tools to generate content, media, or prototypes in various formats such as text, images, and audio."
+C004b-A03,C004b,A,13,3,UNESCO-S-011-e03,UNESCO-S,"Value inclusivity, transparency, and cultural appropriateness when adapting AI tools for diverse users."
+C004b-K02,C004b,K,17,3,AILIT26-018-e10,AILIT26,"Describe the components and development steps of an AI system across data, algorithm, model, and interface layers."
+C005-A03,C005,A,18,3,AILIT26-002-e03,AILIT26,Be open to exploring how AI works and its potential in education while remaining accountable for informed choices.
+C005-K01,C005,K,15,3,UZHETH25-001-e07,UZHETH25,"Explain basic AI concepts, terminology, and types, including how AI differs from traditional digital technologies."
+C005-K04,C005,K,14,3,PINGMUANG26-002-e11,PINGMUANG26,"Identify key AI technology areas and their capabilities, limitations, and roles in educational contexts."
+C005-S02,C005,S,16,3,UZHETH25-001-e07,UZHETH25,Distinguish AI-generated content and AI-driven features from human-created content and traditional digital tools.
+C005-S03,C005,S,13,3,UNESCO-S-003-e01,UNESCO-S,"Evaluate the suitability, capabilities, and limitations of AI tools for specific educational tasks."
+C007a-A03,C007a,A,17,3,DEMATTHEWS26-014-e01,DEMATTHEWS26,"Value regular evaluation of AI tools for bias, accuracy, and data privacy rather than accepting outputs uncritically."
+C008a-A03,C008a,A,16,3,UZHETH25-004-e07,UZHETH25,Be open to integrating AI into assessment while balancing its benefits and limitations for continuous improvement.
+C008a-A04,C008a,A,15,3,YOON26-009-e01,YOON26,"Uphold human-centred values, inclusion, and ethical principles when integrating AI into teaching and learning."
+C008a-K02,C008a,K,16,3,UNESCO-T-009-e06,UNESCO-T,"Describe how AI tools promote student interaction, active learning, and higher-order thinking in the classroom."
+C008a-S01,C008a,S,15,3,UZHETH25-005-e09,UZHETH25,"Design course content, learning resources, and teaching strategies using AI tools aligned with learning objectives."
+C008a-S03,C008a,S,17,3,UZHETH25-005-e01,UZHETH25,"Use AI tools to personalise learning pathways, tasks, and mentoring based on individual learner characteristics and needs."
+C008a-S04,C008a,S,17,3,UNESCO-T-009-e01,UNESCO-T,"Design and conduct AI-supported assessments, including student self-assessment, and adapt strategies based on learning data."
+C008b-A02,C008b,A,13,3,DEMATTHEWS26-016-e01,DEMATTHEWS26,Be committed to supporting student-centered learning through effective use of AI tools.
+C009-K01,C009,K,17,3,AILIT26-019-e01,AILIT26,"Explain how AI systems can amplify bias and affect different groups unequally, especially marginalized or disadvantaged populations."
+C009-S01,C009,S,15,3,DEMATTHEWS26-028-e01,DEMATTHEWS26,"Audit and monitor AI tools used in educational contexts for accuracy, fairness, and potential bias."
+C010b-A02,C010b,A,11,3,PINGMUANG26-001-e01,PINGMUANG26,Value transparency and accountability when using AI in learning and work.
+C010b-K01,C010b,K,14,3,PINGMUANG26-001-e04,PINGMUANG26,"Identify the limitations of AI in areas such as bias, privacy, transparency, and creativity."
+C013a-A01,C013a,A,12,3,INSAARD26-013 (item name),INSAARD26,Be committed to lifelong professional learning to keep pace with AI developments.
+C013a-A03,C013a,A,11,3,UNESCO-T-005-e04,UNESCO-T,Value collaborative learning with colleagues when exploring AI for professional growth.
+C013a-A04,C013a,A,12,3,UNESCO-T-005-e04,UNESCO-T,Be careful to uphold human agency when using AI for professional development.
+C013a-K01,C013a,K,12,3,UNESCO-T-005-e07,UNESCO-T,Explain how AI tools can support self-assessment and continuous professional learning.
+C013a-S04,C013a,S,9,3,UNESCO-T-015-e02,UNESCO-T,Apply AI tools to solve problems in professional practice.
+C016-K02,C016,K,15,3,UNESCO-CS22-010-e14,UNESCO-CS22,Describe how AI systems process data and why they may produce incorrect or unreliable results.
+C018-A02,C018,A,14,3,DEMATTHEWS26-019 (item name),DEMATTHEWS26,Value experimentation and reflection as essential ways to harness AI for better learning outcomes.
+C018-S02,C018,S,13,3,DEMATTHEWS26-019-e01,DEMATTHEWS26,"Create collaborative learning environments where staff experiment with, evaluate, and reflect on AI."
+C020-A02,C020,A,15,3,YOON26-002-e03,YOON26,Be careful to consider both positive and negative societal impacts when using or discussing AI.
+C020-K01,C020,K,15,3,YOON26-002-e03,YOON26,"Explain how AI affects society, culture, and work systems in both positive and negative ways."
+C020-K02,C020,K,16,3,TPQIAI-009 (item name),TPQIAI,"Identify societal impacts of AI across areas such as education, health, equality, privacy, and data security."
+C021-A01,C021,A,13,3,AILIT26-001-e03,AILIT26,Be eager to explore how AI evolves and affects personal and professional life.
+C022-A01,C022,A,15,3,AILIT26-006-e06,AILIT26,"Be careful to consider how AI tools may produce unintended, unfair outcomes for different groups."
+C022-A02,C022,A,15,3,AILIT26-006-e06,AILIT26,"Take responsibility for preventing harm from biased AI use, including choosing not to use AI."
+C022-A03,C022,A,12,3,AILIT26-006-e06,AILIT26,Value transparency and human agency when deciding whether to use AI systems.
+C022-K02,C022,K,13,3,AILIT26-006-e06,AILIT26,Describe how biased AI outputs create unfair outcomes for different groups in society.
+C022-K03,C022,K,13,3,AILIT26-006-e02,AILIT26,Identify ways to reduce bias in AI systems by making datasets more diverse.
+C022-S02,C022,S,15,3,AILIT26-006-e10,AILIT26,Analyse how AI systems deployed by institutions shape opportunities or public perceptions for specific groups.
+C022-S03,C022,S,14,3,AILIT26-006-e02,AILIT26,Propose practical ways to make datasets more diverse to mitigate bias in AI systems.
+C023-A01,C023,A,19,3,AILIT26-012-e04,AILIT26,"Be careful to weigh intended and unintended harms before choosing to use AI, including choosing not to use it."
+C023-K03,C023,K,15,3,AILIT26-014-e10,AILIT26,Identify how a multi-step problem can be divided between human strengths and AI capabilities.
+C023-S02,C023,S,18,3,AILIT26-014-e09,AILIT26,Decompose a problem into steps and assign each step to people or AI based on their respective strengths.
+C023-S03,C023,S,15,3,AILIT26-012-e04,AILIT26,"Define the boundaries, goals, and resource requirements of a problem before deciding to use AI."
+C024-S02,C024,S,13,3,DEMATTHEWS26-010-e01,DEMATTHEWS26,"Engage stakeholders continuously in co-designing, evaluating, and refining AI usage and policies."
+C024-S04,C024,S,15,3,GHAMRAWI25-020-e02,GHAMRAWI25,Establish feedback mechanisms to gather stakeholder input and keep AI initiatives responsive to community needs.
+C026-S03,C026,S,10,3,DEMATTHEWS26-021-e01,DEMATTHEWS26,Collaborate with external partners to deliver AI professional development activities.
+C030-A02,C030,A,14,3,SAIL26-007 (item name),SAIL26,Be open to understanding different types of AI and their realistic capabilities and limits.
+C030-K02,C030,K,12,3,SAIL26-007 (item name),SAIL26,"Describe the main types of AI, including narrow, general, and super AI."
+C030-K03,C030,K,12,3,SAIL26-007 (item name),SAIL26,"Identify the strengths, limitations, and suitable uses of different types of AI."
+C031-A01,C031,A,14,3,SAIL26-019 (item name),SAIL26,Be careful to check data quality and bias before using data in AI systems.
+C031-S02,C031,S,7,3,SAIL26-019 (item name),SAIL26,Prepare datasets for use in AI applications.
+C032-S02,C032,S,12,3,UZHETH25-002-e08,UZHETH25,Evaluate the relevance and outputs of AI applications against specific work needs.
+C034-S01,C034,S,13,3,TPQIAI-018 (item name),TPQIAI,Assess risks associated with using AI in line with an AI governance framework.
+C035-S01,C035,S,18,3,UNESCO-CS22-007-e03,UNESCO-CS22,"Analyse problems using diagnostic techniques to identify their root causes, including technical issues with AI and digital tools."
+C035-S03,C035,S,17,3,YOON26-010-e02,YOON26,Solve technical problems with AI and digital tools independently or in collaboration with IT experts and colleagues.
+C036-A01,C036,A,15,3,YOON26-013-e03,YOON26,Value evidence-based reflection using AI analysis results to continuously improve teaching and learning practices.
+C036-A02,C036,A,17,3,ZOU25-008-e06,ZOU25,Be willing to adopt AI-assisted feedback practices that support personalised learner progress and self-directed learning.
+C039-K01,C039,K,13,3,AILIT26-005-e04,AILIT26,"Explain that AI systems require significant energy, water, and mineral resources to operate."
+C045-A03,C045,A,15,3,UNESCO-S-012-e02,UNESCO-S,Take responsibility for preventing harm by committing to shut down or mitigate unsafe AI systems.
+C045-K01,C045,K,16,3,AILIT26-017-e02,AILIT26,"Explain how AI systems operate differently based on their purpose, training data, and human design choices."
+C045-S01,C045,S,14,3,AILIT26-017-e09,AILIT26,"Assess an AI system's strengths, limitations, and potential impacts against its purpose and constraints."
+C049-A01,C049,A,12,3,DEMATTHEWS26-023 (item name),DEMATTHEWS26,Take responsibility for final administrative decisions even when using AI-generated analyses.
+C049-A02,C049,A,13,3,IJEM26-003-e08,IJEM26,Be critical when engaging with AI systems rather than accepting algorithmic outputs uncritically.
+C049-K01,C049,K,15,3,IJEM26-003-e07,IJEM26,Explain the complementary roles of AI analytical capacity and human ethical reasoning in educational leadership.
+C051-S02,C051,S,12,3,DEMATTHEWS26-004-e01,DEMATTHEWS26,Make the decision-making models of AI tools clear to those affected.
+C056-A02,C056,A,12,3,GHAMRAWI25-021-e03,GHAMRAWI25,Be open to shared decision-making with stakeholders when setting AI direction.
+C056-K03,C056,K,15,3,GHAMRAWI25-021-e03,GHAMRAWI25,Describe the role of open communication and partnerships in building collective ownership of AI initiatives.
+C057-A01,C057,A,13,3,GHAMRAWI25-008-e01,GHAMRAWI25,Prioritize core educational values when selecting and integrating AI technologies into the school.
+C057-K01,C057,K,17,3,GHAMRAWI25-008-e01,GHAMRAWI25,Explain how aligning AI integration with core educational values helps build trust and reduce resistance among stakeholders.
+C067-A01,C067,A,15,3,DEMATTHEWS26-027-e01,DEMATTHEWS26,Be open to adopting AI tools to streamline routine administrative tasks and improve operational efficiency.
+C085-A01,C085,A,11,3,GHAMRAWI25-002-e02,GHAMRAWI25,Be willing to embrace uncertainty when planning and adapting AI initiatives.
+C085-K01,C085,K,12,3,UNESCO-CS22-009-e03,UNESCO-CS22,Distinguish between traditional waterfall planning and agile planning when designing AI initiatives.
+C085-K02,C085,K,14,3,UNESCO-CS22-009-e01,UNESCO-CS22,Explain why flexibility and adaptability are important when integrating AI into existing educational frameworks.
+C095-K02,C095,K,13,3,MAILSPT26-003-e05,MAILSPT26,Describe ways AI tools can support motivation and confidence during challenging learning tasks.
+C109-A01,C109,A,10,3,TGAIC25-003-e01,TGAIC25,Value the importance of preparing students for AI-driven environments.
+C109-K01,C109,K,12,3,TGAIC25-003-e01,TGAIC25,Identify the digital literacy skills students need to navigate AI-driven environments.
+C001-S04,C001,S,16,2,IJEM26-002-e05,IJEM26,"Participate in drafting or updating personal, classroom, or organizational guidelines for ethical and compliant AI use."
+C002a-A01,C002a,A,14,2,AILIT26-003 (item name),AILIT26,Maintain a questioning stance toward AI outputs rather than accepting them at face value.
+C002a-A03,C002a,A,17,2,AILIT26-003 (item name),AILIT26,Be persistent and flexible in reviewing and refining AI outputs when initial results are biased or incomplete.
+C002a-K01,C002a,K,18,2,AILIT26-003-e05,AILIT26,"Explain why AI outputs can be inaccurate, biased, or fabricated, including hallucinations, context insensitivity, and training data limitations."
+C002a-K02,C002a,K,16,2,AILIT26-003-e06,AILIT26,"Identify criteria and methods for verifying AI outputs against trusted sources, consistency, explainability, and task requirements."
+C002b-A03,C002b,A,11,2,AILIT26-007-e07,AILIT26,Question assumptions and overhyped claims about AI capabilities with critical reasoning.
+C002b-S03,C002b,S,12,2,UNESCO-S-005-e01,UNESCO-S,Review whether AI tools comply with ethical regulations and preserve human accountability.
+C003a-A03,C003a,A,12,2,AILIT26-010-e09,AILIT26,Reflect critically on how AI use affects work quality and personal ideas.
+C003a-K02,C003a,K,13,2,TEDU-AIL26-002-e03,TEDU-AIL26,"Identify effective prompting techniques, such as providing context, assigning roles, or using examples."
+C003a-S03,C003a,S,11,2,AILIT26-010-e08,AILIT26,Refine AI-generated outputs through iterative prompting to meet work goals.
+C004a-A03,C004a,A,18,2,AILIT26-008-e04,AILIT26,Value one's role as an active creator who uses AI as a tool rather than a passive consumer.
+C004a-K02,C004a,K,17,2,AILIT26-008-e07,AILIT26,"Identify common generative AI platforms for text, image, audio, and video along with their capabilities and limitations."
+C004b-A02,C004b,A,16,2,SAIL26-016 (item name),SAIL26,"Take responsibility for preventing harm, bias, and negative environmental impacts when designing or modifying AI tools."
+C005-K03,C005,K,17,2,YOON26-001-e02,YOON26,Explain how Generative AI uses probabilities and data patterns to produce outputs without human understanding or intent.
+C005-S04,C005,S,14,2,UNESCO-CS22-015-e05,UNESCO-CS22,Select and operate appropriate AI tools based on their working characteristics and capability levels.
+C007a-A01,C007a,A,18,2,AILIT26-013-e05,AILIT26,Be open to exploring and experimenting with different AI capabilities to discover suitable solutions for evolving work needs.
+C008a-K01,C008a,K,19,2,PINGMUANG26-003-e01,PINGMUANG26,"Explain how AI tools can be integrated into course design, teaching strategies, and learning activities to achieve learning outcomes."
+C008b-A01,C008b,A,11,2,DEMATTHEWS26-016-e01,DEMATTHEWS26,Value ethical and responsible adoption of generative AI across the institution.
+C008b-K01,C008b,K,12,2,DEMATTHEWS26-016-e01,DEMATTHEWS26,"Explain the benefits of generative AI for teaching, learning, and students' futures."
+C008b-K02,C008b,K,12,2,DEMATTHEWS26-016-e01,DEMATTHEWS26,Explain responsible and beneficial uses of generative AI across an educational institution.
+C008b-S02,C008b,S,11,2,DEMATTHEWS26-016-e01,DEMATTHEWS26,Promote responsible and beneficial uses of generative AI across the institution.
+C008b-S03,C008b,S,13,2,DEMATTHEWS26-016-e01,DEMATTHEWS26,Advocate for generative AI adoption by highlighting its benefits for teaching and learning.
+C009-A03,C009,A,19,2,AILIT26-019-e09,AILIT26,Be willing to act as a responsible citizen who promotes AI use for the common good and sustainable development.
+C013a-A02,C013a,A,12,2,UNESCO-T-010-e05,UNESCO-T,Be open to adapting professional roles in response to AI-driven changes.
+C013a-K04,C013a,K,12,2,UNESCO-T-015-e02,UNESCO-T,Explain how AI facilitates knowledge sharing and collaboration within professional learning communities.
+C013a-S03,C013a,S,11,2,TGAIC25-004-e01,TGAIC25,Share AI-supported practices and resources with colleagues in professional communities.
+C016-A02,C016,A,13,2,UNESCO-CS22-010-e08,UNESCO-CS22,"Commit to using data and AI responsibly to make ethical, harm-free decisions."
+C016-K03,C016,K,11,2,IJEM26-001-e02,IJEM26,Explain how data-driven evidence informs decision-making in educational contexts.
+C016-S01,C016,S,13,2,UNESCO-CS22-011-e01,UNESCO-CS22,"Evaluate the quality, relevance, and context of datasets before using them for analysis."
+C016-S02,C016,S,12,2,IJEM26-001-e04,IJEM26,Analyse data using digital and AI tools to draw evidence-based conclusions.
+C016-S03,C016,S,11,2,UNESCO-CS22-010-e08,UNESCO-CS22,Interpret data and AI-generated outputs critically to support informed decisions.
+C018-A01,C018,A,12,2,DEMATTHEWS26-011-e01,DEMATTHEWS26,Be open to continuous improvement and innovation when integrating AI into education.
+C019-A02,C019,A,11,2,GAICSTR25-006 (item name),GAICSTR25,Commit to independently learning new AI concepts and tools for research.
+C019-K01,C019,K,12,2,SAIL26-013 (item name),SAIL26,Explain how AI tools support literature review and insight generation in research.
+C019-K02,C019,K,13,2,GAICSTR25-006-e01,GAICSTR25,Describe how generative AI assists in formulating research topics and selecting research methods.
+C019-S01,C019,S,11,2,GAICSTR25-006-e03,GAICSTR25,Use AI tools to conduct literature reviews and generate research insights.
+C019-S02,C019,S,14,2,GAICSTR25-006-e02,GAICSTR25,Use generative AI to plan research and refine research designs based on its feedback.
+C019-S03,C019,S,11,2,GAICSTR25-006-e03,GAICSTR25,Apply generative AI tools to analyse research data and interpret results.
+C020-A01,C020,A,13,2,SAIL26-029 (item name),SAIL26,Value inclusive AI that respects cultural diversity and avoids discrimination against minority groups.
+C020-K03,C020,K,14,2,SAIL26-029 (item name),SAIL26,Describe how AI relates to cultural values and affects cultural diversity and minority cultures.
+C020-S01,C020,S,14,2,TPQIAI-009 (item name),TPQIAI,"Weigh the benefits and challenges of AI for society, work, creativity, and civic participation."
+C020-S03,C020,S,13,2,YOON26-002-e01,YOON26,Evaluate ways to reduce societal risks and cultural biases associated with AI use.
+C021-A02,C021,A,13,2,AILIT26-001-e04,AILIT26,Take responsibility for personal AI use by considering its intended and unintended effects.
+C021-K02,C021,K,12,2,AILIT26-001-e04,AILIT26,Describe how people use AI in everyday life and across different sectors.
+C021-S03,C021,S,11,2,AILIT26-001-e01,AILIT26,"Evaluate the opportunities, risks, and broader societal impacts of AI use."
+C022-K01,C022,K,13,2,AILIT26-006-e01,AILIT26,Explain how societal biases enter AI systems through training data and algorithm design.
+C023-K01,C023,K,14,2,AILIT26-012-e01,AILIT26,"Distinguish tasks suited for AI from those requiring human judgement, emotion, or ethical reasoning."
+C024-A01,C024,A,15,2,GHAMRAWI25-020-e01,GHAMRAWI25,Value early and proactive stakeholder engagement to build trust and align efforts around AI goals.
+C024-A02,C024,A,14,2,GHAMRAWI25-020-e01,GHAMRAWI25,Be open to diverse stakeholder perspectives and feedback when making decisions about AI adoption.
+C026-K01,C026,K,11,2,DEMATTHEWS26-021-e01,DEMATTHEWS26,Identify types of external partners that can support AI professional development.
+C026-S02,C026,S,10,2,DEMATTHEWS26-021-e01,DEMATTHEWS26,Develop partnerships with external organizations to support school AI initiatives.
+C028-K01,C028,K,9,2,GAICSTR25-009-e01,GAICSTR25,Identify appropriate sources for updating knowledge about generative AI.
+C028-S01,C028,S,12,2,GAICSTR25-009-e01,GAICSTR25,"Update knowledge about generative AI regularly through workshops, seminars, or relevant articles."
+C031-A02,C031,A,13,2,SAIL26-019 (item name),SAIL26,Value the role of well-prepared data in making AI applications work effectively.
+C031-K02,C031,K,9,2,SAIL26-019 (item name),SAIL26,Describe how AI applications depend on datasets to operate.
+C031-K03,C031,K,11,2,SAIL26-019 (item name),SAIL26,Identify factors that affect data quality and bias in AI systems.
+C031-S03,C031,S,9,2,SAIL26-019 (item name),SAIL26,Manage data to support the operation of AI applications.
+C032-S01,C032,S,13,2,UZHETH25-002-e05,UZHETH25,"Apply context-appropriate AI tools to achieve goals in learning, teaching, or work."
+C035-S02,C035,S,12,2,UNESCO-CS22-007-e01,UNESCO-CS22,Determine whether AI or digital technologies are appropriate solutions for specific problems.
+C036-K02,C036,K,20,2,YOON26-013-e01,YOON26,Describe how learning data from AI dashboards and analysis tools can be used to evaluate student achievement and learning status.
+C036-S01,C036,S,16,2,YOON26-013-e01,YOON26,Analyse student learning data and performance trends using AI learning analytics tools to evaluate learning status.
+C039-A01,C039,A,15,2,AILIT26-005-e03,AILIT26,Take responsibility for personal AI use choices by considering their intended and unintended environmental effects.
+C039-A02,C039,A,18,2,AILIT26-005-e03,AILIT26,"Commit to preventing environmental harm by making informed, transparent decisions, including choosing not to use AI when appropriate."
+C039-K02,C039,K,18,2,AILIT26-005-e01,AILIT26,"Describe how AI infrastructure, such as hardware production and data centres, contributes to carbon emissions and environmental impact."
+C039-S02,C039,S,14,2,AILIT26-005-e01,AILIT26,Reflect on the broader environmental impacts of AI when making decisions about its use.
+C045-K03,C045,K,14,2,AILIT26-017-e05,AILIT26,"Describe criteria and methods for evaluating an AI system's performance, robustness, and ethical appropriateness."
+C047-A01,C047,A,14,2,TPQIAI-023 (item name),TPQIAI,"Value comprehensive evaluation of benefits, challenges, and cost-effectiveness before deciding to adopt AI."
+C049-K02,C049,K,16,2,IJEM26-003-e01,IJEM26,"Identify leadership dimensions, such as empathy, contextual awareness, and ethical judgment, that AI systems cannot replicate."
+C049-S01,C049,S,10,2,IJEM26-003-e01,IJEM26,Interpret algorithmic outputs from AI systems to inform institutional decisions.
+C049-S02,C049,S,13,2,DEMATTHEWS26-023-e01,DEMATTHEWS26,Combine AI-generated insights with contextual and qualitative information when making administrative decisions.
+C056-A01,C056,A,12,2,GHAMRAWI25-001-e01,GHAMRAWI25,Value visionary thinking that treats AI as a driver of educational innovation.
+C057-A02,C057,A,16,2,GHAMRAWI25-008-e03,GHAMRAWI25,Commit to fostering transparency and shared consensus among school stakeholders when aligning AI with educational priorities.
+C067-S03,C067,S,13,2,DEMATTHEWS26-027-e01,DEMATTHEWS26,Integrate generative AI tools into daily administrative processes to improve productivity and efficiency.
+C085-A02,C085,A,14,2,UNESCO-CS22-009-e07,UNESCO-CS22,Be open to questioning existing rules and processes to respond quickly to unexpected situations.
+C085-S01,C085,S,11,2,GHAMRAWI25-002-e03,GHAMRAWI25,Adjust AI implementation strategies rapidly when technological or organizational circumstances change.
+C086-A02,C086,A,12,2,UNESCO-CS22-017-e14,UNESCO-CS22,"Value gradual, evidence-based scaling of AI over immediate full-scale deployment."
+C086-K01,C086,K,14,2,GHAMRAWI25-004-e01,GHAMRAWI25,Explain how small-scale pilot projects help manage risks before scaling up AI use.
+C086-S01,C086,S,15,2,GHAMRAWI25-009-e01,GHAMRAWI25,Design small-scale pilot projects or prototypes to test AI applications in real educational settings.
+C086-S02,C086,S,14,2,UNESCO-CS22-017-e12,UNESCO-CS22,Evaluate pilot results using experimental methods to decide which AI approaches to scale up.
+C086-S04,C086,S,11,2,UNESCO-CS22-017-e13,UNESCO-CS22,Monitor AI system performance regularly after adoption to identify needed improvements.
+C095-A01,C095,A,17,2,MAILSPT26-002-e01,MAILSPT26,Be willing to reflect honestly on one's own learning gaps when using AI tools for self-assessment.
+C095-K01,C095,K,16,2,MAILSPT26-002-e01,MAILSPT26,Explain how AI tools can be used to check one's own understanding and identify learning gaps.
+C095-K03,C095,K,16,2,MAILSPT26-002-e01,MAILSPT26,"Identify how AI tools can assist in organizing study tasks, prioritizing steps, and scheduling learning time."
+C010b-A01,C010b,A,13,1,EDUCAUSE24-005 (item name),EDUCAUSE24,Be careful to question and check AI outputs rather than accepting them uncritically.
+C010b-K03,C010b,K,10,1,EDUCAUSE24-005 (item name),EDUCAUSE24,"Explain why transparency, explainability, and accountability matter in AI use."
+C010b-S01,C010b,S,11,1,EDUCAUSE24-005 (item name),EDUCAUSE24,Verify AI-generated results for accuracy before using or sharing them.
+C010b-S02,C010b,S,14,1,EDUCAUSE24-005 (item name),EDUCAUSE24,"Evaluate how AI affects own learning and work outcomes, considering both benefits and limitations."
+C016-A01,C016,A,15,1,IJEM26-001-e03,IJEM26,"Maintain a critical stance toward AI outputs, relying on human judgment to address their limitations."
+C018-S03,C018,S,14,1,DEMATTHEWS26-019-e01,DEMATTHEWS26,Support staff and learners in using generative AI responsibly and effectively to improve learning.
+C019-A01,C019,A,13,1,EDUCAUSE24-008 (item name),EDUCAUSE24,Be open to using AI feedback to improve research designs and analysis processes.
+C019-K03,C019,K,13,1,EDUCAUSE24-008 (item name),EDUCAUSE24,Identify ways to apply AI tools in analysing qualitative and quantitative research data.
+C019-S04,C019,S,7,1,EDUCAUSE24-008 (item name),EDUCAUSE24,Discuss AI-related research findings with others.
+C020-S02,C020,S,14,1,SAIL26-020 (item name),SAIL26,Analyse how AI design can reinforce or reduce inequities affecting disadvantaged and minority groups.
+C021-K03,C021,K,10,1,AILIT26-001-e01,AILIT26,"Identify opportunities, risks, and unequal access associated with adopting AI."
+C026-A01,C026,A,13,1,DEMATTHEWS26-021-e01,DEMATTHEWS26,Value external partnerships as a resource for strengthening AI capacity in the school.
+C026-A02,C026,A,10,1,DEMATTHEWS26-021-e01,DEMATTHEWS26,Be open to collaborating with external organizations on AI initiatives.
+C026-K02,C026,K,12,1,DEMATTHEWS26-021-e01,DEMATTHEWS26,Explain how external partnerships support the implementation of AI initiatives in schools.
+C028-A02,C028,A,10,1,GAICSTR25-009-e01,GAICSTR25,Value regular professional development and knowledge sharing on generative AI.
+C028-K02,C028,K,9,1,GAICSTR25-009-e02,GAICSTR25,Describe emerging trends and good practices in generative AI.
+C030-A01,C030,A,16,1,SAIL26-007 (item name),SAIL26,Be careful to verify whether a system is AI or non-AI before relying on it.
+C030-K01,C030,K,10,1,SAIL26-007 (item name),SAIL26,Explain the difference between AI systems and non-AI systems.
+C030-S01,C030,S,13,1,SAIL26-007 (item name),SAIL26,Distinguish AI systems from non-AI systems in educational tools or everyday applications.
+C030-S02,C030,S,13,1,SAIL26-007 (item name),SAIL26,"Classify AI systems into narrow, general, or super AI based on their capabilities."
+C030-S03,C030,S,13,1,SAIL26-007 (item name),SAIL26,Compare the strengths and limitations of different AI types to select suitable uses.
+C031-K01,C031,K,10,1,SAIL26-008 (item name),SAIL26,Explain how AI systems learn patterns from data to function.
+C033-A01,C033,A,9,1,SAIL26-024 (item name),SAIL26,Value governance and oversight in guiding responsible AI use.
+C033-A02,C033,A,12,1,SAIL26-024 (item name),SAIL26,"Commit to following organisational AI policies on acceptable use, safety, and accountability."
+C033-K01,C033,K,7,1,SAIL26-024 (item name),SAIL26,Explain why AI requires governance and oversight.
+C033-K02,C033,K,6,1,SAIL26-024 (item name),SAIL26,Describe existing AI policies and regulations.
+C033-K03,C033,K,11,1,SAIL26-024 (item name),SAIL26,"Identify organisational AI policies covering acceptable use, security, safety, and accountability."
+C033-S01,C033,S,12,1,SAIL26-024 (item name),SAIL26,Discuss the effect of AI on governance using a principles-based approach.
+C033-S02,C033,S,13,1,SAIL26-024 (item name),SAIL26,"Apply organisational AI policies on acceptable use, safety, and accountability in daily work."
+C034-A01,C034,A,12,1,SAIL26-027 (item name),SAIL26,Take responsibility for reducing AI risks in accordance with relevant governance frameworks.
+C034-A02,C034,A,11,1,SAIL26-027 (item name),SAIL26,"Value data privacy, academic integrity, and fair access when using AI."
+C034-K01,C034,K,15,1,SAIL26-027 (item name),SAIL26,"Describe key challenges raised by generative AI, including academic integrity, data privacy, and fair access."
+C034-K02,C034,K,13,1,SAIL26-027 (item name),SAIL26,"Explain strategies for ensuring safe, secure, reliable AI use with ethical data handling."
+C034-S02,C034,S,9,1,SAIL26-027 (item name),SAIL26,Apply privacy protections to reduce risks when using AI.
+C034-S03,C034,S,13,1,SAIL26-027 (item name),SAIL26,Implement measures to address AI-related challenges in academic integrity and fair access.
+C035-A02,C035,A,16,1,UNESCO-CS22-007-e01,UNESCO-CS22,Be careful to consider user needs and potential risks when deciding on AI or digital solutions.
+C047-A02,C047,A,15,1,AILLF26-002-e01,AILLF26,Be mindful of long-term governance and organisational impact when making decisions about AI adoption.
+C047-K02,C047,K,14,1,AILLF26-002-e01,AILLF26,Identify the benefits and challenges of generative AI for institutional operations and student services.
+C047-S01,C047,S,12,1,AILLF26-002-e01,AILLF26,Analyse the impact of generative AI on institutional operations and student services.
+C051-A01,C051,A,8,1,DEMATTHEWS26-004-e01,DEMATTHEWS26,Value transparency when communicating decisions made with AI.
+C051-A02,C051,A,13,1,DEMATTHEWS26-004-e01,DEMATTHEWS26,Be committed to ensuring that affected people understand how AI tools reach decisions.
+C051-K01,C051,K,13,1,DEMATTHEWS26-004-e01,DEMATTHEWS26,Explain how AI tools reach decisions in ways that affected people can understand.
+C051-K02,C051,K,10,1,DEMATTHEWS26-004-e01,DEMATTHEWS26,Identify what information stakeholders need to understand AI-informed decisions.
+C051-S01,C051,S,7,1,DEMATTHEWS26-004-e01,DEMATTHEWS26,Communicate AI-informed decisions transparently to stakeholders.
+C095-A02,C095,A,13,1,MAILSPT26-002-e01,MAILSPT26,Take responsibility for sustaining one's own motivation and study discipline with AI support.
+C109-A02,C109,A,11,1,TGAIC25-003-e01,TGAIC25,Be committed to fostering positive attitudes toward Generative AI among students.
+C109-K02,C109,K,10,1,TGAIC25-003-e01,TGAIC25,Describe how Generative AI supports student learning and future work.

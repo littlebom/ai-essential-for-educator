@@ -1,0 +1,34 @@
+SKILL C010b
+name (Thai): การรู้ข้อจำกัดและประเมินผลของการใช้ AI
+definition (Thai): ระบุข้อจำกัดของ AI และสถานการณ์ที่ AI อาจผิดพลาด เข้าใจความสำคัญของความโปร่งใสและการอธิบายได้ และประเมินผลของ AI ต่อการเรียนรู้และงานของตน
+placed under: the shared core (every occupation)
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (6)
+- id: EDUCAUSE24-005 | source: EDUCAUSE24 | audience: general or learner audience (used here as the shared core)
+  name: Assessment of AI Impact
+  paraphrase: Evaluates how AI affects own learning and research results, recognising both gains and the limits or biases of AI applications.
+- id: EDUCAUSE24-017 | source: EDUCAUSE24 | audience: university lecturers in education
+  name: Assessment of AI Impact
+  paraphrase: Evaluates how AI affects own teaching and research results, recognising both gains and the limits or biases of AI applications.
+- id: PINGMUANG26-001 | source: PINGMUANG26 | audience: education students and graduates (pre-service teachers) and educators, including school teachers
+  name: AI Recognition
+  paraphrase: Recognises what AI can offer, why it matters for teaching and learning, and what its limits are, and checks AI-produced results before using them.
+  statements quoted from the source:
+    [PINGMUANG26-001-e01] I believe that using AI in services or products enhances my study and works more efficiently.
+    [PINGMUANG26-001-e02] I think the current AI stimulates learners to adapt their methods of learning various subjects.
+    [PINGMUANG26-001-e03] I believe that AI technology will become a part of future teaching and learning management.
+    [PINGMUANG26-001-e04] I can provide reasons for the current use of AI in education.
+    [PINGMUANG26-001-e05] I can clarify the reasons and necessity for integrating AI as a tool in teaching and learning management.
+    [PINGMUANG26-001-e06] I can explain the benefits of AI that should be considered for their impact on teaching and learning management.
+    [PINGMUANG26-001-e07] I can state the limitations and conditions of the use of various forms of AI.
+    [PINGMUANG26-001-e08] I thoroughly check the results or information developed with AI before publishing or utilizing them.
+- id: SAIL26-011 | source: SAIL26 | audience: general or learner audience (used here as the shared core)
+  name: AI Transparency
+  paraphrase: Knows that AI output can be inaccurate and checks it, and explains why transparency, explainability and accountability matter and how to strengthen them.
+- id: TPQIAI-007 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify limitations of AI [original name: 70031 ระบุข้อจำกัดของปัญญาประดิษฐ์ (Limitations of AI)]
+  paraphrase: Names the limits of AI in areas such as transparency, bias, privacy, ethics, cybersecurity, computing resources and creativity.
+- id: TPQIAI-008 | source: TPQIAI | audience: general or learner audience (used here as the shared core)
+  name: Identify situations where AI may malfunction [original name: 70032 ระบุสถานการณ์ที่ปัญญาประดิษฐ์อาจทำงานผิดพลาด (Identify Situations AI Malfunction)]
+  paraphrase: Recognises situations in which AI can produce errors, for example in image or speech recognition, translation, prediction, generated information and decisions.

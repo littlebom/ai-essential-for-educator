@@ -1,0 +1,72 @@
+{
+ "cluster_id": "C004",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "9cf46706ba08d9fd3cde8ee0b0147beb473b69ac7aa600012efb69cebb8cf41f",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:18:04+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1758,
+    "candidatesTokenCount": 415,
+    "totalTokenCount": 3521,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1758
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 415
+     }
+    ],
+    "thoughtsTokenCount": 1348,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การเลือกใช้และสร้างสรรค์ด้วยเครื่องมือ AI\",\n  \"name_en\": \"Selecting and Creating with AI Tools\",\n  \"definition_th\": \"เลือก ตั้งค่า และใช้งานเครื่องมือ AI รวมถึงปรับแต่งหรือพัฒนาต่อยอดเพื่อสร้างสรรค์เนื้อหา แนวคิด สื่อการเรียนรู้ และโซลูชันที่เหมาะสมกับความต้องการ\",\n  \"definition_en\": \"Selects, configures, and uses AI tools to generate content, develop new ideas, and create or adapt AI-assisted solutions and learning resources.\",\n  \"coherent\": false,\n  \"split\": [\n    {\n      \"item_ids\": [\n        \"AILIT26-008\",\n        \"EDUCAUSE24-026\",\n        \"GAICSTR25-001\",\n        \"GHAMRAWI25-006\",\n        \"INSAARD26-009\",\n        \"TAICS24-001\",\n        \"TGAIC25-001\",\n        \"TPQIAI-017\",\n        \"ZOU25-009\"\n      ],\n      \"reason_th\": \"เน้นการเลือก ตั้งค่า และใช้งานเครื่องมือ AI ที่มีอยู่เพื่อสร้างเนื้อหา สื่อการเรียนรู้ หรือแนวคิดใหม่ๆ\"\n    },\n    {\n      \"item_ids\": [\n        \"SAIL26-016\",\n        \"UNESCO-S-011\",\n        \"UNESCO-T-013\"\n      ],\n      \"reason_th\": \"เน้นการปรับแต่ง ดัดแปลง หรือพัฒนาเครื่องมือและแอปพลิเคชัน AI โดยใช้ความรู้ด้านข้อมูล อัลกอริทึม และกระบวนการพัฒนาโมเดล\"\n    }\n  ],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การเลือกใช้และสร้างสรรค์ด้วยเครื่องมือ AI",
+    "name_en": "Selecting and Creating with AI Tools",
+    "definition_th": "เลือก ตั้งค่า และใช้งานเครื่องมือ AI รวมถึงปรับแต่งหรือพัฒนาต่อยอดเพื่อสร้างสรรค์เนื้อหา แนวคิด สื่อการเรียนรู้ และโซลูชันที่เหมาะสมกับความต้องการ",
+    "definition_en": "Selects, configures, and uses AI tools to generate content, develop new ideas, and create or adapt AI-assisted solutions and learning resources.",
+    "coherent": false,
+    "split": [
+     {
+      "item_ids": [
+       "AILIT26-008",
+       "EDUCAUSE24-026",
+       "GAICSTR25-001",
+       "GHAMRAWI25-006",
+       "INSAARD26-009",
+       "TAICS24-001",
+       "TGAIC25-001",
+       "TPQIAI-017",
+       "ZOU25-009"
+      ],
+      "reason_th": "เน้นการเลือก ตั้งค่า และใช้งานเครื่องมือ AI ที่มีอยู่เพื่อสร้างเนื้อหา สื่อการเรียนรู้ หรือแนวคิดใหม่ๆ"
+     },
+     {
+      "item_ids": [
+       "SAIL26-016",
+       "UNESCO-S-011",
+       "UNESCO-T-013"
+      ],
+      "reason_th": "เน้นการปรับแต่ง ดัดแปลง หรือพัฒนาเครื่องมือและแอปพลิเคชัน AI โดยใช้ความรู้ด้านข้อมูล อัลกอริทึม และกระบวนการพัฒนาโมเดล"
+     }
+    ],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

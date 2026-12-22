@@ -1,0 +1,16 @@
+SKILL C056
+name (Thai): การกำหนดวิสัยทัศน์ร่วมด้าน AI
+definition (Thai): มองเห็นว่า AI จะยกระดับการศึกษาได้อย่างไร และร่วมกับผู้เกี่ยวข้องกำหนดวิสัยทัศน์และทิศทางการนำ AI มาใช้ ที่สอดคล้องกับเป้าหมายของสถานศึกษาและชุมชน
+placed under: education administrators
+STATEMENTS ASKED: 2 to 4 of each kind (K, S and A)
+
+SOURCE ITEMS (3)
+- id: DEMATTHEWS26-008 | source: DEMATTHEWS26 | audience: education administrators and leaders
+  name: Co-develop a shared AI vision aligned with school, district, and community values
+  paraphrase: Develops with others a shared vision for AI integration that matches the school vision, district goals and community values.
+- id: GHAMRAWI25-001 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Visionary thinking
+  paraphrase: Envisions how generative AI can substantially improve educational practices and outcomes and sets a direction for its adoption.
+- id: GHAMRAWI25-021 | source: GHAMRAWI25 | audience: education administrators and leaders
+  name: Collaboration and communication
+  paraphrase: Facilitates open communication among educators, administrators, industry experts and researchers to build a shared vision for generative AI.

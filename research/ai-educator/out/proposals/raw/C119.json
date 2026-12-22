@@ -1,0 +1,49 @@
+{
+ "cluster_id": "C119",
+ "model": "gemini-4-hydrogen",
+ "prompt_version": "p5-v1",
+ "prompt_sha256": "6139b1b21aae153c3d8445f200422141bb7bb7a4ac22362a3c70241962f430d2",
+ "temperature": 0,
+ "max_output_tokens": 4096,
+ "attempts": [
+  {
+   "attempt": 1,
+   "time": "2026-12-16T10:26:41+0700",
+   "valid": true,
+   "thinking_level": "LOW",
+   "finish_reason": "STOP",
+   "usage": {
+    "promptTokenCount": 1016,
+    "candidatesTokenCount": 135,
+    "totalTokenCount": 1585,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1016
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 135
+     }
+    ],
+    "thoughtsTokenCount": 434,
+    "serviceTier": "standard"
+   },
+   "model_version": "gemini-4-hydrogen",
+   "text": "{\n  \"name_th\": \"การปฏิบัติตามกฎหมายและมาตรฐานสากลด้าน AI\",\n  \"name_en\": \"International AI Law and Standards Compliance\",\n  \"definition_th\": \"ปฏิบัติตามกฎหมายสากลและมาตรฐานสากลที่เกี่ยวข้องกับ AI เช่น กฎหมายคุ้มครองข้อมูลส่วนบุคคลและมาตรฐานด้าน AI ในการใช้งาน AI\",\n  \"definition_en\": \"Follows international laws and standards related to AI, such as data protection regulations and AI technical standards, when using AI.\",\n  \"coherent\": true,\n  \"split\": [],\n  \"merge\": [],\n  \"note_th\": \"\"\n}",
+   "parsed": {
+    "name_th": "การปฏิบัติตามกฎหมายและมาตรฐานสากลด้าน AI",
+    "name_en": "International AI Law and Standards Compliance",
+    "definition_th": "ปฏิบัติตามกฎหมายสากลและมาตรฐานสากลที่เกี่ยวข้องกับ AI เช่น กฎหมายคุ้มครองข้อมูลส่วนบุคคลและมาตรฐานด้าน AI ในการใช้งาน AI",
+    "definition_en": "Follows international laws and standards related to AI, such as data protection regulations and AI technical standards, when using AI.",
+    "coherent": true,
+    "split": [],
+    "merge": [],
+    "note_th": ""
+   },
+   "error": ""
+  }
+ ]
+}

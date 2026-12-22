@@ -1,0 +1,12 @@
+CLUSTER C081 (1 item)
+
+- id: GAICSTR25-004 | source: GAICSTR25 | audience: university lecturers in education
+  name: GenAI for Learning Design (GLD)
+  paraphrase: Uses generative AI to create and improve courseware and learning resources, including multimedia, that meet student needs and support diverse learning environments.
+
+NEARBY CLUSTERS (names of their items only)
+- C017 (4 items): GenAI and Professional Development (GPD); AI Enabling Lifelong Professional Learning; GenAI-related professional development and communication (GPD); Enabling lifelong professional learning
+- C013 (5 items): leverage AI-powered coaching/PD to personalize capacity building; Course Design and Development; AI to Support Professional Transformation; Professional engagement (PEN); AI to support professional development
+- C003 (13 items): Create with AI 3: Direct generative AI systems to elicit feedback, refine results and support reflection.; Application of AI Tools; Application of AI Tools; Instructional Application and Engagement; Application Skills; Selecting and Applying AI (and 7 more)
+- C109 (1 item): Preparing students with effective practices of GenAI (PS)
+- C008 (10 items): promote student-centered learning leveraging adaptive and generative AI; Promoting Positive AI Use; Championing GAI benefits; AI–Pedagogy Integration; AI Pedagogy; AI pedagogy (AIP) (and 4 more)
